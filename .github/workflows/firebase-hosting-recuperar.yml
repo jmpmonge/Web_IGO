@@ -1,4 +1,6 @@
 # Recuperación manual. No compila ni sube archivos nuevos.
+# Sigue usando la credencial JSON FIREBASE_SERVICE_ACCOUNT_MONAD_8D217.
+# No borrar ni desactivar esa clave hasta después del primer Publish MONAD satisfactorio con WIF.
 # Por defecto solo lista las versiones del canal live.
 # Restaurar exige un identificador sites/monad-8d217/versions/… y solo corre en main.
 name: Recover MONAD

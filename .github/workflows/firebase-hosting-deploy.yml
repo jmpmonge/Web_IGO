@@ -1,7 +1,7 @@
-# Publicación manual. Solo corre en main. Compila dist, lo verifica y entonces publica ese dist.
-# La autenticación sigue siendo el secreto JSON FIREBASE_SERVICE_ACCOUNT_MONAD_8D217.
-# wif-autenticacion.yml ya tiene el proveedor real y no despliega. Este workflow no cambia a WIF
-# hasta que esa prueba haya terminado bien en GitHub.
+# Publicación manual. Solo corre en main y solo con workflow_dispatch: un merge no publica.
+# Autenticación WIF, el mismo orden que Authenticate MONAD: checkout y después auth.
+# La credencial JSON FIREBASE_SERVICE_ACCOUNT_MONAD_8D217 no se usa aquí.
+# Se conserva en Recover MONAD hasta el primer despliegue satisfactorio con WIF.
 name: Publish MONAD
 
 on:
@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: read
+  id-token: write
 
 concurrency:
   group: monad-production
@@ -40,9 +41,17 @@ jobs:
           python3 scripts/test_cabeceras.py
           python3 scripts/prelanzamiento.py
 
-      - name: Publish MONAD
-        uses: FirebaseExtended/action-hosting-deploy@v0
+      - name: Autenticar con WIF
+        id: auth
+        uses: google-github-actions/auth@v2
         with:
-          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_MONAD_8D217 }}
-          channelId: live
-          projectId: monad-8d217
+          workload_identity_provider: projects/14162899956/locations/global/workloadIdentityPools/github-actions/providers/web-igo
+          service_account: github-action-1416213586@monad-8d217.iam.gserviceaccount.com
+          token_format: access_token
+
+      - name: Publish MONAD
+        env:
+          TOKEN: ${{ steps.auth.outputs.access_token }}
+        run: |
+          test -n "$TOKEN" || { echo "auth no devolvió token"; exit 1; }
+          npx -y firebase-tools@latest deploy --only hosting --project monad-8d217 --non-interactive
