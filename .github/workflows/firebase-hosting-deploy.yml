@@ -1,0 +1,36 @@
+name: Publish MONAD
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: monad-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Build website
+        run: node scripts/build.js
+
+      - name: Verify website
+        run: python3 scripts/verify.py
+
+      - name: Publish MONAD
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_MONAD_8D217 }}
+          channelId: live
+          projectId: monad-8d217
