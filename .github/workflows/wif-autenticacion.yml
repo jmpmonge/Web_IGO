@@ -1,5 +1,7 @@
 # Prueba de identidad. No publica, no crea canales y no toca la clave JSON.
 # El proveedor y la cuenta los confirmó Claude el 28-nov-2026. No son secretos.
+# checkout va ANTES de auth: checkout limpia el espacio de trabajo y borraba el
+# archivo de credenciales que crea auth (origen del 401 del 28-nov-2026).
 name: Authenticate MONAD
 
 on:
@@ -13,22 +15,24 @@ jobs:
   autenticar:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+
       - name: Autenticar
+        id: auth
         uses: google-github-actions/auth@v2
         with:
           workload_identity_provider: projects/14162899956/locations/global/workloadIdentityPools/github-actions/providers/web-igo
           service_account: github-action-1416213586@monad-8d217.iam.gserviceaccount.com
+          token_format: access_token
 
-      - name: Confirmar la identidad
-        run: gcloud auth list
-
-      - uses: actions/checkout@v4
-
-      - name: Listar canales de Hosting
-        continue-on-error: true
+      - name: Listar canales de Hosting (solo lectura)
+        env:
+          TOKEN: ${{ steps.auth.outputs.access_token }}
         run: |
+          test -n "$TOKEN" || { echo "auth no devolvió token"; exit 1; }
           code=$(curl -sS -o canales.json -w '%{http_code}' \
-            -H "Authorization: Bearer $(gcloud auth print-access-token)" \
+            -H "Authorization: Bearer $TOKEN" \
             "https://firebasehosting.googleapis.com/v1beta1/sites/monad-8d217/channels?pageSize=5")
           echo "http=$code"
           test "$code" = "200"
+          python3 -c "import json; d=json.load(open('canales.json')); print('canales:', [c['name'].split('/')[-1] for c in d.get('channels', [])])"
