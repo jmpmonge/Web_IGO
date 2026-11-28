@@ -36,6 +36,7 @@ jobs:
         run: |
           node scripts/analytics.test.js
           node scripts/support-consult.test.js
+          node scripts/lang-redirect.test.js
           python3 scripts/test_cabeceras.py
           python3 scripts/prelanzamiento.py
 

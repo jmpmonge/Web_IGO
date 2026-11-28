@@ -7,6 +7,7 @@
                      {{root}} relative path to dist/ · {{lang}} · {{seo}} canonical + hreflang + Open Graph · {{robots}} index policy · {{langMenu}} / {{langInline}} language selectors · {{analytics}} consent and Tag Manager bootstrap. No HTML is allowed inside the JSON. */
 const fs = require('fs');
 const path = require('path');
+const langRedirect = require('./lang-redirect');
 
 const ROOT = path.resolve(__dirname, '..');
 const SRC = path.join(ROOT, 'src');
@@ -297,12 +298,7 @@ function build() {
     + '<noscript><meta http-equiv="refresh" content="0;url=' + SOURCE + '/index.html"></noscript>\n'
     + '<script src="lang-redirect.js"></script>\n</head>\n<body>\n'
     + '<p><a href="en/index.html">English</a> · <a href="es/index.html">Español</a> · <a href="fr/index.html">Français</a></p>\n</body>\n</html>\n';
-  write(path.join(DIST, 'lang-redirect.js'),
-    '(function () {\n  var supported = ' + JSON.stringify(codes) + ', fallback = ' + JSON.stringify(SOURCE) + ', pick = fallback;\n'
-    + '  try { var saved = localStorage.getItem("igo-lang"); if (saved && supported.indexOf(saved) > -1) pick = saved; else throw 0; }\n'
-    + '  catch (e) {\n    var prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || fallback];\n'
-    + '    for (var i = 0; i < prefs.length; i++) { var c = String(prefs[i]).toLowerCase().split("-")[0]; if (supported.indexOf(c) > -1) { pick = c; break; } }\n  }\n'
-    + '  location.replace(pick + "/index.html" + location.hash);\n})();\n');
+  write(path.join(DIST, 'lang-redirect.js'), langRedirect.fuente(codes, SOURCE));
   write(path.join(DIST, 'index.html'), entry);
   generated.push(path.join(DIST, 'index.html'));
 
