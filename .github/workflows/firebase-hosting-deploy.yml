@@ -25,7 +25,7 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: '22'
+          node-version: '22.23.1'
 
       - name: Build website
         run: node scripts/build.js
@@ -48,10 +48,20 @@ jobs:
           workload_identity_provider: projects/14162899956/locations/global/workloadIdentityPools/github-actions/providers/web-igo
           service_account: github-action-1416213586@monad-8d217.iam.gserviceaccount.com
           token_format: access_token
+          create_credentials_file: true
+          export_environment_variables: true
 
+      # firebase-tools 15.37.0 (requireAuth.ts) no lee el access token de este paso.
+      # Si no hay --token ni FIREBASE_TOKEN, autoAuth() llama a GoogleAuth.getAccessToken(),
+      # que usa el archivo external_account de GOOGLE_APPLICATION_CREDENTIALS.
+      # Esa es la vía ADC. Un FIREBASE_TOKEN aquí sería un refresh token antiguo y no debe existir.
       - name: Publish MONAD
         env:
           TOKEN: ${{ steps.auth.outputs.access_token }}
         run: |
           test -n "$TOKEN" || { echo "auth no devolvió token"; exit 1; }
-          npx -y firebase-tools@latest deploy --only hosting --project monad-8d217 --non-interactive
+          test -z "${FIREBASE_TOKEN:-}" || { echo "FIREBASE_TOKEN desvía a la vía antigua"; exit 1; }
+          test -n "$GOOGLE_APPLICATION_CREDENTIALS" || { echo "falta GOOGLE_APPLICATION_CREDENTIALS"; exit 1; }
+          test -f "$GOOGLE_APPLICATION_CREDENTIALS" || { echo "el archivo de ADC no existe"; exit 1; }
+          python3 -c 'import json,os; t=json.load(open(os.environ["GOOGLE_APPLICATION_CREDENTIALS"])).get("type"); print("adc="+str(t)); raise SystemExit(0 if t=="external_account" else 1)'
+          npx -y firebase-tools@15.37.0 deploy --only hosting --project monad-8d217 --non-interactive
