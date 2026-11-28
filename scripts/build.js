@@ -4,7 +4,7 @@
    src/ pages (*.html) (one template per page) + locales/<lang>.json  →  dist/<lang>/ pages, dist/index.html (neutral entry), dist/assets (only what is referenced).
    Run:  node scripts/build.js      Originals (index.html, products/, assets/, vision/…) are never modified.
    Template tokens:  {{a.b.c}} escaped text · {{lines:a.b|class}} one <span class="class"> per line ("\n" in the JSON) · {{link:pageId}} relative link to a page in the same language
-                     {{root}} relative path to dist/ · {{lang}} · {{seo}} canonical + hreflang + Open Graph · {{robots}} index policy · {{langMenu}} / {{langInline}} language selectors. No HTML is allowed inside the JSON. */
+                     {{root}} relative path to dist/ · {{lang}} · {{seo}} canonical + hreflang + Open Graph · {{robots}} index policy · {{langMenu}} / {{langInline}} language selectors · {{analytics}} consent and Tag Manager bootstrap. No HTML is allowed inside the JSON. */
 const fs = require('fs');
 const path = require('path');
 
@@ -28,13 +28,15 @@ const PAGES = [
   { id: 'vision', file: 'vision/index.html' },
   { id: 'wellness', file: 'wellness/index.html' },
   { id: 'technology', file: 'technology/index.html' },
-  { id: 'about', file: 'about/index.html' }
+  { id: 'about', file: 'about/index.html' },
+  { id: 'support', file: 'support/index.html' }
 ];
 const COPY_AS_IS = [];   /* pages not migrated to templates yet: src/<name>/index.html copied unchanged to dist/<name>/ (vision, wellness, technology, about now use the shared template header) */
 const COPY_DIRS = ['probador'];   /* <name>/ at the project root, copied as-is to dist/<name>/ (virtual try-on prototype) */
 
 const research = require('./research');
 const experiences = require('./experiences');
+const analytics = require('./analytics');
 const seoPolicy = require('./seo/policy');
 const seoEmit = require('./seo/emit');
 const seoValidate = require('./seo/validate');
@@ -48,6 +50,8 @@ const bundleStyles = require('./css-bundle').bundleStyles;
 const scienceSections = JSON.parse(fs.readFileSync(path.join(__dirname, 'science-sections.json'), 'utf8'));
 /* Early access form endpoint (form-handling service). Read on every build so --watch picks up changes to scripts/site.json. */
 const formEndpoint = () => String(JSON.parse(fs.readFileSync(path.join(__dirname, 'site.json'), 'utf8')).formEndpoint || '').trim();
+/* Full POST URL of the local support receptor. Empty means the form is built but does not send. */
+const supportEndpoint = () => String(JSON.parse(fs.readFileSync(path.join(__dirname, 'site.json'), 'utf8')).supportEndpoint || '').trim();
 const posix = (p) => p.split(path.sep).join('/');
 
 /* ---------- locales ---------- */
@@ -79,6 +83,17 @@ function t(lang, key) {
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 let pageIndex = PAGES;
 let preview = false;
+let analitica = analytics.configuracion({});
+function analyticsConfig() { return analitica; }
+function textosConsentimiento() {
+  const claves = ['title', 'text', 'accept', 'reject', 'configure', 'save', 'necessary', 'necessaryHelp', 'analytics', 'analyticsHelp', 'ads', 'adsHelp', 'always', 'manage', 'privacy'];
+  const ui = {};
+  LANGS.forEach((l) => {
+    ui[l.code] = {};
+    claves.forEach((clave) => { ui[l.code][clave] = t(l.code, 'consent.' + clave); });
+  });
+  return ui;
+}
 
 /* ---------- helpers ---------- */
 const depth = (page) => page.file.split('/').length - 1;
@@ -100,7 +115,7 @@ function metaFor(page, lang) {
 }
 function imageFor(page) {
   if (page.id === 'sale') return 'assets/images/images_igo/card_vision-1000.webp';
-  if (['home', 'products', 'privacy', 'vision', 'wellness', 'technology', 'about'].includes(page.id)) return 'assets/images/images_igo/home_hero.webp';
+  if (['home', 'products', 'privacy', 'vision', 'wellness', 'technology', 'about', 'support'].includes(page.id)) return 'assets/images/images_igo/home_hero.webp';
   return 'assets/research/research-hero-concept-1200.webp';
 }
 function seo(page, lang) {
@@ -181,6 +196,8 @@ function render(page, lang, tpl) {
     if (tok === 'seo') return seo(page, lang);
     if (tok === 'robots') return seoPolicy.robotsDirective(seoState, page, { preview });
     if (tok === 'formAction') return esc(formEndpoint());
+    if (tok === 'supportEndpoint') return esc(supportEndpoint());
+    if (tok.startsWith('selected:')) return tok.slice(9) === lang ? ' selected' : '';
     if (tok === 'cards:columns') return String(cards.columns);
     if (tok === 'cards:heading') return cards.heading;
     if (tok === 'cards:style') return cards.style;
@@ -188,6 +205,7 @@ function render(page, lang, tpl) {
     if (tok === 'cards:headText') return esc(t(lang, cards.heading === 'titulo' ? 'home.cards.heading' : 'home.cards.title'));
     if (tok === 'langMenu') return langMenu(page, lang);
     if (tok === 'langInline') return langInline(page, lang);
+    if (tok === 'analytics') return analytics.fragmento(analyticsConfig(), rootOf(page), textosConsentimiento());
     if (tok.startsWith('link:')) {
       const target = pageIndex.find((p) => p.id === tok.slice(5));
       if (!target) throw new Error('Unknown page id in ' + m);
@@ -231,6 +249,8 @@ function build() {
   warnings = [];
   loadLocales();
   preview = process.argv.includes('--preview');
+  analitica = analytics.configuracion(JSON.parse(fs.readFileSync(path.join(__dirname, 'site.json'), 'utf8')));
+  if (!analitica.enabled) warnings.push('analytics.enabled is false: Google Tag Manager is not loaded');
   research.load(ROOT);
   research.assertFilter();
   pageIndex = PAGES.concat(research.extraPages(preview));
@@ -251,6 +271,15 @@ function build() {
     });
   });
   if (!/^https:\/\//.test(formEndpoint())) warnings.push('formEndpoint is empty or not https in scripts/site.json: the early access form will NOT send until it is set');
+  const soporte = supportEndpoint();
+  if (soporte) {
+    let destino;
+    try { destino = new URL(soporte); } catch (e) { throw new Error('supportEndpoint is not a URL'); }
+    if (destino.port === '8787' || destino.pathname.indexOf('/api/') !== -1) throw new Error('supportEndpoint must not point at the admin panel');
+    if (destino.username || destino.password || destino.search || destino.hash) throw new Error('supportEndpoint must not carry secrets or a query');
+    if (destino.protocol === 'http:' && destino.hostname !== '127.0.0.1' && destino.hostname !== 'localhost') throw new Error('supportEndpoint may use http only on 127.0.0.1');
+    if (destino.protocol !== 'https:' && destino.protocol !== 'http:') throw new Error('supportEndpoint must be http or https');
+  } else warnings.push('supportEndpoint is empty: the support form is built and will NOT send');
   if (!siteUrl && process.env.NODE_ENV === 'production') throw new Error('SITE_URL (or "siteUrl" in scripts/site.json) is required when NODE_ENV=production: canonical and hreflang must be absolute');
   if (!siteUrl) warnings.push('SITE_URL / siteUrl is empty: canonical and hreflang stay relative (draft). Set SITE_URL=https://your-domain before publishing');
   const generated = [];
@@ -266,12 +295,14 @@ function build() {
     + LANGS.map((l) => '<link rel="alternate" hreflang="' + l.code + '" href="' + (siteUrl ? siteUrl + '/' + l.code + '/' : l.code + '/index.html') + '">').join('\n') + '\n'
     + '<link rel="alternate" hreflang="x-default" href="' + (siteUrl ? siteUrl + '/' : 'index.html') + '">\n'
     + '<noscript><meta http-equiv="refresh" content="0;url=' + SOURCE + '/index.html"></noscript>\n'
-    + '<script>\n(function () {\n  var supported = ' + JSON.stringify(codes) + ', fallback = ' + JSON.stringify(SOURCE) + ', pick = fallback;\n'
+    + '<script src="lang-redirect.js"></script>\n</head>\n<body>\n'
+    + '<p><a href="en/index.html">English</a> · <a href="es/index.html">Español</a> · <a href="fr/index.html">Français</a></p>\n</body>\n</html>\n';
+  write(path.join(DIST, 'lang-redirect.js'),
+    '(function () {\n  var supported = ' + JSON.stringify(codes) + ', fallback = ' + JSON.stringify(SOURCE) + ', pick = fallback;\n'
     + '  try { var saved = localStorage.getItem("igo-lang"); if (saved && supported.indexOf(saved) > -1) pick = saved; else throw 0; }\n'
     + '  catch (e) {\n    var prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || fallback];\n'
     + '    for (var i = 0; i < prefs.length; i++) { var c = String(prefs[i]).toLowerCase().split("-")[0]; if (supported.indexOf(c) > -1) { pick = c; break; } }\n  }\n'
-    + '  location.replace(pick + "/index.html" + location.hash);\n})();\n</script>\n</head>\n<body>\n'
-    + '<p style="font:16px/1.5 system-ui,sans-serif;padding:2rem"><a href="en/index.html">English</a> · <a href="es/index.html">Español</a> · <a href="fr/index.html">Français</a></p>\n</body>\n</html>\n';
+    + '  location.replace(pick + "/index.html" + location.hash);\n})();\n');
   write(path.join(DIST, 'index.html'), entry);
   generated.push(path.join(DIST, 'index.html'));
 
@@ -285,7 +316,7 @@ function build() {
   });
 
   /* copy only the assets that the generated pages reference */
-  const refs = new Set(['assets/igo/igo-logo.svg', 'assets/igo/igo-logo-white.svg']);
+  const refs = new Set(['assets/igo/igo-logo.svg', 'assets/igo/igo-logo-white.svg', 'assets/analytics.css', 'assets/analytics.js']);
   generated.forEach((f) => {
     const text = fs.readFileSync(f, 'utf8');
     (text.match(/assets\/[^"'\s,)<>]+/g) || []).forEach((r) => refs.add(r));
@@ -317,6 +348,11 @@ function build() {
     if (!fs.existsSync(from)) { warnings.push('not found, skipped: ' + name + '/'); return; }
     fs.cpSync(from, path.join(DIST, name), { recursive: true, filter: (f) => !/(^|[\\/])(\._[^\\/]*|\.DS_Store)$/.test(f) });
   });
+  const probador = path.join(DIST, 'probador', 'index.html');
+  if (fs.existsSync(probador) && !fs.readFileSync(probador, 'utf8').includes('id="monad-analytics-config"')) {
+    const html = fs.readFileSync(probador, 'utf8').replace('</head>', analytics.fragmento(analitica, '../', textosConsentimiento()) + '\n</head>');
+    write(probador, html);
+  }
 
 
   assertDraftHeads(generated);

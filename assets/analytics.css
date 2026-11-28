@@ -1,0 +1,70 @@
+/* Consent bar. Uses the site palette and does not change the page layout. */
+.consent {
+  position: fixed;
+  z-index: 40;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 1rem max(1rem, env(safe-area-inset-right)) calc(1rem + env(safe-area-inset-bottom)) max(1rem, env(safe-area-inset-left));
+  background: var(--c-warm, #F7F5F1);
+  color: var(--c-ink, #141B24);
+  border-top: 1px solid var(--c-line, #E6E2DB);
+  font-family: var(--font, "Jost", "Avenir Next", system-ui, sans-serif);
+  font-size: var(--fs-small, .875rem);
+  box-shadow: 0 -8px 24px rgba(20, 27, 36, .08);
+}
+.consent[hidden] { display: none; }
+.consent__inner { max-width: var(--wrap, 76rem); margin: 0 auto; }
+.consent__title { margin: 0 0 .35rem; font-size: 1rem; font-weight: 560; }
+.consent__text { margin: 0; max-width: 68ch; color: var(--c-muted, #5B616B); }
+.consent__actions, .consent__prefs { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .85rem; }
+.consent button, .consent__manage {
+  font: inherit;
+  cursor: pointer;
+  border-radius: 999px;
+  border: 1px solid var(--c-ink, #141B24);
+  background: transparent;
+  color: inherit;
+  min-height: 44px;
+  padding: .4rem 1rem;
+}
+.consent__accept { background: var(--c-ink, #141B24); color: var(--c-warm, #F7F5F1); }
+.consent__link { color: inherit; }
+.consent__dialog {
+  position: fixed;
+  z-index: 41;
+  inset: 0;
+  display: grid;
+  place-items: end center;
+  padding: 1rem;
+  background: rgba(20, 27, 36, .45);
+}
+.consent__dialog[hidden], .consent__manage[hidden] { display: none; }
+.consent__panel {
+  width: min(32rem, 100%);
+  max-height: min(32rem, 100%);
+  overflow: auto;
+  padding: 1.25rem;
+  background: var(--c-warm, #F7F5F1);
+  color: var(--c-ink, #141B24);
+  border-radius: 16px 16px 0 0;
+}
+.consent__choice { display: grid; grid-template-columns: auto 1fr; gap: .15rem .7rem; align-items: start; margin: .85rem 0; }
+.consent__choice input { margin-top: .25rem; width: 1.1rem; height: 1.1rem; }
+.consent__choice span { font-weight: 560; }
+.consent__choice small { grid-column: 2; color: var(--c-muted, #5B616B); }
+.consent__manage {
+  position: fixed;
+  z-index: 30;
+  right: 1rem;
+  bottom: 1rem;
+  background: var(--c-ink, #141B24);
+  color: var(--c-warm, #F7F5F1);
+}
+@media (min-width: 48em) {
+  .consent__dialog { place-items: center; }
+  .consent__panel { border-radius: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .consent, .consent__dialog { scroll-behavior: auto; }
+}

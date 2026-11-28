@@ -186,6 +186,8 @@ body.home .hero .hero__btn:hover{ background:var(--c-navy-hover); border-color:v
 @media (prefers-reduced-motion:no-preference){
   :is(body.home,body.page--vision,body.page--products,body.page--science,body.page--wellness,body.page--technology,body.page--about,body.page--sale) .hero__image{ animation:heroFade 700ms var(--hero-ease) both; }
   :is(body.home,body.page--vision,body.page--products,body.page--science,body.page--wellness,body.page--technology,body.page--about,body.page--sale) [data-hero-in]{ animation:heroReveal var(--dur-text) var(--hero-ease) both; animation-delay:var(--d,0ms); }
+  .d-120{ --d:120ms; } .d-150{ --d:150ms; } .d-240{ --d:240ms; } .d-250{ --d:250ms; }
+  .d-360{ --d:360ms; } .d-450{ --d:450ms; } .d-480{ --d:480ms; } .d-650{ --d:650ms; }
 }
 
 /* ---------- Film modal ---------- */

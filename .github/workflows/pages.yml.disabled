@@ -1,11 +1,6 @@
+# Desactivado. GitHub Pages no debe volver a publicar este repositorio.
+# Sin disparador: aunque alguien restaure el nombre pages.yml, Actions no lo ejecuta.
 name: Publish IGO
-
-on:
-  push:
-    branches: [main]
-  pull_request:
-    branches: [main]
-  workflow_dispatch:
 
 permissions:
   contents: read

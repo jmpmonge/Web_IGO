@@ -1,0 +1,59 @@
+# Recuperación manual. No compila ni sube archivos nuevos.
+# Por defecto solo lista las versiones del canal live.
+# Restaurar exige un identificador sites/monad-8d217/versions/… y solo corre en main.
+name: Recover MONAD
+
+on:
+  workflow_dispatch:
+    inputs:
+      accion:
+        description: listar no cambia el sitio; restaurar vuelve a una versión ya publicada
+        required: true
+        default: listar
+        type: choice
+        options:
+          - listar
+          - restaurar
+      version:
+        description: Obligatorio solo al restaurar. Forma sites/monad-8d217/versions/ID
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: monad-production
+  cancel-in-progress: false
+
+jobs:
+  recuperar:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Autenticar
+        uses: google-github-actions/auth@v2
+        with:
+          credentials_json: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_MONAD_8D217 }}
+
+      - name: Listar versiones
+        if: inputs.accion != 'restaurar'
+        run: |
+          curl -fsS \
+            -H "Authorization: Bearer $(gcloud auth print-access-token)" \
+            "https://firebasehosting.googleapis.com/v1beta1/sites/monad-8d217/channels/live/releases?pageSize=10"
+
+      - name: Restaurar una versión existente
+        if: inputs.accion == 'restaurar'
+        env:
+          VERSION: ${{ inputs.version }}
+        run: |
+          case "$VERSION" in
+            sites/monad-8d217/versions/[A-Za-z0-9]*) ;;
+            *) echo "Identificador no válido. No se restaura nada."; exit 1 ;;
+          esac
+          curl -fsS -X POST \
+            -H "Authorization: Bearer $(gcloud auth print-access-token)" \
+            -H "Content-Type: application/json" \
+            -d "{\"versionName\":\"$VERSION\",\"message\":\"Restauración manual\"}" \
+            "https://firebasehosting.googleapis.com/v1beta1/sites/monad-8d217/channels/live/releases"

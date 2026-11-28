@@ -17,8 +17,6 @@
   var phaseEl = document.querySelector('[data-ea-phase]');
   var endpoint = (form.getAttribute('data-endpoint') || '').trim();
   var opened = Date.now();
-  var CLAVE_REG = 'igo-registros-v1';
-  var CLAVE_VISITA = 'igo-visitante-correo';
   var MIN_FILL_MS = 2500;
   var sending = false;
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -39,23 +37,13 @@
     button.disabled = on;
     button.setAttribute('aria-busy', String(on));
   }
-  function correoDe(valor) { return String(valor || '').trim().toLowerCase(); }
-  function leerRegistros() {
+  function olvidarCopiasLocales() {
     try {
-      var lista = JSON.parse(localStorage.getItem(CLAVE_REG) || '[]');
-      return Array.isArray(lista) ? lista : [];
-    } catch (err) { return []; }
+      localStorage.removeItem('igo-registros-v1');
+      localStorage.removeItem('igo-visitante-correo');
+    } catch (err) {}
   }
-  function yaExiste(email) {
-    var clave = correoDe(email);
-    return leerRegistros().some(function (r) { return correoDe(r.email) === clave; });
-  }
-  function faseActual() {
-    try {
-      var panel = JSON.parse(localStorage.getItem('igo-operaciones-v1') || 'null');
-      return panel && panel.faseComercial ? String(panel.faseComercial) : '';
-    } catch (err) { return ''; }
-  }
+  function faseActual() { return ''; }
   function mostrarFase() {
     if (!phaseEl) return;
     var fase = faseActual();
@@ -72,12 +60,8 @@
     known.hidden = false;
     known.focus({ preventScroll: true });
   }
-  function guardarRegistro(ficha) {
-    if (yaExiste(ficha.email)) return;
-    var lista = leerRegistros();
-    lista.push(ficha);
-    localStorage.setItem(CLAVE_REG, JSON.stringify(lista));
-    localStorage.setItem(CLAVE_VISITA, ficha.email);
+  function guardarRegistro() {
+    olvidarCopiasLocales();
   }
   function showDone(email) {
     say('');
@@ -93,10 +77,8 @@
     if (e.target.getAttribute && e.target.getAttribute('aria-invalid') === 'true' && e.target.checkValidity()) e.target.setAttribute('aria-invalid', 'false');
   });
 
+  olvidarCopiasLocales();
   mostrarFase();
-  var visita = '';
-  try { visita = localStorage.getItem(CLAVE_VISITA) || ''; } catch (err) { visita = ''; }
-  if (visita && yaExiste(visita)) showKnown(visita);
 
   if (other) other.addEventListener('click', function () {
     try { localStorage.removeItem(CLAVE_VISITA); } catch (err) {}
@@ -128,11 +110,6 @@
     var email = (form.elements['email'].value || '').trim();
     var trap = form.elements['_gotcha'];
     if (trap && trap.value) { form.reset(); showDone(email); return; }   /* bot: pretend, send nothing */
-    if (yaExiste(email)) {
-      try { localStorage.setItem(CLAVE_VISITA, email); } catch (err) {}
-      showKnown(email);
-      return;
-    }
     if (!/^https:\/\//.test(endpoint)) { say(msg('unavailable'), 'error'); return; }
     var ficha = {
       email: email,
@@ -156,6 +133,7 @@
           Array.prototype.forEach.call(form.querySelectorAll('[aria-invalid]'), function (el) { el.removeAttribute('aria-invalid'); });
           guardarRegistro(ficha);
           showDone(email);
+          try { document.dispatchEvent(new CustomEvent('monad:waitlist', { detail: { interest: ficha.interes || '' } })); } catch (err) {}
         })
         .catch(function () { say(msg('error'), 'error'); })
         .then(function () { busy(false); opened = Date.now(); });

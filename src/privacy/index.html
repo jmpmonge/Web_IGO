@@ -17,19 +17,11 @@
 <link rel="stylesheet" href="{{root}}assets/products.css">
 <link rel="stylesheet" href="{{root}}assets/lang.css">
 <link rel="stylesheet" href="{{root}}assets/early-access.css">
-<script>
-  /* Hide animated elements before first paint only when motion is allowed; failsafe reveals everything if igo.js does not start. */
-  (function (d) {
-    d.classList.add('js');
-    if ('IntersectionObserver' in window && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) {
-      d.classList.add('motion');
-      setTimeout(function () { if (!d.classList.contains('motion-ready')) d.classList.remove('motion'); }, 3000);
-    }
-  })(document.documentElement);
-</script>
+<script src="{{root}}assets/motion-boot.js"></script>
 <script src="{{root}}assets/igo.js" defer></script>
 <script src="{{root}}assets/hero.js" defer></script>
 <script src="{{root}}assets/lang.js" defer></script>
+{{analytics}}
 </head>
 <body class="page page--products">
 <a class="skip-link" href="#main">{{common.skip}}</a>
