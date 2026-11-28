@@ -26,7 +26,7 @@
       "support": { "provisional": true, "index": false, "follow": true }
     }
   },
-  "formEndpoint": "https://formspree.io/f/xnpjwkwj",
+  "formEndpoint": "",
   "supportEndpoint": "",
   "homeCards": {
     "style": "video",

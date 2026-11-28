@@ -273,7 +273,7 @@ test('en local el formulario usa el receptor y fuera no envía; la credencial no
   }
 });
 
-test('la página queda fuera del menú, sin clave y sin dirección de envío; Formspree no cambia', () => {
+test('la página queda fuera del menú, sin clave y sin dirección de envío; la lista de espera no llama a Formspree', () => {
   for (const lang of ['en', 'es', 'fr']) {
     const html = fs.readFileSync(path.join(DIST, lang, 'support', 'index.html'), 'utf8');
     assert.ok(html.includes('lang="' + lang + '"'), lang);
@@ -292,7 +292,7 @@ test('la página queda fuera del menú, sin clave y sin dirección de envío; Fo
   }
   const home = fs.readFileSync(path.join(DIST, 'en', 'index.html'), 'utf8');
   const origen = fs.readFileSync(path.join(ROOT, 'src', 'index.html'), 'utf8');
-  assert.ok(home.includes('https://formspree.io/f/xnpjwkwj'));
+  assert.ok(!home.includes('formspree.io'));
   assert.ok(home.includes('data-ea-form'));
   assert.ok(home.includes('name="email"'));
   assert.ok(!home.includes('support/index.html'));
@@ -304,7 +304,7 @@ test('la página queda fuera del menú, sin clave y sin dirección de envío; Fo
   assert.ok(!sitemap.includes('support'));
   const site = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts', 'site.json'), 'utf8'));
   assert.strictEqual(site.supportEndpoint, '');
-  assert.strictEqual(site.formEndpoint, 'https://formspree.io/f/xnpjwkwj');
+  assert.strictEqual(site.formEndpoint, '');
   assert.strictEqual(site.seo.publish, false);
   assert.strictEqual(site.seo.pages.support.index, false);
 });
