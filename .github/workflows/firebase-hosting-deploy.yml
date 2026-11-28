@@ -1,3 +1,7 @@
+# Publicación manual. Solo corre en main. Compila dist, lo verifica y entonces publica ese dist.
+# La autenticación sigue siendo el secreto JSON FIREBASE_SERVICE_ACCOUNT_MONAD_8D217.
+# wif-autenticacion.yml ya tiene el proveedor real y no despliega. Este workflow no cambia a WIF
+# hasta que esa prueba haya terminado bien en GitHub.
 name: Publish MONAD
 
 on:
@@ -27,6 +31,13 @@ jobs:
 
       - name: Verify website
         run: python3 scripts/verify.py
+
+      - name: Test website
+        run: |
+          node scripts/analytics.test.js
+          node scripts/support-consult.test.js
+          python3 scripts/test_cabeceras.py
+          python3 scripts/prelanzamiento.py
 
       - name: Publish MONAD
         uses: FirebaseExtended/action-hosting-deploy@v0

@@ -4,8 +4,18 @@
    It is never put in the address, never sent by email, never written into the page,
    and never used as a list of other people's conversations.
    The question text is stored in that same key so this device can show its own history.
-   Anyone who can use this browser can read that key. Clearing site data removes it;
-   there is no way to recover the thread. A published answer is not shown as instant. */
+   Anyone who can use this browser can read that key. It is not an httpOnly cookie.
+   Both keys expire after 30 days. A missing expiry is treated as expired and deleted.
+   «Nueva conversación» and olvidarSesion remove the question text and the credential.
+   Clearing site data removes them too. There is no way to recover the thread.
+   A published answer is not shown as instant.
+
+   Future backend migration, not implemented while the site stays static:
+   the continuation credential must leave localStorage. The receptor should set it as an
+   httpOnly, Secure, SameSite=Strict cookie, or keep it only in a server session.
+   The browser would send it on the continuation request and could not read it.
+   Rotation, a short server-side TTL and revocation replace the 30-day local expiry.
+   The question text would stay on the server, not in the browser. */
 (function (root, factory) {
   var api = factory();
   if (typeof module === 'object' && module.exports) module.exports = api;
@@ -19,6 +29,11 @@
   var RECEPTOR_LOCAL = 'http://127.0.0.1:8788/v1/consultas';
   var CREDENCIAL = /^[A-Za-z0-9_-]{43,128}$/;
   var ESPERA_MS = 12000;
+  var CADUCIDAD_MS = 30 * 24 * 60 * 60 * 1000;
+
+  function vigente(data) {
+    return !!(data && typeof data.expira === 'number' && data.expira > Date.now());
+  }
 
   function uuid() {
     if (globalThis.crypto && typeof crypto.randomUUID === 'function') return crypto.randomUUID();
@@ -55,7 +70,9 @@
   function leerRecuperacion(storage) {
     try {
       var data = JSON.parse(storage.getItem(CLAVE_RECUPERACION) || 'null');
-      if (!data || data.v !== 1 || typeof data.credencial !== 'string' || !CREDENCIAL.test(data.credencial)) return null;
+      if (!data) return null;
+      if (!vigente(data)) { storage.removeItem(CLAVE_RECUPERACION); return null; }
+      if (data.v !== 1 || typeof data.credencial !== 'string' || !CREDENCIAL.test(data.credencial)) return null;
       var primera = null;
       if (data.primera && typeof data.primera.id === 'string' && typeof data.primera.texto === 'string' && IDIOMAS[data.primera.idioma]) {
         var texto = data.primera.texto.trim();
@@ -73,7 +90,12 @@
       var texto = datos.primera.texto.trim();
       if (texto && texto.length <= 4000) primera = { id: datos.primera.id, texto: texto, idioma: datos.primera.idioma };
     }
-    storage.setItem(CLAVE_RECUPERACION, JSON.stringify({ v: 1, credencial: credencial, primera: primera }));
+    storage.setItem(CLAVE_RECUPERACION, JSON.stringify({
+      v: 1,
+      credencial: credencial,
+      primera: primera,
+      expira: Date.now() + CADUCIDAD_MS
+    }));
     return leerRecuperacion(storage);
   }
 
@@ -109,7 +131,9 @@
   function leerSesion(storage) {
     try {
       var data = JSON.parse(storage.getItem(CLAVE) || 'null');
-      if (!data || data.v !== 1 || data.producto_id !== PRODUCTO || !IDIOMAS[data.idioma]) return null;
+      if (!data) return null;
+      if (!vigente(data)) { storage.removeItem(CLAVE); return null; }
+      if (data.v !== 1 || data.producto_id !== PRODUCTO || !IDIOMAS[data.idioma]) return null;
       if (typeof data.conversacion_id !== 'string' || typeof data.token !== 'string' || !data.token) return null;
       return {
         conversacion_id: data.conversacion_id,
@@ -129,7 +153,8 @@
       idioma: sesion.idioma,
       conversacion_id: sesion.conversacion_id,
       token: sesion.token,
-      preguntas: preguntasDe(sesion.preguntas || (previa && previa.preguntas))
+      preguntas: preguntasDe(sesion.preguntas || (previa && previa.preguntas)),
+      expira: Date.now() + CADUCIDAD_MS
     }));
   }
 
@@ -454,6 +479,7 @@
         done.hidden = false;
         if (done.focus) done.focus({ preventScroll: true });
       }
+      try { document.dispatchEvent(new CustomEvent('monad:support')); } catch (err) {}
     }
     function mostrarFormulario() {
       if (done) done.hidden = true;

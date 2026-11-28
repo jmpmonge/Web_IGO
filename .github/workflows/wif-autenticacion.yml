@@ -1,0 +1,26 @@
+# Prueba de identidad. No publica, no crea canales y no toca la clave JSON.
+# El proveedor y la cuenta los confirmó Claude el 28-nov-2026. No son secretos.
+name: Authenticate MONAD
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  autenticar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Autenticar
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: projects/14162899956/locations/global/workloadIdentityPools/github-actions/providers/web-igo
+          service_account: github-action-1416213586@monad-8d217.iam.gserviceaccount.com
+
+      - name: Confirmar la identidad
+        run: gcloud auth list
+
+      - name: Listar canales de Hosting
+        run: npx -y firebase-tools@latest hosting:channel:list --project monad-8d217

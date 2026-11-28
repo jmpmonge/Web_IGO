@@ -308,3 +308,28 @@ test('la página queda fuera del menú, sin clave y sin dirección de envío; Fo
   assert.strictEqual(site.seo.publish, false);
   assert.strictEqual(site.seo.pages.support.index, false);
 });
+
+test('la sesión y la credencial caducan y se borran', () => {
+  const storage = memoria();
+  api.guardarSesion(storage, {
+    idioma: 'es',
+    conversacion_id: 'cccccccc-cccc-4ccc-8ccc-cccccccccccc',
+    token: 'token-de-prueba',
+    preguntas: [{ id: 'aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa', texto: '¿Cómo se carga el anillo?' }]
+  });
+  const crudo = JSON.parse(storage.getItem('igo-support-web-v1'));
+  assert.ok(crudo.expira > Date.now());
+  assert.ok(crudo.preguntas[0].texto);
+  crudo.expira = Date.now() - 1;
+  storage.setItem('igo-support-web-v1', JSON.stringify(crudo));
+  api.asegurarRecuperacion(storage);
+  assert.ok(api.leerRecuperacion(storage));
+  assert.strictEqual(api.leerSesion(storage), null);
+  assert.strictEqual(storage.getItem('igo-support-web-v1'), null);
+  assert.ok(storage.getItem('igo-support-recuperacion-v1'));
+  api.olvidarSesion(storage);
+  assert.strictEqual(storage.getItem('igo-support-recuperacion-v1'), null);
+  storage.setItem('igo-support-recuperacion-v1', JSON.stringify({ v: 1, credencial: api.credencialNueva() }));
+  assert.strictEqual(api.leerRecuperacion(storage), null);
+  assert.strictEqual(storage.getItem('igo-support-recuperacion-v1'), null);
+});

@@ -4,7 +4,7 @@
    src/ pages (*.html) (one template per page) + locales/<lang>.json  →  dist/<lang>/ pages, dist/index.html (neutral entry), dist/assets (only what is referenced).
    Run:  node scripts/build.js      Originals (index.html, products/, assets/, vision/…) are never modified.
    Template tokens:  {{a.b.c}} escaped text · {{lines:a.b|class}} one <span class="class"> per line ("\n" in the JSON) · {{link:pageId}} relative link to a page in the same language
-                     {{root}} relative path to dist/ · {{lang}} · {{seo}} canonical + hreflang + Open Graph · {{robots}} index policy · {{langMenu}} / {{langInline}} language selectors. No HTML is allowed inside the JSON. */
+                     {{root}} relative path to dist/ · {{lang}} · {{seo}} canonical + hreflang + Open Graph · {{robots}} index policy · {{langMenu}} / {{langInline}} language selectors · {{analytics}} consent and Tag Manager bootstrap. No HTML is allowed inside the JSON. */
 const fs = require('fs');
 const path = require('path');
 
@@ -36,6 +36,7 @@ const COPY_DIRS = ['probador'];   /* <name>/ at the project root, copied as-is t
 
 const research = require('./research');
 const experiences = require('./experiences');
+const analytics = require('./analytics');
 const seoPolicy = require('./seo/policy');
 const seoEmit = require('./seo/emit');
 const seoValidate = require('./seo/validate');
@@ -82,6 +83,17 @@ function t(lang, key) {
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 let pageIndex = PAGES;
 let preview = false;
+let analitica = analytics.configuracion({});
+function analyticsConfig() { return analitica; }
+function textosConsentimiento() {
+  const claves = ['title', 'text', 'accept', 'reject', 'configure', 'save', 'necessary', 'necessaryHelp', 'analytics', 'analyticsHelp', 'ads', 'adsHelp', 'always', 'manage', 'privacy'];
+  const ui = {};
+  LANGS.forEach((l) => {
+    ui[l.code] = {};
+    claves.forEach((clave) => { ui[l.code][clave] = t(l.code, 'consent.' + clave); });
+  });
+  return ui;
+}
 
 /* ---------- helpers ---------- */
 const depth = (page) => page.file.split('/').length - 1;
@@ -193,6 +205,7 @@ function render(page, lang, tpl) {
     if (tok === 'cards:headText') return esc(t(lang, cards.heading === 'titulo' ? 'home.cards.heading' : 'home.cards.title'));
     if (tok === 'langMenu') return langMenu(page, lang);
     if (tok === 'langInline') return langInline(page, lang);
+    if (tok === 'analytics') return analytics.fragmento(analyticsConfig(), rootOf(page), textosConsentimiento());
     if (tok.startsWith('link:')) {
       const target = pageIndex.find((p) => p.id === tok.slice(5));
       if (!target) throw new Error('Unknown page id in ' + m);
@@ -236,6 +249,8 @@ function build() {
   warnings = [];
   loadLocales();
   preview = process.argv.includes('--preview');
+  analitica = analytics.configuracion(JSON.parse(fs.readFileSync(path.join(__dirname, 'site.json'), 'utf8')));
+  if (!analitica.enabled) warnings.push('analytics.enabled is false: Google Tag Manager is not loaded');
   research.load(ROOT);
   research.assertFilter();
   pageIndex = PAGES.concat(research.extraPages(preview));
@@ -280,12 +295,14 @@ function build() {
     + LANGS.map((l) => '<link rel="alternate" hreflang="' + l.code + '" href="' + (siteUrl ? siteUrl + '/' + l.code + '/' : l.code + '/index.html') + '">').join('\n') + '\n'
     + '<link rel="alternate" hreflang="x-default" href="' + (siteUrl ? siteUrl + '/' : 'index.html') + '">\n'
     + '<noscript><meta http-equiv="refresh" content="0;url=' + SOURCE + '/index.html"></noscript>\n'
-    + '<script>\n(function () {\n  var supported = ' + JSON.stringify(codes) + ', fallback = ' + JSON.stringify(SOURCE) + ', pick = fallback;\n'
+    + '<script src="lang-redirect.js"></script>\n</head>\n<body>\n'
+    + '<p><a href="en/index.html">English</a> · <a href="es/index.html">Español</a> · <a href="fr/index.html">Français</a></p>\n</body>\n</html>\n';
+  write(path.join(DIST, 'lang-redirect.js'),
+    '(function () {\n  var supported = ' + JSON.stringify(codes) + ', fallback = ' + JSON.stringify(SOURCE) + ', pick = fallback;\n'
     + '  try { var saved = localStorage.getItem("igo-lang"); if (saved && supported.indexOf(saved) > -1) pick = saved; else throw 0; }\n'
     + '  catch (e) {\n    var prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || fallback];\n'
     + '    for (var i = 0; i < prefs.length; i++) { var c = String(prefs[i]).toLowerCase().split("-")[0]; if (supported.indexOf(c) > -1) { pick = c; break; } }\n  }\n'
-    + '  location.replace(pick + "/index.html" + location.hash);\n})();\n</script>\n</head>\n<body>\n'
-    + '<p style="font:16px/1.5 system-ui,sans-serif;padding:2rem"><a href="en/index.html">English</a> · <a href="es/index.html">Español</a> · <a href="fr/index.html">Français</a></p>\n</body>\n</html>\n';
+    + '  location.replace(pick + "/index.html" + location.hash);\n})();\n');
   write(path.join(DIST, 'index.html'), entry);
   generated.push(path.join(DIST, 'index.html'));
 
@@ -299,7 +316,7 @@ function build() {
   });
 
   /* copy only the assets that the generated pages reference */
-  const refs = new Set(['assets/igo/igo-logo.svg', 'assets/igo/igo-logo-white.svg']);
+  const refs = new Set(['assets/igo/igo-logo.svg', 'assets/igo/igo-logo-white.svg', 'assets/analytics.css', 'assets/analytics.js']);
   generated.forEach((f) => {
     const text = fs.readFileSync(f, 'utf8');
     (text.match(/assets\/[^"'\s,)<>]+/g) || []).forEach((r) => refs.add(r));
@@ -331,6 +348,11 @@ function build() {
     if (!fs.existsSync(from)) { warnings.push('not found, skipped: ' + name + '/'); return; }
     fs.cpSync(from, path.join(DIST, name), { recursive: true, filter: (f) => !/(^|[\\/])(\._[^\\/]*|\.DS_Store)$/.test(f) });
   });
+  const probador = path.join(DIST, 'probador', 'index.html');
+  if (fs.existsSync(probador) && !fs.readFileSync(probador, 'utf8').includes('id="monad-analytics-config"')) {
+    const html = fs.readFileSync(probador, 'utf8').replace('</head>', analytics.fragmento(analitica, '../', textosConsentimiento()) + '\n</head>');
+    write(probador, html);
+  }
 
 
   assertDraftHeads(generated);

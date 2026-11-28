@@ -510,5 +510,22 @@
     "rejected": "IGO did not accept this question. Check it and try again.",
     "limited": "Too many questions from this browser. Wait a moment and try again.",
     "unauthorized": "This browser cannot continue that conversation. Start a new one."
+  },
+  "consent": {
+    "title": "Cookies and audience measurement",
+    "text": "Necessary cookies remember the language and this choice. Analytics cookies measure anonymous visits only if you accept them. Advertising cookies are separate and are not used yet.",
+    "accept": "Accept all",
+    "reject": "Reject all",
+    "configure": "Set preferences",
+    "save": "Save preferences",
+    "necessary": "Necessary",
+    "necessaryHelp": "They store the language and your decision. Always on.",
+    "analytics": "Analytics",
+    "analyticsHelp": "They measure pages and clicks, without name, email or health data.",
+    "ads": "Advertising",
+    "adsHelp": "Reserved for ads. They are not switched on today.",
+    "always": "Always on",
+    "manage": "Cookies",
+    "privacy": "Privacy"
   }
 }

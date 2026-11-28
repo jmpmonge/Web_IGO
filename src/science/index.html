@@ -15,18 +15,11 @@
 <link rel="stylesheet" href="{{root}}assets/hero.css">
 <link rel="stylesheet" href="{{root}}assets/lang.css">
 <link rel="stylesheet" href="{{root}}assets/science.css">
-<script>
-  (function (d) {
-    d.classList.add('js');
-    if ('IntersectionObserver' in window && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) {
-      d.classList.add('motion');
-      setTimeout(function () { if (!d.classList.contains('motion-ready')) d.classList.remove('motion'); }, 3000);
-    }
-  })(document.documentElement);
-</script>
+<script src="{{root}}assets/motion-boot.js"></script>
 <script src="{{root}}assets/igo.js" defer></script>
 <script src="{{root}}assets/hero.js" defer></script>
 <script src="{{root}}assets/lang.js" defer></script>
+{{analytics}}
 </head>
 <body class="page page--science research">
 <a class="skip-link" href="#main">{{common.skip}}</a>

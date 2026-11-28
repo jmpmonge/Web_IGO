@@ -1,5 +1,12 @@
 {
   "siteUrl": "",
+  "analytics": {
+    "enabled": false,
+    "gtmId": "GTM-N656B4XV",
+    "ga4Id": "G-RR0S2QTXYE",
+    "domain": "https://wearmonad.com",
+    "adsEnabled": false
+  },
   "seo": {
     "publish": false,
     "title": { "warnMin": 30, "warnMax": 60 },

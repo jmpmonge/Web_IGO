@@ -510,5 +510,22 @@
     "rejected": "IGO n’a pas accepté cette question. Vérifiez-la et réessayez.",
     "limited": "Trop de questions depuis ce navigateur. Attendez un moment et réessayez.",
     "unauthorized": "Ce navigateur ne peut pas poursuivre cette conversation. Commencez-en une nouvelle."
+  },
+  "consent": {
+    "title": "Cookies et mesure d'audience",
+    "text": "Les cookies nécessaires retiennent la langue et ce choix. Les cookies analytiques mesurent des visites anonymes seulement si vous les acceptez. Les cookies publicitaires sont séparés et ne sont pas encore utilisés.",
+    "accept": "Tout accepter",
+    "reject": "Tout refuser",
+    "configure": "Régler les préférences",
+    "save": "Enregistrer",
+    "necessary": "Nécessaires",
+    "necessaryHelp": "Ils gardent la langue et votre décision. Toujours actifs.",
+    "analytics": "Analytiques",
+    "analyticsHelp": "Ils mesurent les pages et les clics, sans nom, e-mail ni donnée de santé.",
+    "ads": "Publicitaires",
+    "adsHelp": "Réservés aux annonces. Ils ne sont pas activés aujourd'hui.",
+    "always": "Toujours actifs",
+    "manage": "Cookies",
+    "privacy": "Confidentialité"
   }
 }
