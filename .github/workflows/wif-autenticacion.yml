@@ -22,5 +22,7 @@ jobs:
       - name: Confirmar la identidad
         run: gcloud auth list
 
+      - uses: actions/checkout@v4
+
       - name: Listar canales de Hosting
         run: npx -y firebase-tools@latest hosting:channel:list --project monad-8d217
