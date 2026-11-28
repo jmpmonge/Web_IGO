@@ -25,4 +25,9 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Listar canales de Hosting
-        run: npx -y firebase-tools@latest hosting:channel:list --project monad-8d217 --non-interactive --token "$(gcloud auth print-access-token)"
+        run: |
+          curl -fsS \
+            -H "Authorization: Bearer $(gcloud auth print-access-token)" \
+            "https://firebasehosting.googleapis.com/v1beta1/sites/monad-8d217/channels?pageSize=5" \
+            -o canales.json
+          python3 -c 'import json; d=json.load(open("canales.json")); print("canales", len(d.get("channels") or []))'
