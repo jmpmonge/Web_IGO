@@ -25,4 +25,4 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Listar canales de Hosting
-        run: npx -y firebase-tools@latest hosting:channel:list --project monad-8d217
+        run: npx -y firebase-tools@latest hosting:channel:list --project monad-8d217 --non-interactive --token "$(gcloud auth print-access-token)"
