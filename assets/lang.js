@@ -8,7 +8,8 @@
     var href = a.getAttribute('href');
     if (href.indexOf('#') > -1) return;
     var anchor = location.hash || currentSection();
-    if (anchor) a.setAttribute('href', href + anchor);
+    var consulta = location.search || '';
+    if (consulta || anchor) a.setAttribute('href', href + consulta + anchor);
   });
   /* Without a hash, keep the reader's place: the section (id) that is at the top of the viewport. Sections share ids in every language. */
   function currentSection() {

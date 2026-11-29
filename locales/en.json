@@ -22,6 +22,7 @@
     "tagline": "Technology for a wider life.",
     "contact": "Contact",
     "privacy": "Privacy",
+    "cookies": "Cookie settings",
     "terms": "Terms",
     "legal": "© 2026 IGO. All rights reserved."
   },
@@ -292,7 +293,11 @@
       "title": "Your rights",
       "text": "You can ask us to access, correct or delete your details, to restrict or object to their use, or to withdraw your consent, by contacting the controller above. You can also complain to your data protection authority."
     },
-    "back": "Back to home"
+    "back": "Back to home",
+    "cookies": {
+      "title": "Cookie policy",
+      "text": "Necessary cookies remember the language and your decision. Analytics and advertising cookies are switched on only if you accept them. You can change them or withdraw consent at any time."
+    }
   },
   "science": {
     "meta": {

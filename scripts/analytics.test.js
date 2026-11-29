@@ -69,4 +69,19 @@ function unaVez(clave) {
 assert.strictEqual(unaVez('view:gafas'), true);
 assert.strictEqual(unaVez('view:gafas'), false);
 
+const fuenteConsentimiento = require('fs').readFileSync(require('path').join(__dirname, '../assets/analytics.js'), 'utf8');
+assert.ok(!fuenteConsentimiento.includes('consent__manage'));
+assert.ok(fuenteConsentimiento.includes("closest('[data-consent-open]')"));
+assert.ok(fuenteConsentimiento.includes('data-aceptar'));
+assert.ok(fuenteConsentimiento.includes('data-rechazar'));
+assert.ok(fuenteConsentimiento.includes("analytics: false, advertising: false"));
+const paginas = require('fs').readdirSync(require('path').join(__dirname, '../src'), { recursive: true })
+  .filter((nombre) => String(nombre).endsWith('.html'));
+assert.ok(paginas.length >= 8);
+paginas.forEach((nombre) => {
+  const html = require('fs').readFileSync(require('path').join(__dirname, '../src', nombre), 'utf8');
+  assert.ok(html.includes('data-consent-open'), 'falta el enlace de cookies en ' + nombre);
+});
+assert.ok(require('fs').readFileSync(require('path').join(__dirname, '../probador/index.html'), 'utf8').includes('data-consent-open'));
+
 console.log('analytics: ok');

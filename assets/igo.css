@@ -182,8 +182,8 @@ section[tabindex="-1"]:focus{ outline:none; }
 @media (min-width:48em){ .site-footer__inner{ grid-template-columns:auto 1fr auto; align-items:center; } .site-footer__legal{ grid-column:1 / -1; } }
 .site-footer img{ width:3.5rem; }
 .site-footer nav ul{ display:flex; flex-wrap:wrap; gap:.5rem 1.5rem; }
-.site-footer a{ display:inline-block; padding:.375rem 0; text-decoration:none; color:var(--c-white); }
-.site-footer a:hover{ text-decoration:underline; text-underline-offset:.35em; }
+.site-footer a, .site-footer button[data-consent-open]{ display:inline-flex; align-items:center; min-height:44px; padding:.375rem 0; text-decoration:none; color:var(--c-white); font:inherit; background:none; border:0; cursor:pointer; }
+.site-footer a:hover, .site-footer button[data-consent-open]:hover, .site-footer button[data-consent-open]:focus-visible{ text-decoration:underline; text-underline-offset:.35em; }
 
 /* ---------- Motion (only with JS + no reduced-motion: html.motion) ----------
    1 soft entrance [data-motion=text] · 2 visual reveal [data-motion=visual] · 3 scroll-linked scene transition (.scene, --p 0..1) */

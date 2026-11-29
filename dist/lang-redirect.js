@@ -5,5 +5,5 @@
     var prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || fallback];
     for (var i = 0; i < prefs.length; i++) { var c = String(prefs[i]).toLowerCase().split("-")[0]; if (supported.indexOf(c) > -1) { pick = c; break; } }
   }
-  location.replace(pick + "/index.html" + location.hash);
+  location.replace(pick + "/index.html" + location.search + location.hash);
 })();

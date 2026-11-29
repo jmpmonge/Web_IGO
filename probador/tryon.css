@@ -277,6 +277,20 @@ body {
   font-size: 0.8125rem;
   line-height: 1.45;
 }
+.tryon__cookies {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
 
 /* ---- Side panel: model name, copy and buy link (like a product sheet next to the preview) ---- */
 .tryon__layout {

@@ -70,6 +70,11 @@
       <div class="legal__block"><h2>{{privacy.recipients.title}}</h2><p>{{privacy.recipients.text}}</p></div>
       <div class="legal__block"><h2>{{privacy.retention.title}}</h2><p>{{privacy.retention.text}}</p></div>
       <div class="legal__block"><h2>{{privacy.rights.title}}</h2><p>{{privacy.rights.text}}</p></div>
+      <div class="legal__block" id="cookies">
+        <h2>{{privacy.cookies.title}}</h2>
+        <p>{{privacy.cookies.text}}</p>
+        <button type="button" class="legal__cookies" data-consent-open aria-controls="consent-preferences">{{footer.cookies}}</button>
+      </div>
       <p class="legal__back"><a href="{{link:home}}">{{privacy.back}}</a></p>
     </div>
   </section>
@@ -98,6 +103,7 @@
     <p class="ft__legal">{{footer.legal}}</p>
     <ul class="ft__policy" role="list">
       <li><a href="{{link:privacy}}" aria-current="page">{{footer.privacy}}</a></li>
+      <li><button type="button" data-consent-open aria-controls="consent-preferences">{{footer.cookies}}</button></li>
     </ul>
   </div>
 </footer>

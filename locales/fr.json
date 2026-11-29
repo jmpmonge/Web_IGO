@@ -22,6 +22,7 @@
     "tagline": "La technologie pour vivre plus grand.",
     "contact": "Contact",
     "privacy": "Confidentialité",
+    "cookies": "Paramètres des cookies",
     "terms": "Conditions",
     "legal": "© 2026 IGO. Tous droits réservés."
   },
@@ -292,7 +293,11 @@
       "title": "Vos droits",
       "text": "Vous pouvez demander l'accès, la rectification ou l'effacement de vos données, la limitation ou l'opposition à leur utilisation, ou retirer votre consentement, en contactant le responsable indiqué ci-dessus. Vous pouvez aussi introduire une réclamation auprès de votre autorité de protection des données."
     },
-    "back": "Retour à l'accueil"
+    "back": "Retour à l'accueil",
+    "cookies": {
+      "title": "Politique de cookies",
+      "text": "Les cookies nécessaires retiennent la langue et votre décision. Les cookies analytiques et publicitaires ne s'activent que si vous les acceptez. Vous pouvez les modifier ou retirer votre consentement à tout moment."
+    }
   },
   "science": {
     "meta": {

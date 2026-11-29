@@ -46,13 +46,14 @@ def comprobar(raiz: Path = RAIZ) -> dict:
     )
     flujo = _leer(raiz / ".github" / "workflows" / "firebase-hosting-deploy.yml")
     pruebas = flujo.find("node scripts/analytics.test.js")
-    accion = flujo.find("FirebaseExtended/action-hosting-deploy")
+    despliegue = flujo.find("firebase-tools@15.37.0 deploy --only hosting --project monad-8d217")
     manual = (
         "workflow_dispatch" in flujo
         and "refs/heads/main" in flujo
-        and "channelId: live" in flujo
         and "push:" not in flujo
-        and 0 <= pruebas < accion
+        and "action-hosting-deploy" not in flujo
+        and "channelId:" not in flujo
+        and 0 <= pruebas < despliegue
     )
     fila("Publicación", "configurado" if manual else "pendiente", "Manual, solo main, y las pruebas van antes del despliegue." if manual else "El workflow no coincide con la regla.", not manual)
     recuperar = _leer(raiz / ".github" / "workflows" / "firebase-hosting-recuperar.yml")

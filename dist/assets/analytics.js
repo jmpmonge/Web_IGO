@@ -233,58 +233,72 @@
     bloques[1].querySelector('small').textContent = ui.analyticsHelp;
     bloques[2].querySelector('span').textContent = ui.ads;
     bloques[2].querySelector('small').textContent = ui.adsHelp;
+    dialogo.id = 'consent-preferences';
     dialogo.querySelector('#consent-pref-title').textContent = ui.configure;
     dialogo.querySelector('[data-guardar]').textContent = ui.save;
     dialogo.querySelector('[data-cerrar]').textContent = ui.reject;
-    var gestionar = doc.createElement('button');
-    gestionar.type = 'button';
-    gestionar.className = 'consent__manage';
-    gestionar.textContent = ui.manage;
-    gestionar.hidden = true;
     doc.body.appendChild(barra);
     doc.body.appendChild(dialogo);
-    doc.body.appendChild(gestionar);
 
-    function mostrarBarra(visible) {
-      barra.hidden = !visible;
-      gestionar.hidden = visible || !guardado;
-    }
-    function abrir() {
+    var origen = null;
+    function mostrarBarra(visible) { barra.hidden = !visible; }
+    function abrir(desde) {
+      origen = desde || doc.activeElement;
       dialogo.querySelector('[data-analitica]').checked = !!(guardado && guardado.analytics);
       dialogo.querySelector('[data-anuncios]').checked = !!(guardado && guardado.advertising);
       dialogo.hidden = false;
       dialogo.querySelector('[data-analitica]').focus();
     }
-    function cerrar() { dialogo.hidden = true; }
+    function cerrar(devolver) {
+      dialogo.hidden = true;
+      if (!devolver) return;
+      var visible = origen && origen.isConnected && !barra.contains(origen) && !dialogo.contains(origen);
+      var destino = visible ? origen : doc.querySelector('[data-consent-open]');
+      if (destino && typeof destino.focus === 'function') destino.focus();
+    }
+    function rechazar() {
+      guardado = { analytics: false, advertising: false };
+      alGuardar(guardado);
+      cerrar(true);
+      mostrarBarra(false);
+    }
     barra.querySelector('[data-aceptar]').addEventListener('click', function () {
       guardado = { analytics: true, advertising: true };
       alGuardar(guardado);
-      cerrar();
+      cerrar(true);
       mostrarBarra(false);
     });
-    barra.querySelector('[data-rechazar]').addEventListener('click', function () {
-      guardado = { analytics: false, advertising: false };
-      alGuardar(guardado);
+    barra.querySelector('[data-rechazar]').addEventListener('click', rechazar);
+    barra.querySelector('[data-configurar]').addEventListener('click', function () { abrir(barra.querySelector('[data-configurar]')); });
+    doc.addEventListener('click', function (e) {
+      var disparador = e.target && e.target.closest ? e.target.closest('[data-consent-open]') : null;
+      if (!disparador) return;
+      e.preventDefault();
       mostrarBarra(false);
+      abrir(disparador);
     });
-    barra.querySelector('[data-configurar]').addEventListener('click', abrir);
-    gestionar.addEventListener('click', function () { mostrarBarra(false); abrir(); });
-    dialogo.querySelector('[data-cerrar]').addEventListener('click', function () {
-      cerrar();
-      if (!guardado) mostrarBarra(true);
-    });
+    dialogo.querySelector('[data-cerrar]').addEventListener('click', rechazar);
     dialogo.querySelector('[data-guardar]').addEventListener('click', function () {
       guardado = {
         analytics: dialogo.querySelector('[data-analitica]').checked,
         advertising: dialogo.querySelector('[data-anuncios]').checked
       };
       alGuardar(guardado);
-      cerrar();
+      cerrar(true);
       mostrarBarra(false);
+    });
+    dialogo.addEventListener('keydown', function (e) {
+      if (e.key !== 'Tab' || dialogo.hidden) return;
+      var focos = dialogo.querySelectorAll('button, input:not(:disabled)');
+      if (!focos.length) return;
+      var primero = focos[0];
+      var ultimo = focos[focos.length - 1];
+      if (e.shiftKey && doc.activeElement === primero) { e.preventDefault(); ultimo.focus(); }
+      else if (!e.shiftKey && doc.activeElement === ultimo) { e.preventDefault(); primero.focus(); }
     });
     doc.addEventListener('keydown', function (e) {
       if (e.key === 'Escape' && !dialogo.hidden) {
-        cerrar();
+        cerrar(true);
         if (!guardado) mostrarBarra(true);
       }
     });
