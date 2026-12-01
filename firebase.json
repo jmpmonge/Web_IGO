@@ -12,7 +12,7 @@
         "headers": [
           {
             "key": "Content-Security-Policy",
-            "value": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self' https://formspree.io; script-src 'self' 'wasm-unsafe-eval' 'sha256-nKPF0y24UdBsHq26mnXeVvlmI9Z06eCdnHaFps8GT+w=' https://www.googletagmanager.com; style-src 'self'; font-src 'self'; img-src 'self' data: blob: https://www.googletagmanager.com https://www.google-analytics.com https://www.google.com; media-src 'self' blob: mediastream:; connect-src 'self' https://formspree.io https://www.googletagmanager.com https://www.google-analytics.com https://region1.google-analytics.com https://www.google.com; worker-src 'self' blob:; frame-src 'self' https://www.googletagmanager.com; manifest-src 'self'"
+            "value": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-nKPF0y24UdBsHq26mnXeVvlmI9Z06eCdnHaFps8GT+w=' https://www.googletagmanager.com; style-src 'self'; font-src 'self'; img-src 'self' data: blob: https://www.googletagmanager.com https://www.google-analytics.com https://www.google.com; media-src 'self' blob: mediastream:; connect-src 'self' https://www.googletagmanager.com https://www.google-analytics.com https://region1.google-analytics.com https://www.google.com; worker-src 'self' blob:; frame-src 'self' https://www.googletagmanager.com; manifest-src 'self'"
           },
           { "key": "X-Content-Type-Options", "value": "nosniff" },
           { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },

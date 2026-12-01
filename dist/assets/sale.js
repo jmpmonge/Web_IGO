@@ -18,6 +18,11 @@
     if (nameEl && label) nameEl.textContent = label.textContent;
     var line = input.getAttribute('data-line');
     if (lineEl && line) lineEl.textContent = line;
+    var cta = root.querySelector('[data-sale-cta]');
+    var producto = input.getAttribute('data-producto');
+    if (cta && producto) {
+      cta.setAttribute('href', cta.getAttribute('href').replace(/producto=[^&#]*/, 'producto=' + encodeURIComponent(producto)));
+    }
     cards.forEach(function (card) {
       var on = card.getAttribute('data-sale-model') === input.value;
       card.classList.toggle('is-on', on);

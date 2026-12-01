@@ -281,8 +281,11 @@ test('la página queda fuera del menú, sin clave y sin dirección de envío; la
     assert.ok(html.includes('data-endpoint=""'), lang);
     assert.ok(html.includes('name="consulta"'), lang);
     assert.ok(html.includes('value="wellness-ring"'), lang);
-    assert.ok(!html.includes('name="email"'), lang);
-    assert.ok(!html.includes('name="name"'), lang);
+    const inicioSoporte = html.indexOf('data-support-form');
+    const formularioSoporte = html.slice(inicioSoporte, html.indexOf('</form>', inicioSoporte));
+    assert.ok(inicioSoporte !== -1, lang);
+    assert.ok(!formularioSoporte.includes('name="email"'), lang);
+    assert.ok(!formularioSoporte.includes('name="name"'), lang);
     assert.ok(!html.includes('8787'), lang);
     assert.ok(!html.includes('8788'), lang);
     assert.ok(!/sk-|OPENAI|GEMINI|api_key|IGO_SUPPORT_RECEPTOR_SECRETO/i.test(html), lang);
@@ -299,7 +302,9 @@ test('la página queda fuera del menú, sin clave y sin dirección de envío; la
   assert.ok(origen.includes('data-ea-form'));
   assert.ok(!origen.includes('data-support-form'));
   const robots = fs.readFileSync(path.join(DIST, 'robots.txt'), 'utf8');
-  assert.ok(robots.includes('Disallow: /'));
+  assert.ok(robots.includes('Allow: /'));
+  assert.ok(!/^Disallow: \/$/m.test(robots));
+  assert.ok(!robots.includes('Sitemap:'));
   const sitemap = fs.readFileSync(path.join(DIST, 'sitemap.xml'), 'utf8');
   assert.ok(!sitemap.includes('support'));
   const site = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts', 'site.json'), 'utf8'));

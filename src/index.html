@@ -3,13 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- PROVISIONAL BUILD: generated from src/ by scripts/build.js. Final domain pending. Do not publish. -->
+<link rel="icon" href="{{root}}assets/monad/MONAD/favicon/favicon.ico" type="image/x-icon">
 <meta name="robots" content="{{robots}}">
 <meta name="description" content="{{home.meta.description}}">
 <meta name="theme-color" content="#141B24">
 <title>{{home.meta.title}}</title>
 {{seo}}
-<link rel="icon" href="{{root}}assets/igo/igo-logo.svg" type="image/svg+xml">
 <link rel="preload" href="{{root}}assets/fonts/jost-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{root}}assets/igo.css">
 <link rel="stylesheet" href="{{root}}assets/home.css">
@@ -30,7 +29,7 @@
 
 <header class="site-header" id="top">
   <div class="wrap site-header__inner">
-    <a class="brand" href="#hero" aria-label="{{common.brandAria}}"><img src="{{root}}assets/igo/igo-logo.svg" alt="" width="68" height="38"></a>
+    <a class="brand" href="#hero" aria-label="{{common.brandAria}}"><img class="brand-mark" src="{{root}}assets/monad/monad-logotipo-hueso.svg" alt="" width="619" height="64"></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
       <span class="menu-toggle__icon" aria-hidden="true"></span><span class="menu-toggle__label">{{common.menu}}</span>
     </button>
@@ -42,12 +41,11 @@
         <li><a href="{{link:technology}}">{{nav.technology}}</a></li>
         <li><a href="{{link:science}}">{{nav.science}}</a></li>
         <li><a href="{{link:about}}">{{nav.about}}</a></li>
-        <li><a href="{{link:sale}}">{{nav.sale}}</a></li>
         <li class="site-nav__products"><a href="#early-access">{{nav.earlyAccess}}</a></li>
         <li class="site-nav__lang">{{langInline}}</li>
       </ul>
     </nav>
-    <a class="header-cta" href="#early-access">{{nav.earlyAccess}} <span aria-hidden="true">→</span></a>
+    <a class="header-cta" href="#early-access" data-acceso>{{nav.earlyAccess}} <span aria-hidden="true">→</span></a>
     <div class="site-header__tools">
       {{langMenu}}
     </div>
@@ -58,7 +56,6 @@
   <!-- 1 · Hero -->
   <section id="hero" class="scene hero hero--home" aria-labelledby="hero-title" tabindex="-1">
     <div class="hero__media" data-hero-media data-video-src="" data-video-src-mobile="">
-      <!-- Final photograph. Mobile/portrait uses a crop of the same photo. Later: set data-video-src to swap in the optimized film; this image stays as poster. -->
       <picture>
         <source media="(max-width:47.99em), (orientation:portrait)" srcset="{{root}}assets/images/images_igo/home_hero_mobile.webp" type="image/webp">
         <source srcset="{{root}}assets/images/images_igo/home_hero.webp" type="image/webp">
@@ -76,35 +73,44 @@
     </div>
     <div class="d-480 wrap hero__features-wrap" data-hero-in>
       <ul class="hero__features" role="list" aria-label="{{home.features.aria}}">
-        <li class="hero__feature"><span class="hero__feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8h3l1.5-2h7L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></span><span class="hero__feature-name">{{home.features.capture.name}}</span><span class="hero__feature-text">{{home.features.capture.text}}</span></li>
-        <li class="hero__feature"><span class="hero__feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/></svg></span><span class="hero__feature-name">{{home.features.listen.name}}</span><span class="hero__feature-text">{{home.features.listen.text}}</span></li>
-        <li class="hero__feature"><span class="hero__feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg></span><span class="hero__feature-name">{{home.features.ai.name}}</span><span class="hero__feature-text">{{home.features.ai.text}}</span></li>
+        <li class="hero__feature"><span class="hero__feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 14c2.2-2 4-3 5.2-3 1.4 0 2 .8 3.8.8S15.2 11 16.8 11c1.2 0 3 .8 4.2 3"/><path d="M8.2 11 7 8.2M15.8 11 17 8.2"/></svg></span><span class="hero__feature-name">{{home.features.capture.name}}</span><span class="hero__feature-text">{{home.features.capture.text}}</span></li>
+        <li class="hero__feature"><span class="hero__feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="9" width="16" height="6" rx="3"/></svg></span><span class="hero__feature-name">{{home.features.listen.name}}</span><span class="hero__feature-text">{{home.features.listen.text}}</span></li>
+        <li class="hero__feature"><span class="hero__feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span><span class="hero__feature-name">{{home.features.ai.name}}</span><span class="hero__feature-text">{{home.features.ai.text}}</span></li>
         <li class="hero__feature"><span class="hero__feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="hero__feature-name">{{home.features.further.name}}</span><span class="hero__feature-text">{{home.features.further.text}}</span></li>
       </ul>
     </div>
   </section>
 
-  <!-- 2 · IGO Vision -->
+  <!-- Gafas -->
   <section id="vision" class="scene band band--vision vband" aria-labelledby="vision-title" tabindex="-1">
     <div class="wrap vband__head" data-motion="text">
-      <p class="kicker">IGO Vision</p>
+      <p class="kicker">{{nav.vision}}</p>
       <h2 id="vision-title" class="band__title">{{home.vision.title}}</h2>
       <p class="vband__sub">{{home.vision.sub}}</p>
       <p class="vband__cta"><a class="hero__btn" href="#early-access">{{cta.request}} <span aria-hidden="true">→</span></a></p>
     </div>
     <figure class="vband__stage" data-motion="visual">
-      <img src="{{root}}assets/images/images_igo/vision_band.webp" alt="{{home.vision.alt}}" width="1983" height="793" loading="lazy" decoding="async">
-      <figcaption>
-        <ul class="vband__models" role="list">
-          <li><h3 class="vband__name">Sport Casual</h3><p class="vband__desc">{{home.vision.casual}}</p></li>
-          <li><h3 class="vband__name">Sport Mask</h3><p class="vband__desc">{{home.vision.mask}}</p></li>
-        </ul>
-        <p class="vband__sheet"><a href="{{link:sale}}">{{sale.entry}} <span aria-hidden="true">→</span></a></p>
-      </figcaption>
+      <div class="vband__photo">
+        <img src="{{root}}assets/images/monad-home/gafas.jpg" alt="{{home.vision.alt}}" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption>
+          <ul class="vband__models" role="list">
+            <li>
+              <h3 class="vband__name">{{sale.casual}}</h3>
+              <p class="vband__desc">{{home.vision.casual}}</p>
+              <button class="vband__try" type="button" data-probar="{{root}}probador/index.html?modelo=vision&amp;lang={{lang}}&amp;camara=1" data-cam-denied="{{vision.camDenied}}">{{home.landing.try}}</button>
+            </li>
+            <li>
+              <h3 class="vband__name">{{sale.mask}}</h3>
+              <p class="vband__desc">{{home.vision.mask}}</p>
+              <button class="vband__try" type="button" data-probar="{{root}}probador/index.html?modelo=shield&amp;lang={{lang}}&amp;camara=1" data-cam-denied="{{vision.camDenied}}">{{home.landing.try}}</button>
+            </li>
+          </ul>
+        </figcaption>
+      </div>
     </figure>
+    <p class="glass-cam" id="camara-aviso" role="status" hidden></p>
   </section>
 
-  <!-- 2b · Breathing band: plain ground between the Vision and Wellness photographs; the ring turns gently with scroll (igo.js) -->
   <section id="wellness" class="scene band rband" aria-labelledby="essentials-title" tabindex="-1">
     <div class="wrap rband__copy" data-motion="text">
       <h2 id="essentials-title" class="band__title rband__title">{{home.essentials.title}}</h2>
@@ -114,11 +120,10 @@
       <img class="rband__ring" data-ring src="{{root}}assets/images/images_igo/anillo_recorte-600.webp" srcset="{{root}}assets/images/images_igo/anillo_recorte-600.webp 600w, {{root}}assets/images/images_igo/anillo_recorte-1000.webp 1000w" sizes="(min-width:48em) 27.5rem, 66vw" alt="{{home.essentials.alt}}" width="1000" height="1000" loading="lazy" decoding="async">
     </div>
   </section>
-
   <!-- 4 · Technology -->
   <section id="technology" class="scene band band--tech vband vband--tech" aria-labelledby="tech-title" tabindex="-1">
     <div class="wrap vband__head" data-motion="text">
-      <p class="kicker">IGO {{nav.technology}}</p>
+      <p class="kicker">{{nav.technology}}</p>
       <h2 id="tech-title" class="band__title">{{home.tech.title}}</h2>
       <p class="vband__sub">{{home.tech.sub}}</p>
       <p class="vband__cta"><a class="hero__btn" href="#early-access">{{cta.request}} <span aria-hidden="true">→</span></a></p>
@@ -221,8 +226,8 @@
         {{/vcard:captura}}
         {{#vcard:sensores}}
         <article class="ccard ccard--video">
-          <video class="ccard__video" muted loop playsinline preload="none" disablepictureinpicture aria-hidden="true" tabindex="-1" data-card-video poster="{{root}}assets/videos/card_sensores-poster.webp">
-            <source src="{{root}}assets/videos/card_sensores.mp4" type="video/mp4">
+          <video class="ccard__video" muted loop playsinline preload="none" disablepictureinpicture aria-hidden="true" tabindex="-1" data-card-video poster="{{root}}assets/videos/card_app-poster.webp">
+            <source src="{{root}}assets/videos/card_app.mp4" type="video/mp4">
           </video>
           <div class="ccard__overlay">
             <h3 class="ccard__vtitle">{{home.vcards.sensores.title}}</h3>
@@ -232,8 +237,8 @@
         {{/vcard:sensores}}
         {{#vcard:app}}
         <article class="ccard ccard--video">
-          <video class="ccard__video" muted loop playsinline preload="none" disablepictureinpicture aria-hidden="true" tabindex="-1" data-card-video poster="{{root}}assets/videos/card_app-poster.webp">
-            <source src="{{root}}assets/videos/card_app.mp4" type="video/mp4">
+          <video class="ccard__video" muted loop playsinline preload="none" disablepictureinpicture aria-hidden="true" tabindex="-1" data-card-video poster="{{root}}assets/videos/card_pulsera-poster.webp">
+            <source src="{{root}}assets/videos/card_pulsera.mp4" type="video/mp4">
           </video>
           <div class="ccard__overlay">
             <h3 class="ccard__vtitle">{{home.vcards.app.title}}</h3>
@@ -257,7 +262,7 @@
   <!-- 5 · Philosophy (nav: About) -->
   <section id="about" class="scene band pband" aria-labelledby="about-title" tabindex="-1">
     <div class="wrap pband__copy" data-motion="text">
-      <p class="kicker">IGO {{home.about.kicker}}</p>
+      <p class="kicker">{{home.about.kicker}}</p>
       <h2 id="about-title" class="band__title">{{lines:home.about.title|pband__line}}</h2>
       <p class="pband__sub">{{lines:home.about.sub|pband__line}}</p>
       <p class="pband__cta"><a class="hero__btn" href="#early-access">{{cta.request}} <span aria-hidden="true">→</span></a></p>
@@ -267,7 +272,7 @@
     </div>
   </section>
 
-  <!-- IGOExperiences · after Philosophy, before early access. The build omits it unless scripts/experiences.json has something to show. -->
+  <!-- Experiencias: el build las omite si no hay reseñas aprobadas. -->
   {{#experiences}}
   <section id="experiences" class="scene band xband" aria-labelledby="experiences-title" tabindex="-1" data-igo-experiences data-experiences-motion="{{experiences:motion}}">
     <div class="wrap xband__head" data-motion="text">
@@ -327,9 +332,10 @@
         <div class="ea__field">
           <label for="ea-interest">{{form.interest}}</label>
           <select id="ea-interest" name="interest">
-            <option value="Both" selected>{{form.interestBoth}}</option>
-            <option value="IGO Vision">{{form.interestVision}}</option>
-            <option value="IGO Wellness">{{form.interestWellness}}</option>
+            <option value="vision_casual" selected>{{form.interestCasual}}</option>
+            <option value="vision_sport">{{form.interestSport}}</option>
+            <option value="band">{{form.interestBand}}</option>
+            <option value="ring">{{form.interestRing}}</option>
           </select>
         </div>
         <div class="ea__field"><label for="ea-message">{{form.message}}</label><textarea id="ea-message" name="message" rows="4" maxlength="2000"></textarea></div>
@@ -359,29 +365,16 @@
 
 <footer class="ft">
   <div class="wrap ft__top">
-    <div class="ft__brand">
-      <a class="ft__logo" href="{{link:home}}" aria-label="{{common.brandAria}}"><img src="{{root}}assets/igo/igo-logo-white.svg" alt="IGO" width="112" height="63"></a>
-      <p class="ft__tagline">{{footer.tagline}}</p>
-    </div>
+    <a class="ft__logo" href="{{link:home}}" aria-label="{{common.brandAria}}"><img class="brand-mark" src="{{root}}assets/monad/monad-logotipo-hueso.svg" alt="MONAD" width="619" height="64"></a>
     <nav class="ft__nav" aria-label="{{footer.aria}}">
       <ul>
-        <li><a href="{{link:vision}}">{{nav.vision}}</a></li>
-        <li><a href="{{link:wellness}}">{{nav.wellness}}</a></li>
-        <li><a href="{{link:technology}}">{{nav.technology}}</a></li>
-        <li><a href="{{link:science}}">{{nav.science}}</a></li>
-        <li><a href="{{link:about}}">{{nav.about}}</a></li>
+        <li><a href="{{link:legal}}">{{footer.legalNotice}}</a></li>
+        <li><a href="{{link:privacy}}">{{footer.privacyPolicy}}</a></li>
+        <li><a href="{{link:cookies}}">{{footer.cookiesPolicy}}</a></li>
+        <li><a href="{{link:cookies}}" data-cookie-settings>{{footer.cookieSettings}}</a></li>
+        <li><a href="mailto:info@wearmonad.com">{{footer.contact}}</a></li>
       </ul>
     </nav>
-    <div class="ft__side">
-      <a class="ft__contact" href="#early-access">{{footer.contact}}</a>
-    </div>
-  </div>
-  <div class="wrap ft__bottom">
-    <p class="ft__legal">{{footer.legal}}</p>
-    <ul class="ft__policy" role="list">
-      <li><a href="{{link:privacy}}">{{footer.privacy}}</a></li>
-      <li><button type="button" data-consent-open aria-controls="consent-preferences">{{footer.cookies}}</button></li>
-    </ul>
   </div>
 </footer>
 </body>

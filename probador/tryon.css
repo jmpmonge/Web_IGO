@@ -16,17 +16,18 @@
 }
 
 :root {
-  --c-ink: #141b24;
-  --c-warm: #f7f5f1;
+  --c-ink: #0b0b0c;
+  --c-warm: #fafaf7;
+  --c-stage: #e4e4de;
   --c-white: #ffffff;
-  --c-muted: #5b616b;
-  --c-line: #e6e2db;
-  --c-navy: rgb(29, 58, 92);
-  --c-navy-hover: rgb(22, 46, 74);
-  --radius: 1.75rem;
+  --c-muted: #5c5e64;
+  --c-line: #c9cac4;
+  --c-navy: #234B6C;
+  --c-navy-hover: #1C3D58;
+  --radius: 28px;
   --font: "Jost", "Avenir Next", Avenir, "Helvetica Neue", "Segoe UI", system-ui, sans-serif;
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
-  --dur: 280ms;
+  --dur: 240ms;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -44,29 +45,32 @@ body {
   overflow-wrap: break-word;
 }
 
-.tryon {
-  width: min(100%, 52rem);
-  margin-inline: auto;
-  padding: clamp(1.5rem, 4vw, 3rem) clamp(1.25rem, 4vw, 2rem) 3rem;
+.sheet__bar {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  padding-inline: clamp(20px, 4vw, 48px);
+  background: rgb(250 250 247 / 0.92);
+  border-bottom: 1px solid var(--c-line);
+  backdrop-filter: blur(12px);
 }
+.sheet__bar img { height: 1.05rem; width: auto; }
 
-.tryon__header { text-align: center; margin-bottom: 1.75rem; }
-
-.tryon__kicker {
-  margin: 0 0 0.5rem;
-  font-size: 0.8125rem;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: var(--c-muted);
-  font-weight: 500;
+.tryon {
+  width: min(100% - 2 * clamp(20px, 4vw, 48px), 1200px);
+  margin-inline: auto;
+  padding: 40px 0 96px;
 }
 
 .tryon__title {
-  margin: 0;
-  font-size: clamp(1.75rem, 1.2rem + 2.2vw, 2.75rem);
+  margin: 0 0 28px;
+  font-size: clamp(2.25rem, 1.6rem + 2.7vw, 4rem);
   font-weight: 500;
-  letter-spacing: -0.02em;
-  line-height: 1.1;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
 }
 
 .tryon__lead {
@@ -119,11 +123,10 @@ body {
 }
 
 .stage-card {
-  background: var(--c-white);
-  border: 1px solid var(--c-line);
+  background: var(--c-stage);
+  border: 0;
   border-radius: var(--radius);
-  padding: clamp(0.85rem, 2vw, 1.15rem);
-  box-shadow: 0 12px 40px rgba(20, 27, 36, 0.04);
+  padding: 12px;
 }
 
 .stage {
@@ -135,9 +138,14 @@ body {
   aspect-ratio: var(--stage-ar);
   width: min(100%, calc(var(--stage-max-h) * var(--stage-ar)));
   margin-inline: auto;
-  border-radius: calc(var(--radius) - 0.55rem);
+  border-radius: 16px;
   overflow: hidden;
-  background: #0e131a;
+  background: var(--c-stage);
+  color: var(--c-muted);
+}
+.stage.is-live,
+.stage.is-still {
+  background: #111214;
   color: #c8cdd4;
 }
 
@@ -187,7 +195,7 @@ body {
   gap: 0.75rem;
   text-align: center;
   padding: 1.5rem;
-  color: #a9b0ba;
+  color: inherit;
   font-size: 0.95rem;
 }
 
@@ -277,20 +285,6 @@ body {
   font-size: 0.8125rem;
   line-height: 1.45;
 }
-.tryon__cookies {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 44px;
-  padding: 0;
-  border: 0;
-  background: none;
-  color: inherit;
-  font: inherit;
-  cursor: pointer;
-  text-decoration: underline;
-  text-underline-offset: .2em;
-}
 
 /* ---- Side panel: model name, copy and buy link (like a product sheet next to the preview) ---- */
 .tryon__layout {
@@ -301,23 +295,20 @@ body {
 }
 
 .tryon__info {
-  background: var(--c-white);
-  border: 1px solid var(--c-line);
-  border-radius: var(--radius);
-  padding: clamp(1.25rem, 2.4vw, 1.75rem);
-  box-shadow: 0 12px 40px rgba(20, 27, 36, 0.04);
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  padding: 8px 0 0;
+  box-shadow: none;
 }
 
 /* Product card in the format of a store sheet: brand, big name, rule, key line, selector, facts, button. */
 .info__brand {
   display: flex;
   align-items: center;
-  gap: 0.45rem;
-  margin: -0.35rem 0 0;
-  font-size: 1.05rem;
-  font-weight: 500;
-  letter-spacing: 0.01em;
+  margin: 0;
 }
+.info__brand .brand-mark { height: 1.15rem; width: auto; }
 .info__logo { display: block; width: 3.1rem; height: auto; margin-left: -0.5rem; }
 
 .info__name {
@@ -372,9 +363,8 @@ body {
 }
 
 @media (min-width: 900px) {
-  .tryon { width: min(100%, 68rem); }
-  .tryon__layout { grid-template-columns: minmax(0, 1fr) 21.5rem; }
-  .tryon__info { position: sticky; top: 1.5rem; }
+  .tryon__layout { grid-template-columns: minmax(0, 7fr) minmax(16rem, 5fr); gap: 56px; }
+  .tryon__info { position: sticky; top: 88px; }
 }
 
 @media (max-width: 520px) {

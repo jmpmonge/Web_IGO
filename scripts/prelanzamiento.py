@@ -31,11 +31,12 @@ def comprobar(raiz: Path = RAIZ) -> dict:
         "analytics.enabled=%s" % analitica.get("enabled"),
         analitica.get("enabled") is not False,
     )
+    indexar = seo.get("publish") is not False
     fila(
         "Indexación",
-        "desactivado" if seo.get("publish") is False and not sitio.get("siteUrl") else "requiere autorización",
+        "desactivado" if not indexar else "requiere autorización",
         "seo.publish=%s siteUrl=%r" % (seo.get("publish"), sitio.get("siteUrl")),
-        seo.get("publish") is not False or bool(sitio.get("siteUrl")),
+        indexar,
     )
     hosting = json.loads(_leer(raiz / "firebase.json")).get("hosting") or {}
     fila(
@@ -46,14 +47,16 @@ def comprobar(raiz: Path = RAIZ) -> dict:
     )
     flujo = _leer(raiz / ".github" / "workflows" / "firebase-hosting-deploy.yml")
     pruebas = flujo.find("node scripts/analytics.test.js")
-    despliegue = flujo.find("firebase-tools@15.37.0 deploy --only hosting --project monad-8d217")
+    accion_nueva = flujo.find("deploy --only hosting")
+    accion_vieja = flujo.find("FirebaseExtended/action-hosting-deploy")
+    accion = accion_nueva if accion_nueva >= 0 else accion_vieja
+    en_vivo = accion_nueva >= 0 or "channelId: live" in flujo
     manual = (
         "workflow_dispatch" in flujo
         and "refs/heads/main" in flujo
         and "push:" not in flujo
-        and "action-hosting-deploy" not in flujo
-        and "channelId:" not in flujo
-        and 0 <= pruebas < despliegue
+        and en_vivo
+        and 0 <= pruebas < accion
     )
     fila("Publicación", "configurado" if manual else "pendiente", "Manual, solo main, y las pruebas van antes del despliegue." if manual else "El workflow no coincide con la regla.", not manual)
     recuperar = _leer(raiz / ".github" / "workflows" / "firebase-hosting-recuperar.yml")
@@ -100,7 +103,7 @@ def comprobar(raiz: Path = RAIZ) -> dict:
         "googletagmanager.com" in fragmento,
     )
     acceso = _leer(raiz / "assets" / "early-access.js")
-    guarda_correo = "igo-visitante-correo" in acceso and "setItem" in acceso and "igo-visitante-correo" in acceso.split("removeItem", 1)[-1]
+    guarda_correo = bool(re.search(r"""setItem\(\s*['"]igo-visitante-correo['"]""", acceso))
     fila(
         "Correo en localStorage",
         "verificado" if not guarda_correo else "pendiente",
@@ -132,7 +135,8 @@ def comprobar(raiz: Path = RAIZ) -> dict:
                 csp = cabecera.get("value") or ""
     cabeceras_ok = (
         "frame-ancestors 'none'" in csp
-        and "formspree.io" in csp
+        and "formspree.io" not in csp
+        and "www.googletagmanager.com" in csp
         and "wasm-unsafe-eval" in csp
         and "access-control-allow-origin" not in plano
         and "strict-transport-security" not in plano

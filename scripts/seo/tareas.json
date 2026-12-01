@@ -1,0 +1,21 @@
+{
+  "publish": false,
+  "siteUrl": "",
+  "nota": "Las catorce tareas quedan preparadas en el borrador. No publican la web ni rellenan palabras, datos o afirmaciones.",
+  "tareas": [
+    { "id": "S1", "estado": "aplicada", "publica": false, "hace": "Con publish en false, robots.txt permite el rastreo para que se lea el noindex. No anuncia el sitemap." },
+    { "id": "S2", "estado": "aplicada", "publica": false, "hace": "El sitemap no lleva direcciones mientras no haya siteUrl ni publicación." },
+    { "id": "S3", "estado": "aplicada", "publica": false, "hace": "La canónica del borrador es relativa." },
+    { "id": "S4", "estado": "aplicada", "publica": false, "hace": "Cada página enlaza en, es, fr y x-default." },
+    { "id": "S5", "estado": "aplicada", "publica": false, "hace": "Hay título, descripción e imagen. og:url espera el dominio." },
+    { "id": "S6", "estado": "aplicada", "publica": false, "hace": "La tarjeta de Twitter está en la plantilla, sin URL absoluta." },
+    { "id": "S7", "estado": "aplicada", "publica": false, "hace": "La portada conserva un solo h1." },
+    { "id": "S8", "estado": "aplicada", "publica": false, "hace": "No hay datos Product: faltarían precios y afirmaciones verificadas." },
+    { "id": "S9", "estado": "aplicada", "publica": false, "hace": "El registro no admite una afirmación confirmada sin fuente https." },
+    { "id": "S10", "estado": "aplicada", "publica": false, "hace": "Palabras, clústeres y categorías del registro siguen vacíos." },
+    { "id": "S11", "estado": "aplicada", "publica": false, "hace": "No se inventan rutas que el build no emite." },
+    { "id": "S12", "estado": "aplicada", "publica": false, "hace": "Título y descripción vacíos paran el build. La longitud solo avisa." },
+    { "id": "S13", "estado": "aplicada", "publica": false, "hace": "Una página provisional no entra en el índice aunque publish pase a true." },
+    { "id": "S14", "estado": "aplicada", "publica": false, "hace": "Cuando se publique, /probador/ sigue fuera del rastreo. Hoy el rastreo está permitido para leer el noindex." }
+  ]
+}

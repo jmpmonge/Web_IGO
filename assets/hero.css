@@ -35,7 +35,7 @@
   }
 }
 
-/* Shared CTA colour. Every button matches the early-access submit: navy pill. */
+/* Shared CTA colour. Every notify pill uses the same blue. */
 :root{ --c-navy:#234B6C; --c-navy-hover:#1C3D58; --c-gold:#F2C14E; --c-gold-hover:#EBB535; }
 body.home .hero .hero__btn{ background:var(--c-navy); border-color:var(--c-navy); }
 body.home .hero .hero__btn:hover{ background:var(--c-navy-hover); border-color:var(--c-navy-hover); }
@@ -60,8 +60,7 @@ body.home .hero .hero__btn:hover{ background:var(--c-navy-hover); border-color:v
   .js :is(body.home,body.page--vision,body.page--products,body.page--science,body.page--wellness,body.page--technology,body.page--about,body.page--sale) .site-nav li:last-child a{ border-bottom:0; }
 }
 
-/* Desktop header, ≥60em: logo, navigation and Products on the left (Products set apart from the links), language selector alone on the right.
-   Header stays transparent over the photograph; only the language selector gets a discreet light ground. */
+/* Desktop header, ≥60em: logo and tabs on the left, notify pill with the tabs, language dropdown alone on the right. */
 @media (min-width:60em){
   :is(body.home,body.page--vision,body.page--products,body.page--science,body.page--wellness,body.page--technology,body.page--about,body.page--sale) .site-header__inner{ display:grid; grid-template-columns:auto auto auto 1fr; align-items:center; column-gap:0; }
   :is(body.home,body.page--vision,body.page--products,body.page--science,body.page--wellness,body.page--technology,body.page--about,body.page--sale) .brand{ justify-self:start; }

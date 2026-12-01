@@ -3,16 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- PROVISIONAL inner page: content pending approval. Do not publish. Shared header/footer: keep in sync with the other pages (see README-pages.md). -->
+<link rel="icon" href="{{root}}assets/monad/MONAD/favicon/favicon.ico" type="image/x-icon">
 <meta name="robots" content="{{robots}}">
 <meta name="description" content="{{technology.meta.description}}">
 <meta name="theme-color" content="#141B24">
 <title>{{technology.meta.title}}</title>
 {{seo}}
-<link rel="icon" href="{{root}}assets/igo/igo-logo.svg" type="image/svg+xml">
 <link rel="preload" href="{{root}}assets/fonts/jost-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{root}}assets/igo.css">
 <link rel="stylesheet" href="{{root}}assets/igo-pages.css">
+<link rel="stylesheet" href="{{root}}assets/footer.css">
 <link rel="stylesheet" href="{{root}}assets/hero.css">
 <link rel="stylesheet" href="{{root}}assets/lang.css">
 <script src="{{root}}assets/js-flag.js"></script>
@@ -26,7 +26,7 @@
 
 <header class="site-header" id="top">
   <div class="wrap site-header__inner">
-    <a class="brand" href="{{link:home}}" aria-label="{{common.brandAria}}"><img src="{{root}}assets/igo/igo-logo.svg" alt="" width="68" height="38"></a>
+    <a class="brand" href="{{link:home}}" aria-label="{{common.brandAria}}"><img class="brand-mark" src="{{root}}assets/monad/monad-logotipo-hueso.svg" alt="" width="619" height="64"></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
       <span class="menu-toggle__icon" aria-hidden="true"></span><span class="menu-toggle__label">{{common.menu}}</span>
     </button>
@@ -38,7 +38,6 @@
         <li><a href="{{link:technology}}" aria-current="page">{{nav.technology}}</a></li>
         <li><a href="{{link:science}}">{{nav.science}}</a></li>
         <li><a href="{{link:about}}">{{nav.about}}</a></li>
-        <li><a href="{{link:sale}}">{{nav.sale}}</a></li>
         <li class="site-nav__products"><a href="{{link:home}}#early-access">{{nav.earlyAccess}}</a></li>
         <li class="site-nav__lang">{{langInline}}</li>
       </ul>
@@ -54,40 +53,33 @@
   <article aria-labelledby="page-title">
     <header class="page-hero">
       <div class="wrap">
-        <p class="kicker">Technology</p>
-        <h1 id="page-title" class="page-hero__title">Intelligence in use.</h1>
-        <p class="page-notice"><span class="pending-note">Provisional</span> This page is in preparation. Content pending approval.</p>
+        <p class="kicker">{{technology.lead}}</p>
+        <h1 id="page-title" class="page-hero__title">{{technology.h1}}</h1>
+        <p>{{technology.text}}</p>
+        <p><a href="{{link:products}}">{{nav.products}}</a></p>
       </div>
     </header>
-
-    <section class="page-section" aria-labelledby="levels-title">
+    <section class="page-section" aria-labelledby="collection-title">
       <div class="wrap">
-        <h2 id="levels-title" class="page-section__title">Three levels</h2>
-        <dl class="page-grid page-grid--3 page-levels">
-          <div><dt>Hardware</dt><dd>Devices designed to integrate into daily life.</dd></div>
-          <div><dt>Intelligence</dt><dd>The layer that turns hardware capabilities into useful functions.</dd></div>
-          <div><dt>Experience</dt><dd>The app as the interface. <span class="pending-note">Concept · in development</span></dd></div>
-        </dl>
+        <h2 id="collection-title" class="page-section__title">{{products.sub}}</h2>
+        <img src="{{root}}assets/images/images_igo/technology_band.webp" alt="{{home.tech.alt}}" width="1983" height="793" loading="lazy" decoding="async">
       </div>
     </section>
   </article>
 </main>
 
-<footer class="site-footer">
-  <div class="wrap site-footer__inner">
-    <img src="{{root}}assets/igo/igo-logo-white.svg" alt="IGO" width="56" height="31">
-    <nav aria-label="Footer">
+<footer class="ft">
+  <div class="wrap ft__top">
+    <a class="ft__logo" href="{{link:home}}" aria-label="{{common.brandAria}}"><img class="brand-mark" src="{{root}}assets/monad/monad-logotipo-hueso.svg" alt="MONAD" width="619" height="64"></a>
+    <nav class="ft__nav" aria-label="{{footer.aria}}">
       <ul>
-        <li><a href="../index.html">Home</a></li>
-        <li><a href="../vision/index.html">Vision</a></li>
-        <li><a href="../wellness/index.html">Wellness</a></li>
-        <li><a href="../technology/index.html" aria-current="page">Technology</a></li>
-        <li><a href="../about/index.html">About</a></li>
+        <li><a href="{{link:legal}}">{{footer.legalNotice}}</a></li>
+        <li><a href="{{link:privacy}}">{{footer.privacyPolicy}}</a></li>
+        <li><a href="{{link:cookies}}">{{footer.cookiesPolicy}}</a></li>
+        <li><a href="{{link:cookies}}" data-cookie-settings>{{footer.cookieSettings}}</a></li>
+        <li><a href="mailto:info@wearmonad.com">{{footer.contact}}</a></li>
       </ul>
     </nav>
-    <p class="site-footer__contact">Contact <span class="pending-note pending-note--dark">Pending</span></p>
-    <p class="site-footer__legal">© 2026 IGO</p>
-    <p class="site-footer__legal"><button type="button" data-consent-open aria-controls="consent-preferences">{{footer.cookies}}</button></p>
   </div>
 </footer>
 </body>

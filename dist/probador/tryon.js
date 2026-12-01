@@ -19,32 +19,31 @@ import {
 
 const STRINGS = {
   es: {
-    kicker: 'IGO',
-    title: 'Pruébatelas virtualmente',
-    lead: 'Elige un modelo y activa la cámara para ver cómo te quedan.',
-    visionDesc: 'Cada día. En cualquier lugar.',
-    shieldDesc: 'Rendimiento. Sin límites.',
-    visionLine: 'Gafas inteligentes para llevar cada día.',
-    shieldLine: 'El mismo sistema, con un frontal más cerrado.',
-    feat1T: 'Cámara integrada',
-    feat1: 'Fotos y vídeo desde tu punto de vista, sin sacar el móvil.',
-    feat2T: 'Manos libres',
-    feat2: 'Controla las gafas con la voz o con un toque en la patilla.',
+    kicker: 'MONAD',
+    title: 'Pruébatelas',
+    lead: 'Elige una línea y activa la cámara para ver el volumen.',
+    visionDesc: 'Para el día a día.',
+    shieldDesc: 'Para moverte.',
+    visionLine: 'Gafas para el día a día.',
+    shieldLine: 'Un frontal más cerrado.',
+    feat1T: 'Línea casual',
+    feat1: 'Para llevarlas en el día a día.',
+    feat2T: 'Línea deportiva',
+    feat2: 'Un frontal más cerrado, para moverte.',
     modelT: 'Modelo',
     colorT: 'Color y talla',
-    note: 'Se publicarán con el producto.',
-    availT: 'Disponibilidad',
-    availSoon: 'Próximamente. Sin precio y sin compra por ahora.',
-    availAmazon: 'Disponible en Amazon',
+    note: '',
+    availT: 'Venta',
+    availSoon: 'Todavía no está a la venta.',
+    availAmazon: 'Todavía no está a la venta.',
     ctaEarly: 'Solicitar acceso anticipado',
-    ctaAmazon: 'Comprar en Amazon',
+    ctaAmazon: 'Solicitar acceso anticipado',
     placeholder: 'Activa la cámara para empezar',
     activateCam: 'Activar cámara',
     stopCam: 'Detener cámara',
     takePhoto: 'Hacer foto',
     uploadPhoto: 'Subir una foto',
     privacy: 'La imagen se procesa en tu dispositivo. No se envía ni se guarda.',
-    cookies: 'Configuración de cookies',
     loading: 'Cargando…',
     startingCam: 'Abriendo cámara…',
     noFace: 'No se detecta ninguna cara. Acércate y mírala de frente.',
@@ -57,32 +56,31 @@ const STRINGS = {
     switchModel: 'Modelo cambiado',
   },
   en: {
-    kicker: 'IGO',
-    title: 'Try them on virtually',
-    lead: 'Pick a model and turn on your camera to see how they look on you.',
-    visionDesc: 'Every day. Anywhere.',
-    shieldDesc: 'Performance. No limits.',
-    visionLine: 'Smart glasses for every day.',
-    shieldLine: 'The same system, with a closer frame.',
-    feat1T: 'Built-in camera',
-    feat1: 'Photos and video from your point of view, phone in your pocket.',
-    feat2T: 'Hands-free',
-    feat2: 'Control the glasses by voice or with a tap on the temple.',
+    kicker: 'MONAD',
+    title: 'Try them on',
+    lead: 'Choose a line and turn on the camera to see the shape.',
+    visionDesc: 'For every day.',
+    shieldDesc: 'For movement.',
+    visionLine: 'Glasses for every day.',
+    shieldLine: 'A more enclosed front.',
+    feat1T: 'Casual line',
+    feat1: 'For wearing through the day.',
+    feat2T: 'Sport line',
+    feat2: 'A more enclosed front, for movement.',
     modelT: 'Model',
     colorT: 'Colour and size',
-    note: 'Will be published with the product.',
-    availT: 'Availability',
-    availSoon: 'Coming soon. No price and no orders yet.',
-    availAmazon: 'Available on Amazon',
+    note: '',
+    availT: 'Sales',
+    availSoon: 'Not for sale yet.',
+    availAmazon: 'Not for sale yet.',
     ctaEarly: 'Request early access',
-    ctaAmazon: 'Buy on Amazon',
+    ctaAmazon: 'Request early access',
     placeholder: 'Turn on the camera to start',
     activateCam: 'Turn on camera',
     stopCam: 'Stop camera',
     takePhoto: 'Take photo',
     uploadPhoto: 'Upload a photo',
     privacy: 'The image is processed on your device. Nothing is uploaded or stored.',
-    cookies: 'Cookie settings',
     loading: 'Loading…',
     startingCam: 'Opening camera…',
     noFace: 'No face detected. Move closer and look straight ahead.',
@@ -95,32 +93,31 @@ const STRINGS = {
     switchModel: 'Model changed',
   },
   fr: {
-    kicker: 'IGO',
-    title: 'Essayez-les virtuellement',
-    lead: 'Choisissez un modèle et activez la caméra pour voir le rendu.',
-    visionDesc: 'Chaque jour. Partout.',
-    shieldDesc: 'Performance. Sans limites.',
-    visionLine: 'Des lunettes connectées pour tous les jours.',
-    shieldLine: 'Le même système, avec une monture plus enveloppante.',
-    feat1T: 'Caméra intégrée',
-    feat1: 'Photos et vidéos de votre point de vue, sans sortir le téléphone.',
-    feat2T: 'Mains libres',
-    feat2: "Contrôlez les lunettes à la voix ou d'une touche sur la branche.",
+    kicker: 'MONAD',
+    title: 'Essayez-les',
+    lead: 'Choisissez une ligne et activez la caméra pour voir le volume.',
+    visionDesc: 'Pour tous les jours.',
+    shieldDesc: 'Pour bouger.',
+    visionLine: 'Des lunettes pour tous les jours.',
+    shieldLine: 'Un frontal plus fermé.',
+    feat1T: 'Ligne casual',
+    feat1: 'Pour les porter au quotidien.',
+    feat2T: 'Ligne sport',
+    feat2: 'Un frontal plus fermé, pour bouger.',
     modelT: 'Modèle',
     colorT: 'Couleur et taille',
-    note: 'Seront publiées avec le produit.',
-    availT: 'Disponibilité',
-    availSoon: "Bientôt disponible. Pas de prix ni de commande pour l'instant.",
-    availAmazon: 'Disponible sur Amazon',
-    ctaEarly: "Demander l'accès anticipé",
-    ctaAmazon: 'Acheter sur Amazon',
+    note: '',
+    availT: 'Vente',
+    availSoon: 'Pas encore en vente.',
+    availAmazon: 'Pas encore en vente.',
+    ctaEarly: 'Demander un accès anticipé',
+    ctaAmazon: 'Demander un accès anticipé',
     placeholder: 'Activez la caméra pour commencer',
     activateCam: 'Activer la caméra',
     stopCam: 'Arrêter la caméra',
     takePhoto: 'Prendre une photo',
     uploadPhoto: 'Importer une photo',
     privacy: "L'image est traitée sur votre appareil. Elle n'est ni envoyée ni enregistrée.",
-    cookies: 'Paramètres des cookies',
     loading: 'Chargement…',
     startingCam: 'Ouverture de la caméra…',
     noFace: 'Aucun visage détecté. Approchez-vous et regardez face à la caméra.',
@@ -155,7 +152,7 @@ function applyStrings() {
     const key = el.getAttribute('data-i18n');
     if (key) el.textContent = t(key);
   });
-  document.title = `${t('title')} — IGO`;
+  document.title = `${t('title')} — MONAD`;
 }
 
 /* -------------------------------------------------------------------------- */
@@ -538,10 +535,10 @@ function buildVisionGlasses() {
       const ctx = canvas.getContext('2d');
       ctx.clearRect(0, 0, 128, 32);
       ctx.fillStyle = '#ffffff';
-      ctx.font = '600 22px Jost, sans-serif';
+      ctx.font = '600 16px Jost, sans-serif';
       ctx.textAlign = 'center';
       ctx.textBaseline = 'middle';
-      ctx.fillText('IGO', 64, 16);
+      ctx.fillText('MONAD', 64, 22);
       const tex = new THREE.CanvasTexture(canvas);
       tex.colorSpace = THREE.SRGBColorSpace;
       const label = new THREE.Mesh(
@@ -2300,22 +2297,14 @@ function takePhoto() {
 
 /** Amazon link for the glasses, only if the operations panel stored an https URL (same rule as the site's product page). */
 function amazonUrl() {
-  try {
-    const panel = JSON.parse(localStorage.getItem('igo-operaciones-v1') || 'null');
-    const items = panel && Array.isArray(panel.productos) ? panel.productos : [];
-    const p = items.find((x) => x.id === 'gafas' || String(x.linea || '').toLowerCase() === 'vision');
-    const url = p ? String(p.amazon || '').trim() : '';
-    return /^https:\/\//.test(url) ? url : '';
-  } catch (err) {
-    return '';
-  }
+  return '';
 }
 
 /** Side panel: name and copy of the active model, and the buy / early-access link. No colours: there is one finish. */
 function updateInfo(id) {
   const shield = id === 'shield';
   const set = (sel, text) => { const el = document.querySelector(sel); if (el) el.textContent = text; };
-  set('#info-name', shield ? 'Sport Mask' : 'Sport Casual');
+  set('#info-name', shield ? 'Deporte' : 'Casual');
   set('#info-tag', t(shield ? 'shieldDesc' : 'visionDesc'));
   set('#info-line', t(shield ? 'shieldLine' : 'visionLine'));
   const cta = document.getElementById('info-cta');
@@ -2329,7 +2318,7 @@ function updateInfo(id) {
     cta.textContent = t('ctaAmazon');
     if (avail) avail.textContent = t('availAmazon');
   } else {
-    cta.href = `../${lang}/#early-access`;
+    cta.href = `../${lang}/?producto=${shield ? 'vision_sport' : 'vision_casual'}#early-access`;
     cta.removeAttribute('target');
     cta.removeAttribute('rel');
     cta.textContent = t('ctaEarly');
@@ -2389,10 +2378,17 @@ if ('ResizeObserver' in window) {
 
 async function boot() {
   applyStrings();
-  updateInfo(activeModelId);
+  const asked = new URLSearchParams(location.search).get('modelo');
+  const start = asked === 'shield' ? 'shield' : 'vision';
+  updateInfo(start);
   setStatus(t('loading'));
   initThree();
-  await loadGlasses('vision');
+  await loadGlasses(start);
+  modelBtns.forEach((b) => {
+    const on = b.dataset.model === start;
+    b.classList.toggle('is-active', on);
+    b.setAttribute('aria-selected', on ? 'true' : 'false');
+  });
   try {
     await initFaceLandmarker();
     setStatus('');
@@ -2400,6 +2396,7 @@ async function boot() {
     console.error(e);
     setStatus(t('camError'), 'error');
   }
+  if (new URLSearchParams(location.search).get('camara') === '1') startCamera();
   // Expose tiny debug hook for Playwright tests
   window.__IGO_TRYON__ = {
     get mode() { return mode; },

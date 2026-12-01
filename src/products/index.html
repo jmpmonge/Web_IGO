@@ -3,13 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- PROVISIONAL: generated from src/ by scripts/build.js. Entry page to the two product categories; no cart, prices or purchase buttons yet. Do not publish. -->
+<link rel="icon" href="{{root}}assets/monad/MONAD/favicon/favicon.ico" type="image/x-icon">
 <meta name="robots" content="{{robots}}">
 <meta name="description" content="{{products.meta.description}}">
 <meta name="theme-color" content="#141B24">
 <title>{{products.meta.title}}</title>
 {{seo}}
-<link rel="icon" href="{{root}}assets/igo/igo-logo.svg" type="image/svg+xml">
 <link rel="preload" href="{{root}}assets/fonts/jost-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{root}}assets/igo.css">
 <link rel="stylesheet" href="{{root}}assets/footer.css">
@@ -19,7 +18,6 @@
 <script src="{{root}}assets/motion-boot.js"></script>
 <script src="{{root}}assets/igo.js" defer></script>
 <script src="{{root}}assets/hero.js" defer></script>
-<script src="{{root}}assets/amazon-cta.js" defer></script>
 <script src="{{root}}assets/lang.js" defer></script>
 {{analytics}}
 </head>
@@ -28,7 +26,7 @@
 
 <header class="site-header" id="top">
   <div class="wrap site-header__inner">
-    <a class="brand" href="{{link:home}}" aria-label="{{common.brandAria}}"><img src="{{root}}assets/igo/igo-logo.svg" alt="" width="68" height="38"></a>
+    <a class="brand" href="{{link:home}}" aria-label="{{common.brandAria}}"><img class="brand-mark" src="{{root}}assets/monad/monad-logotipo-hueso.svg" alt="" width="619" height="64"></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
       <span class="menu-toggle__icon" aria-hidden="true"></span><span class="menu-toggle__label">{{common.menu}}</span>
     </button>
@@ -40,7 +38,6 @@
         <li><a href="{{link:technology}}">{{nav.technology}}</a></li>
         <li><a href="{{link:science}}">{{nav.science}}</a></li>
         <li><a href="{{link:about}}">{{nav.about}}</a></li>
-        <li><a href="{{link:sale}}">{{nav.sale}}</a></li>
         <li class="site-nav__products"><a href="{{link:home}}#early-access">{{nav.earlyAccess}}</a></li>
         <li class="site-nav__lang">{{langInline}}</li>
       </ul>
@@ -55,49 +52,81 @@
 <main id="main" tabindex="-1">
   <section class="prod-intro" aria-labelledby="page-title">
     <div class="wrap" data-motion="text">
-      <p class="kicker">IGO {{nav.products}}</p>
+      <p class="kicker">MONAD</p>
       <h1 id="page-title" class="prod-intro__title">{{products.title}}</h1>
       <p class="prod-intro__sub">{{products.sub}}</p>
+      <p class="prod-intro__sub">{{products.status}}</p>
     </div>
   </section>
 
-  <section id="vision" class="prod prod--vision" aria-labelledby="prod-vision-title">
+  <section id="casual" class="prod prod--vision" aria-labelledby="prod-casual-title">
     <div class="wrap">
       <div class="prod__head" data-motion="text">
         <div>
-          <p class="kicker">IGO Vision</p>
-          <h2 id="prod-vision-title" class="prod__title">{{products.vision.title}}</h2>
+          <p class="kicker">{{products.casual.kicker}}</p>
+          <h2 id="prod-casual-title" class="prod__title">{{products.casual.title}}</h2>
+          <p>{{products.casual.line}}</p>
         </div>
         <div class="prod__side">
-          <p class="prod__models"><span>Sport Casual</span><span>Sport Mask</span></p>
-          <p class="prod__status">{{products.status}}</p>
-          <a class="cta" href="{{link:vision}}">{{products.vision.cta}} <span aria-hidden="true">→</span></a>
-          <a class="prod__sheet" href="{{link:sale}}">{{sale.entry}} <span aria-hidden="true">→</span></a>
-          <p class="prod__buy" data-amazon-linea="vision" hidden></p>
+          <a class="cta" href="{{link:vision}}">{{products.casual.cta}} <span aria-hidden="true">→</span></a>
+          <a class="prod__sheet" href="{{link:home}}?producto=vision_casual#early-access">{{cta.request}} <span aria-hidden="true">→</span></a>
         </div>
       </div>
       <a class="prod__media" href="{{link:vision}}" tabindex="-1" aria-hidden="true" data-motion="visual">
-        <img src="{{root}}assets/images/images_igo/vision_band.webp" alt="" width="1983" height="793" loading="lazy" decoding="async">
+        <img src="{{root}}assets/images/images_igo/card_vision-1000.webp" alt="{{home.cards.vision.alt}}" width="1000" height="1000" loading="lazy" decoding="async">
       </a>
     </div>
   </section>
 
-  <section id="wellness" class="prod prod--wellness" aria-labelledby="prod-wellness-title">
+  <section id="sport" class="prod prod--vision" aria-labelledby="prod-sport-title">
     <div class="wrap">
       <div class="prod__head" data-motion="text">
         <div>
-          <p class="kicker">IGO Wellness</p>
-          <h2 id="prod-wellness-title" class="prod__title">{{products.wellness.title}}</h2>
+          <p class="kicker">{{products.sport.kicker}}</p>
+          <h2 id="prod-sport-title" class="prod__title">{{products.sport.title}}</h2>
+          <p>{{products.sport.line}}</p>
         </div>
         <div class="prod__side">
-          <p class="prod__models"><span>Smart Ring</span></p>
-          <p class="prod__status">{{products.status}}</p>
-          <a class="cta" href="{{link:wellness}}">{{products.wellness.cta}} <span aria-hidden="true">→</span></a>
-          <p class="prod__buy" data-amazon-linea="wellness" hidden></p>
+          <a class="cta" href="{{link:vision}}">{{products.sport.cta}} <span aria-hidden="true">→</span></a>
+          <a class="prod__sheet" href="{{link:home}}?producto=vision_sport#early-access">{{cta.request}} <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <a class="prod__media" href="{{link:vision}}" tabindex="-1" aria-hidden="true" data-motion="visual">
+        <img src="{{root}}assets/images/images_igo/card_shield-1000.webp" alt="{{home.cards.shield.alt}}" width="1000" height="1000" loading="lazy" decoding="async">
+      </a>
+    </div>
+  </section>
+
+  <section id="band" class="prod prod--wellness" aria-labelledby="prod-band-title">
+    <div class="wrap">
+      <div class="prod__head" data-motion="text">
+        <div>
+          <p class="kicker">{{products.band.kicker}}</p>
+          <h2 id="prod-band-title" class="prod__title">{{products.band.title}}</h2>
+          <p>{{products.band.line}}</p>
+        </div>
+        <div class="prod__side">
+          <a class="cta" href="{{link:home}}?producto=band#early-access">{{products.band.cta}} <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ring" class="prod prod--wellness" aria-labelledby="prod-ring-title">
+    <div class="wrap">
+      <div class="prod__head" data-motion="text">
+        <div>
+          <p class="kicker">{{products.ring.kicker}}</p>
+          <h2 id="prod-ring-title" class="prod__title">{{products.ring.title}}</h2>
+          <p>{{products.ring.line}}</p>
+        </div>
+        <div class="prod__side">
+          <a class="cta" href="{{link:wellness}}">{{products.ring.cta}} <span aria-hidden="true">→</span></a>
+          <a class="prod__sheet" href="{{link:home}}?producto=ring#early-access">{{cta.request}} <span aria-hidden="true">→</span></a>
         </div>
       </div>
       <a class="prod__media" href="{{link:wellness}}" tabindex="-1" aria-hidden="true" data-motion="visual">
-        <img src="{{root}}assets/images/images_igo/wellness_band.webp" alt="" width="2103" height="748" loading="lazy" decoding="async">
+        <img src="{{root}}assets/images/images_igo/anillo_recorte-1000.webp" alt="{{home.cards.wellness.alt}}" width="1000" height="1000" loading="lazy" decoding="async">
       </a>
     </div>
   </section>
@@ -105,29 +134,16 @@
 
 <footer class="ft">
   <div class="wrap ft__top">
-    <div class="ft__brand">
-      <a class="ft__logo" href="{{link:home}}" aria-label="{{common.brandAria}}"><img src="{{root}}assets/igo/igo-logo-white.svg" alt="IGO" width="112" height="63"></a>
-      <p class="ft__tagline">{{footer.tagline}}</p>
-    </div>
+    <a class="ft__logo" href="{{link:home}}" aria-label="{{common.brandAria}}"><img class="brand-mark" src="{{root}}assets/monad/monad-logotipo-hueso.svg" alt="MONAD" width="619" height="64"></a>
     <nav class="ft__nav" aria-label="{{footer.aria}}">
       <ul>
-        <li><a href="{{link:vision}}">{{nav.vision}}</a></li>
-        <li><a href="{{link:wellness}}">{{nav.wellness}}</a></li>
-        <li><a href="{{link:technology}}">{{nav.technology}}</a></li>
-        <li><a href="{{link:science}}">{{nav.science}}</a></li>
-        <li><a href="{{link:about}}">{{nav.about}}</a></li>
+        <li><a href="{{link:legal}}">{{footer.legalNotice}}</a></li>
+        <li><a href="{{link:privacy}}">{{footer.privacyPolicy}}</a></li>
+        <li><a href="{{link:cookies}}">{{footer.cookiesPolicy}}</a></li>
+        <li><a href="{{link:cookies}}" data-cookie-settings>{{footer.cookieSettings}}</a></li>
+        <li><a href="mailto:info@wearmonad.com">{{footer.contact}}</a></li>
       </ul>
     </nav>
-    <div class="ft__side">
-      <a class="ft__contact" href="{{link:home}}#early-access">{{footer.contact}}</a>
-    </div>
-  </div>
-  <div class="wrap ft__bottom">
-    <p class="ft__legal">{{footer.legal}}</p>
-    <ul class="ft__policy" role="list">
-      <li><a href="{{link:privacy}}">{{footer.privacy}}</a></li>
-      <li><button type="button" data-consent-open aria-controls="consent-preferences">{{footer.cookies}}</button></li>
-    </ul>
   </div>
 </footer>
 </body>

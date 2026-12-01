@@ -4,17 +4,18 @@
    Anti-spam: honeypot field (_gotcha) and a minimum fill time (the send waits, a real person is never rejected).
    Without JavaScript the form posts to the same endpoint through its action attribute. */
 (function () {
-  var form = document.querySelector('[data-ea-form]');
-  if (!form) return;
+  document.querySelectorAll('[data-ea-form]').forEach(iniciar);
+  function iniciar(form) {
+  var root = form.closest('.ea') || document;
   var status = form.querySelector('[data-ea-status]');
   var button = form.querySelector('button[type="submit"]');
-  var done = document.querySelector('[data-ea-done]');
+  var done = root.querySelector('[data-ea-done]');
   var doneEmail = done && done.querySelector('[data-ea-email]');
   var again = done && done.querySelector('[data-ea-again]');
-  var known = document.querySelector('[data-ea-known]');
+  var known = root.querySelector('[data-ea-known]');
   var knownEmail = known && known.querySelector('[data-ea-known-email]');
   var other = known && known.querySelector('[data-ea-other]');
-  var phaseEl = document.querySelector('[data-ea-phase]');
+  var phaseEl = root.querySelector('[data-ea-phase]');
   var endpoint = (form.getAttribute('data-endpoint') || '').trim();
   var opened = Date.now();
   var MIN_FILL_MS = 2500;
@@ -63,7 +64,13 @@
   function guardarRegistro() {
     olvidarCopiasLocales();
   }
+  function conceder() {
+    try { localStorage.setItem('monad-acceso', '1'); } catch (err) {}
+  }
   function showDone(email) {
+    conceder();
+    var next = (form.getAttribute('data-ea-next') || '').trim();
+    if (next) { window.location.assign(next); return; }
     say('');
     if (!done) return;
     if (doneEmail) doneEmail.textContent = email;     /* textContent: never parsed as HTML */
@@ -79,9 +86,17 @@
 
   olvidarCopiasLocales();
   mostrarFase();
+  try {
+    var preset = new URLSearchParams(window.location.search).get('producto') || '';
+    var interes = form.elements['interest'];
+    if (preset && interes) {
+      Array.prototype.forEach.call(interes.options, function (opt) {
+        if (opt.value === preset) interes.value = preset;
+      });
+    }
+  } catch (err) {}
 
   if (other) other.addEventListener('click', function () {
-    try { localStorage.removeItem(CLAVE_VISITA); } catch (err) {}
     if (known) known.hidden = true;
     form.hidden = false;
     opened = Date.now();
@@ -111,22 +126,21 @@
     var trap = form.elements['_gotcha'];
     if (trap && trap.value) { form.reset(); showDone(email); return; }   /* bot: pretend, send nothing */
     if (!/^https:\/\//.test(endpoint)) { say(msg('unavailable'), 'error'); return; }
-    var ficha = {
+    var categoryId = form.elements['interest'] ? form.elements['interest'].value : '';
+    var cuerpo = {
       email: email,
-      nombre: (form.elements['name'].value || '').trim(),
-      interes: form.elements['interest'] ? form.elements['interest'].value : '',
-      consentimiento: true,
-      origen: 'web',
-      campana: '',
-      fase: faseActual(),
-      en: new Date().toISOString()
+      lang: (document.documentElement.lang || 'es').slice(0, 2),
+      interest: { categoryId: categoryId },
+      consent: { marketing: true, version: '2026-11' }
     };
+    if (window.MONAD_APP_CHECK_TOKEN) cuerpo.appCheck = window.MONAD_APP_CHECK_TOKEN;
+    var ficha = { email: email, interes: categoryId };
 
     busy(true);
     say(msg('sending'));
     var wait = Math.max(0, MIN_FILL_MS - (Date.now() - opened));
     setTimeout(function () {
-      fetch(endpoint, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } })
+      fetch(endpoint, { method: 'POST', body: JSON.stringify(cuerpo), headers: { 'Accept': 'application/json', 'Content-Type': 'application/json' } })
         .then(function (res) {
           if (!res.ok) throw new Error('http ' + res.status);
           form.reset();
@@ -139,4 +153,5 @@
         .then(function () { busy(false); opened = Date.now(); });
     }, wait);
   });
+  }
 })();

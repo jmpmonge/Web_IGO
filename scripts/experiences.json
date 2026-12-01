@@ -1,5 +1,5 @@
 {
-  "mode": "mock",
+  "mode": "live",
   "motion": "auto",
   "note": "motion auto avanza una tarjeta cada 7 segundos. motion manual lo deja estático: solo flechas, puntos y deslizamiento. mode mock muestra solo las entradas con mock true. mode live publica solo approved true. modelName (es/en/fr) es el nombre comercial; si falta, se muestra la línea y nunca las dos. modelId es el identificador del modelo. verifiedPurchase solo se muestra en mode live.",
   "reviews": [
@@ -67,9 +67,9 @@
       "verifiedPurchase": false,
       "image": "assets/images/images_igo/card_vision-600.webp",
       "imageAlt": {
-        "es": "Muestra: gafas IGO Vision",
-        "en": "Sample: IGO Vision glasses",
-        "fr": "Exemple : lunettes IGO Vision"
+        "es": "Muestra: gafas MONAD",
+        "en": "Sample: MONAD glasses",
+        "fr": "Exemple : lunettes MONAD"
       }
     },
     {

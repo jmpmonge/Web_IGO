@@ -25,7 +25,9 @@ const PAGES = [
   { id: 'products', file: 'products/index.html' },
   { id: 'sale', file: 'sale/index.html' },
   { id: 'science', file: 'science/index.html' },
+  { id: 'legal', file: 'legal/index.html' },
   { id: 'privacy', file: 'privacy/index.html' },
+  { id: 'cookies', file: 'cookies/index.html' },
   { id: 'vision', file: 'vision/index.html' },
   { id: 'wellness', file: 'wellness/index.html' },
   { id: 'technology', file: 'technology/index.html' },
@@ -87,7 +89,7 @@ let preview = false;
 let analitica = analytics.configuracion({});
 function analyticsConfig() { return analitica; }
 function textosConsentimiento() {
-  const claves = ['title', 'text', 'accept', 'reject', 'configure', 'save', 'necessary', 'necessaryHelp', 'analytics', 'analyticsHelp', 'ads', 'adsHelp', 'always', 'manage', 'privacy'];
+  const claves = ['title', 'banner', 'policyLink', 'accept', 'reject', 'configure', 'save', 'necessary', 'necessaryHelp', 'analytics', 'analyticsHelp', 'marketing', 'marketingHelp', 'always', 'manage', 'manageTip', 'privacy', 'close'];
   const ui = {};
   LANGS.forEach((l) => {
     ui[l.code] = {};
@@ -116,7 +118,7 @@ function metaFor(page, lang) {
 }
 function imageFor(page) {
   if (page.id === 'sale') return 'assets/images/images_igo/card_vision-1000.webp';
-  if (['home', 'products', 'privacy', 'vision', 'wellness', 'technology', 'about', 'support'].includes(page.id)) return 'assets/images/images_igo/home_hero.webp';
+  if (['home', 'products', 'legal', 'privacy', 'cookies', 'vision', 'wellness', 'technology', 'about', 'support'].includes(page.id)) return 'assets/images/images_igo/home_hero.webp';
   return 'assets/research/research-hero-concept-1200.webp';
 }
 function seo(page, lang) {
@@ -225,8 +227,23 @@ function render(page, lang, tpl) {
 
 /* ---------- output ---------- */
 function write(file, data) { fs.mkdirSync(path.dirname(file), { recursive: true }); fs.writeFileSync(file, data); }
+function withAccessDialog(tpl) {
+  if (tpl.includes('id="acceso"')) return tpl;
+  let html = tpl;
+  if (!html.includes('assets/early-access.css')) {
+    html = html.replace('</head>', '<link rel="stylesheet" href="{{root}}assets/early-access.css">\n</head>');
+  }
+  if (!html.includes('assets/acceso.js')) {
+    html = html.replace('</head>', '<script src="{{root}}assets/acceso.js" defer></script>\n</head>');
+  }
+  if (!html.includes('assets/early-access.js')) {
+    html = html.replace('</head>', '<script src="{{root}}assets/early-access.js" defer></script>\n</head>');
+  }
+  const partial = fs.readFileSync(path.join(SRC, 'partials', 'acceso.html'), 'utf8');
+  return html.includes('</body>') ? html.replace('</body>', partial + '\n</body>') : html + partial;
+}
 function emit(page, generated) {
-  const tpl = fs.readFileSync(path.join(SRC, page.template || page.file), 'utf8');
+  const tpl = withAccessDialog(fs.readFileSync(path.join(SRC, page.template || page.file), 'utf8'));
   LANGS.forEach((l) => {
     const html = render(page, l.code, tpl);
     const left = html.match(/\{\{[^}]*\}\}/);
@@ -291,8 +308,7 @@ function build() {
 
   /* neutral entry: detects the language, never overrides a specific URL */
   const codes = LANGS.map((l) => l.code);
-  const entry = '<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="UTF-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<meta name="robots" content="noindex, follow">\n<title>IGO</title>\n'
-    + '<link rel="icon" href="assets/igo/igo-logo.svg" type="image/svg+xml">\n'
+  const entry = '<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="UTF-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<link rel="icon" href="assets/monad/MONAD/favicon/favicon.ico" type="image/x-icon">\n<meta name="robots" content="noindex, follow">\n<title>MONAD</title>\n'
     + LANGS.map((l) => '<link rel="alternate" hreflang="' + l.code + '" href="' + (siteUrl ? siteUrl + '/' + l.code + '/' : l.code + '/index.html') + '">').join('\n') + '\n'
     + '<link rel="alternate" hreflang="x-default" href="' + (siteUrl ? siteUrl + '/' : 'index.html') + '">\n'
     + '<noscript><meta http-equiv="refresh" content="0;url=' + SOURCE + '/index.html"></noscript>\n'
@@ -312,7 +328,7 @@ function build() {
   });
 
   /* copy only the assets that the generated pages reference */
-  const refs = new Set(['assets/igo/igo-logo.svg', 'assets/igo/igo-logo-white.svg', 'assets/analytics.css', 'assets/analytics.js']);
+  const refs = new Set(['assets/analytics.css', 'assets/analytics.js']);
   generated.forEach((f) => {
     const text = fs.readFileSync(f, 'utf8');
     (text.match(/assets\/[^"'\s,)<>]+/g) || []).forEach((r) => refs.add(r));
@@ -345,8 +361,22 @@ function build() {
     fs.cpSync(from, path.join(DIST, name), { recursive: true, filter: (f) => !/(^|[\\/])(\._[^\\/]*|\.DS_Store)$/.test(f) });
   });
   const probador = path.join(DIST, 'probador', 'index.html');
-  if (fs.existsSync(probador) && !fs.readFileSync(probador, 'utf8').includes('id="monad-analytics-config"')) {
-    const html = fs.readFileSync(probador, 'utf8').replace('</head>', analytics.fragmento(analitica, '../', textosConsentimiento()) + '\n</head>');
+  if (fs.existsSync(probador)) {
+    let html = fs.readFileSync(probador, 'utf8');
+    if (!html.includes('id="monad-analytics-config"')) {
+      html = html.replace('</head>', analytics.fragmento(analitica, '../', textosConsentimiento()) + '\n</head>');
+    }
+    if (!html.includes('data-acceso-lang')) {
+      const pagina = { id: 'home', file: 'index.html' };
+      const parcial = fs.readFileSync(path.join(SRC, 'partials', 'acceso.html'), 'utf8');
+      const plantillas = LANGS.map((l) => {
+        const dialogo = render(pagina, l.code, parcial).replace('href="privacy/index.html"', 'href="../' + l.code + '/privacy/index.html"');
+        return '<template data-acceso-lang="' + l.code + '">\n' + dialogo + '\n</template>';
+      }).join('\n');
+      fs.copyFileSync(path.join(ROOT, 'assets', 'early-access.css'), path.join(DIST, 'assets', 'early-access.css'));
+      html = html.replace('</head>', '<link rel="stylesheet" href="../assets/early-access.css">\n<script src="../assets/acceso.js" defer></script>\n<script src="../assets/early-access.js" defer></script>\n</head>');
+      html = html.replace('</body>', plantillas + '\n</body>');
+    }
     write(probador, html);
   }
 
@@ -362,7 +392,7 @@ function build() {
   seoValidate.metaFindings(generated, DIST, seoState).forEach((finding) => warnings.push(finding));
   const seoFiles = seoEmit.writeArtifacts({ dist: DIST, siteUrl, seo: seoState, pages: pageIndex, langs: LANGS.map((l) => l.code), preview });
   const indexable = pageIndex.filter((page) => seoPolicy.isIndexable(seoState, page, { preview })).length;
-  console.log('SEO publish=' + seoState.publish + ', indexable pages=' + indexable + ', sitemap URLs=' + seoFiles.count + (seoState.publish ? '' : ', robots=Disallow /'));
+  console.log('SEO publish=' + seoState.publish + ', indexable pages=' + indexable + ', sitemap URLs=' + seoFiles.count + (seoState.publish ? '' : ', robots=Allow / + noindex'));
   cssBundles.forEach((b) => console.log('CSS ' + b.rel + ': ' + b.files + ' sheets, ' + b.pages + ' pages, ' + (b.before / 1024).toFixed(1) + ' KB -> ' + (b.after / 1024).toFixed(1) + ' KB (' + b.dropped + ' unused rules dropped)'));
   console.log('Built ' + generated.length + ' pages (' + LANGS.map((l) => l.code).join(', ') + ')' + (preview ? ' [preview]' : '') + ', copied ' + copied + ' assets → dist/');
   warnings.forEach((w) => console.warn('warning: ' + w));

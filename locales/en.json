@@ -1,97 +1,96 @@
 {
   "common": {
     "skip": "Skip to content",
-    "brandAria": "IGO home",
+    "brandAria": "MONAD home",
     "menu": "Menu",
     "navAria": "Main",
     "langLabel": "Language"
   },
   "nav": {
     "home": "Home",
-    "vision": "Vision",
-    "wellness": "Wellness",
-    "technology": "Technology",
-    "science": "Science",
-    "about": "About",
+    "vision": "Glasses",
+    "wellness": "Ring",
+    "technology": "Collection",
+    "science": "Guides",
+    "about": "The brand",
     "products": "Products",
     "sale": "Buy",
-    "earlyAccess": "Early access"
+    "earlyAccess": "Request access"
   },
   "footer": {
     "aria": "Footer",
-    "tagline": "Technology for a wider life.",
-    "contact": "Contact",
-    "privacy": "Privacy",
-    "cookies": "Cookie settings",
-    "terms": "Terms",
-    "legal": "© 2026 IGO. All rights reserved."
+    "privacyPolicy": "Privacy Policy",
+    "cookiesPolicy": "Cookie Policy",
+    "cookieSettings": "Cookie settings",
+    "legalNotice": "Legal notice",
+    "contact": "Contact"
   },
   "home": {
     "meta": {
-      "title": "IGO — Designed for life. Powered by intelligence.",
-      "description": "IGO. Designed for life. Powered by intelligence."
+      "title": "MONAD — Glasses, band and ring",
+      "description": "MONAD presents casual and sport smart glasses, a smart band and a smart ring. Explore the collection and ask for launch news."
     },
     "hero": {
-      "alt": "Man wearing IGO smart glasses and ring, looking out over a coastal city at sunset",
-      "title": "Technology\nfor a wider life.",
-      "sub": "See more. Move freely. Live fully.",
+      "alt": "Person wearing smart glasses and a ring, looking toward a coastal city at sunset",
+      "title": "Technology\nyou wear.",
+      "sub": "Glasses, a wellness band and a ring. Not on sale yet.",
       "cta": "Explore products",
       "film": "Watch the film",
       "pause": "Pause video"
     },
     "features": {
-      "aria": "IGO capabilities",
+      "aria": "MONAD lines",
       "capture": {
-        "name": "Capture",
-        "text": "Your perspective"
+        "name": "Glasses",
+        "text": "Casual and sport"
       },
       "listen": {
-        "name": "Listen",
-        "text": "Stay connected"
+        "name": "Wellness band",
+        "text": "On the wrist"
       },
       "ai": {
-        "name": "AI",
-        "text": "Real support"
+        "name": "Ring",
+        "text": "On the hand"
       },
       "further": {
-        "name": "Go further",
-        "text": "In everyday life"
+        "name": "Launch",
+        "text": "We will write"
       }
     },
     "film": {
-      "aria": "IGO film",
+      "aria": "MONAD film",
       "close": "Close film",
-      "empty": "The film is coming soon."
+      "empty": "The film will be published with the collection."
     },
     "vision": {
-      "title": "See beyond the moment.",
-      "sub": "Smart eyewear designed for the way you live.",
+      "title": "Two ways to wear them.",
+      "sub": "One line for the day. Another for movement.",
       "cta": "Explore Vision",
-      "alt": "IGO Sport Casual and Sport Mask smart glasses on a stone terrace above the sea",
-      "casual": "Everyday. Everywhere.",
-      "mask": "Performance. Without limits."
+      "alt": "Casual and sport smart glasses on a stone terrace by the sea",
+      "casual": "For every day.",
+      "mask": "For sport."
     },
     "essentials": {
-      "title": "The essentials, always with you.",
-      "sub": "IGO Wellness. Discreet outside, attentive inside.",
-      "alt": "IGO Wellness ring"
+      "title": "The ring.",
+      "sub": "Small enough to keep on.",
+      "alt": "MONAD ring"
     },
     "wellness": {
-      "title": "Understand\nyour body.",
-      "sub": "Better sleep. More energy.\nA healthier you.",
+      "title": "For the hand.",
+      "sub": "A quiet piece, made to be worn.",
       "cta": "Explore Wellness",
-      "alt": "IGO Wellness ring floating above a stone surface in warm light"
+      "alt": "MONAD ring floating above a stone surface in warm light"
     },
     "tech": {
-      "title": "Intelligence in use.",
-      "sub": "Devices, insights and experiences designed to work together.",
+      "title": "One collection.",
+      "sub": "Glasses, band and ring, with the same standard.",
       "cta": "Explore Technology",
-      "alt": "IGO smart glasses, the IGO app on a phone and the IGO ring on a stone terrace at sunset"
+      "alt": "Glasses and a ring on a stone terrace at sunset"
     },
     "experiences": {
-      "title": "The IGO experience",
+      "title": "The MONAD experience",
       "sub": "Technology is understood best when it is part of your life.",
-      "note": "Sample text for the layout. IGO does not publish customer reviews yet.",
+      "note": "",
       "carousel": "Experiences, horizontal scrolling",
       "prev": "Previous experience",
       "next": "Next experience",
@@ -103,10 +102,10 @@
       "verified": "Verified purchase",
       "sourceLink": "original source",
       "products": {
-        "vision": "IGO Vision",
-        "visionAlt": "IGO Vision glasses",
-        "wellness": "IGO Wellness",
-        "wellnessAlt": "IGO Wellness ring"
+        "vision": "MONAD",
+        "visionAlt": "MONAD glasses",
+        "wellness": "MONAD",
+        "wellnessAlt": "MONAD ring"
       },
       "sources": {
         "sample": "Sample",
@@ -114,74 +113,93 @@
       }
     },
     "cards": {
-      "heading": "Meet the IGO ecosystem.",
-      "title": "The IGO ecosystem",
-      "cta": "Request early access ›",
+      "heading": "Four lines.",
+      "title": "The MONAD ecosystem",
+      "cta": "Request early access",
       "prev": "Previous cards",
       "next": "Next cards",
       "vision": {
-        "eyebrow": "IGO Vision",
-        "title": "Look, record, keep going.",
-        "line": "Glasses with a built-in camera for every day.",
-        "alt": "IGO Vision smart glasses"
+        "eyebrow": "Casual glasses",
+        "title": "For the day.",
+        "line": "A line of glasses for daily wear.",
+        "alt": "Casual smart glasses"
       },
       "shield": {
-        "eyebrow": "Vision Shield",
-        "title": "Built for sport.",
-        "line": "Wraparound protection and a camera for your training.",
-        "alt": "IGO Vision Shield sport glasses"
+        "eyebrow": "Sport glasses",
+        "title": "For movement.",
+        "line": "A line with a more enclosed front.",
+        "alt": "Sport smart glasses"
       },
       "wellness": {
-        "eyebrow": "IGO Wellness",
-        "title": "Discreet outside, attentive inside.",
-        "line": "A ring that keeps track of your rest and activity.",
-        "alt": "IGO Wellness smart ring"
+        "eyebrow": "Ring",
+        "title": "For the hand.",
+        "line": "A quiet ring, made to be worn.",
+        "alt": "Smart ring"
       },
       "app": {
-        "eyebrow": "IGO App",
-        "title": "Everything in one place.",
-        "line": "Sleep, activity and recovery at a glance.",
-        "alt": "IGO app on a phone"
+        "eyebrow": "Wellness band",
+        "title": "For the wrist.",
+        "line": "The wellness band in the collection.",
+        "alt": "Smart band"
       }
     },
     "about": {
       "kicker": "Philosophy",
-      "title": "Designed\nwith purpose.",
-      "sub": "Technology should feel natural.\nDesign should be intentional.",
+      "title": "Made\nto be worn.",
+      "sub": "Few lines.\nOne standard.",
       "cta": "Discover our philosophy",
-      "alt": "IGO ring and smart glasses on a stone ledge facing a sunset over the sea"
+      "alt": "Ring and glasses on a stone ledge by the sea"
     },
     "vcards": {
       "camara": {
-        "title": "Built-in camera",
-        "line": "Photos and video from your point of view, phone in your pocket."
+        "title": "Casual glasses",
+        "line": "For every day."
       },
       "manoslibres": {
         "title": "Hands-free",
         "line": "Control the glasses by voice or with a tap on the temple."
       },
       "captura": {
-        "title": "Capture modes",
-        "line": "Record on the move with Vision Shield."
+        "title": "Sport glasses",
+        "line": "A more enclosed front, for movement."
       },
       "sensores": {
-        "title": "Ring sensors",
-        "line": "Heart rate, sleep and activity, day and night."
+        "title": "Ring",
+        "line": "A small piece, for the hand."
       },
       "app": {
-        "title": "Your data in the app",
-        "line": "Everything the ring measures, at a glance."
+        "title": "Wellness band",
+        "line": "The line for the wrist."
       }
+    },
+    "landing": {
+      "title": "Discover another way to see the world.",
+      "sub": "Smart glasses with AI, camera and audio, designed to be with you in every moment.",
+      "request": "Request early access",
+      "casual": "Technology and style for every day.",
+      "sport": "Performance, lightness and a wider view.",
+      "try": "Try them on",
+      "ecosystemTitle": "The MONAD ecosystem",
+      "ecosystemSub": "Glasses, wristband and ring. Wellbeing, connection and an active life.",
+      "ecosystemCta": "Explore the ecosystem",
+      "ecosystemNav": "Ecosystem",
+      "technology": "Technology",
+      "search": "Search",
+      "close": "Close",
+      "noResults": "No results found.",
+      "casualAlt": "Black MONAD Casual glasses",
+      "sportAlt": "MONAD Sport glasses with blue lens",
+      "heroAlt": "Young man wearing MONAD glasses, with mountains behind him"
     }
   },
   "products": {
     "meta": {
-      "title": "Products — IGO",
-      "description": "IGO Products: smart glasses and a smart ring."
+      "title": "MONAD collection: glasses, band and ring",
+      "description": "The MONAD collection: casual smart glasses, sport glasses, a band and a ring. Sales are not open yet."
     },
-    "title": "The IGO range.",
-    "sub": "Smart eyewear and a smart ring, designed to work together.",
-    "status": "Coming soon",
+    "title": "Four lines.",
+    "sub": "Casual glasses, sport glasses, a wellness band and a ring.",
+    "status": "A brand in development. Sales are not open yet.",
     "vision": {
       "title": "Smart glasses",
       "cta": "Explore Vision"
@@ -189,134 +207,142 @@
     "wellness": {
       "title": "Smart ring",
       "cta": "Explore Wellness"
+    },
+    "casual": {
+      "kicker": "Casual glasses",
+      "title": "For the day.",
+      "line": "A line of glasses for daily wear.",
+      "cta": "Learn more"
+    },
+    "sport": {
+      "kicker": "Sport glasses",
+      "title": "For movement.",
+      "line": "A line with a more enclosed front.",
+      "cta": "Learn more"
+    },
+    "band": {
+      "kicker": "Wellness band",
+      "title": "For the wrist.",
+      "line": "The wellness band in the collection.",
+      "cta": "Request access"
+    },
+    "ring": {
+      "kicker": "Ring",
+      "title": "For the hand.",
+      "line": "A quiet ring, made to be worn.",
+      "cta": "Learn more"
     }
   },
   "sale": {
     "meta": {
-      "title": "IGO Vision — Product sheet",
-      "description": "IGO Vision product sheet. Early access only: no price and no checkout."
+      "title": "MONAD glasses page, casual and sport",
+      "description": "MONAD smart glasses, casual and sport. Sales are not open: you can ask for launch news."
     },
-    "kicker": "IGO Vision",
-    "casual": "Sport Casual",
-    "mask": "Sport Mask",
-    "line": "Smart glasses for every day.",
-    "status": "Coming soon. This page shows no price and does not take orders.",
+    "kicker": "Glasses",
+    "casual": "Casual",
+    "mask": "Sport",
+    "line": "Glasses for every day.",
+    "status": "Not for sale yet.",
     "try": "Try them on",
+    "tryLink": "Try",
     "models": "Model",
-    "note": "Colour and size will be published with the product.",
+    "note": "",
     "cta": "Request early access",
     "also": "You may also like",
     "select": "View this model",
     "more": "Learn more",
-    "maskLine": "The same system, with a closer frame.",
-    "maskAlt": "IGO Vision Sport Mask glasses",
-    "wellTitle": "IGO Wellness",
-    "wellLine": "The ring that measures and stays with you.",
-    "wellAlt": "IGO Wellness ring",
-    "photoAlt": "IGO Vision glasses",
+    "maskLine": "The sport line, with a more enclosed front.",
+    "maskAlt": "MONAD sport glasses",
+    "wellTitle": "Ring",
+    "wellLine": "The line for the hand.",
+    "wellAlt": "MONAD ring",
+    "photoAlt": "MONAD casual glasses",
     "aboutTitle": "The product",
-    "aboutText": "IGO Vision is a pair of glasses with a built-in camera. This page shows the product-sheet layout. Materials and measurements will be published when the product is ready.",
-    "boxTitle": "What is included",
-    "boxText": "The final sheet will list what is in the box. There is no published pack today.",
-    "howTitle": "How to request it",
-    "howText": "There is no basket. To be among the first, request early access and we will write when it opens.",
+    "aboutText": "Two lines of glasses: one for the day, one for sport. They share the collection with the band and the ring.",
+    "boxTitle": "Sales",
+    "boxText": "This page does not take orders or payments.",
+    "howTitle": "Launch news",
+    "howText": "To hear when sales open, leave your email and the line you want.",
     "entry": "View the product sheet"
   },
   "cta": {
     "request": "Request early access"
   },
   "form": {
-    "kicker": "Early access",
-    "title": "Be among the first.",
-    "sub": "IGO is in pre-launch. Leave your details and we will get in touch when early access opens.",
+    "kicker": "Launch",
+    "title": "We will write to you.",
+    "sub": "Leave your email and the line you want. Sales are not open yet.",
     "aria": "Early access request form",
     "name": "Full name",
     "email": "Email",
     "organization": "Company or organisation (optional)",
     "role": "Role (optional)",
     "interest": "I am interested in",
-    "interestVision": "IGO Vision (smart glasses)",
-    "interestWellness": "IGO Wellness (smart ring)",
+    "interestVision": "MONAD (smart glasses)",
+    "interestWellness": "MONAD (smart ring)",
     "interestBoth": "Both",
     "message": "Message (optional)",
-    "consentBefore": "I agree that IGO may use my details to contact me about early access, as explained in the",
-    "consentLink": "privacy notice",
+    "consentBefore": "I agree that MONAD may use my details to tell me about the launch, as described in the",
+    "consentLink": "privacy policy",
     "consentAfter": ".",
     "submit": "Request early access",
     "sending": "Sending…",
-    "doneTitle": "Thank you, we have received your request.",
+    "doneTitle": "Received. We will write to you.",
     "doneBefore": "We will write to you at",
     "doneAfter": ".",
     "another": "Send another request",
     "error": "We could not send your request. Please try again in a moment.",
     "invalid": "Please complete the required fields.",
-    "unavailable": "The form is not available yet. Please try again later.",
+    "unavailable": "Launch news is not available right now. Write to info@wearmonad.com.",
     "already": "This email is already registered. There is no need to send it again.",
     "phase": "Commercial phase",
     "otherEmail": "Use another email",
-    "subject": "IGO early access request",
-    "note": "We only use your details to reply to this request."
+    "subject": "MONAD launch news",
+    "note": "We use your details to tell you when the line you chose launches.",
+    "interestCasual": "Casual glasses",
+    "interestSport": "Sport glasses",
+    "interestBand": "Wellness band",
+    "interestRing": "Ring"
   },
   "privacy": {
     "meta": {
-      "title": "Privacy — IGO",
-      "description": "How IGO handles the details sent through the early access form."
+      "title": "Privacy Policy | MONAD",
+      "description": "Information about how MONAD processes and protects personal data."
     },
-    "title": "Privacy notice",
-    "sub": "How we handle the details you send through the early access form.",
-    "updated": "Last updated: October 2026",
-    "controller": {
-      "title": "Who is responsible",
-      "text": "The data controller is José Manuel Pérez Monge (IGO Tech project)."
-    },
-    "data": {
-      "title": "What we collect",
-      "text": "The details you enter in the early access form: your name, email address and product interest, and optionally your company, role and a message."
-    },
-    "purpose": {
-      "title": "Why we use it",
-      "text": "To reply to your request and to contact you about early access to IGO. We do not use your details for anything else."
-    },
-    "basis": {
-      "title": "Legal basis",
-      "text": "Your consent, which you give by ticking the box in the form. You can withdraw it at any time."
-    },
-    "recipients": {
-      "title": "Who receives it",
-      "text": "A form-processing service provider receives each request on our behalf and forwards it to us by email. We do not sell your details."
-    },
-    "retention": {
-      "title": "How long we keep it",
-      "text": "Only as long as needed to handle your request and early access communications, or until you ask us to delete it."
-    },
-    "rights": {
-      "title": "Your rights",
-      "text": "You can ask us to access, correct or delete your details, to restrict or object to their use, or to withdraw your consent, by contacting the controller above. You can also complain to your data protection authority."
-    },
-    "back": "Back to home",
-    "cookies": {
-      "title": "Cookie policy",
-      "text": "Necessary cookies remember the language and your decision. Analytics and advertising cookies are switched on only if you accept them. You can change them or withdraw consent at any time."
-    }
+    "title": "Privacy Policy",
+    "sub": "How we process and protect your personal data.",
+    "intro": "At MONAD, we respect your privacy and are committed to protecting your personal data.",
+    "responsibleTitle": "Data controller",
+    "responsible": "José Manuel Pérez Monge.",
+    "contactLabel": "Contact:",
+    "dataTitle": "Processing of personal data",
+    "data": "Data you provide through our contact channels will be used to answer your enquiries, manage your requests and provide information about our products and services.",
+    "basis": "Processing is based on your consent, our legitimate interest in responding to communications received, or handling your requests, as applicable.",
+    "retention": "We will retain your data for as long as necessary to fulfil these purposes and comply with applicable legal obligations.",
+    "providers": "Data may be processed by technology providers required to operate our services. MONAD does not sell personal data.",
+    "rightsTitle": "Your rights",
+    "rights": "You may exercise your rights of access, rectification, erasure, objection, restriction and portability, and withdraw your consent, by writing to",
+    "complaint": "You may also lodge a complaint with the Spanish Data Protection Agency",
+    "back": "Back to home"
   },
   "science": {
     "meta": {
-      "title": "Science and technology | IGO",
-      "description": "Quality at IGO is not a product tier. How a smart ring uses sensors to record signals, and the difference between a technology, a device and a certification."
+      "title": "MONAD guides to worn technology",
+      "description": "Quality at MONAD is not a product tier. How a smart ring uses sensors to record signals, and the difference between a technology, a device and a certification."
     },
     "libraryMeta": {
-      "title": "Knowledge library | IGO Research",
+      "title": "MONAD guides to wearable devices",
       "description": "Guides to sensors, smart glasses, sleep, artificial intelligence and attention, with sources and limitations explained."
     },
     "kicker": "Science",
     "hero": {
-      "title": "IGO Research",
+      "title": "Reading the technology.",
       "sub": "Technology, science and human experience.",
       "intro": "A space to understand the technology we carry with us: how it works, what information it provides and which questions to ask before trusting its results.",
       "philosophy": "Our approach to quality",
       "cta": "How it works",
       "library": "Explore the library",
-      "note": "Educational content and analysis of public sources on technology and human experience.",
+      "note": "Explanatory texts based on public sources. They do not describe a MONAD certification.",
       "imageAlt": "Conceptual composition of glasses and a technology ring",
       "imageCaption": "Conceptual illustration"
     },
@@ -368,14 +394,14 @@
     },
     "igo": {
       "title": "Understand before you choose.",
-      "text": "IGO Research brings together explanations to help you ask better questions when reading a specification: what the device records, what depends on a phone or connection, and what evidence supports each feature. Product capabilities must be checked against the documentation for that model.",
+      "text": "MONAD brings together explanations to help you ask better questions when reading a specification: what the device records, what depends on a phone or connection, and what evidence supports each feature. Product capabilities must be checked against the documentation for that model.",
       "cta": "Explore the knowledge library"
     },
     "philosophy": {
       "title": "Our approach to quality",
-      "p1": "At IGO we look for technological excellence in every category, from the most accessible to the most advanced.",
+      "p1": "At MONAD we look for technological excellence in every category, from the most accessible to the most advanced.",
       "p2": "We believe quality does not depend only on price or on the number of features, but on the balance between technology, usefulness and the experience of use.",
-      "close": "IGO. Quality is not a product tier. It is our approach."
+      "close": "MONAD. Quality is not a product tier. It is our approach."
     },
     "rings": {
       "title": "The technology of smart rings",
@@ -391,18 +417,18 @@
       "motionTitle": "Motion sensors",
       "motion": "Accelerometers record movement and produce estimates related to physical activity and rest.",
       "motionAlt": "Space reserved for an image of everyday movement",
-      "motionCaption": "Image still needed: everyday activity, without a product teardown.",
+      "motionCaption": "",
       "temperatureTitle": "Temperature sensors",
       "temperature": "Some devices record changes in skin temperature that can help identify trends over time.",
       "temperatureAlt": "Space reserved for an image of a temperature trend",
-      "temperatureCaption": "Image still needed: a trend over time, without a chart presented as a real measurement.",
+      "temperatureCaption": "",
       "sensorsNote": "Whether these measurements are available, and how precise they are, depends on the sensors, the algorithms and the conditions of use.",
       "dataTitle": "From data to information",
       "data1": "A smart device is useful not only because it records data, but because of how it interprets and presents that data.",
       "data2": "Algorithms turn the signals captured by the sensors into estimates and indicators that make it easier to follow certain aspects of activity and rest.",
       "data3": "These indicators should be understood within the possibilities and the limits of each technology.",
       "signalAlt": "Space reserved for the step from a signal to an indicator",
-      "signalCaption": "Image still needed: from signal to indicator, without an invented chart.",
+      "signalCaption": "",
       "toLimits": "Measuring, estimating and interpreting are not the same thing."
     },
     "foundation": {
@@ -414,7 +440,7 @@
       "device": "Studies that assess the accuracy of a particular model, under the conditions of that test. The result does not extend to other models.",
       "certTitle": "Health certification",
       "cert": "Authorisations that apply to a specific medical device. They do not cover other products, or the brand as a whole.",
-      "note": "References will be added when a verifiable source exists, with its scope. None are published here yet."
+      "note": "This page does not publish certifications or studies of a specific model."
     },
     "ui": {
       "crumbs": "Breadcrumb",
@@ -455,43 +481,84 @@
   },
   "vision": {
     "meta": {
-      "title": "Vision — IGO (provisional)",
-      "description": "IGO Vision. Provisional page, content pending."
-    }
+      "title": "MONAD glasses, casual and sport",
+      "description": "MONAD smart glasses: a casual line for the day and a sport line. Sales are not open yet."
+    },
+    "lead": "Two lines of glasses.",
+    "h1": "For the day\nand for movement.",
+    "casualTitle": "Casual",
+    "sportTitle": "Sport",
+    "imageAlt": "Person wearing smart glasses in a city at sunset",
+    "cta": "Request early access",
+    "camTitle": "Try the glasses on",
+    "camText": "To try them on, allow the camera. The try-on page opens when you accept.",
+    "camAllow": "Allow camera",
+    "camDenied": "Allow the camera to try them on.",
+    "casualText": "For wearing through the day.",
+    "sportText": "A more enclosed front, for movement."
   },
   "wellness": {
     "meta": {
-      "title": "Wellness — IGO (provisional)",
-      "description": "IGO Wellness. Provisional page, content pending."
-    }
+      "title": "The MONAD ring, made to be worn",
+      "description": "The MONAD ring is a quiet piece for the hand. Sales are not open yet on wearmonad.com."
+    },
+    "lead": "Ring",
+    "h1": "For the hand.",
+    "text": "A small piece, made to be worn. Sales are not open yet.",
+    "imageAlt": "MONAD ring",
+    "cta": "Request early access"
   },
   "technology": {
     "meta": {
-      "title": "Technology — IGO (provisional)",
-      "description": "IGO Technology. Provisional page, content pending."
-    }
+      "title": "The MONAD collection, four lines",
+      "description": "MONAD brings together casual glasses, sport glasses, a band and a ring."
+    },
+    "lead": "Collection",
+    "h1": "Four lines.",
+    "text": "Glasses for the day, glasses for sport, a wellness band and a ring. What is not confirmed is not announced here."
   },
   "about": {
     "meta": {
-      "title": "About — IGO (provisional)",
-      "description": "About IGO. Provisional page, content pending."
-    }
+      "title": "MONAD | Technology for everyday life",
+      "description": "The MONAD philosophy: personal technology that makes daily life easier and brings wellbeing closer through thoughtful design and quality."
+    },
+    "lead": "MONAD",
+    "h1": "Technology that fits into your day.",
+    "text": "MONAD grows from an everyday need: caring for health, supporting wellbeing and making daily life easier without adding more obligations. Its philosophy is simple: technology should fit naturally into life, help when it adds value and stay discreet when it does not. That is why MONAD develops personal products that bring together usefulness, design and quality.",
+    "philosophyTitle": "One philosophy behind every product.",
+    "value1Title": "Useful every day",
+    "value1": "Technology should address real needs and make everyday tasks easier, not add complexity.",
+    "value2Title": "Wellbeing, naturally integrated",
+    "value2": "Health and wellbeing belong in daily habits, supported by discreet tools that are easy to adopt.",
+    "value3Title": "Quality in every detail",
+    "value3": "Selected materials, advanced technical solutions, considered finishes and timeless design all shape the experience.",
+    "linesTitle": "Four product lines. One philosophy.",
+    "casualTitle": "Casual smart glasses",
+    "casual": "Personal technology integrated into everyday style.",
+    "sportTitle": "Sport smart glasses",
+    "sport": "Design and technology conceived to move with you.",
+    "bandTitle": "Wellness band",
+    "band": "A simple way to bring wellbeing into daily routines.",
+    "ringTitle": "Smart ring",
+    "ring": "Personal technology in a discreet form made for everyday wear.",
+    "contactTitle": "Contact",
+    "contactText": "For information about MONAD:"
   },
   "support": {
     "meta": {
-      "title": "Ask IGO — question (provisional)",
-      "description": "Send a question about the IGO Wellness ring. A person reviews it before any answer appears on this page."
+      "title": "Contact MONAD by email, anytime",
+      "description": "Write to MONAD. Information, support, privacy and sales each have an address."
     },
-    "kicker": "Questions",
-    "title": "Ask about the ring.",
-    "notice": "A person reviews each question. An answer appears on this page only after that review.",
+    "kicker": "Contact",
+    "title": "Write to us.",
+    "notice": "These addresses reach a person. The form sends a question only if the channel answers.",
     "formTitle": "Your question",
     "review": "Your question waits for a person to review it.",
     "continuing": "This browser will continue the conversation saved on this device.",
     "privacy": "The continuation key, the recovery key and the text of your questions stay in this browser only. They are not placed in the address and they are not sent by email. Anyone who can use this browser can continue the thread. Clearing the site data removes it, and it cannot be recovered. This browser does not show anyone else's conversation.",
     "aria": "Question form",
     "product": "Product",
-    "productName": "IGO Wellness ring",
+    "productName": "Ring",
     "language": "Language",
     "langEn": "English",
     "langEs": "Spanish",
@@ -501,36 +568,80 @@
     "sending": "Sending…",
     "received": "We have received your question.",
     "receivedDetail": "We have received your question. It stays here until a person reviews it.",
-  "threadTitle": "This conversation",
-  "you": "You",
-  "answer": "IGO",
-  "pending": "Received. A person still has to review it.",
-  "checking": "Looking for a reviewed answer…",
-  "refresh": "Check for a reviewed answer",
+    "threadTitle": "This conversation",
+    "you": "You",
+    "answer": "MONAD",
+    "pending": "Received. A person still has to review it.",
+    "checking": "Looking for a reviewed answer…",
+    "refresh": "Check for a reviewed answer",
     "another": "Ask another question",
     "fresh": "Start a new conversation",
-    "error": "We could not reach IGO. You can try again. The same question keeps its identifier.",
+    "error": "We could not reach MONAD. You can try again. The same question keeps its identifier.",
     "invalid": "Write your question before sending.",
-    "unavailable": "Questions are not connected yet.",
-    "rejected": "IGO did not accept this question. Check it and try again.",
+    "unavailable": "The question was not sent. Write to support@wearmonad.com.",
+    "rejected": "MONAD did not accept this question. Check it and try again.",
     "limited": "Too many questions from this browser. Wait a moment and try again.",
     "unauthorized": "This browser cannot continue that conversation. Start a new one."
   },
   "consent": {
-    "title": "Cookies and audience measurement",
-    "text": "Necessary cookies remember the language and this choice. Analytics cookies measure anonymous visits only if you accept them. Advertising cookies are separate and are not used yet.",
-    "accept": "Accept all",
-    "reject": "Reject all",
-    "configure": "Set preferences",
+    "title": "We use cookies for different purposes",
+    "banner": "We use cookies and similar technologies that are necessary for our website to function properly. We may also use optional analytics and statistics, and marketing and social media cookies to improve your experience and offer relevant content.",
+    "policyLink": "For more information, read our Cookie Policy.",
+    "accept": "Accept",
+    "reject": "Reject",
+    "configure": "Settings",
     "save": "Save preferences",
     "necessary": "Necessary",
-    "necessaryHelp": "They store the language and your decision. Always on.",
-    "analytics": "Analytics",
-    "analyticsHelp": "They measure pages and clicks, without name, email or health data.",
-    "ads": "Advertising",
-    "adsHelp": "Reserved for ads. They are not switched on today.",
-    "always": "Always on",
-    "manage": "Cookies",
-    "privacy": "Privacy"
+    "necessaryHelp": "Enable the website to function and manage your privacy choices.",
+    "analytics": "Analytics and statistics",
+    "analyticsHelp": "Help us understand how our website is used and improve its content and services.",
+    "marketing": "Marketing and social media",
+    "marketingHelp": "Help provide relevant content and advertising, measure campaigns and enable interaction with social networks.",
+    "always": "Always active",
+    "manage": "Cookie settings",
+    "manageTip": "Cookie settings",
+    "privacy": "Cookie Policy",
+    "close": "Close"
+  },
+  "legal": {
+    "meta": {
+      "title": "Legal notice | MONAD",
+      "description": "Ownership, activity, purpose and intellectual property information for the official MONAD website."
+    },
+    "title": "Legal notice",
+    "sub": "Information about MONAD and the terms governing this website.",
+    "ownerTitle": "Website owner",
+    "owner": "José Manuel Pérez Monge, founder of MONAD.",
+    "intro": "MONAD is a personal technology brand created by José Manuel Pérez Monge. Its focus is on designing products that bring technology, health and wellbeing into everyday life, with particular attention to usefulness, design, materials and user experience.",
+    "purposeTitle": "Purpose of this website",
+    "purpose": "This website presents MONAD’s identity, philosophy and product lines. It is an information space where visitors, industry professionals and collaborators can learn about the brand’s vision and latest news.",
+    "ipTitle": "Intellectual and industrial property",
+    "ip": "The text, photographs, designs, logos and other elements on this website belong to MONAD or are used with permission from their owners, and are protected by applicable law. They may not be reproduced, distributed or used without permission, except where the law allows.",
+    "updatesTitle": "Website updates",
+    "updates": "MONAD aims to keep the website information clear and up to date. Content may be reviewed, corrected or changed to reflect news about the brand and its products.",
+    "contactTitle": "Contact",
+    "contact": "For general enquiries about MONAD, email",
+    "back": "Back to home"
+  },
+  "cookies": {
+    "meta": {
+      "title": "Cookie Policy | MONAD",
+      "description": "Information about the use of cookies and similar technologies on the MONAD website."
+    },
+    "title": "Cookie Policy",
+    "sub": "Information about cookies and similar technologies.",
+    "intro": "At MONAD, we use cookies and similar technologies to make browsing easier, improve the user experience and enable our website to function.",
+    "categories": "Depending on the features and services enabled, we may use the following categories:",
+    "necessaryTitle": "Necessary cookies",
+    "necessary": "Enable the website to function and manage your privacy choices.",
+    "analyticsTitle": "Analytics and statistics cookies",
+    "analytics": "Help us understand how our website is used and improve its content and services.",
+    "marketingTitle": "Marketing and social media cookies",
+    "marketing": "Help provide relevant content and advertising, measure campaign effectiveness and enable interaction with social networks.",
+    "managementTitle": "Cookie settings",
+    "management": "You can accept, reject or configure optional cookies, and change or withdraw your consent at any time from cookie settings.",
+    "consent": "Optional cookies will only be activated with your consent.",
+    "contact": "For more information, contact",
+    "back": "Back to home"
   }
 }

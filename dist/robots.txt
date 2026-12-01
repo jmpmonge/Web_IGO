@@ -1,3 +1,4 @@
-# Draft build. Indexing stays off until seo.publish is true and SITE_URL is set.
+# Indexing is off: every page sends noindex. Crawling stays allowed so that directive can be read.
+# Set seo.publish to true to allow indexing and to advertise the sitemap.
 User-agent: *
-Disallow: /
+Allow: /

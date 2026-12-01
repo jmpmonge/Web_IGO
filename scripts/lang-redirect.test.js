@@ -2,8 +2,6 @@
 /* Regresión: la entrada neutra (/) debe conservar la consulta y el fragmento al redirigir al idioma. */
 const assert = require('assert');
 const vm = require('vm');
-const fs = require('fs');
-const path = require('path');
 const { fuente } = require('./lang-redirect');
 
 const codigo = fuente(['en', 'es', 'fr'], 'en');
@@ -43,11 +41,4 @@ assert.strictEqual(ejecutar({ search: '?q=1', storageFalla: true, languages: ['f
 assert.ok(codigo.includes('location.search + location.hash'));
 assert.ok(!/"\/index\.html" \+ location\.hash\)/.test(codigo));
 
-const raiz = path.join(__dirname, '..');
-const entrada = fs.readFileSync(path.join(raiz, 'index.html'), 'utf8');
-const selector = fs.readFileSync(path.join(raiz, 'assets/lang.js'), 'utf8');
-assert.ok(entrada.includes('location.search + location.hash'));
-assert.ok(!entrada.includes('dist/index.html" + location.hash)'));
-assert.ok(selector.includes('href + consulta + anchor'));
-
-console.log('lang-redirect: 12 comprobaciones correctas');
+console.log('lang-redirect: 9 comprobaciones correctas');

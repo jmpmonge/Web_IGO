@@ -22,6 +22,22 @@
   .page-grid--3{ grid-template-columns:repeat(3,minmax(0,1fr)); }
 }
 .page-item__name{ margin-top:1.25rem; font-size:var(--fs-h3); }
+#models.page-section{ padding-block:clamp(1.25rem,2.5vw,1.75rem) clamp(1.5rem,4vw,3rem); }
+#models .page-section__title{ margin-bottom:.75rem; }
+.glass-card{ display:flex; flex-direction:column; align-items:center; text-align:center; }
+/* Same band height as the Home glasses photograph (1983×793, full viewport width). */
+#models .glass-grid{ width:100vw; max-width:100vw; margin-left:calc(50% - 50vw); padding-inline:var(--gutter); box-sizing:border-box; }
+.glass-card__photo{ width:100%; height:calc(100vw * 793 / 1983); overflow:hidden; }
+.glass-card__photo img{ width:100%; height:100%; object-fit:cover; object-position:center; }
+.glass-card .page-item__name{ margin-top:.35rem; }
+.glass-card p{ margin-top:.2rem; }
+.glass-card__actions{ display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:.75rem 1rem; margin-top:.85rem; }
+.glass-card .hero__btn{ min-height:44px; padding:.625rem 1.25rem; }
+.glass-card__try{ display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:.5rem 1.35rem; color:var(--c-navy); background:transparent; border:1.5px solid var(--c-navy); border-radius:999px; font-size:.9375rem; font-weight:500; text-decoration:none; }
+.glass-card__try:hover{ background:var(--c-navy); color:var(--c-white); }
+.glass-card button.hero__btn,.glass-card button.glass-card__try{ font:inherit; cursor:pointer; }
+.glass-cam{ margin:1rem 0 0; font-size:.9375rem; text-align:center; color:var(--c-ink); }
+.glass-cam[hidden]{ display:none; }
 .page-levels dt{ font-size:var(--fs-kicker); letter-spacing:.2em; text-transform:uppercase; font-weight:500; margin-bottom:.5rem; }
 .page-levels dd{ color:var(--c-muted); max-width:30ch; }
 .page-levels .pending-note{ margin:.5rem 0 0; }
@@ -37,4 +53,40 @@
   .page-hero--image{ align-items:center; }
   .page-hero--image::after{ background:linear-gradient(90deg,rgba(20,27,36,0) 35%,rgba(20,27,36,.6) 100%); }
   .page-hero--image .page-hero__copy > *{ margin-left:auto; max-width:24rem; }
+}
+
+/* About page: compact editorial sections with clear hierarchy. */
+.page--about .page-hero{ padding-block-end:clamp(2.5rem,5vw,4rem); }
+.page--about .page-hero .wrap > p:not(.kicker){ max-width:68ch; font-size:clamp(1.0625rem,1rem + .3vw,1.25rem); line-height:1.65; }
+.page--about .page-section{ padding-block:clamp(2.25rem,4vw,3.5rem); }
+.page--about .page-section__title{ margin-bottom:1.25rem; }
+.about-principles,.about-lines{ display:grid; grid-template-columns:1fr; gap:.75rem; margin:0; padding:0; list-style:none; }
+.about-principles li,.about-lines li{ padding:1.15rem 1.25rem; border:1px solid var(--c-line); border-radius:8px; background:rgba(255,255,255,.42); }
+.about-principles h3,.about-lines h3{ margin:0; font-size:1.125rem; font-weight:560; }
+.about-principles p,.about-lines p{ margin:.55rem 0 0; color:var(--c-muted); line-height:1.55; }
+.about-products__image{ width:100%; aspect-ratio:2.5/1; object-fit:cover; border-radius:8px; }
+.about-lines{ margin-top:1rem; }
+.about-contact{ padding-block:1rem 3rem!important; }
+.about-contact__inner{ padding:1.5rem clamp(1.25rem,3vw,2rem); border-radius:10px; background:var(--c-ink); color:var(--c-white); }
+.about-contact__inner h2{ margin:0; font-size:1.25rem; }
+.about-contact__inner p{ margin:.5rem 0 0; color:rgba(255,255,255,.82); }
+.about-contact__inner a{ color:var(--c-white); text-underline-offset:.2em; }
+@media(min-width:48em){
+  .about-principles{ grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; }
+  .about-lines{ grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+}
+@media(min-width:70em){.about-lines{grid-template-columns:repeat(4,minmax(0,1fr));}}
+
+/* Vision models: keep the heading, eyewear and captions in one balanced composition. */
+body.page--vision #models.page-section{ padding-block:1.25rem 2.5rem; scroll-margin-top:calc(var(--hero-nav-h,72px) + .75rem); }
+body.page--vision #models .wrap{ max-width:var(--wrap); }
+body.page--vision #models .page-section__title{ max-width:none; margin:0 auto 1rem; text-align:center; font-size:clamp(1.5rem,2.2vw,2rem); }
+body.page--vision #models .glass-grid{ width:100%; max-width:none; margin-inline:auto; padding-inline:0; gap:clamp(1.25rem,2.5vw,2.5rem); }
+body.page--vision #models .glass-card__photo{ height:clamp(15rem,20vw,20rem); border-radius:8px; background:#fff; }
+body.page--vision #models .glass-card__photo img{ object-fit:contain; object-position:center; }
+body.page--vision #models .glass-card .page-item__name{ margin-top:.35rem; font-size:clamp(1.25rem,1.4vw,1.5rem); }
+body.page--vision #models .glass-card p{ max-width:34ch; margin:.35rem auto 0; line-height:1.5; }
+body.page--vision #models .glass-card__actions{ margin-top:1rem; gap:.625rem .75rem; }
+@media(max-width:47.99em){
+  body.page--vision #models .glass-card__photo{ height:clamp(14rem,62vw,18rem); }
 }

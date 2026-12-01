@@ -66,7 +66,9 @@ function sitemapXml(urls) {
 
 function robotsTxt(seo, siteUrl) {
   if (!seo || seo.publish !== true) {
-    return '# Draft build. Indexing stays off until seo.publish is true and SITE_URL is set.\nUser-agent: *\nDisallow: /\n';
+    return '# Indexing is off: every page sends noindex. Crawling stays allowed so that directive can be read.\n'
+      + '# Set seo.publish to true to allow indexing and to advertise the sitemap.\n'
+      + 'User-agent: *\nAllow: /\n';
   }
   let text = 'User-agent: *\nAllow: /\nDisallow: /probador/\n';
   if (siteUrl) text += '\nSitemap: ' + String(siteUrl).replace(/\/+$/, '') + '/sitemap.xml\n';

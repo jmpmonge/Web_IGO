@@ -10,7 +10,6 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[1]
 HOSTS = {
-    "formspree.io",
     "www.googletagmanager.com",
     "www.google-analytics.com",
     "region1.google-analytics.com",
@@ -41,8 +40,8 @@ class Cabeceras(unittest.TestCase):
             "font-src 'self'",
             "media-src 'self' blob: mediastream:",
             "worker-src 'self' blob:",
-            "form-action 'self' https://formspree.io",
-            "connect-src 'self' https://formspree.io",
+            "form-action 'self'",
+            "connect-src 'self' https://www.googletagmanager.com",
             "frame-ancestors 'none'",
             "object-src 'none'",
         ):
@@ -53,6 +52,8 @@ class Cabeceras(unittest.TestCase):
         self.assertIn("camera=(self)", cabeceras["Permissions-Policy"])
         self.assertIn("microphone=()", cabeceras["Permissions-Policy"])
         self.assertNotIn("'unsafe-inline'", csp)
+        self.assertNotIn("formspree.io", csp)
+        self.assertIn("https://www.google-analytics.com", csp)
 
     def test_los_recursos_compilados_caben_en_la_politica(self):
         dist = RAIZ / "dist"
@@ -67,7 +68,7 @@ class Cabeceras(unittest.TestCase):
             for match in list(ATRIBUTOS.finditer(texto)) + list(CSS.finditer(texto)):
                 url = match.group(1) if match.re is ATRIBUTOS else match.group(2)
                 host = url.split("/")[2].split(":")[0].lower()
-                if host not in HOSTS and not host.endswith(".formspree.io"):
+                if host not in HOSTS:
                     ajenos.append("%s %s" % (ruta.relative_to(RAIZ), host))
         self.assertEqual(ajenos, [])
         ejecutables = []

@@ -81,7 +81,7 @@ function unit() {
   assert(noOrigin.count === 0, 'no sitemap URLs without SITE_URL');
 
   const draftRobots = emit.robotsTxt(draft, 'https://example.com');
-  assert(/^Disallow: \/$/m.test(draftRobots), 'draft robots blocks the site');
+  assert(draftRobots.includes('Allow: /') && !/^Disallow: \/$/m.test(draftRobots), 'draft robots lets crawlers read noindex');
   assert(!draftRobots.includes('Sitemap:'), 'draft robots does not advertise a host');
   const liveRobots = emit.robotsTxt(live, 'https://example.com');
   assert(liveRobots.includes('Disallow: /probador/'), 'try-on stays out of crawl when published');
@@ -214,15 +214,18 @@ function dist() {
   assert(home.includes('name="twitter:card"') && home.includes('name="twitter:image"'), 'Twitter card');
   assert((home.match(/<h1[\s>]/g) || []).length === 1, 'home keeps a single h1');
   assert(!home.includes('"@type"'), 'home has no JSON-LD in this phase');
-  assert(hub.includes('<title>IGO</title>'), 'hub title');
+  assert(hub.includes('<title>MONAD</title>'), 'hub title');
   assert(hub.includes('name="robots" content="noindex, follow"'), 'hub robots');
   if (!site.siteUrl && !process.env.SITE_URL) {
     assert(home.includes('rel="canonical" href="index.html"'), 'draft canonical stays relative');
     assert(!/property="og:url"/.test(home), 'og:url waits for SITE_URL');
     assert(hub.includes('hreflang="x-default" href="index.html"'), 'hub x-default is the selector');
+  } else if (site.siteUrl) {
+    assert(home.includes('rel="canonical" href="' + site.siteUrl + '/'), 'canonical uses the configured domain');
+    assert(home.includes('property="og:url" content="' + site.siteUrl + '/'), 'og:url uses the configured domain');
   }
   if (!seo.publish) {
-    assert(/^Disallow: \/$/m.test(robots), 'dist robots is draft');
+    assert(robots.includes('Allow: /') && !/^Disallow: \/$/m.test(robots), 'dist robots lets crawlers read noindex');
     assert(!robots.includes('Sitemap:'), 'dist robots has no sitemap host');
     assert(!sitemap.includes('<loc>'), 'dist sitemap has no URLs');
     assert(!/tienda|\/blog\/|opiniones|vision\/sport/.test(sitemap), 'sitemap invented a route');
@@ -230,9 +233,26 @@ function dist() {
   }
 }
 
+function tareasSeo() {
+  const site = JSON.parse(fs.readFileSync(path.join(SCRIPTS, 'site.json'), 'utf8'));
+  const tareas = JSON.parse(fs.readFileSync(path.join(__dirname, 'tareas.json'), 'utf8'));
+  assert(site.siteUrl === 'https://wearmonad.com', 'siteUrl is the commercial domain');
+  assert(site.seo && site.seo.publish === false, 'seo.publish stays false');
+  assert(tareas.publish === false && tareas.siteUrl === '', 'the task list does not publish');
+  assert(Array.isArray(tareas.tareas) && tareas.tareas.length === 14, 'fourteen SEO tasks');
+  const ids = new Set();
+  tareas.tareas.forEach((tarea) => {
+    assert(/^S(?:[1-9]|1[0-4])$/.test(tarea.id) && !ids.has(tarea.id), 'SEO task id ' + tarea.id);
+    ids.add(tarea.id);
+    assert(tarea.estado === 'preparada' || tarea.estado === 'aplicada', tarea.id);
+    assert(tarea.publica === false, tarea.id + ' must not publish');
+  });
+}
+
 try {
   unit();
   source();
+  tareasSeo();
   if (process.argv.includes('--dist')) dist();
   console.log('PASS seo check' + (process.argv.includes('--dist') ? ' (dist)' : ''));
 } catch (error) {

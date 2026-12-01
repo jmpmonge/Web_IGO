@@ -9,7 +9,9 @@ function configuracion(site) {
     gtmId: typeof a.gtmId === 'string' ? a.gtmId : '',
     ga4Id: typeof a.ga4Id === 'string' ? a.ga4Id : '',
     domain: typeof a.domain === 'string' && a.domain ? a.domain : 'https://wearmonad.com',
-    adsEnabled: a.adsEnabled === true
+    adsEnabled: a.adsEnabled === true,
+    socialEnabled: a.socialEnabled === true,
+    preferencesEnabled: a.preferencesEnabled === true
   };
 }
 
@@ -43,6 +45,8 @@ function fragmento(config, root, textos) {
     ga4Id: config.ga4Id,
     domain: config.domain,
     adsEnabled: config.adsEnabled === true,
+    socialEnabled: config.socialEnabled === true,
+    preferencesEnabled: config.preferencesEnabled === true,
     ui: textos
   };
   return [

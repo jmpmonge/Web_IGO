@@ -3,23 +3,26 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- PROVISIONAL inner page: content pending approval. Do not publish. Shared header/footer: keep in sync with the other pages (see README-pages.md). -->
+<link rel="icon" href="{{root}}assets/monad/MONAD/favicon/favicon.ico" type="image/x-icon">
 <meta name="robots" content="{{robots}}">
 <meta name="description" content="{{vision.meta.description}}">
 <meta name="theme-color" content="#141B24">
 <title>{{vision.meta.title}}</title>
 {{seo}}
-<link rel="icon" href="{{root}}assets/igo/igo-logo.svg" type="image/svg+xml">
 <link rel="preload" href="{{root}}assets/fonts/jost-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{root}}assets/igo.css">
 <link rel="stylesheet" href="{{root}}assets/igo-pages.css">
+<link rel="stylesheet" href="{{root}}assets/footer.css">
 <link rel="stylesheet" href="{{root}}assets/hero.css">
+<link rel="stylesheet" href="{{root}}assets/early-access.css">
 <link rel="stylesheet" href="{{root}}assets/lang.css">
 <link rel="preload" as="image" href="{{root}}assets/images/images_igo/vision_hero_sky.webp" type="image/webp" media="(min-width:48em) and (orientation:landscape)">
 <script src="{{root}}assets/js-flag.js"></script>
 <script src="{{root}}assets/igo.js" defer></script>
 <script src="{{root}}assets/hero.js" defer></script>
 <script src="{{root}}assets/lang.js" defer></script>
+<script src="{{root}}assets/early-access.js" defer></script>
+<script src="{{root}}assets/acceso.js" defer></script>
 {{analytics}}
 </head>
 <body class="page page--vision">
@@ -27,7 +30,7 @@
 
 <header class="site-header" id="top">
   <div class="wrap site-header__inner">
-    <a class="brand" href="{{link:home}}" aria-label="{{common.brandAria}}"><img src="{{root}}assets/igo/igo-logo.svg" alt="" width="68" height="38"></a>
+    <a class="brand" href="{{link:home}}" aria-label="{{common.brandAria}}"><img class="brand-mark" src="{{root}}assets/monad/monad-logotipo-hueso.svg" alt="" width="619" height="64"></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
       <span class="menu-toggle__icon" aria-hidden="true"></span><span class="menu-toggle__label">{{common.menu}}</span>
     </button>
@@ -39,12 +42,11 @@
         <li><a href="{{link:technology}}">{{nav.technology}}</a></li>
         <li><a href="{{link:science}}">{{nav.science}}</a></li>
         <li><a href="{{link:about}}">{{nav.about}}</a></li>
-        <li><a href="{{link:sale}}">{{nav.sale}}</a></li>
         <li class="site-nav__products"><a href="{{link:home}}#early-access">{{nav.earlyAccess}}</a></li>
         <li class="site-nav__lang">{{langInline}}</li>
       </ul>
     </nav>
-    <a class="header-cta" href="{{link:home}}#early-access">{{nav.earlyAccess}} <span aria-hidden="true">→</span></a>
+    <a class="header-cta" href="{{link:home}}#early-access" data-acceso>{{nav.earlyAccess}} <span aria-hidden="true">→</span></a>
     <div class="site-header__tools">
       {{langMenu}}
     </div>
@@ -58,16 +60,16 @@
         <picture>
           <source media="(max-width:47.99em), (orientation:portrait)" srcset="{{root}}assets/images/images_igo/vision_hero_full_mobile.webp" type="image/webp">
           <source srcset="{{root}}assets/images/images_igo/vision_hero_sky.webp" type="image/webp">
-          <img class="hero__image" src="{{root}}assets/images/images_igo/mujer_hero_left.png" alt="Woman wearing IGO smart glasses in a city at sunset" width="1610" height="852" fetchpriority="high" decoding="async">
+          <img class="hero__image" src="{{root}}assets/images/images_igo/vision_hero_sky.webp" alt="{{vision.imageAlt}}" width="1610" height="852" fetchpriority="high" decoding="async">
         </picture>
       </div>
       <div class="wrap hero__copy">
        <div class="hero__copy-inner">
-        <p class="d-150 hero__kicker" data-hero-in>IGO Vision</p>
-        <h1 id="page-title" class="d-250 hero__title" data-hero-in><span class="hero__line">See beyond</span> <span class="hero__line">the moment.</span></h1>
-        <p class="d-450 hero__sub" data-hero-in>Smart eyewear designed for the way you live.</p>
+        <p class="d-150 hero__kicker" data-hero-in>{{vision.lead}}</p>
+        <h1 id="page-title" class="d-250 hero__title" data-hero-in>{{lines:vision.h1|hero__line}}</h1>
+        <p class="d-450 hero__sub" data-hero-in>{{home.vision.sub}}</p>
         <div class="d-650 hero__actions" data-hero-in>
-          <a class="hero__btn" href="#models">Explore the collection <span aria-hidden="true">→</span></a>
+          <a class="hero__btn" href="#models">{{home.vision.cta}} <span aria-hidden="true">→</span></a>
         </div>
        </div>
       </div>
@@ -75,31 +77,98 @@
 
     <section id="models" class="page-section" aria-labelledby="models-title">
       <div class="wrap">
-        <h2 id="models-title" class="page-section__title">Models</h2>
-        <ul class="page-grid page-grid--2" role="list">
-          <li><div class="ph ph--product" role="img" aria-label="Provisional placeholder: Sport Casual product image"></div><h3 class="page-item__name">Sport Casual</h3><p class="ph-label">Placeholder · product image and content pending</p></li>
-          <li><div class="ph ph--product" role="img" aria-label="Provisional placeholder: Sport Mask product image"></div><h3 class="page-item__name">Sport Mask</h3><p class="ph-label">Placeholder · product image and content pending</p></li>
+        <h2 id="models-title" class="page-section__title">{{vision.lead}}</h2>
+        <ul class="page-grid page-grid--2 glass-grid" role="list">
+          <li class="glass-card">
+            <div class="glass-card__photo"><img src="{{root}}assets/images/monad-home/casual.jpg" alt="{{home.landing.casualAlt}}" width="1536" height="1024" loading="lazy" decoding="async"></div>
+            <h3 class="page-item__name">{{vision.casualTitle}}</h3>
+            <p>{{vision.casualText}}</p>
+            <div class="glass-card__actions">
+              <button class="hero__btn" type="button" data-acceso data-producto="vision_casual">{{cta.request}} <span aria-hidden="true">→</span></button>
+              <button class="glass-card__try" type="button" data-probar="{{root}}probador/index.html?modelo=vision&lang={{lang}}&camara=1" data-cam-denied="{{vision.camDenied}}">{{sale.tryLink}}</button>
+            </div>
+          </li>
+          <li class="glass-card">
+            <div class="glass-card__photo glass-card__photo--sport"><img src="{{root}}assets/images/monad-home/sport.jpg" alt="{{home.landing.sportAlt}}" width="1280" height="720" loading="lazy" decoding="async"></div>
+            <h3 class="page-item__name">{{vision.sportTitle}}</h3>
+            <p>{{vision.sportText}}</p>
+            <div class="glass-card__actions">
+              <button class="hero__btn" type="button" data-acceso data-producto="vision_sport">{{cta.request}} <span aria-hidden="true">→</span></button>
+              <button class="glass-card__try" type="button" data-probar="{{root}}probador/index.html?modelo=shield&lang={{lang}}&camara=1" data-cam-denied="{{vision.camDenied}}">{{sale.tryLink}}</button>
+            </div>
+          </li>
         </ul>
+        <p class="glass-cam" id="camara-aviso" role="status" hidden></p>
       </div>
     </section>
   </article>
 </main>
 
-<footer class="site-footer">
-  <div class="wrap site-footer__inner">
-    <img src="{{root}}assets/igo/igo-logo-white.svg" alt="IGO" width="56" height="31">
-    <nav aria-label="Footer">
+<dialog id="acceso" class="acceso" aria-labelledby="ea-title">
+  <div class="acceso__bar">
+    <button class="acceso__cerrar" type="button" data-acceso-cerrar aria-label="{{consent.close}}">{{consent.close}}</button>
+  </div>
+  <section class="ea" aria-labelledby="ea-title">
+    <div class="ea__inner">
+      <div class="ea__intro">
+        <p class="kicker">{{form.kicker}}</p>
+        <h2 id="ea-title" class="ea__title">{{form.title}}</h2>
+        <p class="ea__sub">{{form.sub}}</p>
+      </div>
+      <div class="ea__main">
+      <form class="ea__form" data-ea-form method="post" action="{{formAction}}" data-endpoint="{{formAction}}" aria-label="{{form.aria}}"
+            data-msg-sending="{{form.sending}}" data-msg-error="{{form.error}}" data-msg-invalid="{{form.invalid}}" data-msg-unavailable="{{form.unavailable}}" data-msg-already="{{form.already}}" data-msg-phase="{{form.phase}}" data-msg-other="{{form.otherEmail}}">
+        <input type="hidden" name="_subject" value="{{form.subject}}">
+        <input type="hidden" name="lang" value="{{lang}}">
+        <div class="ea__trap" aria-hidden="true"><input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+        <div class="ea__row ea__row--2">
+          <div class="ea__field"><label for="ea-name">{{form.name}}</label><input id="ea-name" name="name" type="text" autocomplete="name" required maxlength="120"></div>
+          <div class="ea__field"><label for="ea-email">{{form.email}}</label><input id="ea-email" name="email" type="email" autocomplete="email" required maxlength="160"></div>
+        </div>
+        <div class="ea__field">
+          <label for="ea-interest">{{form.interest}}</label>
+          <select id="ea-interest" name="interest">
+            <option value="vision_casual">{{form.interestCasual}}</option>
+            <option value="vision_sport">{{form.interestSport}}</option>
+            <option value="band">{{form.interestBand}}</option>
+            <option value="ring">{{form.interestRing}}</option>
+          </select>
+        </div>
+        <div class="ea__consent">
+          <input id="ea-consent" name="consent" type="checkbox" value="yes" required>
+          <label for="ea-consent">{{form.consentBefore}} <a href="{{link:privacy}}">{{form.consentLink}}</a>{{form.consentAfter}}</label>
+        </div>
+        <button class="hero__btn ea__submit" type="submit">{{form.submit}} <span aria-hidden="true">→</span></button>
+        <p class="ea__status" role="status" aria-live="polite" data-ea-status></p>
+        <p class="ea__note">{{form.note}}</p>
+      </form>
+      <div class="ea__done" data-ea-done hidden tabindex="-1" aria-labelledby="ea-done-title">
+        <h3 id="ea-done-title" class="ea__done-title">{{form.doneTitle}}</h3>
+        <p class="ea__done-text">{{form.doneBefore}} <strong data-ea-email></strong>{{form.doneAfter}}</p>
+        <button class="ea__again" type="button" data-ea-again>{{form.another}}</button>
+      </div>
+      <div class="ea__done" data-ea-known hidden tabindex="-1">
+        <h3 class="ea__done-title">{{form.already}}</h3>
+        <p class="ea__done-text"><strong data-ea-known-email></strong></p>
+        <button class="ea__again" type="button" data-ea-other>{{form.otherEmail}}</button>
+      </div>
+      </div>
+    </div>
+  </section>
+</dialog>
+
+<footer class="ft">
+  <div class="wrap ft__top">
+    <a class="ft__logo" href="{{link:home}}" aria-label="{{common.brandAria}}"><img class="brand-mark" src="{{root}}assets/monad/monad-logotipo-hueso.svg" alt="MONAD" width="619" height="64"></a>
+    <nav class="ft__nav" aria-label="{{footer.aria}}">
       <ul>
-        <li><a href="../index.html">Home</a></li>
-        <li><a href="../vision/index.html" aria-current="page">Vision</a></li>
-        <li><a href="../wellness/index.html">Wellness</a></li>
-        <li><a href="../technology/index.html">Technology</a></li>
-        <li><a href="../about/index.html">About</a></li>
+        <li><a href="{{link:legal}}">{{footer.legalNotice}}</a></li>
+        <li><a href="{{link:privacy}}">{{footer.privacyPolicy}}</a></li>
+        <li><a href="{{link:cookies}}">{{footer.cookiesPolicy}}</a></li>
+        <li><a href="{{link:cookies}}" data-cookie-settings>{{footer.cookieSettings}}</a></li>
+        <li><a href="mailto:info@wearmonad.com">{{footer.contact}}</a></li>
       </ul>
     </nav>
-    <p class="site-footer__contact">Contact <span class="pending-note pending-note--dark">Pending</span></p>
-    <p class="site-footer__legal">© 2026 IGO</p>
-    <p class="site-footer__legal"><button type="button" data-consent-open aria-controls="consent-preferences">{{footer.cookies}}</button></p>
   </div>
 </footer>
 </body>

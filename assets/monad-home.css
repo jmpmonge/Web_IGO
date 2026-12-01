@@ -1,0 +1,68 @@
+/* Reference-led MONAD homepage. Kept separate from shared inner-page styles. */
+@font-face{font-family:Geist;src:url('fonts/geist-latin.woff2') format('woff2');font-style:normal;font-weight:100 900;font-display:swap}
+body.home--monad{--c-warm:#fff;--c-ink:#080f19;--c-navy:#004a73;--c-navy-hover:#003552;background:#fff;color:#080f19;font-family:Geist,Arial,sans-serif}
+body.home--monad .site-header,body.home--monad .site-header.is-scrolled{position:relative;background:#fff;border-bottom:1px solid #eef0f2;backdrop-filter:none}
+body.home--monad .site-header__inner{max-width:1600px;min-height:84px;width:90%;display:flex;justify-content:space-between;gap:24px}
+body.home--monad .brand-mark{width:218px;height:auto;filter:brightness(0)}
+body.home--monad .site-nav{margin:0}
+body.home--monad .site-nav ul{gap:clamp(20px,3.4vw,56px)}
+body.home--monad .site-nav a{font-size:18px;letter-spacing:-.03em}
+body.home--monad .header-cta{margin:0;font:500 16px Geist,Arial,sans-serif;background:#004a73;padding:10px 18px}
+body.home--monad .site-header__tools{display:none}
+body.home--monad .site-nav__lang{display:list-item}
+@media(min-width:60em){body.home--monad .site-nav__lang{position:absolute;right:5%;top:calc(100% + 12px);z-index:3}body.home--monad .site-nav__lang a{font-size:13px}body.home--monad .site-nav__lang .lang-inline{gap:8px}}
+body.home--monad .monad-search-toggle{display:none}
+.monad-hero{position:relative;min-height:clamp(480px,32vw,620px);display:flex;align-items:center;isolation:isolate}
+.monad-hero__media{position:absolute;inset:0;z-index:-1}
+.monad-hero__media img{display:block;width:100%;height:100%;object-fit:cover;object-position:72% 40%}
+.monad-hero__copy{width:84%;max-width:1500px;margin:0 auto;padding:56px 0 90px}
+.monad-hero h1{max-width:680px;margin:0;font-size:clamp(42px,4.05vw,72px);line-height:1.04;font-weight:650;letter-spacing:-.055em;text-wrap:balance}
+.monad-hero__copy>p{max-width:650px;font-size:clamp(20px,1.8vw,30px);line-height:1.3;letter-spacing:-.035em;margin:24px 0 34px}
+.monad-button{display:inline-flex;align-items:center;justify-content:center;gap:16px;min-height:48px;padding:12px 24px;border:1px solid transparent;border-radius:999px;font:550 18px/1.2 Geist,Arial,sans-serif;text-decoration:none;letter-spacing:-.035em;cursor:pointer;transition:background .18s,color .18s,transform .18s;text-align:center}
+.monad-button--primary{background:#004a73;color:white;padding:18px 40px;font-size:23px}
+.monad-button--primary:hover{background:#003552}
+.monad-button--outline{color:#004373;background:rgba(255,255,255,.78);border-color:#004373}
+.monad-button--outline:hover{background:#e8f3fa}
+.monad-button svg{width:34px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+.monad-button:focus-visible,.monad-search-toggle:focus-visible{outline:3px solid #008bd0;outline-offset:4px}
+.monad-products{width:92.4%;max-width:1600px;margin:26px auto 0;display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.monad-products__shot{grid-column:1 / -1;margin:0}
+.monad-products__shot img{display:block;width:100%;height:auto;border-radius:22px}
+.monad-product{display:grid;grid-template-columns:60% 40%;align-items:center;background:#f7f8f9;border-radius:22px;padding:26px 24px 26px 16px;min-width:0}
+.monad-product>img{display:block;width:100%;height:auto;mix-blend-mode:multiply}
+.monad-product__copy{padding-left:12px}
+.monad-product h2{font-size:40px;font-weight:650;letter-spacing:-.05em;line-height:1.1;margin:0 0 10px}
+.monad-product p{font-size:22px;letter-spacing:-.035em;line-height:1.25;margin:0 0 24px;max-width:230px}
+.monad-product .monad-button{width:100%;max-width:220px;padding:12px 14px}
+.monad-ecosystem{width:92.4%;max-width:1600px;min-height:340px;margin:48px auto 80px;border-radius:24px;background:#dcecff url('images/monad-home/ecosystem.jpg') center/cover no-repeat;display:flex;align-items:center;padding:40px 5% 40px 37%}
+.monad-ecosystem h2{font-size:clamp(28px,3vw,48px);font-weight:650;letter-spacing:-.055em;line-height:1.12;margin:0 0 12px}
+.monad-ecosystem p{max-width:520px;font-size:24px;line-height:1.3;letter-spacing:-.035em;margin:0 0 24px}
+.monad-search{width:min(560px,calc(100% - 32px));padding:24px;border:1px solid #dfe6ec;border-radius:20px;color:#080f19;background:#fff}
+.monad-search::backdrop{background:#061a2b80;backdrop-filter:blur(5px)}
+.monad-search__top{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}.monad-search h2{margin:0;font-size:26px}.monad-search__top button{border:0;background:none;font-size:30px;width:44px;height:44px;cursor:pointer}.monad-search input{font:inherit;width:100%;padding:14px;border:1px solid #91a6b5;border-radius:10px}.monad-search ul{list-style:none;padding:0;margin:16px 0 0}.monad-search li a{display:block;padding:14px 0;border-bottom:1px solid #e6ecf0;color:#004373;text-decoration:none}.monad-search [hidden]{display:none}
+@media(max-width:74.99em) and (min-width:60em){body.home--monad .brand-mark{width:170px}body.home--monad .site-nav ul{gap:20px}body.home--monad .site-nav a{font-size:16px}body.home--monad .header-cta{font-size:14px}.monad-product{padding:18px 14px;grid-template-columns:55% 45%}.monad-product h2{font-size:32px}.monad-product p{font-size:18px}.monad-product .monad-button{font-size:16px;gap:8px}}
+@media(max-width:59.99em){
+ body.home--monad .site-header__inner{min-height:76px;width:94%;display:grid;grid-template-columns:44px 1fr 44px;gap:8px}
+ body.home--monad .brand{grid-column:2;grid-row:1;justify-self:center}body.home--monad .brand-mark{width:180px}
+ body.home--monad .menu-toggle{grid-column:1;grid-row:1;display:flex;justify-content:center;padding:0;min-height:44px;width:44px;color:#090e13}
+ body.home--monad .menu-toggle__label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ body.home--monad .menu-toggle__icon,body.home--monad .menu-toggle__icon:before,body.home--monad .menu-toggle__icon:after{width:22px;height:2px}
+ body.home--monad .header-cta{display:none}body.home--monad .monad-search-toggle{grid-column:3;grid-row:1;display:grid;place-items:center;width:44px;height:44px;background:none;border:0;color:#090e13;cursor:pointer}.monad-search-toggle svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.7}
+ body.home--monad .site-nav{z-index:10;background:#fff}body.home--monad .site-nav ul{gap:0}body.home--monad .site-nav__lang{display:list-item}
+ .monad-hero{min-height:0;display:block}.monad-hero__media{display:none}.monad-hero__copy{width:94%;padding:38px 0 48px;text-align:center}
+ .monad-hero h1{font-size:clamp(31px,8.2vw,58px);max-width:660px;margin:auto;line-height:1.08;letter-spacing:-.055em}
+ .monad-hero__copy>p{font-size:clamp(17px,4.05vw,27px);line-height:1.4;margin:14px auto 24px;max-width:650px}
+ .monad-button--primary{font-size:clamp(17px,4vw,25px);padding:14px 28px;min-height:48px;gap:12px}
+ .monad-products{width:96%;gap:16px;margin:4px auto 0}.monad-product{display:flex;flex-direction:column;background:#fff;border-radius:0;padding:0;min-width:0}.monad-product>img{width:100%;aspect-ratio:1.7;object-fit:cover}.monad-product__copy{padding:6px 6px 0;display:flex;flex-direction:column;align-items:center;flex:1;text-align:center;width:100%}.monad-product h2{font-size:clamp(27px,6.6vw,46px);margin:0 0 8px}.monad-product p{font-size:clamp(16px,3.7vw,25px);margin:0 0 20px;max-width:240px;flex:1;line-height:1.3}.monad-product .monad-button{font-size:clamp(15px,3.5vw,23px);gap:10px;padding:9px 10px;max-width:300px;min-height:44px}.monad-button svg{width:27px}
+ .monad-ecosystem{width:95%;min-height:0;aspect-ratio:2.43;margin:56px auto 48px;padding:18px 12px 24px 38%;border-radius:16px;background-size:cover}.monad-ecosystem h2{font-size:clamp(20px,4.8vw,34px);margin-bottom:6px}.monad-ecosystem p{font-size:clamp(14px,3.3vw,23px);margin:0 0 12px;line-height:1.25}.monad-ecosystem .monad-button{font-size:clamp(13px,3.1vw,21px);padding:9px 12px;gap:7px;min-height:38px}
+}
+@media(max-width:359px){.monad-product .monad-button{gap:5px;font-size:14px}.monad-ecosystem{aspect-ratio:auto;min-height:180px}.monad-ecosystem h2{font-size:19px}}
+@media(prefers-reduced-motion:reduce){.monad-button{transition:none}}
+
+/* Desktop product cards: image first, centered copy underneath. */
+@media(min-width:60em){
+ .monad-product{display:flex;flex-direction:column;padding:24px 32px 32px}
+ .monad-product>img{width:100%;max-width:480px;aspect-ratio:1.7;object-fit:contain}
+ .monad-product__copy{display:flex;flex-direction:column;align-items:center;text-align:center;padding:16px 0 0;width:100%;flex:1}
+ .monad-product p{max-width:360px;flex:1}
+}

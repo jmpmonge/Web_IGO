@@ -103,12 +103,16 @@
 .vband .hero__btn{ border-radius:999px; min-height:48px; padding:.75rem 1.5rem; }
 .vband__stage{ position:relative; margin-top:clamp(2rem,4vw,3rem); }
 .vband__stage img{ width:100%; height:auto; aspect-ratio:1983/793; }
+.band--vision .vband__stage img{ aspect-ratio:1280/720; object-fit:cover; }
 .vband__stage::before{ content:""; position:absolute; z-index:1; inset:0 0 auto 0; height:24%; pointer-events:none; background:linear-gradient(to bottom,var(--c-warm),rgba(247,245,241,0)); }
 .vband__models{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:var(--gap); padding:1.5rem var(--gutter) 3rem; text-align:center; background:var(--c-warm); }
 .vband__name{ font-size:var(--fs-h3); font-weight:400; }
-.vband__desc{ margin-top:.25rem; font-size:var(--fs-small); color:var(--c-muted); }
-.vband__desc::after{ content:""; display:block; width:2.5rem; height:1px; margin:1rem auto 0; background:var(--c-muted); opacity:.6; }
 .band--vision .vband__models{ padding-bottom:1rem; }
+.vband__model-actions{ display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:.5rem; margin-top:.75rem; }
+.vband__model-actions .hero__btn{ min-height:44px; padding:.55rem 1rem; font-size:.9rem; }
+.vband__try{ display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:.5rem 1.1rem; border:1.5px solid var(--c-navy); border-radius:999px; background:rgba(247,245,241,.82); color:var(--c-navy); font:inherit; font-size:.9rem; text-decoration:none; cursor:pointer; }
+.vband__try:hover{ background:var(--c-navy); color:var(--c-white); }
+.band--vision .glass-cam{ margin:0; padding:.25rem var(--gutter) 1rem; color:var(--c-graphite); font-size:var(--fs-small); text-align:center; }
 .vband__sheet{ margin:0; padding:0 var(--gutter) 2.5rem; text-align:center; }
 .vband__sheet a{ color:var(--c-ink); font-size:.9375rem; text-decoration:none; }
 .vband__sheet a:hover{ text-decoration:underline; text-underline-offset:.3em; }
@@ -122,8 +126,10 @@
   .band--vision .vband__sheet{ position:absolute; z-index:2; left:50%; bottom:clamp(.85rem,2vw,1.35rem); transform:translateX(-50%); padding:0; }
   .band--vision .vband__sheet a{ color:var(--c-graphite); }
   .vband__name{ font-size:clamp(1.125rem,1.5vw,1.75rem); }
-  .vband__desc{ color:var(--c-graphite); }
-  .vband__desc::after{ background:var(--c-graphite); }
+}
+@media (max-width:47.99em){
+  .band--vision .vband__models{ grid-template-columns:1fr; gap:1.5rem; }
+  .band--vision .vband__model-actions{ gap:.5rem; }
 }
 @media (min-width:48em){
   /* headroom above the photo; the copy sits over it and the photo's pale sky */
@@ -186,6 +192,31 @@ html.motion body.home .rband__ring{ will-change:transform; }
 .band.vband--tech{ background:var(--c-white); }
 .vband--tech .vband__stage::before{ background:linear-gradient(to bottom,var(--c-white),rgba(255,255,255,0)); }
 @media (min-width:48em){ .vband--tech .vband__stage{ background:var(--c-white); } }
+
+/* Each model sits on the photograph, centered under its own frame. */
+.band--vision .vband__photo{ position:relative; }
+.band--vision .vband__photo > img{ display:block; }
+.band--vision .vband__photo figcaption{ position:absolute; inset:0; margin:0; pointer-events:none; }
+.band--vision .vband__models{
+  position:absolute; z-index:2; inset:0; display:block;
+  margin:0; padding:0; background:none; pointer-events:none;
+}
+.band--vision .vband__models li{
+  position:absolute; top:73%; bottom:auto; transform:translateX(-50%);
+  width:max-content; max-width:40%; margin:0; text-align:center; pointer-events:auto;
+}
+.band--vision .vband__models li:first-child{ left:22%; }
+.band--vision .vband__models li:last-child{ left:67%; }
+.band--vision .vband__name{
+  margin:0; color:var(--c-ink); font-weight:500; letter-spacing:-.03em; line-height:1.1;
+  font-size:clamp(1.35rem,2.1vw,2.25rem);
+}
+.band--vision .vband__desc{
+  margin:.25rem 0 0; color:var(--c-graphite); line-height:1.3;
+  font-size:clamp(.95rem,1.25vw,1.15rem);
+}
+.band--vision .vband__try{ margin-top:.55rem; font-size:clamp(.9rem,1.1vw,1.05rem); }
+.band--vision .glass-cam[hidden]{ display:none; }
 
 
 /* ---------- Philosophy band (Home, section 5): photograph with the copy set inside it (≥64em); stacked below ---------- */

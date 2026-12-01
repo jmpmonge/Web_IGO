@@ -1,97 +1,96 @@
 {
   "common": {
     "skip": "Aller au contenu",
-    "brandAria": "Accueil IGO",
+    "brandAria": "Accueil MONAD",
     "menu": "Menu",
     "navAria": "Principale",
     "langLabel": "Langue"
   },
   "nav": {
     "home": "Accueil",
-    "vision": "Vision",
-    "wellness": "Wellness",
-    "technology": "Technologie",
-    "science": "Science",
-    "about": "À propos",
+    "vision": "Lunettes",
+    "wellness": "Bague",
+    "technology": "Collection",
+    "science": "Guides",
+    "about": "La marque",
     "products": "Produits",
     "sale": "Acheter",
-    "earlyAccess": "Accès anticipé"
+    "earlyAccess": "Demander l'accès"
   },
   "footer": {
     "aria": "Pied de page",
-    "tagline": "La technologie pour vivre plus grand.",
-    "contact": "Contact",
-    "privacy": "Confidentialité",
-    "cookies": "Paramètres des cookies",
-    "terms": "Conditions",
-    "legal": "© 2026 IGO. Tous droits réservés."
+    "privacyPolicy": "Politique de confidentialité",
+    "cookiesPolicy": "Politique relative aux cookies",
+    "cookieSettings": "Paramètres des cookies",
+    "legalNotice": "Mentions légales",
+    "contact": "Contact"
   },
   "home": {
     "meta": {
-      "title": "IGO — Conçu pour la vie. Propulsé par l'intelligence.",
-      "description": "IGO. Conçu pour la vie. Propulsé par l'intelligence."
+      "title": "MONAD — Lunettes, bracelet et bague",
+      "description": "MONAD présente des lunettes intelligentes casual et sport, un bracelet et une bague. Découvrez la collection et demandez l'avis de lancement."
     },
     "hero": {
-      "alt": "Homme portant des lunettes connectées et une bague IGO, face à une ville côtière au coucher du soleil",
-      "title": "La technologie\npour vivre plus grand.",
-      "sub": "Voyez plus. Bougez librement. Vivez pleinement.",
+      "alt": "Personne avec des lunettes intelligentes et une bague, face à une ville côtière au coucher du soleil",
+      "title": "La technologie\nque l'on porte.",
+      "sub": "Lunettes, bracelet bien-être et bague. Pas encore en vente.",
       "cta": "Découvrir les produits",
       "film": "Voir le film",
       "pause": "Mettre la vidéo en pause"
     },
     "features": {
-      "aria": "Les atouts d'IGO",
+      "aria": "Lignes MONAD",
       "capture": {
-        "name": "Capturer",
-        "text": "Votre point de vue"
+        "name": "Lunettes",
+        "text": "Casual et sport"
       },
       "listen": {
-        "name": "Écouter",
-        "text": "Restez connecté"
+        "name": "Bracelet bien-être",
+        "text": "Au poignet"
       },
       "ai": {
-        "name": "IA",
-        "text": "Un vrai soutien"
+        "name": "Bague",
+        "text": "À la main"
       },
       "further": {
-        "name": "Aller plus loin",
-        "text": "Au quotidien"
+        "name": "Lancement",
+        "text": "Nous vous écrivons"
       }
     },
     "film": {
-      "aria": "Film IGO",
+      "aria": "Film MONAD",
       "close": "Fermer le film",
-      "empty": "Le film sera bientôt disponible."
+      "empty": "La vidéo sera publiée avec la collection."
     },
     "vision": {
-      "title": "Voyez au-delà de l'instant.",
-      "sub": "Des lunettes connectées pensées pour votre façon de vivre.",
+      "title": "Deux façons de les porter.",
+      "sub": "Une ligne pour la journée. Une autre pour bouger.",
       "cta": "Découvrir Vision",
-      "alt": "Lunettes connectées IGO Sport Casual et Sport Mask sur une terrasse de pierre face à la mer",
-      "casual": "Au quotidien. Partout.",
-      "mask": "Performance. Sans limites."
+      "alt": "Lunettes intelligentes casual et sport sur une terrasse de pierre face à la mer",
+      "casual": "Pour tous les jours.",
+      "mask": "Pour le sport."
     },
     "essentials": {
-      "title": "L'essentiel, toujours avec vous.",
-      "sub": "IGO Wellness. Discret à l'extérieur, attentif à l'intérieur.",
-      "alt": "Bague IGO Wellness"
+      "title": "La bague.",
+      "sub": "Assez petite pour la garder.",
+      "alt": "Bague MONAD"
     },
     "wellness": {
-      "title": "Comprenez\nvotre corps.",
-      "sub": "Un meilleur sommeil. Plus d'énergie.\nUne version plus sereine de vous.",
+      "title": "Pour la main.",
+      "sub": "Une pièce discrète, faite pour être portée.",
       "cta": "Découvrir Wellness",
-      "alt": "Bague IGO Wellness en suspension au-dessus d'une surface de pierre sous une lumière chaude"
+      "alt": "Bague MONAD en suspension au-dessus d'une surface de pierre sous une lumière chaude"
     },
     "tech": {
-      "title": "L'intelligence en action.",
-      "sub": "Des appareils, des données et des expériences conçus pour fonctionner ensemble.",
+      "title": "Une seule collection.",
+      "sub": "Lunettes, bracelet et bague, avec le même critère.",
       "cta": "Découvrir la Technologie",
-      "alt": "Lunettes connectées IGO, application IGO sur un téléphone et bague IGO sur une terrasse de pierre au coucher du soleil"
+      "alt": "Lunettes connectées MONAD, application MONAD sur un téléphone et bague MONAD sur une terrasse de pierre au coucher du soleil"
     },
     "experiences": {
-      "title": "L'expérience IGO",
+      "title": "L'expérience MONAD",
       "sub": "La technologie se comprend mieux lorsqu'elle fait partie de votre vie.",
-      "note": "Texte d'exemple pour la mise en page. IGO ne publie pas encore d'avis de clients.",
+      "note": "",
       "carousel": "Expériences, défilement horizontal",
       "prev": "Expérience précédente",
       "next": "Expérience suivante",
@@ -103,10 +102,10 @@
       "verified": "Achat vérifié",
       "sourceLink": "source originale",
       "products": {
-        "vision": "IGO Vision",
-        "visionAlt": "Lunettes IGO Vision",
-        "wellness": "IGO Wellness",
-        "wellnessAlt": "Bague IGO Wellness"
+        "vision": "MONAD",
+        "visionAlt": "Lunettes MONAD",
+        "wellness": "MONAD",
+        "wellnessAlt": "Bague MONAD"
       },
       "sources": {
         "sample": "Exemple",
@@ -114,46 +113,46 @@
       }
     },
     "cards": {
-      "heading": "Découvrez l'écosystème IGO.",
-      "title": "L'écosystème IGO",
-      "cta": "Demander un accès anticipé ›",
+      "heading": "Quatre lignes.",
+      "title": "L'écosystème MONAD",
+      "cta": "Demander un accès anticipé",
       "prev": "Cartes précédentes",
       "next": "Cartes suivantes",
       "vision": {
-        "eyebrow": "IGO Vision",
+        "eyebrow": "Lunettes casual",
         "title": "Regardez, filmez, continuez.",
-        "line": "Des lunettes avec caméra intégrée pour le quotidien.",
-        "alt": "Lunettes connectées IGO Vision"
+        "line": "Une ligne de lunettes pour tous les jours.",
+        "alt": "Lunettes intelligentes casual"
       },
       "shield": {
-        "eyebrow": "Vision Shield",
+        "eyebrow": "Lunettes sport",
         "title": "Conçue pour le sport.",
-        "line": "Protection enveloppante et caméra pour vos entraînements.",
-        "alt": "Lunettes sport IGO Vision Shield"
+        "line": "Une ligne au frontal plus fermé.",
+        "alt": "Lunettes intelligentes sport"
       },
       "wellness": {
-        "eyebrow": "IGO Wellness",
+        "eyebrow": "Bague",
         "title": "Discret à l'extérieur, attentif à l'intérieur.",
-        "line": "Une bague qui suit votre repos et votre activité.",
-        "alt": "Bague connectée IGO Wellness"
+        "line": "Une bague discrète, faite pour être portée.",
+        "alt": "Bague intelligente"
       },
       "app": {
-        "eyebrow": "App IGO",
+        "eyebrow": "Bracelet bien-être",
         "title": "Tout au même endroit.",
-        "line": "Sommeil, activité et récupération en un coup d'œil.",
-        "alt": "Application IGO sur un téléphone"
+        "line": "Le bracelet bien-être de la collection.",
+        "alt": "Bracelet intelligent"
       }
     },
     "about": {
       "kicker": "Philosophie",
-      "title": "Conçu\navec intention.",
-      "sub": "La technologie doit sembler naturelle.\nLe design doit être intentionnel.",
+      "title": "Fait\npour être porté.",
+      "sub": "Peu de lignes.\nUn seul critère.",
       "cta": "Découvrir notre philosophie",
-      "alt": "Bague et lunettes connectées IGO sur un rebord de pierre face à un coucher de soleil sur la mer"
+      "alt": "Bague et lunettes connectées MONAD sur un rebord de pierre face à un coucher de soleil sur la mer"
     },
     "vcards": {
       "camara": {
-        "title": "Caméra intégrée",
+        "title": "Lunettes casual",
         "line": "Photos et vidéos de votre point de vue, sans sortir le téléphone."
       },
       "manoslibres": {
@@ -161,27 +160,46 @@
         "line": "Contrôlez les lunettes à la voix ou d'une touche sur la branche."
       },
       "captura": {
-        "title": "Modes de capture",
+        "title": "Lunettes sport",
         "line": "Filmez en mouvement avec Vision Shield."
       },
       "sensores": {
-        "title": "Capteurs de la bague",
+        "title": "Bague",
         "line": "Pouls, sommeil et activité, jour et nuit."
       },
       "app": {
-        "title": "Vos données dans l'app",
+        "title": "Bracelet bien-être",
         "line": "Tout ce que mesure la bague, en un coup d’œil."
       }
+    },
+    "landing": {
+      "title": "Découvrez une autre façon de voir le monde.",
+      "sub": "Des lunettes intelligentes avec IA, caméra et audio, conçues pour vous accompagner à chaque instant.",
+      "request": "Demander un accès anticipé",
+      "casual": "Technologie et style au quotidien.",
+      "sport": "Performance, légèreté et vision élargie.",
+      "try": "Essayez-les",
+      "ecosystemTitle": "L’écosystème MONAD",
+      "ecosystemSub": "Lunettes, bracelet et bague. Bien-être, connexion et vie active.",
+      "ecosystemCta": "Découvrir l’écosystème",
+      "ecosystemNav": "Écosystème",
+      "technology": "Technologie",
+      "search": "Rechercher",
+      "close": "Fermer",
+      "noResults": "Aucun résultat trouvé.",
+      "casualAlt": "Lunettes MONAD Casual noires",
+      "sportAlt": "Lunettes MONAD Sport à écran bleu",
+      "heroAlt": "Jeune homme portant des lunettes MONAD, avec des montagnes derrière lui"
     }
   },
   "products": {
     "meta": {
-      "title": "Produits — IGO",
-      "description": "Produits IGO : des lunettes connectées et une bague connectée."
+      "title": "Collection MONAD : lunettes, bracelet, bague",
+      "description": "La collection MONAD : lunettes casual, lunettes sport, bracelet et bague. La vente n'est pas encore ouverte."
     },
-    "title": "La gamme IGO.",
-    "sub": "Des lunettes et une bague connectées, conçues pour fonctionner ensemble.",
-    "status": "Bientôt disponible",
+    "title": "Quatre lignes.",
+    "sub": "Lunettes casual, lunettes sport, bracelet bien-être et bague.",
+    "status": "Marque en développement. La vente n'est pas encore ouverte.",
     "vision": {
       "title": "Lunettes connectées",
       "cta": "Découvrir Vision"
@@ -189,58 +207,83 @@
     "wellness": {
       "title": "Bague connectée",
       "cta": "Découvrir Wellness"
+    },
+    "casual": {
+      "kicker": "Lunettes casual",
+      "title": "Pour la journée.",
+      "line": "Une ligne de lunettes pour tous les jours.",
+      "cta": "En savoir plus"
+    },
+    "sport": {
+      "kicker": "Lunettes sport",
+      "title": "Pour bouger.",
+      "line": "Une ligne au frontal plus fermé.",
+      "cta": "En savoir plus"
+    },
+    "band": {
+      "kicker": "Bracelet bien-être",
+      "title": "Pour le poignet.",
+      "line": "Le bracelet bien-être de la collection.",
+      "cta": "Demander l'accès"
+    },
+    "ring": {
+      "kicker": "Bague",
+      "title": "Pour la main.",
+      "line": "Une bague discrète, faite pour être portée.",
+      "cta": "En savoir plus"
     }
   },
   "sale": {
     "meta": {
-      "title": "IGO Vision — Fiche",
-      "description": "Fiche d'IGO Vision. Accès anticipé uniquement : pas de prix et pas de commande."
+      "title": "Fiche lunettes MONAD, casual et sport",
+      "description": "Lunettes intelligentes MONAD, casual et sport. La vente n'est pas ouverte : vous pouvez demander l'avis de lancement."
     },
-    "kicker": "IGO Vision",
-    "casual": "Sport Casual",
-    "mask": "Sport Mask",
-    "line": "Des lunettes connectées pour tous les jours.",
-    "status": "Bientôt disponible. Cette fiche n'affiche pas de prix et ne permet pas d'acheter.",
+    "kicker": "Lunettes",
+    "casual": "Casual",
+    "mask": "Sport",
+    "line": "Des lunettes pour tous les jours.",
+    "status": "Pas encore en vente.",
     "try": "Essayer virtuellement",
+    "tryLink": "Essayer",
     "models": "Modèle",
-    "note": "La couleur et la taille seront publiées avec le produit.",
-    "cta": "Demander l'accès anticipé",
+    "note": "",
+    "cta": "Demander un accès anticipé",
     "also": "Cela pourrait aussi vous intéresser",
     "select": "Voir ce modèle",
     "more": "Découvrir",
-    "maskLine": "Le même système, avec une monture plus enveloppante.",
-    "maskAlt": "Lunettes IGO Vision Sport Mask",
-    "wellTitle": "IGO Wellness",
+    "maskLine": "La ligne sport, au frontal plus fermé.",
+    "maskAlt": "Lunettes MONAD Sport Mask",
+    "wellTitle": "MONAD",
     "wellLine": "La bague qui mesure et accompagne.",
-    "wellAlt": "Bague IGO Wellness",
-    "photoAlt": "Lunettes IGO Vision",
+    "wellAlt": "Bague MONAD",
+    "photoAlt": "Lunettes MONAD",
     "aboutTitle": "Le produit",
-    "aboutText": "IGO Vision est une paire de lunettes avec caméra intégrée. Cette page présente le format de la fiche. Les matériaux et les mesures seront publiés lorsque le produit sera prêt.",
+    "aboutText": "Deux lignes de lunettes : une pour la journée, une pour le sport. Elles partagent la collection avec le bracelet et la bague.",
     "boxTitle": "Ce qui est inclus",
-    "boxText": "La fiche définitive indiquera le contenu de la boîte. Aucun pack n'est publié aujourd'hui.",
+    "boxText": "Cette page ne prend ni commande ni paiement.",
     "howTitle": "Comment le demander",
-    "howText": "Il n'y a pas de panier. Pour être parmi les premiers, demandez l'accès anticipé et nous écrirons lorsque celui-ci s'ouvrira.",
+    "howText": "Pour savoir quand la vente ouvre, laissez votre e-mail et la ligne qui vous intéresse.",
     "entry": "Voir la fiche"
   },
   "cta": {
     "request": "Demander un accès anticipé"
   },
   "form": {
-    "kicker": "Accès anticipé",
-    "title": "Soyez parmi les premiers.",
-    "sub": "IGO est en pré-lancement. Laissez-nous vos coordonnées et nous vous écrirons à l'ouverture de l'accès anticipé.",
-    "aria": "Formulaire de demande d'accès anticipé",
+    "kicker": "Lancement",
+    "title": "Nous vous écrivons.",
+    "sub": "Laissez votre e-mail et la ligne qui vous intéresse. La vente n'est pas encore ouverte.",
+    "aria": "Avis de lancement",
     "name": "Nom et prénom",
     "email": "E-mail",
     "organization": "Entreprise ou organisation (facultatif)",
     "role": "Fonction (facultatif)",
     "interest": "Je m'intéresse à",
-    "interestVision": "IGO Vision (lunettes intelligentes)",
-    "interestWellness": "IGO Wellness (bague intelligente)",
+    "interestVision": "MONAD (lunettes intelligentes)",
+    "interestWellness": "MONAD (bague intelligente)",
     "interestBoth": "Les deux",
     "message": "Message (facultatif)",
-    "consentBefore": "J'accepte qu'IGO utilise mes données pour me contacter au sujet de l'accès anticipé, comme expliqué dans notre",
-    "consentLink": "avis de confidentialité",
+    "consentBefore": "J'accepte que MONAD utilise mes données pour m'informer du lancement, comme indiqué dans la",
+    "consentLink": "politique de confidentialité",
     "consentAfter": ".",
     "submit": "Demander un accès anticipé",
     "sending": "Envoi en cours…",
@@ -250,67 +293,50 @@
     "another": "Envoyer une autre demande",
     "error": "Nous n'avons pas pu envoyer votre demande. Veuillez réessayer dans quelques instants.",
     "invalid": "Veuillez renseigner les champs obligatoires.",
-    "unavailable": "Le formulaire n'est pas encore disponible. Veuillez réessayer plus tard.",
+    "unavailable": "L'avis de lancement n'est pas disponible. Écrivez à info@wearmonad.com.",
     "already": "Cette adresse est déjà enregistrée. Il n'est pas nécessaire de l'envoyer à nouveau.",
     "phase": "Phase commerciale",
     "otherEmail": "Utiliser une autre adresse",
-    "subject": "Demande d'accès anticipé IGO",
-    "note": "Nous n'utilisons vos données que pour répondre à cette demande."
+    "subject": "Avis de lancement MONAD",
+    "note": "Nous utilisons vos données pour vous prévenir du lancement de la ligne indiquée.",
+    "interestCasual": "Lunettes casual",
+    "interestSport": "Lunettes sport",
+    "interestBand": "Bracelet bien-être",
+    "interestRing": "Bague"
   },
   "privacy": {
     "meta": {
-      "title": "Confidentialité — IGO",
-      "description": "Comment IGO traite les données envoyées via le formulaire d'accès anticipé."
+      "title": "Politique de confidentialité | MONAD",
+      "description": "Informations sur le traitement et la protection des données personnelles par MONAD."
     },
-    "title": "Avis de confidentialité",
-    "sub": "Comment nous traitons les données que vous envoyez via le formulaire d'accès anticipé.",
-    "updated": "Dernière mise à jour : octobre 2026",
-    "controller": {
-      "title": "Qui est responsable",
-      "text": "Le responsable du traitement est José Manuel Pérez Monge (projet IGO Tech)."
-    },
-    "data": {
-      "title": "Données collectées",
-      "text": "Celles que vous saisissez dans le formulaire d'accès anticipé : nom, adresse e-mail et produit qui vous intéresse, et, facultativement, entreprise, fonction et message."
-    },
-    "purpose": {
-      "title": "Pourquoi nous les utilisons",
-      "text": "Pour répondre à votre demande et vous contacter au sujet de l'accès anticipé à IGO. Nous ne les utilisons à aucune autre fin."
-    },
-    "basis": {
-      "title": "Base juridique",
-      "text": "Votre consentement, que vous donnez en cochant la case du formulaire. Vous pouvez le retirer à tout moment."
-    },
-    "recipients": {
-      "title": "Qui les reçoit",
-      "text": "Un prestataire de services de formulaires reçoit chaque demande pour notre compte et nous la transmet par e-mail. Nous ne vendons pas vos données."
-    },
-    "retention": {
-      "title": "Durée de conservation",
-      "text": "Uniquement le temps nécessaire pour traiter votre demande et les communications liées à l'accès anticipé, ou jusqu'à ce que vous demandiez leur suppression."
-    },
-    "rights": {
-      "title": "Vos droits",
-      "text": "Vous pouvez demander l'accès, la rectification ou l'effacement de vos données, la limitation ou l'opposition à leur utilisation, ou retirer votre consentement, en contactant le responsable indiqué ci-dessus. Vous pouvez aussi introduire une réclamation auprès de votre autorité de protection des données."
-    },
-    "back": "Retour à l'accueil",
-    "cookies": {
-      "title": "Politique de cookies",
-      "text": "Les cookies nécessaires retiennent la langue et votre décision. Les cookies analytiques et publicitaires ne s'activent que si vous les acceptez. Vous pouvez les modifier ou retirer votre consentement à tout moment."
-    }
+    "title": "Politique de confidentialité",
+    "sub": "Comment nous traitons et protégeons vos données personnelles.",
+    "intro": "Chez MONAD, nous respectons votre vie privée et nous nous engageons à protéger vos données personnelles.",
+    "responsibleTitle": "Responsable du traitement",
+    "responsible": "José Manuel Pérez Monge.",
+    "contactLabel": "Contact :",
+    "dataTitle": "Traitement des données personnelles",
+    "data": "Les données que vous nous communiquez par nos canaux de contact seront utilisées pour répondre à vos demandes, gérer vos sollicitations et vous informer sur nos produits et services.",
+    "basis": "Le traitement repose sur votre consentement, notre intérêt légitime à répondre aux communications reçues ou à gérer vos demandes, selon le cas.",
+    "retention": "Nous conservons vos données pendant la durée nécessaire à ces finalités et au respect des obligations légales applicables.",
+    "providers": "Les données peuvent être traitées par les prestataires technologiques nécessaires au fonctionnement de nos services. MONAD ne commercialise pas vos données personnelles.",
+    "rightsTitle": "Vos droits",
+    "rights": "Vous pouvez exercer vos droits d’accès, de rectification, d’effacement, d’opposition, de limitation et de portabilité, ainsi que retirer votre consentement, en écrivant à",
+    "complaint": "Vous pouvez également déposer une réclamation auprès de l’Agence espagnole de protection des données",
+    "back": "Retour à l’accueil"
   },
   "science": {
     "meta": {
-      "title": "Science et technologie | IGO",
-      "description": "Chez IGO, la qualité n’est pas une gamme. Comment une bague intelligente enregistre des signaux, et ce qui distingue une technologie, un appareil et une certification."
+      "title": "Guides MONAD sur la technologie",
+      "description": "Chez MONAD, la qualité n’est pas une gamme. Comment une bague intelligente enregistre des signaux, et ce qui distingue une technologie, un appareil et une certification."
     },
     "libraryMeta": {
-      "title": "Bibliothèque de connaissances | IGO Research",
+      "title": "Guides MONAD sur les objets portés",
       "description": "Des guides sur les capteurs, les lunettes connectées, le sommeil, l’IA et l’attention, avec leurs sources et leurs limites."
     },
     "kicker": "Science",
     "hero": {
-      "title": "IGO Research",
+      "title": "MONAD",
       "sub": "Technologie, science et expérience humaine.",
       "intro": "Un espace pour comprendre les technologies que nous portons au quotidien : leur fonctionnement, les informations qu’elles fournissent et les questions à poser avant de se fier à leurs résultats.",
       "philosophy": "Notre philosophie",
@@ -368,14 +394,14 @@
     },
     "igo": {
       "title": "Comprendre avant de choisir.",
-      "text": "IGO Research réunit des explications pour mieux interroger une fiche technique : ce que l’appareil enregistre, ce qui dépend du téléphone ou de la connexion et les éléments qui étayent chaque fonction. Les capacités d’un produit doivent être vérifiées dans la documentation de son modèle.",
+      "text": "MONAD réunit des explications pour mieux interroger une fiche technique : ce que l’appareil enregistre, ce qui dépend du téléphone ou de la connexion et les éléments qui étayent chaque fonction. Les capacités d’un produit doivent être vérifiées dans la documentation de son modèle.",
       "cta": "Explorer les connaissances"
     },
     "philosophy": {
       "title": "Notre philosophie de qualité",
-      "p1": "Chez IGO, nous recherchons l’excellence technologique dans chaque catégorie, de la plus accessible à la plus avancée.",
+      "p1": "Chez MONAD, nous recherchons l’excellence technologique dans chaque catégorie, de la plus accessible à la plus avancée.",
       "p2": "Nous pensons que la qualité ne dépend pas seulement du prix ni du nombre de fonctions, mais de l’équilibre entre la technologie, l’utilité et l’expérience d’usage.",
-      "close": "IGO. La qualité n’est pas une gamme, c’est notre philosophie."
+      "close": "MONAD. La qualité n’est pas une gamme, c’est notre philosophie."
     },
     "rings": {
       "title": "La technologie des bagues intelligentes",
@@ -391,18 +417,18 @@
       "motionTitle": "Capteurs de mouvement",
       "motion": "Les accéléromètres enregistrent les mouvements et produisent des estimations liées à l’activité physique et au repos.",
       "motionAlt": "Espace réservé à une image du mouvement quotidien",
-      "motionCaption": "Image à venir : une activité quotidienne, sans éclaté du produit.",
+      "motionCaption": "",
       "temperatureTitle": "Capteurs de température",
       "temperature": "Certains appareils enregistrent les variations de la température de la peau, ce qui peut aider à repérer des tendances dans le temps.",
       "temperatureAlt": "Espace réservé à une image de tendance de température",
-      "temperatureCaption": "Image à venir : le suivi d’une tendance, sans un graphique présenté comme une mesure réelle.",
+      "temperatureCaption": "",
       "sensorsNote": "La disponibilité et la précision de ces mesures dépendent des capteurs, des algorithmes et des conditions d’utilisation.",
       "dataTitle": "De la donnée à l’information",
       "data1": "L’utilité d’un appareil intelligent ne tient pas seulement à sa capacité d’enregistrer des données, mais aussi à la manière dont il les interprète et les présente.",
       "data2": "Les algorithmes transforment les signaux captés par les capteurs en estimations et en indicateurs qui facilitent le suivi de certains aspects de l’activité et du repos.",
       "data3": "Ces indicateurs doivent être compris dans les possibilités et les limites de chaque technologie.",
       "signalAlt": "Espace réservé au passage du signal à un indicateur",
-      "signalCaption": "Image à venir : du signal à l’indicateur, sans graphique inventé.",
+      "signalCaption": "",
       "toLimits": "Mesurer, estimer et interpréter ne sont pas la même chose."
     },
     "foundation": {
@@ -455,43 +481,84 @@
   },
   "vision": {
     "meta": {
-      "title": "Vision — IGO (provisoire)",
-      "description": "IGO Vision. Page provisoire, contenu en attente."
-    }
+      "title": "Lunettes MONAD, casual et sport",
+      "description": "Lunettes intelligentes MONAD : une ligne casual pour la journée et une ligne sport. La vente n'est pas ouverte."
+    },
+    "lead": "Deux lignes de lunettes.",
+    "h1": "Pour la journée\net pour bouger.",
+    "casualTitle": "Casual",
+    "sportTitle": "Sport",
+    "imageAlt": "Personne avec des lunettes intelligentes dans une ville au coucher du soleil",
+    "cta": "Demander un accès anticipé",
+    "camTitle": "Essayer les lunettes",
+    "camText": "Pour les essayer, autorisez la caméra. La page d'essai s'ouvre quand vous acceptez.",
+    "camAllow": "Autoriser la caméra",
+    "camDenied": "Autorisez la caméra pour les essayer.",
+    "casualText": "Pour les porter au quotidien.",
+    "sportText": "Un frontal plus fermé, pour bouger."
   },
   "wellness": {
     "meta": {
-      "title": "Wellness — IGO (provisoire)",
-      "description": "IGO Wellness. Page provisoire, contenu en attente."
-    }
+      "title": "Bague MONAD, faite pour être portée",
+      "description": "La bague MONAD est une pièce discrète pour la main. La vente n'est pas encore ouverte."
+    },
+    "lead": "Bague",
+    "h1": "Pour la main.",
+    "text": "Une petite pièce, faite pour être portée. La vente n'est pas encore ouverte.",
+    "cta": "Demander un accès anticipé",
+    "imageAlt": "Bague MONAD"
   },
   "technology": {
     "meta": {
-      "title": "Technologie — IGO (provisoire)",
-      "description": "IGO Technologie. Page provisoire, contenu en attente."
-    }
+      "title": "La collection MONAD en quatre lignes",
+      "description": "MONAD réunit des lunettes casual, des lunettes sport, un bracelet et une bague."
+    },
+    "lead": "Collection",
+    "h1": "Quatre lignes.",
+    "text": "Des lunettes pour la journée, des lunettes pour le sport, un bracelet bien-être et une bague. Ce qui n'est pas confirmé n'est pas annoncé ici."
   },
   "about": {
     "meta": {
-      "title": "À propos — IGO (provisoire)",
-      "description": "À propos d’IGO. Page provisoire, contenu en attente."
-    }
+      "title": "MONAD | La technologie au quotidien",
+      "description": "La philosophie MONAD : une technologie personnelle qui facilite le quotidien et intègre le bien-être avec discrétion, design et qualité."
+    },
+    "lead": "MONAD",
+    "h1": "La technologie qui s’intègre à votre quotidien.",
+    "text": "MONAD naît d’un besoin quotidien : prendre soin de sa santé, cultiver son bien-être et faciliter la vie de tous les jours sans ajouter d’obligations. Sa philosophie est simple : la technologie doit s’intégrer naturellement à la vie, être utile lorsqu’elle apporte une valeur réelle et rester discrète le reste du temps. C’est pourquoi MONAD développe des produits personnels qui allient utilité, design et qualité.",
+    "philosophyTitle": "Une philosophie qui guide chaque produit.",
+    "value1Title": "Utile au quotidien",
+    "value1": "La technologie doit répondre à des besoins concrets et faciliter les gestes du quotidien, sans ajouter de complexité.",
+    "value2Title": "Le bien-être naturellement intégré",
+    "value2": "La santé et le bien-être trouvent leur place dans les habitudes quotidiennes grâce à des outils discrets et faciles à adopter.",
+    "value3Title": "La qualité dans chaque détail",
+    "value3": "Matériaux sélectionnés, solutions techniques avancées, finitions soignées et design intemporel façonnent l’expérience.",
+    "linesTitle": "Quatre lignes. Une même philosophie.",
+    "casualTitle": "Lunettes intelligentes casual",
+    "casual": "Une technologie personnelle intégrée au style de tous les jours.",
+    "sportTitle": "Lunettes intelligentes sport",
+    "sport": "Un design et une technologie pensés pour accompagner le mouvement.",
+    "bandTitle": "Bracelet bien-être",
+    "band": "Une manière simple d’intégrer le bien-être au quotidien.",
+    "ringTitle": "Bague intelligente",
+    "ring": "Une technologie personnelle dans un format discret, conçu pour être porté chaque jour.",
+    "contactTitle": "Contact",
+    "contactText": "Pour toute information sur MONAD :"
   },
   "support": {
     "meta": {
-      "title": "Question IGO (page provisoire)",
-      "description": "Envoyez une question sur l’anneau IGO Wellness. Une personne la relit avant qu’une réponse apparaisse ici."
+      "title": "Contacter MONAD par courriel ici",
+      "description": "Envoyez une question sur l’anneau MONAD. Une personne la relit avant qu’une réponse apparaisse ici."
     },
-    "kicker": "Questions",
-    "title": "Une question sur l’anneau.",
-    "notice": "Une personne relit chaque question. Une réponse n’apparaît sur cette page qu’après cette relecture.",
+    "kicker": "Contact",
+    "title": "Écrivez-nous.",
+    "notice": "Ces adresses arrivent à une personne. Le formulaire n'envoie la question que si le canal répond.",
     "formTitle": "Votre question",
     "review": "Votre question attend qu’une personne la relise.",
     "continuing": "Ce navigateur poursuivra la conversation enregistrée sur cet appareil.",
     "privacy": "La clé de suite, la clé de récupération et le texte de vos questions restent uniquement dans ce navigateur. Ils ne sont pas dans l’adresse et ils ne sont pas envoyés par courriel. Toute personne qui peut utiliser ce navigateur peut poursuivre le fil. Effacer les données du site le supprime, sans récupération possible. Ce navigateur ne montre pas la conversation de quelqu’un d’autre.",
     "aria": "Formulaire de question",
     "product": "Produit",
-    "productName": "Anneau IGO Wellness",
+    "productName": "Bague",
     "language": "Langue",
     "langEn": "Anglais",
     "langEs": "Espagnol",
@@ -501,36 +568,80 @@
     "sending": "Envoi…",
     "received": "Nous avons reçu votre question.",
     "receivedDetail": "Nous avons reçu votre question. Elle reste ici jusqu’à ce qu’une personne la relise.",
-  "threadTitle": "Cette conversation",
-  "you": "Vous",
-  "answer": "IGO",
-  "pending": "Reçue. Une personne doit encore la relire.",
-  "checking": "Recherche d’une réponse relue…",
-  "refresh": "Chercher une réponse relue",
+    "threadTitle": "Cette conversation",
+    "you": "Vous",
+    "answer": "MONAD",
+    "pending": "Reçue. Une personne doit encore la relire.",
+    "checking": "Recherche d’une réponse relue…",
+    "refresh": "Chercher une réponse relue",
     "another": "Poser une autre question",
     "fresh": "Commencer une nouvelle conversation",
-    "error": "Nous n’avons pas pu joindre IGO. Vous pouvez réessayer. La même question garde son identifiant.",
+    "error": "Nous n’avons pas pu joindre MONAD. Vous pouvez réessayer. La même question garde son identifiant.",
     "invalid": "Écrivez la question avant de l’envoyer.",
-    "unavailable": "Les questions ne sont pas encore reliées.",
-    "rejected": "IGO n’a pas accepté cette question. Vérifiez-la et réessayez.",
+    "unavailable": "La question n'a pas été envoyée. Écrivez à support@wearmonad.com.",
+    "rejected": "MONAD n’a pas accepté cette question. Vérifiez-la et réessayez.",
     "limited": "Trop de questions depuis ce navigateur. Attendez un moment et réessayez.",
     "unauthorized": "Ce navigateur ne peut pas poursuivre cette conversation. Commencez-en une nouvelle."
   },
   "consent": {
-    "title": "Cookies et mesure d'audience",
-    "text": "Les cookies nécessaires retiennent la langue et ce choix. Les cookies analytiques mesurent des visites anonymes seulement si vous les acceptez. Les cookies publicitaires sont séparés et ne sont pas encore utilisés.",
-    "accept": "Tout accepter",
-    "reject": "Tout refuser",
-    "configure": "Régler les préférences",
-    "save": "Enregistrer",
+    "title": "Nous utilisons des cookies à différentes fins",
+    "banner": "Nous utilisons des cookies et technologies similaires nécessaires au bon fonctionnement de notre site. Nous pouvons également utiliser des cookies facultatifs d’analyse et de statistiques, ainsi que de marketing et de réseaux sociaux, afin d’améliorer votre expérience et de proposer des contenus pertinents.",
+    "policyLink": "Pour en savoir plus, consultez notre Politique relative aux cookies.",
+    "accept": "Accepter",
+    "reject": "Refuser",
+    "configure": "Configurer",
+    "save": "Enregistrer mes préférences",
     "necessary": "Nécessaires",
-    "necessaryHelp": "Ils gardent la langue et votre décision. Toujours actifs.",
-    "analytics": "Analytiques",
-    "analyticsHelp": "Ils mesurent les pages et les clics, sans nom, e-mail ni donnée de santé.",
-    "ads": "Publicitaires",
-    "adsHelp": "Réservés aux annonces. Ils ne sont pas activés aujourd'hui.",
-    "always": "Toujours actifs",
-    "manage": "Cookies",
-    "privacy": "Confidentialité"
+    "necessaryHelp": "Permettent le fonctionnement du site et la gestion de vos choix de confidentialité.",
+    "analytics": "Analyse et statistiques",
+    "analyticsHelp": "Nous aident à comprendre l’utilisation du site et à améliorer ses contenus et services.",
+    "marketing": "Marketing et réseaux sociaux",
+    "marketingHelp": "Aident à proposer des contenus et publicités pertinents, à mesurer les campagnes et à faciliter les interactions avec les réseaux sociaux.",
+    "always": "Toujours actives",
+    "manage": "Paramètres des cookies",
+    "manageTip": "Paramètres des cookies",
+    "privacy": "Politique relative aux cookies",
+    "close": "Fermer"
+  },
+  "legal": {
+    "meta": {
+      "title": "Mentions légales | MONAD",
+      "description": "Informations sur le propriétaire, l’activité, la finalité et la propriété intellectuelle du site officiel MONAD."
+    },
+    "title": "Mentions légales",
+    "sub": "Informations sur MONAD et les conditions d’utilisation de ce site.",
+    "ownerTitle": "Propriétaire du site",
+    "owner": "José Manuel Pérez Monge, fondateur de MONAD.",
+    "intro": "MONAD est une marque de technologie personnelle créée par José Manuel Pérez Monge. Sa proposition consiste à concevoir des produits qui intègrent technologie, santé et bien-être au quotidien, en accordant une attention particulière à l’utilité, au design, aux matériaux et à l’expérience d’usage.",
+    "purposeTitle": "Finalité du site",
+    "purpose": "Ce site présente l’identité, la philosophie et les lignes de produits de MONAD. C’est un espace d’information destiné aux visiteurs, aux professionnels du secteur et aux collaborateurs qui souhaitent découvrir la proposition de la marque et ses actualités.",
+    "ipTitle": "Propriété intellectuelle et industrielle",
+    "ip": "Les textes, photographies, designs, logos et autres éléments de ce site appartiennent à MONAD ou sont utilisés avec l’autorisation de leurs titulaires, et sont protégés par la législation applicable. Leur reproduction, distribution ou utilisation sans autorisation est interdite, sauf dans les cas prévus par la loi.",
+    "updatesTitle": "Mise à jour du site",
+    "updates": "MONAD s’efforce de maintenir des informations claires et à jour sur ce site. Les contenus peuvent être révisés, corrigés ou modifiés pour refléter l’actualité de la marque et de ses produits.",
+    "contactTitle": "Contact",
+    "contact": "Pour toute demande générale concernant MONAD, écrivez à",
+    "back": "Retour à l’accueil"
+  },
+  "cookies": {
+    "meta": {
+      "title": "Politique relative aux cookies | MONAD",
+      "description": "Informations sur l’utilisation des cookies et technologies similaires sur le site MONAD."
+    },
+    "title": "Politique relative aux cookies",
+    "sub": "Informations sur les cookies et technologies similaires.",
+    "intro": "Chez MONAD, nous utilisons des cookies et technologies similaires pour faciliter la navigation, améliorer l’expérience utilisateur et assurer le fonctionnement du site.",
+    "categories": "Selon les fonctionnalités et services activés, nous pouvons utiliser les catégories suivantes :",
+    "necessaryTitle": "Cookies nécessaires",
+    "necessary": "Permettent le fonctionnement du site et la gestion de vos choix de confidentialité.",
+    "analyticsTitle": "Cookies d’analyse et de statistiques",
+    "analytics": "Nous aident à comprendre l’utilisation du site et à améliorer ses contenus et services.",
+    "marketingTitle": "Cookies de marketing et réseaux sociaux",
+    "marketing": "Permettent de proposer des contenus et publicités pertinents, de mesurer les campagnes et de faciliter les interactions avec les réseaux sociaux.",
+    "managementTitle": "Gestion des cookies",
+    "management": "Vous pouvez accepter, refuser ou configurer les cookies facultatifs, ainsi que modifier ou retirer votre consentement à tout moment depuis les paramètres des cookies.",
+    "consent": "Les cookies facultatifs ne seront activés qu’avec votre consentement.",
+    "contact": "Pour plus d’informations, contactez",
+    "back": "Retour à l’accueil"
   }
 }

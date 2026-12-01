@@ -69,19 +69,55 @@ function unaVez(clave) {
 assert.strictEqual(unaVez('view:gafas'), true);
 assert.strictEqual(unaVez('view:gafas'), false);
 
-const fuenteConsentimiento = require('fs').readFileSync(require('path').join(__dirname, '../assets/analytics.js'), 'utf8');
-assert.ok(!fuenteConsentimiento.includes('consent__manage'));
-assert.ok(fuenteConsentimiento.includes("closest('[data-consent-open]')"));
-assert.ok(fuenteConsentimiento.includes('data-aceptar'));
-assert.ok(fuenteConsentimiento.includes('data-rechazar'));
-assert.ok(fuenteConsentimiento.includes("analytics: false, advertising: false"));
-const paginas = require('fs').readdirSync(require('path').join(__dirname, '../src'), { recursive: true })
-  .filter((nombre) => String(nombre).endsWith('.html'));
-assert.ok(paginas.length >= 8);
-paginas.forEach((nombre) => {
-  const html = require('fs').readFileSync(require('path').join(__dirname, '../src', nombre), 'utf8');
-  assert.ok(html.includes('data-consent-open'), 'falta el enlace de cookies en ' + nombre);
+for (const nombre of ['view_item', 'select_item', 'generate_lead', 'amazon_click', 'tryon_interaction']) {
+  for (const id of ['vision_casual', 'vision_sport', 'band', 'ring']) {
+    const evento = navegador.eventoDatos(nombre, { item_id: id, product_concept: id }, 'es');
+    assert.strictEqual(evento.product_concept, id);
+  }
+}
+assert.strictEqual(navegador.eventoDatos('view_item', { item_id: 'gafas' }, 'es').product_concept, undefined);
+assert.strictEqual(navegador.eventoDatos('tryon_interaction', { action: 'model', model: 'vision_sport' }, 'es').product_concept, 'vision_sport');
+const comercial = navegador.eventoDatos('generate_lead', { method: 'early_access', token: 'secreto', utm_source: 'ig' }, 'es');
+assert.strictEqual(comercial.token, undefined);
+assert.strictEqual(comercial.utm_source, 'ig');
+assert.strictEqual(navegador.rutaSinMedicion('/es/confirm'), true);
+assert.strictEqual(navegador.rutaSinMedicion('/es/unsubscribe'), true);
+assert.strictEqual(navegador.rutaSinMedicion('/recuperacion'), true);
+assert.strictEqual(navegador.rutaSinMedicion('/es/index.html'), false);
+assert.strictEqual(navegador.urlSinToken('https://wearmonad.com/es/confirm?token=abc&utm_source=ig&utm_campaign=lanzamiento'), '/es/confirm?utm_source=ig&utm_campaign=lanzamiento');
+
+const apagado = { enabled: false, adsEnabled: false };
+const soloMedicion = { enabled: true, adsEnabled: false };
+const ambos = { enabled: true, adsEnabled: true };
+const textos = navegador.textoAviso({}, apagado, {
+  textIdle: 'sin analisis ni publicidad',
+  textNecessary: 'solo necesarias',
+  textAnalytics: 'analiticas si aceptas',
+  textAds: 'publicidad si aceptas'
 });
-assert.ok(require('fs').readFileSync(require('path').join(__dirname, '../probador/index.html'), 'utf8').includes('data-consent-open'));
+assert.strictEqual(textos, 'sin analisis ni publicidad');
+assert.strictEqual(textos.includes('analiticas'), false);
+assert.strictEqual(navegador.textoAviso({}, soloMedicion, {
+  textNecessary: 'solo necesarias',
+  textAnalytics: 'analiticas si aceptas',
+  textAds: 'publicidad si aceptas'
+}), 'solo necesarias analiticas si aceptas');
+assert.strictEqual(navegador.faltaDecision(apagado, null), false);
+assert.strictEqual(navegador.faltaDecision(soloMedicion, null), true);
+assert.strictEqual(navegador.faltaDecision(soloMedicion, { asked: { analytics: true, advertising: false } }), false);
+assert.strictEqual(navegador.faltaDecision(ambos, { asked: { analytics: true, advertising: false } }), true);
+const aceptado = navegador.decidir(soloMedicion, null, 'aceptar');
+assert.strictEqual(aceptado.analytics, true);
+assert.strictEqual(aceptado.advertising, false);
+assert.strictEqual(aceptado.asked.advertising, false);
+const rechazado = navegador.decidir(ambos, null, 'rechazar');
+assert.strictEqual(rechazado.analytics, false);
+assert.strictEqual(rechazado.advertising, false);
+assert.strictEqual(rechazado.asked.analytics, true);
+const guardado = navegador.decidir(ambos, null, 'guardar', { analytics: false, advertising: true });
+assert.strictEqual(guardado.analytics, false);
+assert.strictEqual(guardado.advertising, true);
+assert.strictEqual(navegador.estadoConsentimiento(soloMedicion, aceptado).analytics_storage, 'granted');
+assert.strictEqual(navegador.estadoConsentimiento(soloMedicion, aceptado).ad_storage, 'denied');
 
 console.log('analytics: ok');

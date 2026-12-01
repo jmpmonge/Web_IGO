@@ -1,0 +1,52 @@
+<dialog id="acceso" class="acceso" aria-labelledby="pop-title">
+  <div class="acceso__bar">
+    <button class="acceso__cerrar" type="button" data-acceso-cerrar aria-label="{{consent.close}}">{{consent.close}}</button>
+  </div>
+  <section class="ea" aria-labelledby="pop-title">
+    <div class="ea__inner">
+      <div class="ea__intro">
+        <p class="kicker">{{form.kicker}}</p>
+        <h2 id="pop-title" class="ea__title">{{form.title}}</h2>
+        <p class="ea__sub">{{form.sub}}</p>
+      </div>
+      <div class="ea__main">
+      <form class="ea__form" data-ea-form method="post" action="{{formAction}}" data-endpoint="{{formAction}}" aria-label="{{form.aria}}"
+            data-msg-sending="{{form.sending}}" data-msg-error="{{form.error}}" data-msg-invalid="{{form.invalid}}" data-msg-unavailable="{{form.unavailable}}" data-msg-already="{{form.already}}" data-msg-phase="{{form.phase}}" data-msg-other="{{form.otherEmail}}">
+        <input type="hidden" name="_subject" value="{{form.subject}}">
+        <input type="hidden" name="lang" value="{{lang}}">
+        <div class="ea__trap" aria-hidden="true"><input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+        <div class="ea__row ea__row--2">
+          <div class="ea__field"><label for="pop-name">{{form.name}}</label><input id="pop-name" name="name" type="text" autocomplete="name" required maxlength="120"></div>
+          <div class="ea__field"><label for="pop-email">{{form.email}}</label><input id="pop-email" name="email" type="email" autocomplete="email" required maxlength="160"></div>
+        </div>
+        <div class="ea__field">
+          <label for="pop-interest">{{form.interest}}</label>
+          <select id="pop-interest" name="interest">
+            <option value="vision_casual">{{form.interestCasual}}</option>
+            <option value="vision_sport">{{form.interestSport}}</option>
+            <option value="band">{{form.interestBand}}</option>
+            <option value="ring">{{form.interestRing}}</option>
+          </select>
+        </div>
+        <div class="ea__consent">
+          <input id="pop-consent" name="consent" type="checkbox" value="yes" required>
+          <label for="pop-consent">{{form.consentBefore}} <a href="{{link:privacy}}">{{form.consentLink}}</a>{{form.consentAfter}}</label>
+        </div>
+        <button class="ea__submit" type="submit">{{form.submit}} <span aria-hidden="true">→</span></button>
+        <p class="ea__status" role="status" aria-live="polite" data-ea-status></p>
+        <p class="ea__note">{{form.note}}</p>
+      </form>
+      <div class="ea__done" data-ea-done hidden tabindex="-1" aria-labelledby="pop-done-title">
+        <h3 id="pop-done-title" class="ea__done-title">{{form.doneTitle}}</h3>
+        <p class="ea__done-text">{{form.doneBefore}} <strong data-ea-email></strong>{{form.doneAfter}}</p>
+        <button class="ea__again" type="button" data-ea-again>{{form.another}}</button>
+      </div>
+      <div class="ea__done" data-ea-known hidden tabindex="-1">
+        <h3 class="ea__done-title">{{form.already}}</h3>
+        <p class="ea__done-text"><strong data-ea-known-email></strong></p>
+        <button class="ea__again" type="button" data-ea-other>{{form.otherEmail}}</button>
+      </div>
+      </div>
+    </div>
+  </section>
+</dialog>
