@@ -39,22 +39,22 @@
       "pause": "Pause video"
     },
     "features": {
-      "aria": "MONAD lines",
+      "aria": "MONAD principles",
       "capture": {
-        "name": "Glasses",
-        "text": "Casual and sport"
+        "name": "Personal technology",
+        "text": "Made to be with you."
       },
       "listen": {
-        "name": "Wellness band",
-        "text": "On the wrist"
+        "name": "Conscious design",
+        "text": "Form and function in balance."
       },
       "ai": {
-        "name": "Ring",
-        "text": "On the hand"
+        "name": "Connected wellbeing",
+        "text": "In tune with your rhythm."
       },
       "further": {
-        "name": "Launch",
-        "text": "We will write"
+        "name": "Applied intelligence",
+        "text": "Technology for everyday life."
       }
     },
     "film": {

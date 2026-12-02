@@ -40,22 +40,22 @@
       "empty": "El vídeo se publicará con la colección."
     },
     "features": {
-      "aria": "Líneas de MONAD",
+      "aria": "Principios de MONAD",
       "capture": {
-        "name": "Gafas",
-        "text": "Casual y deporte"
+        "name": "Tecnología personal",
+        "text": "Hecha para acompañarte."
       },
       "listen": {
-        "name": "Pulsera de bienestar",
-        "text": "En la muñeca"
+        "name": "Diseño consciente",
+        "text": "Forma y función en equilibrio."
       },
       "ai": {
-        "name": "Anillo",
-        "text": "En la mano"
+        "name": "Bienestar conectado",
+        "text": "En sintonía con tu ritmo."
       },
       "further": {
-        "name": "Lanzamiento",
-        "text": "Te avisamos"
+        "name": "Inteligencia aplicada",
+        "text": "Tecnología para mejorar lo cotidiano."
       }
     },
     "film": {

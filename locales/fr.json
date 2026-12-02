@@ -39,22 +39,22 @@
       "pause": "Mettre la vidéo en pause"
     },
     "features": {
-      "aria": "Lignes MONAD",
+      "aria": "Principes MONAD",
       "capture": {
-        "name": "Lunettes",
-        "text": "Casual et sport"
+        "name": "Technologie personnelle",
+        "text": "Faite pour vous accompagner."
       },
       "listen": {
-        "name": "Bracelet bien-être",
-        "text": "Au poignet"
+        "name": "Design conscient",
+        "text": "Forme et fonction en équilibre."
       },
       "ai": {
-        "name": "Bague",
-        "text": "À la main"
+        "name": "Bien-être connecté",
+        "text": "À l'unisson de votre rythme."
       },
       "further": {
-        "name": "Lancement",
-        "text": "Nous vous écrivons"
+        "name": "Intelligence appliquée",
+        "text": "La technologie pour le quotidien."
       }
     },
     "film": {
