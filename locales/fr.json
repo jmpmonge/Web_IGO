@@ -71,9 +71,20 @@
       "mask": "Pour le sport."
     },
     "essentials": {
-      "title": "La bague.",
-      "sub": "Assez petite pour la garder.",
-      "alt": "Bague MONAD"
+      "title": "Deux façons de prendre soin de soi.",
+      "sub": "Une bague et un bracelet : deux façons de garder la technologie près de soi.",
+      "alt": "Bague MONAD",
+      "ring": {
+        "label": "Bague",
+        "title": "La discrétion en plus.",
+        "text": "Une petite pièce pensée pour accompagner votre journée."
+      },
+      "band": {
+        "label": "Bracelet bien-être",
+        "title": "À votre rythme.",
+        "text": "Une façon simple de garder le bien-être au cœur de votre routine.",
+        "alt": "Bracelet bien-être noir tissé en boucle, sans écran visible"
+      }
     },
     "wellness": {
       "title": "Pour la main.",
@@ -144,8 +155,8 @@
       }
     },
     "about": {
-      "title": "Fait\npour rester.",
-      "sub": "Peu de pièces.\nLe même soin.",
+      "title": "Design précis.",
+      "sub": "La qualité dans chaque détail.\nUne technologie facile.",
       "cta": "Découvrir notre philosophie",
       "alt": "Bague et lunettes connectées MONAD sur un rebord de pierre face à un coucher de soleil sur la mer"
     },
@@ -483,8 +494,14 @@
       "title": "Lunettes MONAD, casual et sport",
       "description": "Lunettes intelligentes MONAD : une ligne casual pour la journée et une ligne sport. La vente n'est pas ouverte."
     },
-    "lead": "Deux lignes de lunettes.",
-    "h1": "Pour la journée\net pour bouger.",
+    "lead": "MONAD VISION",
+    "h1": "Une nouvelle façon\nde voir",
+    "sub": "Des lunettes intelligentes pour votre style de vie.",
+    "featureAi": "IA intégrée",
+    "featureCapture": "Capture haute qualité",
+    "featureAudio": "Audio immersif",
+    "tryLink": "Les essayer",
+    "modelsTitle": "Choisissez votre style",
     "casualTitle": "Casual",
     "sportTitle": "Sport",
     "imageAlt": "Personne avec des lunettes intelligentes dans une ville au coucher du soleil",
@@ -494,7 +511,24 @@
     "camAllow": "Autoriser la caméra",
     "camDenied": "Autorisez la caméra pour les essayer.",
     "casualText": "Pour les porter au quotidien.",
-    "sportText": "Un frontal plus fermé, pour bouger."
+    "sportText": "Un frontal plus fermé, pour bouger.",
+    "detailsCasual": "Voir les détails des lunettes Casual",
+    "detailsSport": "Voir les détails des lunettes Sport",
+    "detailClose": "Fermer les détails du produit",
+    "detailGallery": "Image du modèle",
+    "detailFeaturesTitle": "Fonctions et caractéristiques",
+    "detailCameraTitle": "Capturez vos moments",
+    "detailCameraText": "Caméra 13 MP · vidéo 1600 × 1200 à 30 fps",
+    "detailAiTitle": "Services d’IA",
+    "detailAiText": "Fonctions intelligentes intégrées",
+    "detailTranslateTitle": "Traduction",
+    "detailTranslateText": "Jusqu’à 164 langues",
+    "detailConnectTitle": "Connectivité",
+    "detailConnectText": "Wi‑Fi 6 · Bluetooth 5.4",
+    "detailAudioTitle": "Audio intégré",
+    "detailAudioText": "2 microphones · haut-parleurs intégrés",
+    "detailWaterTitle": "Résistance à l’eau",
+    "detailWaterText": "Indice IP à confirmer"
   },
   "wellness": {
     "meta": {

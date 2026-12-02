@@ -72,9 +72,20 @@
       "mask": "Para el deporte."
     },
     "essentials": {
-      "title": "El anillo.",
-      "sub": "Pequeño, para llevarlo puesto.",
-      "alt": "Anillo MONAD"
+      "title": "Dos formas de bienestar.",
+      "sub": "Anillo y pulsera: dos maneras de llevar la tecnología cerca.",
+      "alt": "Anillo MONAD",
+      "ring": {
+        "label": "Anillo",
+        "title": "Un gesto discreto.",
+        "text": "Una pieza pequeña, pensada para acompañar tu día."
+      },
+      "band": {
+        "label": "Pulsera de bienestar",
+        "title": "A tu ritmo.",
+        "text": "Una forma sencilla de tener el bienestar presente en tu rutina.",
+        "alt": "Pulsera negra tejida en forma de lazo, sin pantalla visible"
+      }
     },
     "wellness": {
       "title": "Para la mano.",
@@ -145,8 +156,8 @@
       }
     },
     "about": {
-      "title": "Hecho\npara quedarse.",
-      "sub": "Pocas piezas.\nEl mismo cuidado.",
+      "title": "Diseño preciso.",
+      "sub": "Calidad en cada detalle.\nTecnología fácil.",
       "cta": "Descubre nuestra filosofía",
       "alt": "Anillo y gafas sobre un saliente de piedra, frente al mar"
     },
@@ -484,10 +495,16 @@
       "title": "Gafas MONAD, casual y de deporte",
       "description": "Gafas inteligentes MONAD: una línea casual para el día y una línea deportiva. La venta todavía no está abierta."
     },
-    "lead": "Dos líneas de gafas.",
-    "h1": "Para el día\ny para moverte.",
+    "lead": "MONAD VISION",
+    "h1": "Una nueva forma\nde ver",
+    "sub": "Gafas inteligentes para tu estilo de vida.",
+    "featureAi": "IA integrada",
+    "featureCapture": "Captura de alta calidad",
+    "featureAudio": "Audio inmersivo",
+    "tryLink": "Pruébatelas",
+    "modelsTitle": "Elige tu estilo",
     "casualTitle": "Casual",
-    "sportTitle": "Deporte",
+    "sportTitle": "Sport",
     "imageAlt": "Persona con gafas inteligentes en una ciudad al atardecer",
     "cta": "Solicitar acceso anticipado",
     "camTitle": "Probar las gafas",
@@ -495,7 +512,24 @@
     "camAllow": "Permitir cámara",
     "camDenied": "Para probarlas hace falta permitir la cámara.",
     "casualText": "Para llevarlas en el día a día.",
-    "sportText": "Un frontal más cerrado, para moverte."
+    "sportText": "Un frontal más cerrado, para moverte.",
+    "detailsCasual": "Ver detalles de las gafas Casual",
+    "detailsSport": "Ver detalles de las gafas Sport",
+    "detailClose": "Cerrar ficha del producto",
+    "detailGallery": "Imagen del modelo",
+    "detailFeaturesTitle": "Funciones y características",
+    "detailCameraTitle": "Captura momentos",
+    "detailCameraText": "Cámara de 13 MP · vídeo 1600 × 1200 a 30 fps",
+    "detailAiTitle": "Servicios de IA",
+    "detailAiText": "Funciones inteligentes integradas",
+    "detailTranslateTitle": "Traducción",
+    "detailTranslateText": "En hasta 164 idiomas",
+    "detailConnectTitle": "Conectividad",
+    "detailConnectText": "Wi‑Fi 6 · Bluetooth 5.4",
+    "detailAudioTitle": "Audio integrado",
+    "detailAudioText": "2 micrófonos · altavoces integrados",
+    "detailWaterTitle": "Resistencia al agua",
+    "detailWaterText": "Grado IP por confirmar"
   },
   "wellness": {
     "meta": {

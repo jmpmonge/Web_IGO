@@ -98,25 +98,29 @@
   var onReduce = function () { if (reduce.matches) stopMotion(); };
   if (reduce.addEventListener) reduce.addEventListener('change', onReduce); else reduce.addListener(onReduce);
 
-  /* ---- Breathing band ring (inactive if [data-ring] is missing): turns -12° → 12°, lifts 20px → -20px and settles 0.96 → 1
-     with the scroll progress of its band, only while the band is in view. Transform only; no pinning; static with reduced motion. ---- */
+  /* ---- Wellness products follow the section's scroll progress only. Transform-only; static with reduced motion. ---- */
   var ring = document.querySelector('[data-ring]');
-  var ringBand = ring && (ring.closest('.scene') || ring.parentNode);
+  var band = document.querySelector('[data-band]');
+  var ringBand = (ring || band) && ((ring || band).closest('.scene') || (ring || band).parentNode);
   var ringIo = null, ringOn = false, ringTick = false;
   function ringFrame() {
     ringTick = false;
+    if (!ringBand) return;
     var vh = window.innerHeight;
     var r = ringBand.getBoundingClientRect();
     var p = Math.max(0, Math.min(1, 1 - (r.top + r.height / 2) / vh));    /* centre of the band: 0 at the bottom edge of the viewport · 1 at the top edge */
-    var s = Math.min(1, p * 2); s = 1 - (1 - s) * (1 - s);                    /* scale reaches 1 at mid-way, ease-out */
-    ring.style.transform = 'translate3d(0,' + (20 - 40 * p).toFixed(2) + 'px,0) rotate(' + (-12 + 24 * p).toFixed(2) + 'deg) scale(' + (0.96 + 0.04 * s).toFixed(4) + ')';
+    var y = (12 - 24 * p).toFixed(2);
+    var angle = (-5 + 10 * p).toFixed(2);
+    var motion = 'translate3d(0,' + y + 'px,0) rotate(' + angle + 'deg)';
+    if (ring) ring.style.transform = motion;
+    if (band) band.style.transform = motion;
   }
   function onRingScroll() {
     if (ringTick) return; ringTick = true;
     requestAnimationFrame(ringFrame);
   }
   function startRing() {
-    if (!ring || ringIo || reduce.matches || !('IntersectionObserver' in window)) return;
+    if ((!ring && !band) || ringIo || reduce.matches || !('IntersectionObserver' in window)) return;
     ringIo = new IntersectionObserver(function (entries) {
       var visible = entries[entries.length - 1].isIntersecting;
       if (visible && !ringOn) { ringOn = true; window.addEventListener('scroll', onRingScroll, { passive: true }); window.addEventListener('resize', onRingScroll, { passive: true }); onRingScroll(); }
@@ -131,8 +135,9 @@
     window.removeEventListener('scroll', onRingScroll);
     window.removeEventListener('resize', onRingScroll);
     if (ring) ring.style.removeProperty('transform');
+    if (band) band.style.removeProperty('transform');
   }
-  if (ring) {
+  if (ring || band) {
     startRing();
     var onReduceRing = function () { if (reduce.matches) stopRing(); else startRing(); };
     if (reduce.addEventListener) reduce.addEventListener('change', onReduceRing); else reduce.addListener(onReduceRing);

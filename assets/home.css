@@ -101,9 +101,9 @@
 .vband__sub{ margin-top:1rem; max-width:32rem; color:var(--c-muted); font-size:clamp(1.0625rem,.95rem + .5vw,1.3125rem); }
 .vband__cta{ margin-top:1.75rem; }
 .vband .hero__btn{ border-radius:999px; min-height:48px; padding:.75rem 1.5rem; }
-.vband__stage{ position:relative; margin-top:clamp(2rem,4vw,3rem); }
+.vband__stage{ position:relative; margin-top:clamp(2rem,4vw,3rem); margin-bottom:0; }
 .vband__stage img{ width:100%; height:auto; aspect-ratio:1983/793; }
-.band--vision .vband__stage img{ aspect-ratio:1280/720; object-fit:cover; }
+.band--vision .vband__stage img{ aspect-ratio:2.1/1; object-fit:cover; }
 .vband__stage::before{ content:""; position:absolute; z-index:1; inset:0 0 auto 0; height:24%; pointer-events:none; background:linear-gradient(to bottom,var(--c-warm),rgba(247,245,241,0)); }
 .vband__models{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:var(--gap); padding:1.5rem var(--gutter) 3rem; text-align:center; background:var(--c-warm); }
 .vband__name{ font-size:var(--fs-h3); font-weight:400; }
@@ -134,8 +134,8 @@
 @media (min-width:48em){
   /* headroom above the photo; the copy sits over it and the photo's pale sky */
   .band.vband{ padding-block:0; }
-  .vband__stage{ margin-top:0; padding-top:max(5.5vw,calc(13rem - 10vw)); background:var(--c-warm); }
-  .vband__stage::before{ top:max(5.5vw,calc(13rem - 10vw)); height:30%; }
+  .vband__stage{ margin-top:0; padding-top:clamp(3rem,4vw,4rem); background:var(--c-warm); }
+  .vband__stage::before{ top:clamp(3rem,4vw,4rem); height:30%; }
   .vband__head{ position:absolute; z-index:2; inset:clamp(1.75rem,2.6vw,3rem) 0 auto 0; }
   .vband .kicker{ margin-bottom:clamp(.5rem,1.1vw,1.25rem); }
   .vband .band__title{ font-size:clamp(2rem,4.2vw,3.75rem); }
@@ -172,37 +172,46 @@
 }
 
 
-/* ---------- Breathing band (Home, between Vision and Wellness): plain warm ground, one line and the ring; no photograph ----------
-   The ring turns and lifts slightly with the scroll progress of this band only (igo.js, transform only); static without JS or with reduced motion. */
-.band.rband{ position:relative; min-height:0; padding-block:clamp(4.5rem,14vh,7.5rem); background:var(--c-warm); overflow:hidden; text-align:center; }
-.rband__copy{ display:flex; flex-direction:column; align-items:center; }
+/* ---------- Open wellness pair: ring and band share one quiet, borderless stage ---------- */
+.band.rband{ position:relative; min-height:0; padding-block:clamp(.75rem,1.25vw,1.25rem); background:var(--c-warm); overflow:hidden; }
+.rband__copy{ display:flex; flex-direction:column; align-items:center; text-align:center; }
 .rband .band__title{ max-width:none; font-weight:300; letter-spacing:-.03em; font-size:clamp(2rem,1.2rem + 3.4vw,3.75rem); }
-.rband__sub{ margin-top:1rem; max-width:34rem; color:var(--c-muted); font-size:clamp(1.0625rem,.95rem + .5vw,1.3125rem); text-wrap:balance; }
-.rband__stage{ position:relative; width:min(66vw,27.5rem); margin:clamp(2.5rem,5vh,3.5rem) auto 0; }
-.rband__stage::after{ content:""; position:absolute; z-index:0; left:16%; right:16%; bottom:-2%; height:9%; pointer-events:none; border-radius:50%; background:radial-gradient(closest-side,rgba(20,27,36,.16),rgba(20,27,36,0)); }
-.rband__ring{ position:relative; z-index:1; width:100%; height:auto; aspect-ratio:1/1; transform-origin:50% 55%; }
-html.motion body.home .rband__ring{ will-change:transform; }
+.rband__sub{ margin-top:1rem; max-width:38rem; color:var(--c-muted); font-size:clamp(1.0625rem,.95rem + .5vw,1.3125rem); text-wrap:balance; }
+.rband__products{ display:grid; grid-template-columns:1fr; gap:2.25rem; margin-top:1.5rem; }
+.rband__product{ min-width:0; text-align:center; }
+.rband__stage{ position:relative; display:grid; place-items:center; width:min(100%,25rem); height:clamp(13rem,56vw,18rem); margin:0 auto .75rem; }
+.rband__stage::after{ content:""; position:absolute; z-index:0; left:17%; right:17%; bottom:3%; height:9%; pointer-events:none; border-radius:50%; background:radial-gradient(closest-side,rgba(20,27,36,.15),rgba(20,27,36,0)); }
+.rband__ring-art{ position:relative; z-index:1; display:block; width:52%; height:52%; transform-origin:50% 50%; }
+.rband__ring{ display:block; width:100%; height:100%; object-fit:contain; }
+.rband__ring-mark{ position:absolute; z-index:2; left:52%; top:28%; width:9%; height:auto; opacity:.74; transform:translate(-50%,-50%) rotate(30deg); pointer-events:none; }
+.rband__band-art{ position:relative; z-index:1; display:block; width:80%; height:80%; transform-origin:50% 50%; }
+.rband__band{ display:block; width:100%; height:100%; object-fit:contain; }
+.rband__stage--band{ width:min(100%,21rem); height:clamp(13rem,56vw,18rem); }
+.rband__product-copy{ max-width:26rem; margin-inline:auto; }
+.rband__eyebrow{ margin:0 0 .65rem; color:var(--c-muted); font-size:.75rem; font-weight:500; letter-spacing:.22em; text-transform:uppercase; }
+.rband__product-title{ margin:0; color:var(--c-ink); font-size:clamp(1.5rem,1.1rem + 1.2vw,2rem); font-weight:400; letter-spacing:-.025em; }
+.rband__product-text{ max-width:24rem; margin:.6rem auto 0; color:var(--c-muted); font-size:1rem; line-height:1.55; text-wrap:balance; }
+html.motion body.home .rband__ring-art{ will-change:transform; }
+html.motion body.home .rband__band-art{ will-change:transform; }
 @media (min-width:48em){
-  .band.rband{ padding-block:clamp(7rem,21vh,14rem); }
   .rband__sub{ margin-top:clamp(.75rem,1.2vw,1.25rem); }
+  .rband__products{ grid-template-columns:repeat(2,minmax(0,1fr)); align-items:start; gap:clamp(2rem,6vw,6rem); }
+  .rband__stage{ width:min(100%,27rem); height:clamp(17rem,24vw,21rem); margin-bottom:1rem; }
+  .rband__stage--band{ width:min(100%,23rem); height:clamp(17rem,24vw,21rem); }
 }
 
-
-/* Technology band reuses the Vision band layout on a white ground */
-.band.vband--tech{ background:var(--c-white); }
-.vband--tech .vband__stage::before{ background:linear-gradient(to bottom,var(--c-white),rgba(255,255,255,0)); }
-@media (min-width:48em){ .vband--tech .vband__stage{ background:var(--c-white); } }
 
 /* Each model sits on the photograph, centered under its own frame. */
 .band--vision .vband__photo{ position:relative; }
 .band--vision .vband__photo > img{ display:block; }
-.band--vision .vband__photo figcaption{ position:absolute; inset:0; margin:0; pointer-events:none; }
+.band--vision .vband__photo::after{ content:""; position:absolute; z-index:1; inset:auto 0 0; height:42%; pointer-events:none; background:linear-gradient(to bottom,transparent 0%,color-mix(in srgb,var(--c-warm) 5%,transparent) 18%,color-mix(in srgb,var(--c-warm) 24%,transparent) 42%,color-mix(in srgb,var(--c-warm) 62%,transparent) 72%,var(--c-warm) 84%); }
+.band--vision .vband__photo figcaption{ position:absolute; z-index:2; inset:0; margin:0; pointer-events:none; }
 .band--vision .vband__models{
   position:absolute; z-index:2; inset:0; display:block;
   margin:0; padding:0; background:none; pointer-events:none;
 }
 .band--vision .vband__models li{
-  position:absolute; top:73%; bottom:auto; transform:translateX(-50%);
+  position:absolute; top:78%; bottom:auto; transform:translateX(-50%);
   width:max-content; max-width:40%; margin:0; text-align:center; pointer-events:auto;
 }
 .band--vision .vband__models li:first-child{ left:22%; }
@@ -394,7 +403,7 @@ html.motion .cband__track{ scroll-behavior:smooth; }
 
 /* Configurable layout (scripts/site.json -> homeCards): heading titulo | etiqueta | ninguno, columns 2 | 3 | 4 on desktop */
 .visually-hidden{ position:absolute !important; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; border:0; }
-.band.cband{ padding-block:clamp(4.5rem,9vw,8rem) clamp(4.5rem,9vw,7.5rem); }
+.band.cband{ padding-block:clamp(2rem,4vw,3rem) clamp(4.5rem,9vw,7.5rem); }
 .band.cband--head-etiqueta{ padding-top:clamp(3.5rem,7vw,6rem); }
 .band.cband--head-ninguno{ padding-top:clamp(3rem,6vw,5rem); }
 .cband--head-ninguno .cband__head{ margin:0; }
@@ -434,6 +443,16 @@ html.motion .cband__track{ scroll-behavior:smooth; }
   margin:0; color:#fff; font-weight:400; letter-spacing:-.015em; line-height:1.15;
   font-size:clamp(1.375rem,1.1rem + .8vw,1.75rem);
   text-shadow:0 1px 12px rgba(0,0,0,.25);
+}
+.ccard--band{ background:#eee9e1; }
+.ccard--band .ccard__overlay{
+  background:linear-gradient(to bottom,rgba(238,233,225,.94),rgba(238,233,225,0));
+}
+.ccard--band .ccard__vtitle{
+  color:#17202a; text-shadow:none;
+  font-size:clamp(1.2rem,1.05rem + .45vw,1.42rem);
+  letter-spacing:-.035em;
+  white-space:nowrap;
 }
 .cband--video .ccard{ min-height:clamp(28rem, 72vw, 32rem); }
 @media (min-width:48em){ .cband--video .ccard{ min-height:0; aspect-ratio:3 / 4; } }
@@ -559,3 +578,26 @@ body.home #early-access{
 @media (prefers-reduced-motion:reduce){
   .xband__viewport{ scroll-behavior:auto; }
 }
+
+/* Home móvil y tablet: compactar la transición del carrusel a la sección siguiente. */
+@media (max-width:63.99em){
+  body.home .band.cband{ padding-bottom:1rem; }
+  body.home .band.pband{ padding-top:1rem; }
+
+  /* En móvil/tablet, fundido y textos permanecen anclados a la foto; se reserva debajo el espacio del CTA. */
+  body.home .band--vision .vband__photo{ margin-bottom:clamp(4.5rem,12vw,6rem); }
+  body.home .band--vision .vband__photo figcaption{
+    position:absolute; inset:0; z-index:2; margin:0; pointer-events:none;
+  }
+  body.home .band--vision .vband__models{
+    position:absolute; inset:0; display:block; margin:0; padding:0; background:transparent; pointer-events:none;
+  }
+  body.home .band--vision .vband__models li{
+    position:absolute; top:78%; bottom:auto; transform:translateX(-50%); width:max-content; max-width:40%; margin:0; text-align:center; pointer-events:auto;
+  }
+  body.home .band--vision .vband__models li:first-child{ left:22%; }
+  body.home .band--vision .vband__models li:last-child{ left:67%; }
+}
+
+/* Las flechas del carrusel quedan centradas bajo las tarjetas. */
+body.home .cband__nav{ justify-content:center; }

@@ -90,3 +90,112 @@ body.page--vision #models .glass-card__actions{ margin-top:1rem; gap:.625rem .75
 @media(max-width:47.99em){
   body.page--vision #models .glass-card__photo{ height:clamp(14rem,62vw,18rem); }
 }
+
+/* MONAD Vision landing: compact mobile-first composition based on the supplied reference. */
+body.page--vision main{ background:#fff; }
+body.page--vision .vision-showcase{ background:#fff; overflow:hidden; }
+body.page--vision .vision-showcase__inner{ display:flex; flex-direction:column; align-items:center; max-width:82rem; padding-block:clamp(1.5rem,4vw,3.5rem) clamp(2rem,4vw,3.5rem); text-align:center; }
+body.page--vision .vision-models__title{ margin:0 0 1rem; font-size:clamp(1.75rem,3.2vw,2.5rem); font-weight:550; }
+body.page--vision .vision-showcase__eyebrow{ display:flex; align-items:center; justify-content:center; gap:clamp(.85rem,2.4vw,2rem); margin:0 0 clamp(1.25rem,3vw,2rem); font-size:clamp(.8rem,1.3vw,1.15rem); font-weight:650; letter-spacing:.34em; line-height:1.2; }
+body.page--vision .vision-showcase__eyebrow span{ width:clamp(2.5rem,9vw,6.8rem); height:4px; background:#1235e8; border-radius:999px; }
+body.page--vision .vision-showcase__title{ max-width:14ch; font-size:clamp(2.65rem,6.8vw,5.25rem); font-weight:600; line-height:.98; letter-spacing:-.045em; }
+body.page--vision .vision-showcase__line{ display:block; }
+body.page--vision .vision-showcase__sub{ margin-top:1rem; color:#52596b; font-size:clamp(1.05rem,2.5vw,1.8rem); line-height:1.35; }
+body.page--vision .vision-showcase__cta{ display:inline-flex; align-items:center; justify-content:center; gap:clamp(.75rem,2vw,1.5rem); min-height:clamp(3.35rem,6vw,4.5rem); margin-top:clamp(1.5rem,4vw,2.6rem); padding:.75rem clamp(1.4rem,4vw,3rem); color:#fff; background:#122fda; border:1px solid #122fda; border-radius:999px; box-shadow:0 5px 15px rgba(18,47,218,.12); font-size:clamp(1rem,2vw,1.65rem); font-weight:520; line-height:1.1; text-decoration:none; }
+body.page--vision .vision-showcase__cta:hover{ background:#0b27c4; }
+body.page--vision .vision-showcase__cta span{ font-size:1.35em; line-height:.7; }
+body.page--vision .vision-models{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); align-items:start; gap:clamp(.5rem,3vw,2.25rem); width:100%; margin:clamp(1.5rem,3.5vw,3rem) 0 0; }
+body.page--vision .vision-models .glass-card{ min-width:0; }
+body.page--vision #models .glass-card__image-button .glass-card__photo{ display:block; width:100%; height:clamp(9rem,29vw,20rem); flex:none; aspect-ratio:auto; overflow:hidden; border-radius:0; background:#fff; }
+body.page--vision #models .glass-card__photo img{ width:100%; height:100%; object-fit:contain; object-position:center; }
+/* Both model images use the same fixed stage and contain rule so their frames share one baseline. */
+body.page--vision #models .glass-card__photo--sport img{ transform:none; object-fit:contain; object-position:center; }
+body.page--vision .vision-models .page-item__name{ margin:.5rem 0 .75rem; font-size:clamp(1.15rem,2.5vw,2rem); font-weight:560; }
+body.page--vision .vision-models .glass-card__try{ display:inline-flex; align-items:center; justify-content:center; gap:.55rem; min-height:42px; padding:.45rem clamp(.8rem,2.5vw,1.65rem); color:#1235d9; background:#fff; border:1.5px solid #1235d9; border-radius:999px; font-size:clamp(.82rem,1.7vw,1.25rem); font-weight:500; line-height:1.1; white-space:nowrap; }
+body.page--vision .vision-models .glass-card__try:hover{ color:#fff; background:#1235d9; }
+body.page--vision .vision-models .glasses-icon{ display:inline-flex; width:clamp(1.25rem,2vw,1.65rem); flex:0 0 auto; }
+body.page--vision .vision-models .glasses-icon svg{ width:100%; height:auto; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+body.page--vision .vision-benefits{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); width:100%; margin:clamp(2rem,5vw,4rem) 0 0; }
+body.page--vision .vision-benefits li{ display:flex; flex-direction:column; align-items:center; justify-content:center; gap:.45rem; min-width:0; padding-inline:clamp(.4rem,2vw,1.5rem); font-size:clamp(.75rem,1.7vw,1.35rem); line-height:1.25; }
+body.page--vision .vision-benefits li+li{ border-left:1px solid #d8dbe2; }
+body.page--vision .vision-benefits svg{ width:clamp(1.5rem,2.5vw,2rem); height:clamp(1.5rem,2.5vw,2rem); fill:none; stroke:#101010; stroke-width:2.5; stroke-linecap:round; stroke-linejoin:round; }
+body.page--vision #camara-aviso{ margin-top:1.25rem; }
+body.page--vision .vision-photo-hero{ min-height:clamp(38rem,86svh,54rem); background:#111923; }
+body.page--vision .vision-photo-hero .hero__media .hero__image{ object-position:50% 25%; }
+body.page--vision .vision-photo-hero .hero__copy{ position:relative; width:100%; padding-block:0 clamp(3rem,8vh,5rem); color:#fff; }
+body.page--vision .vision-photo-hero .hero__copy-inner{ width:fit-content; max-width:min(100%,36rem); margin-left:auto; margin-right:clamp(0rem,3vw,3rem); text-align:left; }
+body.page--vision .vision-photo-hero .hero__copy-inner::before{ content:none; }
+body.page--vision .vision-photo-hero .hero__kicker,
+body.page--vision .vision-photo-hero .hero__title,
+body.page--vision .vision-photo-hero .hero__sub{ color:#fff; }
+body.page--vision .vision-photo-hero .hero__title{ max-width:11ch; font-size:clamp(3rem,6.2vw,5.75rem); }
+body.page--vision .vision-photo-hero .hero__sub{ max-width:26ch; }
+body.page--vision .vision-photo-hero .hero__actions{ margin-top:1.6rem; }
+@media(min-width:48em){
+  body.page--vision .vision-photo-hero{ min-height:clamp(40rem,82svh,54rem); align-items:center; }
+  body.page--vision .vision-photo-hero .hero__media::after{ content:""; background:linear-gradient(90deg,rgba(17,25,35,0) 28%,rgba(17,25,35,.12) 48%,rgba(17,25,35,.66) 100%); }
+  body.page--vision .vision-photo-hero .hero__media .hero__image{ object-position:50% 25%; }
+  body.page--vision .vision-photo-hero .hero__copy{ padding-block:calc(var(--hero-nav-h) + 1.5rem) 2rem; }
+}
+@media(max-width:47.99em){
+  body.page--vision .vision-photo-hero{ min-height:clamp(40rem,88svh,52rem); }
+  body.page--vision .vision-photo-hero .hero__media::after{ background:linear-gradient(180deg,rgba(17,25,35,0) 34%,rgba(17,25,35,.2) 53%,rgba(17,25,35,.82) 100%); }
+  body.page--vision .vision-photo-hero .hero__copy{ padding-block:0 2.5rem; }
+  body.page--vision .vision-photo-hero .hero__copy-inner{ width:100%; max-width:none; margin:0; text-align:center; }
+  body.page--vision .vision-photo-hero .hero__title{ max-width:none; font-size:clamp(2.8rem,11vw,4.2rem); }
+  body.page--vision .vision-photo-hero .hero__sub{ margin-inline:auto; }
+  body.page--vision .vision-photo-hero .hero__actions{ display:flex; justify-content:center; }
+}
+@media(min-width:48em){
+  body.page--vision .vision-showcase__inner{ padding:clamp(.85rem,1.6vw,1.25rem) clamp(2rem,5vw,5rem) clamp(1.25rem,2vw,1.65rem); }
+  body.page--vision .vision-models__title{ margin-bottom:0; font-size:clamp(2.4rem,3.8vw,3rem); }
+  body.page--vision .vision-models{ margin-top:.45rem; }
+  body.page--vision .vision-models .page-item__name{ margin:.15rem 0 .5rem; }
+  body.page--vision .vision-models{ gap:clamp(2rem,5vw,5rem); max-width:70rem; }
+  body.page--vision #models .glass-card__photo{ height:clamp(15rem,29vw,20rem); }
+  body.page--vision .vision-benefits{ max-width:66rem; }
+}
+@media(max-width:360px){
+  body.page--vision .vision-showcase__inner{ padding-inline:1rem; }
+  body.page--vision .vision-showcase__eyebrow{ letter-spacing:.24em; }
+  body.page--vision .vision-models .glass-card__try{ gap:.4rem; padding-inline:.55rem; font-size:.75rem; }
+}
+
+/* Product detail opened from a model image. Copy stays live HTML; icons are separate inline SVGs. */
+body.page--vision .glass-card__image-button{ display:block; width:100%; padding:0; color:inherit; background:none; border:0; cursor:pointer; }
+body.page--vision .glass-card__image-button:focus-visible{ outline:3px solid #1235d9; outline-offset:3px; border-radius:10px; }
+body.page--vision .vision-detail{ position:fixed; inset:0; width:min(94vw,86rem); max-width:none; max-height:min(96svh,58rem); margin:auto; padding:0; overflow:auto; color:var(--c-ink); background:#fff; border:1px solid rgba(20,27,36,.12); border-radius:1.25rem; box-shadow:0 24px 80px rgba(10,18,30,.28); }
+body.page--vision .vision-detail::backdrop{ background:rgba(13,20,30,.58); backdrop-filter:blur(3px); }
+body.page--vision .vision-detail__layout{ display:grid; grid-template-columns:minmax(0,1.42fr) minmax(20rem,.9fr); gap:clamp(1.25rem,3vw,3rem); min-height:100%; padding:clamp(1rem,2vw,2rem); }
+body.page--vision .vision-detail__close{ position:absolute; z-index:2; top:.75rem; right:.75rem; display:grid; place-items:center; width:2.6rem; height:2.6rem; padding:0; color:var(--c-ink); background:rgba(255,255,255,.92); border:1px solid rgba(20,27,36,.12); border-radius:50%; font:inherit; font-size:1.8rem; line-height:1; cursor:pointer; }
+body.page--vision .vision-detail__gallery{ display:flex; flex-direction:column; min-width:0; }
+body.page--vision .vision-detail__trybar{ display:flex; justify-content:center; margin:0 0 clamp(.75rem,2vw,1.5rem); }
+body.page--vision .vision-detail__try{ display:inline-flex; align-items:center; justify-content:center; gap:.65rem; min-height:3rem; padding:.55rem 1.25rem; color:#1235d9; background:#fff; border:1.5px solid #d5d9e3; border-radius:999px; font:inherit; font-weight:600; cursor:pointer; }
+body.page--vision .vision-detail__try .glasses-icon{ display:inline-flex; width:1.5rem; }
+body.page--vision .vision-detail__try .glasses-icon svg{ width:100%; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+body.page--vision .vision-detail__image-wrap{ display:grid; place-items:center; flex:1; min-height:20rem; overflow:hidden; background:#fff; }
+body.page--vision .vision-detail__image{ display:block; width:100%; max-height:65svh; object-fit:contain; object-position:center; }
+body.page--vision .vision-detail__panel{ display:flex; flex-direction:column; min-width:0; padding:clamp(1rem,1.8vw,1.5rem); background:#fbfaf8; border:1px solid #e8e4de; border-radius:1rem; }
+body.page--vision .vision-detail__eyebrow{ margin:0 0 .45rem; color:#1235d9; font-size:.75rem; font-weight:650; letter-spacing:.18em; text-transform:uppercase; }
+body.page--vision .vision-detail__panel h2{ margin:0; font-size:clamp(2rem,4vw,3rem); font-weight:520; line-height:1.05; }
+body.page--vision .vision-detail__intro{ margin:.55rem 0 .85rem; color:var(--c-muted); font-size:1rem; line-height:1.4; }
+body.page--vision .vision-detail__features-title{ margin:0 0 .35rem; padding-top:.9rem; border-top:1px solid #dcdfe5; font-size:1rem; font-weight:650; }
+body.page--vision .vision-detail__features{ display:grid; gap:0; margin:0; padding:0; list-style:none; }
+body.page--vision .vision-detail__features li{ display:grid; grid-template-columns:2rem minmax(0,1fr); align-items:center; gap:.7rem; min-width:0; padding:.55rem 0; border-bottom:1px solid #e5e6e9; text-align:left; }
+body.page--vision .vision-detail__features svg{ width:1.65rem; height:1.65rem; fill:none; stroke:#1235d9; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+body.page--vision .vision-detail__features span{ display:flex; flex-direction:column; gap:.12rem; min-width:0; }
+body.page--vision .vision-detail__features strong{ font-size:.93rem; font-weight:620; line-height:1.25; }
+body.page--vision .vision-detail__features small{ color:var(--c-muted); font-size:.82rem; line-height:1.35; }
+body.page--vision .vision-detail__access{ display:flex; align-items:center; justify-content:center; gap:.7rem; min-height:3.25rem; margin-top:auto; padding:.65rem 1rem; color:#fff; background:#244f70; border:1px solid #244f70; border-radius:999px; font-size:.98rem; font-weight:600; text-align:center; text-decoration:none; }
+body.page--vision .vision-detail__access:hover{ background:#193d59; }
+body.page--vision .vision-detail__access span{ font-size:1.3em; line-height:.7; }
+@media(max-width:47.99em){
+  body.page--vision .vision-detail{ inset:0; width:100vw; height:100dvh; max-height:100dvh; border:0; border-radius:0; }
+  body.page--vision .vision-detail__layout{ grid-template-columns:minmax(0,1fr); gap:1rem; padding:4rem 1rem 1rem; }
+  body.page--vision .vision-detail__trybar{ justify-content:center; margin-bottom:.5rem; }
+  body.page--vision .vision-detail__image-wrap{ min-height:0; height:clamp(12rem,35svh,20rem); }
+  body.page--vision .vision-detail__image{ max-height:100%; }
+  body.page--vision .vision-detail__panel{ padding:1.1rem; }
+  body.page--vision .vision-detail__panel h2{ font-size:2rem; }
+  body.page--vision .vision-detail__intro{ margin-bottom:.8rem; }
+}

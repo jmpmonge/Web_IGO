@@ -141,7 +141,7 @@ section[tabindex="-1"]:focus{ outline:none; }
 .hero :focus-visible{ outline-color:var(--c-white); }
 
 /* ---------- 2 Vision / 3 Wellness (Option A: same structure, same weight) ---------- */
-.band--vision{ min-height:110vh; }
+.band--vision{ min-height:0; }
 .band--wellness{ min-height:100vh; }
 @media (max-width:47.99em){ .band--vision,.band--wellness{ min-height:0; } }
 .band--vision{ background:var(--c-warm); }

@@ -23,6 +23,7 @@
 <script src="{{root}}assets/lang.js" defer></script>
 <script src="{{root}}assets/early-access.js" defer></script>
 <script src="{{root}}assets/acceso.js" defer></script>
+<script src="{{root}}assets/vision-detail.js" defer></script>
 {{analytics}}
 </head>
 <body class="page page--vision">
@@ -55,7 +56,7 @@
 
 <main id="main" tabindex="-1">
   <article aria-labelledby="page-title">
-    <section class="hero hero--vision" aria-labelledby="page-title">
+    <section class="hero hero--vision vision-photo-hero" aria-labelledby="page-title">
       <div class="hero__media">
         <picture>
           <source media="(max-width:47.99em), (orientation:portrait)" srcset="{{root}}assets/images/images_igo/vision_hero_full_mobile.webp" type="image/webp">
@@ -64,45 +65,74 @@
         </picture>
       </div>
       <div class="wrap hero__copy">
-       <div class="hero__copy-inner">
-        <p class="d-150 hero__kicker" data-hero-in>{{vision.lead}}</p>
-        <h1 id="page-title" class="d-250 hero__title" data-hero-in>{{lines:vision.h1|hero__line}}</h1>
-        <p class="d-450 hero__sub" data-hero-in>{{home.vision.sub}}</p>
-        <div class="d-650 hero__actions" data-hero-in>
-          <a class="hero__btn" href="#models">{{home.vision.cta}} <span aria-hidden="true">→</span></a>
+        <div class="hero__copy-inner">
+          <p class="hero__kicker">{{vision.lead}}</p>
+          <h1 id="page-title" class="hero__title">{{lines:vision.h1|hero__line}}</h1>
+          <p class="hero__sub">{{vision.sub}}</p>
+          <div class="hero__actions">
+            <a class="hero__btn" href="{{link:home}}#early-access" data-acceso>{{vision.cta}} <span aria-hidden="true">→</span></a>
+          </div>
         </div>
-       </div>
       </div>
     </section>
 
-    <section id="models" class="page-section" aria-labelledby="models-title">
-      <div class="wrap">
-        <h2 id="models-title" class="page-section__title">{{vision.lead}}</h2>
-        <ul class="page-grid page-grid--2 glass-grid" role="list">
-          <li class="glass-card">
-            <div class="glass-card__photo"><img src="{{root}}assets/images/monad-home/casual.jpg" alt="{{home.landing.casualAlt}}" width="1536" height="1024" loading="lazy" decoding="async"></div>
+    <section class="vision-showcase" aria-labelledby="models-title">
+      <div class="wrap vision-showcase__inner">
+        <h2 id="models-title" class="vision-models__title">{{vision.modelsTitle}}</h2>
+        <ul id="models" class="vision-models" role="list" aria-label="{{vision.lead}}">
+          <li class="glass-card" data-product-card="casual" data-model-title="{{vision.casualTitle}}" data-model-description="{{vision.casualText}}" data-model-interest="vision_casual">
+            <button class="glass-card__image-button" type="button" data-product-detail="casual" aria-label="{{vision.detailsCasual}}">
+              <span class="glass-card__photo"><img src="{{root}}assets/images/monad-home/casual.jpg" alt="{{home.landing.casualAlt}}" width="1536" height="1024" fetchpriority="high" decoding="async"></span>
+            </button>
             <h3 class="page-item__name">{{vision.casualTitle}}</h3>
-            <p>{{vision.casualText}}</p>
-            <div class="glass-card__actions">
-              <button class="hero__btn" type="button" data-acceso data-producto="vision_casual">{{cta.request}} <span aria-hidden="true">→</span></button>
-              <button class="glass-card__try" type="button" data-probar="{{root}}probador/index.html?modelo=vision&lang={{lang}}&camara=1" data-cam-denied="{{vision.camDenied}}">{{sale.tryLink}}</button>
-            </div>
+            <button class="glass-card__try" type="button" data-probar="{{root}}probador/index.html?modelo=vision&lang={{lang}}&camara=1" data-cam-denied="{{vision.camDenied}}"><span class="glasses-icon" aria-hidden="true"><svg viewBox="0 0 40 20"><path d="M2 5c5-2 11-2 16 0l-1 8c-.4 3-2 5-6 5H8c-3 0-5-2-5-5L2 5Zm36 0c-5-2-11-2-16 0l1 8c.4 3 2 5 6 5h3c3 0 5-2 5-5l1-8ZM17 7h6"/></svg></span>{{vision.tryLink}}</button>
           </li>
-          <li class="glass-card">
-            <div class="glass-card__photo glass-card__photo--sport"><img src="{{root}}assets/images/monad-home/sport.jpg" alt="{{home.landing.sportAlt}}" width="1280" height="720" loading="lazy" decoding="async"></div>
+          <li class="glass-card" data-product-card="sport" data-model-title="{{vision.sportTitle}}" data-model-description="{{vision.sportText}}" data-model-interest="vision_sport">
+            <button class="glass-card__image-button" type="button" data-product-detail="sport" aria-label="{{vision.detailsSport}}">
+              <span class="glass-card__photo glass-card__photo--sport"><img src="{{root}}assets/images/monad-home/sport.jpg" alt="{{home.landing.sportAlt}}" width="1280" height="720" loading="lazy" decoding="async"></span>
+            </button>
             <h3 class="page-item__name">{{vision.sportTitle}}</h3>
-            <p>{{vision.sportText}}</p>
-            <div class="glass-card__actions">
-              <button class="hero__btn" type="button" data-acceso data-producto="vision_sport">{{cta.request}} <span aria-hidden="true">→</span></button>
-              <button class="glass-card__try" type="button" data-probar="{{root}}probador/index.html?modelo=shield&lang={{lang}}&camara=1" data-cam-denied="{{vision.camDenied}}">{{sale.tryLink}}</button>
-            </div>
+            <button class="glass-card__try" type="button" data-probar="{{root}}probador/index.html?modelo=shield&lang={{lang}}&camara=1" data-cam-denied="{{vision.camDenied}}"><span class="glasses-icon" aria-hidden="true"><svg viewBox="0 0 40 20"><path d="M2 5c5-2 11-2 16 0l-1 8c-.4 3-2 5-6 5H8c-3 0-5-2-5-5L2 5Zm36 0c-5-2-11-2-16 0l1 8c.4 3 2 5 6 5h3c3 0 5-2 5-5l1-8ZM17 7h6"/></svg></span>{{vision.tryLink}}</button>
           </li>
         </ul>
         <p class="glass-cam" id="camara-aviso" role="status" hidden></p>
+
+        <ul class="vision-benefits" role="list">
+          <li><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="11" y="11" width="26" height="26" rx="4"/><path d="M18 3v8m12-8v8M18 37v8m12-8v8M3 18h8m-8 12h8m26-12h8m-8 12h8M18 18h12v12H18z"/></svg><span>{{vision.featureAi}}</span></li>
+          <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 16h7l4-5h10l4 5h7a3 3 0 0 1 3 3v19a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3V19a3 3 0 0 1 3-3Z"/><circle cx="24" cy="27" r="8"/></svg><span>{{vision.featureCapture}}</span></li>
+          <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 22v4m7-11v18m7-25v32m7-19v6m7-16v26m7-17v8m7-13v18"/></svg><span>{{vision.featureAudio}}</span></li>
+        </ul>
       </div>
     </section>
   </article>
 </main>
+
+<dialog class="vision-detail" id="vision-detail" aria-labelledby="vision-detail-title">
+  <button class="vision-detail__close" type="button" data-detail-close aria-label="{{vision.detailClose}}"><span aria-hidden="true">×</span></button>
+  <div class="vision-detail__layout">
+    <section class="vision-detail__gallery" aria-label="{{vision.detailGallery}}">
+      <div class="vision-detail__trybar">
+        <button class="vision-detail__try" type="button" data-detail-try data-probar="" data-cam-denied="{{vision.camDenied}}"><span class="glasses-icon" aria-hidden="true"><svg viewBox="0 0 40 20"><path d="M2 5c5-2 11-2 16 0l-1 8c-.4 3-2 5-6 5H8c-3 0-5-2-5-5L2 5Zm36 0c-5-2-11-2-16 0l1 8c.4 3 2 5 6 5h3c3 0 5-2 5-5l1-8ZM17 7h6"/></svg></span>{{vision.tryLink}}</button>
+      </div>
+      <div class="vision-detail__image-wrap"><img class="vision-detail__image" data-detail-image src="{{root}}assets/images/monad-home/casual.jpg" alt="{{home.landing.casualAlt}}" width="1536" height="1024"></div>
+    </section>
+    <section class="vision-detail__panel" aria-labelledby="vision-detail-title">
+      <p class="vision-detail__eyebrow">{{vision.lead}}</p>
+      <h2 id="vision-detail-title" data-detail-title>{{vision.casualTitle}}</h2>
+      <p class="vision-detail__intro" data-detail-description>{{vision.casualText}}</p>
+      <h3 class="vision-detail__features-title">{{vision.detailFeaturesTitle}}</h3>
+      <ul class="vision-detail__features" role="list">
+        <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 16h7l4-5h10l4 5h7a3 3 0 0 1 3 3v19a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3V19a3 3 0 0 1 3-3Z"/><circle cx="24" cy="27" r="8"/></svg><span><strong>{{vision.detailCameraTitle}}</strong><small>{{vision.detailCameraText}}</small></span></li>
+        <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4 28 18 42 23 28 28 24 43 19 28 5 23 19 18Z"/></svg><span><strong>{{vision.detailAiTitle}}</strong><small>{{vision.detailAiText}}</small></span></li>
+        <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19"/><path d="M5 24h38M24 5c6 6 9 12 9 19s-3 14-9 19c-6-5-9-12-9-19s3-13 9-19Z"/></svg><span><strong>{{vision.detailTranslateTitle}}</strong><small>{{vision.detailTranslateText}}</small></span></li>
+        <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 18a23 23 0 0 1 32 0M14 25a14 14 0 0 1 20 0m-14 7a5 5 0 0 1 8 0m-4 8h.01"/></svg><span><strong>{{vision.detailConnectTitle}}</strong><small>{{vision.detailConnectText}}</small></span></li>
+        <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="m18 8 17 16-17 16V8Zm0 16 17-16M18 24l17 16"/></svg><span><strong>{{vision.detailAudioTitle}}</strong><small>{{vision.detailAudioText}}</small></span></li>
+        <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5s14 15 14 25a14 14 0 0 1-28 0C10 20 24 5 24 5Z"/><path d="M18 32c1 3 3 4 6 4"/></svg><span><strong>{{vision.detailWaterTitle}}</strong><small>{{vision.detailWaterText}}</small></span></li>
+      </ul>
+      <a class="vision-detail__access" href="{{link:home}}#early-access" data-acceso data-detail-access data-producto="vision_casual">{{vision.cta}} <span aria-hidden="true">→</span></a>
+    </section>
+  </div>
+</dialog>
 
 <dialog id="acceso" class="acceso" aria-labelledby="ea-title">
   <div class="acceso__bar">

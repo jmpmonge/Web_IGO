@@ -91,7 +91,7 @@
     </div>
     <figure class="vband__stage" data-motion="visual">
       <div class="vband__photo">
-        <img src="{{root}}assets/images/monad-home/gafas.jpg" alt="{{home.vision.alt}}" width="1280" height="720" loading="lazy" decoding="async">
+        <img src="{{root}}assets/images/monad-home/gafas-home-alineadas.png" alt="{{home.vision.alt}}" width="1774" height="887" loading="lazy" decoding="async">
         <figcaption>
           <ul class="vband__models" role="list">
             <li>
@@ -100,7 +100,7 @@
               <button class="vband__try" type="button" data-probar="{{root}}probador/index.html?modelo=vision&amp;lang={{lang}}&amp;camara=1" data-cam-denied="{{vision.camDenied}}">{{home.landing.try}}</button>
             </li>
             <li>
-              <h3 class="vband__name">{{sale.mask}}</h3>
+              <h3 class="vband__name">{{vision.sportTitle}}</h3>
               <p class="vband__desc">{{home.vision.mask}}</p>
               <button class="vband__try" type="button" data-probar="{{root}}probador/index.html?modelo=shield&amp;lang={{lang}}&amp;camara=1" data-cam-denied="{{vision.camDenied}}">{{home.landing.try}}</button>
             </li>
@@ -116,24 +116,35 @@
       <h2 id="essentials-title" class="band__title rband__title">{{home.essentials.title}}</h2>
       <p class="rband__sub">{{home.essentials.sub}}</p>
     </div>
-    <div class="rband__stage" data-motion="visual">
-      <img class="rband__ring" data-ring src="{{root}}assets/images/images_igo/anillo_recorte-600.webp" srcset="{{root}}assets/images/images_igo/anillo_recorte-600.webp 600w, {{root}}assets/images/images_igo/anillo_recorte-1000.webp 1000w" sizes="(min-width:48em) 27.5rem, 66vw" alt="{{home.essentials.alt}}" width="1000" height="1000" loading="lazy" decoding="async">
+    <div class="wrap rband__products" data-motion="visual">
+      <article class="rband__product rband__product--ring" aria-labelledby="ring-product-title">
+        <div class="rband__stage rband__stage--ring">
+          <div class="rband__ring-art" data-ring>
+            <img class="rband__ring" src="{{root}}assets/images/images_igo/anillo_monad.webp" alt="{{home.essentials.alt}}" width="1254" height="1254" loading="lazy" decoding="async">
+            <img class="rband__ring-mark" src="{{root}}assets/monad/MONAD/svg/monad-simbolo-negro-transparente.svg" alt="" aria-hidden="true" width="162" height="162">
+          </div>
+        </div>
+        <div class="rband__product-copy">
+          <p class="rband__eyebrow">{{home.essentials.ring.label}}</p>
+          <h3 id="ring-product-title" class="rband__product-title">{{home.essentials.ring.title}}</h3>
+          <p class="rband__product-text">{{home.essentials.ring.text}}</p>
+        </div>
+      </article>
+      <article class="rband__product rband__product--band" aria-labelledby="band-product-title">
+        <div class="rband__stage rband__stage--band">
+          <div class="rband__band-art" data-band>
+            <img class="rband__band" src="{{root}}assets/images/images_igo/pulsera_wellness.webp" alt="{{home.essentials.band.alt}}" width="1050" height="1024" loading="lazy" decoding="async">
+          </div>
+        </div>
+        <div class="rband__product-copy">
+          <p class="rband__eyebrow">{{home.essentials.band.label}}</p>
+          <h3 id="band-product-title" class="rband__product-title">{{home.essentials.band.title}}</h3>
+          <p class="rband__product-text">{{home.essentials.band.text}}</p>
+        </div>
+      </article>
     </div>
   </section>
-  <!-- 4 · Technology -->
-  <section id="technology" class="scene band band--tech vband vband--tech" aria-labelledby="tech-title" tabindex="-1">
-    <div class="wrap vband__head" data-motion="text">
-      <p class="kicker">{{nav.technology}}</p>
-      <h2 id="tech-title" class="band__title">{{home.tech.title}}</h2>
-      <p class="vband__sub">{{home.tech.sub}}</p>
-      <p class="vband__cta"><a class="hero__btn" href="#early-access">{{cta.request}} <span aria-hidden="true">→</span></a></p>
-    </div>
-    <figure class="vband__stage" data-motion="visual">
-      <img src="{{root}}assets/images/images_igo/technology_band.webp" alt="{{home.tech.alt}}" width="1983" height="793" loading="lazy" decoding="async">
-    </figure>
-  </section>
-
-  <!-- 4b · Ecosystem cards: Apple-style horizontal carousel -->
+  <!-- 4 · Ecosystem cards -->
   <section id="ecosystem" class="scene band cband cband--cols-{{cards:columns}} cband--head-{{cards:heading}} cband--{{cards:style}}" aria-labelledby="cards-title" tabindex="-1">
     <div class="wrap cband__head" data-motion="text">
       <h2 id="cards-title" class="{{cards:headClass}}">{{cards:headText}}</h2>
@@ -236,9 +247,9 @@
         </article>
         {{/vcard:sensores}}
         {{#vcard:app}}
-        <article class="ccard ccard--video">
-          <video class="ccard__video" muted loop playsinline preload="none" disablepictureinpicture aria-hidden="true" tabindex="-1" data-card-video poster="{{root}}assets/videos/card_pulsera-poster.webp">
-            <source src="{{root}}assets/videos/card_pulsera.mp4" type="video/mp4">
+        <article class="ccard ccard--video ccard--band">
+          <video class="ccard__video" muted loop playsinline preload="none" disablepictureinpicture aria-hidden="true" tabindex="-1" data-card-video poster="{{root}}assets/videos/card_pulsera_monad-poster.webp">
+            <source src="{{root}}assets/videos/card_pulsera_monad.mp4" type="video/mp4">
           </video>
           <div class="ccard__overlay">
             <h3 class="ccard__vtitle">{{home.vcards.app.title}}</h3>

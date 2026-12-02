@@ -71,9 +71,20 @@
       "mask": "For sport."
     },
     "essentials": {
-      "title": "The ring.",
-      "sub": "Small enough to keep on.",
-      "alt": "MONAD ring"
+      "title": "Two ways to feel well.",
+      "sub": "A ring and a band: two ways to keep technology close.",
+      "alt": "MONAD ring",
+      "ring": {
+        "label": "Ring",
+        "title": "Quiet by design.",
+        "text": "A small piece, made to accompany your day."
+      },
+      "band": {
+        "label": "Wellness band",
+        "title": "At your pace.",
+        "text": "A simple way to keep wellbeing in your everyday routine.",
+        "alt": "Black woven wellness band in a loop, with no visible display"
+      }
     },
     "wellness": {
       "title": "For the hand.",
@@ -144,8 +155,8 @@
       }
     },
     "about": {
-      "title": "Made\nto stay.",
-      "sub": "Few pieces.\nThe same care.",
+      "title": "Precise design.",
+      "sub": "Quality in every detail.\nTechnology made easy.",
       "cta": "Discover our philosophy",
       "alt": "Ring and glasses on a stone ledge by the sea"
     },
@@ -483,8 +494,14 @@
       "title": "MONAD glasses, casual and sport",
       "description": "MONAD smart glasses: a casual line for the day and a sport line. Sales are not open yet."
     },
-    "lead": "Two lines of glasses.",
-    "h1": "For the day\nand for movement.",
+    "lead": "MONAD VISION",
+    "h1": "A new way\nto see",
+    "sub": "Smart glasses for your lifestyle.",
+    "featureAi": "Integrated AI",
+    "featureCapture": "High-quality capture",
+    "featureAudio": "Immersive audio",
+    "tryLink": "Try them on",
+    "modelsTitle": "Choose your style",
     "casualTitle": "Casual",
     "sportTitle": "Sport",
     "imageAlt": "Person wearing smart glasses in a city at sunset",
@@ -494,7 +511,24 @@
     "camAllow": "Allow camera",
     "camDenied": "Allow the camera to try them on.",
     "casualText": "For wearing through the day.",
-    "sportText": "A more enclosed front, for movement."
+    "sportText": "A more enclosed front, for movement.",
+    "detailsCasual": "View Casual glasses details",
+    "detailsSport": "View Sport glasses details",
+    "detailClose": "Close product details",
+    "detailGallery": "Model image",
+    "detailFeaturesTitle": "Features and functions",
+    "detailCameraTitle": "Capture moments",
+    "detailCameraText": "13 MP camera · 1600 × 1200 video at 30 fps",
+    "detailAiTitle": "AI services",
+    "detailAiText": "Integrated smart features",
+    "detailTranslateTitle": "Translation",
+    "detailTranslateText": "Up to 164 languages",
+    "detailConnectTitle": "Connectivity",
+    "detailConnectText": "Wi‑Fi 6 · Bluetooth 5.4",
+    "detailAudioTitle": "Integrated audio",
+    "detailAudioText": "2 microphones · integrated speakers",
+    "detailWaterTitle": "Water resistance",
+    "detailWaterText": "IP rating to be confirmed"
   },
   "wellness": {
     "meta": {
