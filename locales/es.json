@@ -38,7 +38,7 @@
     },
     "hero": {
       "alt": "Persona con gafas inteligentes y un anillo, frente a una ciudad costera al atardecer",
-      "title": "Tecnología\npara llevar.",
+      "title": "Tecnología\npara llevar",
       "sub": "Gafas, pulsera de bienestar y anillo. Todavía no están a la venta.",
       "cta": "Descubrir la colección",
       "film": "Ver el vídeo",
@@ -71,7 +71,7 @@
     },
     "vision": {
       "eyebrow": "Vision",
-      "title": "Elige tu estilo.",
+      "title": "Elige tu estilo",
       "sub": "Una línea para el día. Otra para moverte.",
       "cta": "Conocer las gafas",
       "alt": "Gafas inteligentes casuales y deportivas sobre una terraza de piedra frente al mar",
@@ -79,23 +79,23 @@
       "mask": "Para el deporte."
     },
     "essentials": {
-      "title": "Dos formas de bienestar.",
+      "title": "Dos formas de bienestar",
       "sub": "Anillo y pulsera: dos maneras de llevar la tecnología cerca.",
       "alt": "Anillo MONAD",
       "ring": {
         "label": "Anillo",
-        "title": "Un gesto discreto.",
+        "title": "Un gesto discreto",
         "text": "Una pieza pequeña, pensada para acompañar tu día."
       },
       "band": {
         "label": "Pulsera de bienestar",
-        "title": "A tu ritmo.",
+        "title": "A tu ritmo",
         "text": "Una forma sencilla de tener el bienestar presente en tu rutina.",
         "alt": "Pulsera negra tejida en forma de lazo, sin pantalla visible"
       }
     },
     "wellness": {
-      "title": "Para la mano.",
+      "title": "Para la mano",
       "sub": "Una pieza discreta, pensada para llevarla puesta.",
       "cta": "Conocer el anillo",
       "alt": "Anillo sobre una superficie de piedra, con luz cálida"
@@ -132,39 +132,39 @@
       }
     },
     "cards": {
-      "heading": "Cuatro líneas.",
+      "heading": "Cuatro líneas",
       "title": "El ecosistema MONAD",
       "cta": "Solicitar acceso anticipado",
       "prev": "Ver tarjetas anteriores",
       "next": "Ver tarjetas siguientes",
       "vision": {
         "eyebrow": "Gafas casuales",
-        "title": "Para el día.",
+        "title": "Para el día",
         "line": "Una línea de gafas para llevar a diario.",
         "alt": "Gafas inteligentes casuales"
       },
       "shield": {
         "eyebrow": "Gafas deportivas",
-        "title": "Para moverte.",
+        "title": "Para moverte",
         "line": "Una línea con un frontal más cerrado.",
         "alt": "Gafas inteligentes deportivas"
       },
       "wellness": {
         "eyebrow": "Anillo",
-        "title": "Para la mano.",
+        "title": "Para la mano",
         "line": "Un anillo discreto, pensado para llevarlo puesto.",
         "alt": "Anillo inteligente"
       },
       "app": {
         "eyebrow": "Pulsera de bienestar",
-        "title": "Para la muñeca.",
+        "title": "Para la muñeca",
         "line": "La pulsera de bienestar de la colección.",
         "alt": "Pulsera inteligente"
       }
     },
     "about": {
-      "title": "Diseño preciso.",
-      "sub": "Calidad en cada detalle.\nTecnología fácil.",
+      "title": "Diseño preciso",
+      "sub": "Tecnología útil, bienestar integrado y calidad en cada detalle.",
       "cta": "Descubre nuestra filosofía",
       "alt": "Anillo y gafas sobre un saliente de piedra, frente al mar"
     },
@@ -215,7 +215,7 @@
       "title": "Colección MONAD: gafas, pulsera y anillo",
       "description": "La colección MONAD: gafas inteligentes casuales, gafas deportivas, pulsera y anillo. La venta todavía no está abierta."
     },
-    "title": "Cuatro líneas.",
+    "title": "Cuatro líneas",
     "sub": "Gafas casuales, gafas deportivas, pulsera de bienestar y anillo.",
     "status": "Marca en desarrollo. La venta todavía no está abierta.",
     "vision": {
@@ -228,25 +228,25 @@
     },
     "casual": {
       "kicker": "Gafas casuales",
-      "title": "Para el día.",
+      "title": "Para el día",
       "line": "Una línea de gafas para llevar a diario.",
       "cta": "Conocer más"
     },
     "sport": {
       "kicker": "Gafas deportivas",
-      "title": "Para moverte.",
+      "title": "Para moverte",
       "line": "Una línea con un frontal más cerrado.",
       "cta": "Conocer más"
     },
     "band": {
       "kicker": "Pulsera de bienestar",
-      "title": "Para la muñeca.",
+      "title": "Para la muñeca",
       "line": "La pulsera de bienestar de la colección.",
       "cta": "Solicitar acceso"
     },
     "ring": {
       "kicker": "Anillo",
-      "title": "Para la mano.",
+      "title": "Para la mano",
       "line": "Un anillo discreto, pensado para llevarlo puesto.",
       "cta": "Conocer más"
     }
@@ -536,7 +536,8 @@
     "detailAudioTitle": "Audio integrado",
     "detailAudioText": "2 micrófonos · altavoces integrados",
     "detailWaterTitle": "Resistencia al agua",
-    "detailWaterText": "Grado IP por confirmar"
+    "detailWaterText": "Grado IP por confirmar",
+    "techNote": "Cámara, audio e inteligencia artificial son funciones distintas. Consulta la ficha de cada modelo para saber qué incluye y cómo funciona."
   },
   "wellness": {
     "meta": {
@@ -625,6 +626,18 @@
         "summary": "Consulta la información desde la aplicación.",
         "detail": "La pulsera sincroniza sus registros con la aplicación para que puedas consultarlos desde el móvil."
       }
+    },
+    "reading": {
+      "eyebrow": "Cómo leer los datos",
+      "title": "Cómo se obtiene cada dato",
+      "intro": "El anillo y la pulsera no ven tu salud directamente: miden señales de tu cuerpo y la app las convierte en datos que puedes seguir.",
+      "signalTitle": "Mide",
+      "signal": "Los sensores captan señales de tu cuerpo, como el pulso o el movimiento, mientras llevas la pieza puesta.",
+      "estimateTitle": "Calcula",
+      "estimate": "La app convierte esas señales en datos que puedes consultar: sueño, ritmo cardíaco o actividad.",
+      "contextTitle": "Te orienta",
+      "context": "Lo útil es la tendencia: cómo cambian tus datos de una semana a otra, más que un número aislado.",
+      "note": "MONAD es un producto de bienestar: no diagnostica ni sustituye el consejo de un profesional sanitario. La precisión de cada dato depende del dispositivo y de cómo lo lleves."
     }
   },
   "about": {
@@ -676,7 +689,7 @@
     "question": "Consulta",
     "submit": "Enviar consulta",
     "sending": "Enviando…",
-    "received": "Hemos recibido tu consulta.",
+    "received": "Hemos recibido tu consulta",
     "receivedDetail": "Hemos recibido tu consulta. Permanece aquí hasta que una persona la revise.",
     "threadTitle": "Esta conversación",
     "you": "Tú",

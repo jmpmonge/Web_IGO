@@ -1,15 +1,7 @@
-# IGO — páginas internas (provisionales)
+# MONAD — páginas del sitio
 
-Rutas estáticas como carpetas, para que funcionen en un servidor (`/vision/`) y abriendo el fichero (`file://…/vision/index.html`):
+El sitio se construye desde `src/` y `locales/` mediante `node scripts/build.js`.
 
-- `index.html` — Home (no se modifica desde aquí)
-- `vision/index.html`, `wellness/index.html`, `technology/index.html`, `about/index.html`
+Las páginas independientes de Ciencia/Guías y La marca están excluidas de la publicación. Las ideas de marca se concentran en la Home; las explicaciones sobre funciones y lectura de datos se integran en Vision y Bienestar.
 
-Cada página interna:
-- Carga `assets/igo.css` (sistema de la Home) y después `assets/igo-pages.css` (solo reglas de páginas internas, con ámbito `body.page`).
-- Usa `assets/igo.js` sin cambios (menú móvil, Escape, cierre al cambiar de tamaño).
-- Repite la misma cabecera y pie que la Home. Enlaces con `../<página>/index.html` (rutas relativas explícitas para `file://`) y `aria-current="page"` en la página activa. El logo apunta a `../index.html`.
-- El contenido es provisional: solo textos ya aprobados en la especificación de la Home y marcadores rotulados.
-
-Al cambiar la cabecera o el pie, actualizar las cinco páginas (no hay plantillas ni build).
-Integración pendiente de la navegación de la Home: `proposals/home-nav-links.patch`.
+La navegación común se repite en los templates de `src/`; el footer se comparte desde `src/partials/footer.html`. Las rutas de Ciencia/Guías y La marca se conservan en el código fuente como archivo, pero no se generan en `dist/`.

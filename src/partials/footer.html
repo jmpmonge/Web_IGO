@@ -4,32 +4,27 @@
       <a class="ft__logo" href="{{link:home}}" aria-label="{{common.brandAria}}"><img class="brand-mark" src="{{root}}assets/monad/monad-logotipo-hueso.svg" alt="MONAD" width="619" height="64"></a>
       <p class="ft__tagline">{{footer.tagline}}</p>
       <a class="ft__join" href="{{link:home}}#early-access">{{footer.join}} <span aria-hidden="true">↗</span></a>
+      <a class="ft__mail" href="mailto:info@wearmonad.com"><span>{{footer.contact}}</span><span>info@wearmonad.com</span></a>
     </div>
-    <nav class="ft__col" aria-label="{{footer.exploreTitle}}">
-      <h2 class="ft__title">{{footer.exploreTitle}}</h2>
-      <ul>
-        <li><a href="{{link:vision}}">{{nav.vision}}</a></li>
-        <li><a href="{{link:wellness}}">{{nav.wellness}}</a></li>
-        <li><a href="{{link:science}}">{{nav.science}}</a></li>
-        <li><a href="{{link:about}}">{{nav.about}}</a></li>
-      </ul>
-    </nav>
-    <nav class="ft__col" aria-label="{{footer.helpTitle}}">
-      <h2 class="ft__title">{{footer.helpTitle}}</h2>
-      <ul>
-        <li><a href="{{link:support}}">{{footer.support}}</a></li>
-        <li><a class="ft__mail" href="mailto:info@wearmonad.com"><span>{{footer.contact}}</span><span>info@wearmonad.com</span></a></li>
-      </ul>
-    </nav>
-    <nav class="ft__col" aria-label="{{footer.legalTitle}}">
-      <h2 class="ft__title">{{footer.legalTitle}}</h2>
-      <ul>
-        <li><a href="{{link:legal}}">{{footer.legalNotice}}</a></li>
-        <li><a href="{{link:privacy}}">{{footer.privacyPolicy}}</a></li>
-        <li><a href="{{link:cookies}}">{{footer.cookiesPolicy}}</a></li>
-        <li><a href="{{link:cookies}}" data-cookie-settings>{{footer.cookieSettings}}</a></li>
-      </ul>
-    </nav>
+    <div class="ft__content">
+      <nav class="ft__row" aria-label="{{footer.exploreTitle}}">
+        <h2 class="ft__title">{{footer.exploreTitle}}</h2>
+        <ul>
+          <li><a href="{{link:vision}}">{{nav.vision}}</a></li>
+          <li><a href="{{link:wellness}}">{{nav.wellness}}</a></li>
+          <li><a href="{{link:support}}">{{footer.support}}</a></li>
+        </ul>
+      </nav>
+      <nav class="ft__row ft__row--legal" aria-label="{{footer.legalTitle}}">
+        <h2 class="ft__title">{{footer.legalTitle}}</h2>
+        <ul>
+          <li><a href="{{link:legal}}">{{footer.legalNotice}}</a></li>
+          <li><a href="{{link:privacy}}">{{footer.privacyPolicy}}</a></li>
+          <li><a href="{{link:cookies}}">{{footer.cookiesPolicy}}</a></li>
+          <li><a href="{{link:cookies}}" data-cookie-settings>{{footer.cookieSettings}}</a></li>
+        </ul>
+      </nav>
+    </div>
   </div>
   <div class="wrap">
     <div class="ft__bottom">

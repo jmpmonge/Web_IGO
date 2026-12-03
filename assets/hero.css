@@ -274,3 +274,9 @@ body.page--vision .hero--vision.vision-photo-hero .hero__actions{ display:flex; 
 :is(body.home,body.page--vision,body.page--wellness) .hero,
 body.home .band--vision .vband__stage{ max-width:160rem; margin-inline:auto; }
 :is(body.home,body.page--vision,body.page--wellness) .hero{ min-height:min(max(680px,100svh),75rem); }
+
+/* Grosor único de títulos en toda la web (como Meta): todos los títulos y subtítulos (h1, h2, h3) en 500.
+   Solo cambia el grosor: tamaños, espaciados y la fuente (Jost) se mantienen. Cabecera y pie no se tocan.
+   !important para que mande sobre los pesos que cada página definía por su cuenta. */
+body:is(.home,.page) :is(h1,h2,h3):not(.site-header *):not(footer *),
+body:is(.home,.page) :is(h1,h2,h3):not(.site-header *):not(footer *) span:not(.wellness-feature__badge){ font-weight:500 !important; }

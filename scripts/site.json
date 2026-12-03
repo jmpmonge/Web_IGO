@@ -37,18 +37,21 @@
       },
       "science": {
         "provisional": false,
-        "index": true,
-        "follow": true
+        "index": false,
+        "follow": true,
+        "exclude": true
       },
       "scienceLibrary": {
         "provisional": false,
-        "index": true,
-        "follow": true
+        "index": false,
+        "follow": true,
+        "exclude": true
       },
       "scienceArticle": {
         "provisional": false,
-        "index": true,
-        "follow": true
+        "index": false,
+        "follow": true,
+        "exclude": true
       },
       "legal": {
         "provisional": false,
@@ -77,8 +80,9 @@
       },
       "about": {
         "provisional": false,
-        "index": true,
-        "follow": true
+        "index": false,
+        "follow": true,
+        "exclude": true
       },
       "support": {
         "provisional": true,

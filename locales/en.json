@@ -38,7 +38,7 @@
     },
     "hero": {
       "alt": "Person wearing smart glasses and a ring, looking toward a coastal city at sunset",
-      "title": "Technology\nyou wear.",
+      "title": "Technology\nyou wear",
       "sub": "Glasses, a wellness band and a ring. Not on sale yet.",
       "cta": "Explore products",
       "film": "Watch the film",
@@ -70,7 +70,7 @@
     },
     "vision": {
       "eyebrow": "Vision",
-      "title": "Choose your style.",
+      "title": "Choose your style",
       "sub": "One line for the day. Another for movement.",
       "cta": "Explore Vision",
       "alt": "Casual and sport smart glasses on a stone terrace by the sea",
@@ -78,23 +78,23 @@
       "mask": "For sport."
     },
     "essentials": {
-      "title": "Two ways to feel well.",
+      "title": "Two ways to feel well",
       "sub": "A ring and a band: two ways to keep technology close.",
       "alt": "MONAD ring",
       "ring": {
         "label": "Ring",
-        "title": "Quiet by design.",
+        "title": "Quiet by design",
         "text": "A small piece, made to accompany your day."
       },
       "band": {
         "label": "Wellness band",
-        "title": "At your pace.",
+        "title": "At your pace",
         "text": "A simple way to keep wellbeing in your everyday routine.",
         "alt": "Black woven wellness band in a loop, with no visible display"
       }
     },
     "wellness": {
-      "title": "For the hand.",
+      "title": "For the hand",
       "sub": "A quiet piece, made to be worn.",
       "cta": "Explore Wellness",
       "alt": "MONAD ring floating above a stone surface in warm light"
@@ -131,39 +131,39 @@
       }
     },
     "cards": {
-      "heading": "Four lines.",
+      "heading": "Four lines",
       "title": "The MONAD ecosystem",
       "cta": "Request early access",
       "prev": "Previous cards",
       "next": "Next cards",
       "vision": {
         "eyebrow": "Casual glasses",
-        "title": "For the day.",
+        "title": "For the day",
         "line": "A line of glasses for daily wear.",
         "alt": "Casual smart glasses"
       },
       "shield": {
         "eyebrow": "Sport glasses",
-        "title": "For movement.",
+        "title": "For movement",
         "line": "A line with a more enclosed front.",
         "alt": "Sport smart glasses"
       },
       "wellness": {
         "eyebrow": "Ring",
-        "title": "For the hand.",
+        "title": "For the hand",
         "line": "A quiet ring, made to be worn.",
         "alt": "Smart ring"
       },
       "app": {
         "eyebrow": "Wellness band",
-        "title": "For the wrist.",
+        "title": "For the wrist",
         "line": "The wellness band in the collection.",
         "alt": "Smart band"
       }
     },
     "about": {
-      "title": "Precise design.",
-      "sub": "Quality in every detail.\nTechnology made easy.",
+      "title": "Precise design",
+      "sub": "Useful technology, integrated wellbeing and quality in every detail.",
       "cta": "Discover our philosophy",
       "alt": "Ring and glasses on a stone ledge by the sea"
     },
@@ -214,7 +214,7 @@
       "title": "MONAD collection: glasses, band and ring",
       "description": "The MONAD collection: casual smart glasses, sport glasses, a band and a ring. Sales are not open yet."
     },
-    "title": "Four lines.",
+    "title": "Four lines",
     "sub": "Casual glasses, sport glasses, a wellness band and a ring.",
     "status": "A brand in development. Sales are not open yet.",
     "vision": {
@@ -227,25 +227,25 @@
     },
     "casual": {
       "kicker": "Casual glasses",
-      "title": "For the day.",
+      "title": "For the day",
       "line": "A line of glasses for daily wear.",
       "cta": "Learn more"
     },
     "sport": {
       "kicker": "Sport glasses",
-      "title": "For movement.",
+      "title": "For movement",
       "line": "A line with a more enclosed front.",
       "cta": "Learn more"
     },
     "band": {
       "kicker": "Wellness band",
-      "title": "For the wrist.",
+      "title": "For the wrist",
       "line": "The wellness band in the collection.",
       "cta": "Request access"
     },
     "ring": {
       "kicker": "Ring",
-      "title": "For the hand.",
+      "title": "For the hand",
       "line": "A quiet ring, made to be worn.",
       "cta": "Learn more"
     }
@@ -535,7 +535,8 @@
     "detailAudioTitle": "Integrated audio",
     "detailAudioText": "2 microphones · integrated speakers",
     "detailWaterTitle": "Water resistance",
-    "detailWaterText": "IP rating to be confirmed"
+    "detailWaterText": "IP rating to be confirmed",
+    "techNote": "Camera, audio and artificial intelligence are distinct features. Check each model's details to see what it includes and how it works."
   },
   "wellness": {
     "meta": {
@@ -624,6 +625,18 @@
         "summary": "View your information in the app.",
         "detail": "The band syncs its records with the app so you can view them on your phone."
       }
+    },
+    "reading": {
+      "eyebrow": "How to read the data",
+      "title": "How each data point is obtained",
+      "intro": "The ring and the band don’t see your health directly: they measure signals from your body, and the app turns them into data you can follow.",
+      "signalTitle": "Measures",
+      "signal": "The sensors pick up signals from your body, such as pulse or movement, while you wear it.",
+      "estimateTitle": "Calculates",
+      "estimate": "The app turns those signals into data you can check: sleep, heart rate or activity.",
+      "contextTitle": "Guides you",
+      "context": "What matters is the trend: how your data changes from one week to the next, rather than a single number.",
+      "note": "MONAD is a wellness product: it does not diagnose or replace advice from a healthcare professional. The accuracy of each data point depends on the device and how you wear it."
     }
   },
   "about": {
@@ -675,7 +688,7 @@
     "question": "Question",
     "submit": "Send question",
     "sending": "Sending…",
-    "received": "We have received your question.",
+    "received": "We have received your question",
     "receivedDetail": "We have received your question. It stays here until a person reviews it.",
     "threadTitle": "This conversation",
     "you": "You",

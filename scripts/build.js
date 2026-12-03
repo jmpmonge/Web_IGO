@@ -117,7 +117,7 @@ function metaFor(page, lang) {
 }
 function imageFor(page) {
   if (page.id === 'sale') return 'assets/images/images_igo/card_vision-1000.webp';
-  if (['home', 'products', 'legal', 'privacy', 'cookies', 'vision', 'wellness', 'about', 'support'].includes(page.id)) return 'assets/images/images_igo/home_hero.webp';
+  if (['home', 'products', 'legal', 'privacy', 'cookies', 'vision', 'wellness', 'support'].includes(page.id)) return 'assets/images/images_igo/home_hero.webp';
   return 'assets/research/research-hero-concept-1200.webp';
 }
 function seo(page, lang) {
@@ -282,7 +282,10 @@ function build() {
   seoState = seoPolicy.normalize(JSON.parse(fs.readFileSync(path.join(__dirname, 'site.json'), 'utf8')).seo);
   if (seoState.publish && !siteUrl) throw new Error('seo.publish requires SITE_URL or "siteUrl" in scripts/site.json');
   seoPolicy.assertConfig(seoState, pageIndex).forEach((id) => warnings.push('seo.pages.' + id + ' is missing; the page stays provisional and noindex'));
-  const excluded = pageIndex.filter((page) => !page.articleId && seoState.pages[page.id] && seoState.pages[page.id].exclude === true);
+  const excluded = pageIndex.filter((page) => {
+    const policyKey = page.articleId ? 'scienceArticle' : page.id;
+    return seoState.pages[policyKey] && seoState.pages[policyKey].exclude === true;
+  });
   pageIndex = pageIndex.filter((page) => !excluded.includes(page));
   excluded.forEach((page) => {
     warnings.push('excluded, not generated: ' + page.id);

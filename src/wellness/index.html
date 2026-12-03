@@ -36,8 +36,6 @@
         <li class="site-nav__home"><a href="{{link:home}}">{{nav.home}}</a></li>
         <li><a href="{{link:vision}}">{{nav.vision}}</a></li>
         <li><a href="{{link:wellness}}" aria-current="page">{{nav.wellness}}</a></li>
-        <li><a href="{{link:science}}">{{nav.science}}</a></li>
-        <li><a href="{{link:about}}">{{nav.about}}</a></li>
         <li><a href="{{link:support}}">{{nav.support}}</a></li>
         <li class="site-nav__products"><a href="{{link:home}}#early-access">{{nav.earlyAccess}}</a></li>
         <li class="site-nav__lang">{{langInline}}</li>
@@ -245,7 +243,21 @@
           </article>
         </div>
 
-        <p class="wellness-features__note">{{wellness.features.note}}</p>
+      </div>
+    </section>
+
+    <section class="wellness-reading" aria-labelledby="wellness-reading-title">
+      <div class="wrap wellness-reading__inner">
+        <header class="wellness-reading__head">
+          <h2 id="wellness-reading-title">{{wellness.reading.title}}</h2>
+          <p>{{wellness.reading.intro}}</p>
+        </header>
+        <ol class="wellness-reading__steps">
+          <li><span class="wellness-reading__num" aria-hidden="true">1</span><strong>{{wellness.reading.signalTitle}}</strong><span>{{wellness.reading.signal}}</span></li>
+          <li><span class="wellness-reading__num" aria-hidden="true">2</span><strong>{{wellness.reading.estimateTitle}}</strong><span>{{wellness.reading.estimate}}</span></li>
+          <li><span class="wellness-reading__num" aria-hidden="true">3</span><strong>{{wellness.reading.contextTitle}}</strong><span>{{wellness.reading.context}}</span></li>
+        </ol>
+        <p class="wellness-reading__note">{{wellness.reading.note}}</p>
       </div>
     </section>
   </article>

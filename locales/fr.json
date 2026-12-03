@@ -38,7 +38,7 @@
     },
     "hero": {
       "alt": "Personne avec des lunettes intelligentes et une bague, face à une ville côtière au coucher du soleil",
-      "title": "La technologie\nque l'on porte.",
+      "title": "La technologie\nque l'on porte",
       "sub": "Lunettes, bracelet bien-être et bague. Pas encore en vente.",
       "cta": "Découvrir les produits",
       "film": "Voir le film",
@@ -70,7 +70,7 @@
     },
     "vision": {
       "eyebrow": "Vision",
-      "title": "Choisissez votre style.",
+      "title": "Choisissez votre style",
       "sub": "Une ligne pour la journée. Une autre pour bouger.",
       "cta": "Découvrir Vision",
       "alt": "Lunettes intelligentes casual et sport sur une terrasse de pierre face à la mer",
@@ -78,23 +78,23 @@
       "mask": "Pour le sport."
     },
     "essentials": {
-      "title": "Deux façons de prendre soin de soi.",
+      "title": "Deux façons de prendre soin de soi",
       "sub": "Une bague et un bracelet : deux façons de garder la technologie près de soi.",
       "alt": "Bague MONAD",
       "ring": {
         "label": "Bague",
-        "title": "La discrétion en plus.",
+        "title": "La discrétion en plus",
         "text": "Une petite pièce pensée pour accompagner votre journée."
       },
       "band": {
         "label": "Bracelet bien-être",
-        "title": "À votre rythme.",
+        "title": "À votre rythme",
         "text": "Une façon simple de garder le bien-être au cœur de votre routine.",
         "alt": "Bracelet bien-être noir tissé en boucle, sans écran visible"
       }
     },
     "wellness": {
-      "title": "Pour la main.",
+      "title": "Pour la main",
       "sub": "Une pièce discrète, faite pour être portée.",
       "cta": "Découvrir Wellness",
       "alt": "Bague MONAD en suspension au-dessus d'une surface de pierre sous une lumière chaude"
@@ -131,7 +131,7 @@
       }
     },
     "cards": {
-      "heading": "Quatre lignes.",
+      "heading": "Quatre lignes",
       "title": "L'écosystème MONAD",
       "cta": "Demander un accès anticipé",
       "prev": "Cartes précédentes",
@@ -162,8 +162,8 @@
       }
     },
     "about": {
-      "title": "Design précis.",
-      "sub": "La qualité dans chaque détail.\nUne technologie facile.",
+      "title": "Design précis",
+      "sub": "Une technologie utile, le bien-être intégré et la qualité dans chaque détail.",
       "cta": "Découvrir notre philosophie",
       "alt": "Bague et lunettes connectées MONAD sur un rebord de pierre face à un coucher de soleil sur la mer"
     },
@@ -214,7 +214,7 @@
       "title": "Collection MONAD : lunettes, bracelet, bague",
       "description": "La collection MONAD : lunettes casual, lunettes sport, bracelet et bague. La vente n'est pas encore ouverte."
     },
-    "title": "Quatre lignes.",
+    "title": "Quatre lignes",
     "sub": "Lunettes casual, lunettes sport, bracelet bien-être et bague.",
     "status": "Marque en développement. La vente n'est pas encore ouverte.",
     "vision": {
@@ -227,25 +227,25 @@
     },
     "casual": {
       "kicker": "Lunettes casual",
-      "title": "Pour la journée.",
+      "title": "Pour la journée",
       "line": "Une ligne de lunettes pour tous les jours.",
       "cta": "En savoir plus"
     },
     "sport": {
       "kicker": "Lunettes sport",
-      "title": "Pour bouger.",
+      "title": "Pour bouger",
       "line": "Une ligne au frontal plus fermé.",
       "cta": "En savoir plus"
     },
     "band": {
       "kicker": "Bracelet bien-être",
-      "title": "Pour le poignet.",
+      "title": "Pour le poignet",
       "line": "Le bracelet bien-être de la collection.",
       "cta": "Demander l'accès"
     },
     "ring": {
       "kicker": "Bague",
-      "title": "Pour la main.",
+      "title": "Pour la main",
       "line": "Une bague discrète, faite pour être portée.",
       "cta": "En savoir plus"
     }
@@ -535,7 +535,8 @@
     "detailAudioTitle": "Audio intégré",
     "detailAudioText": "2 microphones · haut-parleurs intégrés",
     "detailWaterTitle": "Résistance à l’eau",
-    "detailWaterText": "Indice IP à confirmer"
+    "detailWaterText": "Indice IP à confirmer",
+    "techNote": "La caméra, l’audio et l’intelligence artificielle sont des fonctions distinctes. Consultez la fiche de chaque modèle pour connaître ses fonctions et leur fonctionnement."
   },
   "wellness": {
     "meta": {
@@ -624,6 +625,18 @@
         "summary": "Consultez vos informations dans l’application.",
         "detail": "Le bracelet synchronise ses relevés avec l’application afin que vous puissiez les consulter sur votre téléphone."
       }
+    },
+    "reading": {
+      "eyebrow": "Comprendre les données",
+      "title": "Comment chaque donnée est obtenue",
+      "intro": "La bague et le bracelet ne voient pas directement votre santé : ils mesurent des signaux de votre corps, et l’application les transforme en données que vous pouvez suivre.",
+      "signalTitle": "Mesure",
+      "signal": "Les capteurs relèvent des signaux de votre corps, comme le pouls ou le mouvement, pendant que vous le portez.",
+      "estimateTitle": "Calcule",
+      "estimate": "L’application transforme ces signaux en données consultables : sommeil, rythme cardiaque ou activité.",
+      "contextTitle": "Vous oriente",
+      "context": "Ce qui compte, c’est la tendance : l’évolution de vos données d’une semaine à l’autre, plutôt qu’un chiffre isolé.",
+      "note": "MONAD est un produit de bien-être : il ne pose pas de diagnostic et ne remplace pas l’avis d’un professionnel de santé. La précision de chaque donnée dépend de l’appareil et de la façon dont vous le portez."
     }
   },
   "about": {
@@ -675,7 +688,7 @@
     "question": "Question",
     "submit": "Envoyer la question",
     "sending": "Envoi…",
-    "received": "Nous avons reçu votre question.",
+    "received": "Nous avons reçu votre question",
     "receivedDetail": "Nous avons reçu votre question. Elle reste ici jusqu’à ce qu’une personne la relise.",
     "threadTitle": "Cette conversation",
     "you": "Vous",

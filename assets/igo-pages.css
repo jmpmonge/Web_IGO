@@ -242,7 +242,7 @@ body.page--wellness .wellness-products__status{ margin-top:clamp(1.25rem,3vw,2re
 }
 
 /* Everyday use: two editorial image-and-copy stories between the product cards and feature list. */
-body.page--wellness .wellness-daily{ padding-block:clamp(.5rem,1.5vw,1.25rem) clamp(3.5rem,8vw,7rem); background:var(--c-warm); }
+body.page--wellness .wellness-daily{ padding-block:clamp(.5rem,1.5vw,1.25rem) clamp(1.75rem,4vw,3.5rem); background:var(--c-warm); }
 body.page--wellness .wellness-daily__inner{ max-width:82rem; }
 body.page--wellness .wellness-daily__header{ max-width:46rem; margin:0 auto clamp(1.75rem,3.5vw,2.75rem); text-align:center; }
 body.page--wellness .wellness-daily__header h2{ font-size:clamp(2rem,3.8vw,3rem); font-weight:500; letter-spacing:-.035em; }
@@ -269,7 +269,7 @@ body.page--wellness .wellness-daily__item--ring .wellness-daily__copy{ text-alig
 body.page--wellness .wellness-daily__item--ring .wellness-daily__copy li{ padding-right:1rem; padding-left:0; text-align:right; }
 body.page--wellness .wellness-daily__item--ring .wellness-daily__copy li::before{ right:0; left:auto; }
 @media(max-width:47.99em){
-  body.page--wellness .wellness-daily{ padding-block:.5rem 3.5rem; }
+  body.page--wellness .wellness-daily{ padding-block:.5rem 1.75rem; }
   body.page--wellness .wellness-daily__header{ margin-bottom:2.25rem; text-align:left; }
   body.page--wellness .wellness-daily__header>p{ margin-inline:0; }
   body.page--wellness .wellness-daily__rows{ gap:2.25rem; }
@@ -282,7 +282,7 @@ body.page--wellness .wellness-daily__item--ring .wellness-daily__copy li::before
 }
 
 /* Wellness functions: an open, editorial two-column index with optional one-paragraph details. */
-body.page--wellness .wellness-features{ padding:clamp(3.5rem,8vw,7rem) 0 clamp(2.75rem,4vw,3.5rem); background:#fff; }
+body.page--wellness .wellness-features{ padding:clamp(1.75rem,4vw,3.5rem) 0 clamp(2.75rem,4vw,3.5rem); background:#fff; }
 body.page--wellness .wellness-features__inner{ max-width:82rem; }
 body.page--wellness .wellness-features__header{ max-width:54rem; margin:0 auto clamp(3rem,6vw,4.75rem); text-align:center; }
 body.page--wellness .wellness-features__eyebrow{ margin-bottom:.8rem; color:#002FA7; font-size:.78rem; font-weight:600; letter-spacing:.18em; }
@@ -309,7 +309,7 @@ body.page--wellness .wellness-feature__toggle[aria-expanded="true"] svg{ transfo
 body.page--wellness .wellness-feature__details:not([hidden]) + .wellness-feature__toggle{ margin-top:.4rem; }
 body.page--wellness .wellness-features__note{ max-width:70rem; margin:clamp(1.5rem,3vw,2.5rem) auto 0; color:var(--c-muted); font-size:.83rem; text-align:center; }
 @media(max-width:47.99em){
-  body.page--wellness .wellness-features{ padding:3.5rem 0 2.75rem; }
+  body.page--wellness .wellness-features{ padding:1.75rem 0 2.75rem; }
   body.page--wellness .wellness-features__header{ margin:0 0 2.5rem; text-align:left; }
   body.page--wellness .wellness-features__grid{ grid-template-columns:minmax(0,1fr); row-gap:2rem; }
   body.page--wellness .wellness-feature{ grid-template-columns:2.1rem minmax(0,1fr); gap:.9rem; }
@@ -405,6 +405,30 @@ body.page--wellness .wellness-card__title{ font-size:clamp(1.75rem,1.2rem + 1.3v
   body.page--wellness .wellness-daily__item--ring .wellness-daily__copy{ justify-self:center; }
 }
 
-/* Vision · título «Elige tu estilo»: mismo estilo que en la home (ligero, no negrita) y más aire por arriba. */
-body.page--vision .vision-showcase__inner{ padding-block-start:clamp(1.5rem,2.8vw,2.25rem); }
-body.page--vision .vision-models__title{ font-weight:300; letter-spacing:-.03em; }
+/* Bienestar · «Cómo se obtiene cada dato»: bloque en gris muy claro, cabecera a la izquierda y pasos a la derecha. */
+body.page--wellness .wellness-features{ padding-bottom:clamp(2.5rem,5vw,4rem); }
+body.page--wellness .wellness-reading{ padding-block:clamp(3rem,6vw,5rem); background:var(--c-surface); }
+body.page--wellness .wellness-reading .wellness-reading__inner{ display:grid; grid-template-columns:minmax(0,5fr) minmax(0,7fr); column-gap:clamp(2rem,6vw,6rem); row-gap:2rem; align-items:start; max-width:76rem; }
+body.page--wellness .wellness-reading .wellness-reading__head{ max-width:28rem; margin:0; text-align:left; }
+body.page--wellness .wellness-reading .wellness-reading__head h2{ margin:0; font-size:clamp(2rem,3.4vw,2.875rem); font-weight:500; letter-spacing:-.035em; line-height:1.08; }
+body.page--wellness .wellness-reading .wellness-reading__head p{ margin-top:1rem; color:var(--c-graphite); font-size:clamp(1.0625rem,1.2vw,1.1875rem); line-height:1.55; }
+body.page--wellness .wellness-reading .wellness-reading__steps{ display:grid; margin:0; padding:0; list-style:none; border-top:1px solid var(--c-line); }
+body.page--wellness .wellness-reading .wellness-reading__steps li{ display:grid; grid-template-columns:2.25rem 8rem minmax(0,1fr); align-items:baseline; column-gap:1rem; padding:1.15rem 0; border-bottom:1px solid var(--c-line); }
+body.page--wellness .wellness-reading .wellness-reading__num{ color:#002FA7; font-size:1rem; font-weight:500; font-variant-numeric:tabular-nums; }
+body.page--wellness .wellness-reading .wellness-reading__steps strong{ font-size:1.1875rem; font-weight:500; letter-spacing:-.01em; }
+body.page--wellness .wellness-reading .wellness-reading__steps li > span:last-child{ color:var(--c-graphite); line-height:1.55; }
+body.page--wellness .wellness-reading .wellness-reading__note{ grid-column:2; max-width:none; margin:0; color:var(--c-muted); font-size:.9375rem; line-height:1.5; text-align:left; }
+@media (max-width:47.99em){
+  body.page--wellness .wellness-reading .wellness-reading__inner{ grid-template-columns:minmax(0,1fr); }
+  body.page--wellness .wellness-reading .wellness-reading__note{ grid-column:1; }
+  body.page--wellness .wellness-reading .wellness-reading__steps li{ grid-template-columns:2rem minmax(0,1fr); grid-template-areas:"num title" ". text"; row-gap:.35rem; }
+  body.page--wellness .wellness-reading .wellness-reading__num{ grid-area:num; }
+  body.page--wellness .wellness-reading .wellness-reading__steps strong{ grid-area:title; }
+  body.page--wellness .wellness-reading .wellness-reading__steps li > span:last-child{ grid-area:text; }
+}
+body.page--wellness .wellness-reading ol.wellness-reading__steps{ grid-template-columns:minmax(0,1fr); gap:0; }
+body.page--wellness .wellness-reading ol.wellness-reading__steps li{ min-height:0; gap:0; column-gap:1rem; background:none; border:0; border-bottom:1px solid var(--c-line); border-radius:0; padding:1.15rem 0; }
+body.page--wellness .wellness-reading .wellness-reading__inner > header.wellness-reading__head{ margin:0; text-align:left; }
+body.page--wellness .wellness-reading .wellness-reading__head h2{ margin:0; }
+body.page--wellness .wellness-reading .wellness-reading__inner > header.wellness-reading__head > p:last-child{ color:var(--c-graphite); }
+@media (max-width:47.99em){ body.page--wellness .wellness-reading ol.wellness-reading__steps li{ row-gap:.35rem; } }

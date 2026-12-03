@@ -24,7 +24,7 @@
 <meta name="twitter:description" content="Découvrez la ligne bien-être MONAD : une bague et un bracelet connectés pensés pour accompagner le quotidien.">
 <meta name="twitter:image" content="https://wearmonad.com/assets/images/images_igo/home_hero.webp">
 <link rel="preload" href="../../assets/fonts/jost-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/bundle-wellness-2a92b3a0.css">
+<link rel="stylesheet" href="../../assets/bundle-wellness-3d39c7ff.css">
 <script src="../../assets/js-flag.js"></script>
 <script src="../../assets/igo.js" defer></script>
 <script src="../../assets/hero.js" defer></script>
@@ -50,8 +50,6 @@
         <li class="site-nav__home"><a href="../index.html">Accueil</a></li>
         <li><a href="../vision/index.html">Vision</a></li>
         <li><a href="index.html" aria-current="page">Bien-être</a></li>
-        <li><a href="../science/index.html">Guides</a></li>
-        <li><a href="../about/index.html">La marque</a></li>
         <li><a href="../support/index.html">Assistance</a></li>
         <li class="site-nav__products"><a href="../index.html#early-access">Rejoindre MONAD</a></li>
         <li class="site-nav__lang"><span class="lang-inline" role="group" aria-label="Langue"><a href="../../en/wellness/index.html" lang="en" hreflang="en" data-lang-switch="en" aria-label="English">EN</a><a href="../../es/wellness/index.html" lang="es" hreflang="es" data-lang-switch="es" aria-label="Español">ES</a><a href="../../fr/wellness/index.html" lang="fr" hreflang="fr" data-lang-switch="fr" aria-label="Français" aria-current="true">FR</a></span></li>
@@ -259,7 +257,21 @@
           </article>
         </div>
 
-        <p class="wellness-features__note">MONAD est un produit de bien-être et ne remplace pas l’avis d’un professionnel de santé.</p>
+      </div>
+    </section>
+
+    <section class="wellness-reading" aria-labelledby="wellness-reading-title">
+      <div class="wrap wellness-reading__inner">
+        <header class="wellness-reading__head">
+          <h2 id="wellness-reading-title">Comment chaque donnée est obtenue</h2>
+          <p>La bague et le bracelet ne voient pas directement votre santé : ils mesurent des signaux de votre corps, et l’application les transforme en données que vous pouvez suivre.</p>
+        </header>
+        <ol class="wellness-reading__steps">
+          <li><span class="wellness-reading__num" aria-hidden="true">1</span><strong>Mesure</strong><span>Les capteurs relèvent des signaux de votre corps, comme le pouls ou le mouvement, pendant que vous le portez.</span></li>
+          <li><span class="wellness-reading__num" aria-hidden="true">2</span><strong>Calcule</strong><span>L’application transforme ces signaux en données consultables : sommeil, rythme cardiaque ou activité.</span></li>
+          <li><span class="wellness-reading__num" aria-hidden="true">3</span><strong>Vous oriente</strong><span>Ce qui compte, c’est la tendance : l’évolution de vos données d’une semaine à l’autre, plutôt qu’un chiffre isolé.</span></li>
+        </ol>
+        <p class="wellness-reading__note">MONAD est un produit de bien-être : il ne pose pas de diagnostic et ne remplace pas l’avis d’un professionnel de santé. La précision de chaque donnée dépend de l’appareil et de la façon dont vous le portez.</p>
       </div>
     </section>
   </article>
@@ -271,32 +283,27 @@
       <a class="ft__logo" href="../index.html" aria-label="Accueil MONAD"><img class="brand-mark" src="../../assets/monad/monad-logotipo-hueso.svg" alt="MONAD" width="619" height="64"></a>
       <p class="ft__tagline">La technologie du quotidien au service de votre bien-être.</p>
       <a class="ft__join" href="../index.html#early-access">Rejoindre MONAD <span aria-hidden="true">↗</span></a>
+      <a class="ft__mail" href="mailto:info@wearmonad.com"><span>Contact</span><span>info@wearmonad.com</span></a>
     </div>
-    <nav class="ft__col" aria-label="Explorer">
-      <h2 class="ft__title">Explorer</h2>
-      <ul>
-        <li><a href="../vision/index.html">Vision</a></li>
-        <li><a href="index.html">Bien-être</a></li>
-        <li><a href="../science/index.html">Guides</a></li>
-        <li><a href="../about/index.html">La marque</a></li>
-      </ul>
-    </nav>
-    <nav class="ft__col" aria-label="Aide et contact">
-      <h2 class="ft__title">Aide et contact</h2>
-      <ul>
-        <li><a href="../support/index.html">Assistance</a></li>
-        <li><a class="ft__mail" href="mailto:info@wearmonad.com"><span>Contact</span><span>info@wearmonad.com</span></a></li>
-      </ul>
-    </nav>
-    <nav class="ft__col" aria-label="Informations légales">
-      <h2 class="ft__title">Informations légales</h2>
-      <ul>
-        <li><a href="../legal/index.html">Mentions légales</a></li>
-        <li><a href="../privacy/index.html">Politique de confidentialité</a></li>
-        <li><a href="../cookies/index.html">Politique relative aux cookies</a></li>
-        <li><a href="../cookies/index.html" data-cookie-settings>Paramètres des cookies</a></li>
-      </ul>
-    </nav>
+    <div class="ft__content">
+      <nav class="ft__row" aria-label="Explorer">
+        <h2 class="ft__title">Explorer</h2>
+        <ul>
+          <li><a href="../vision/index.html">Vision</a></li>
+          <li><a href="index.html">Bien-être</a></li>
+          <li><a href="../support/index.html">Assistance</a></li>
+        </ul>
+      </nav>
+      <nav class="ft__row ft__row--legal" aria-label="Informations légales">
+        <h2 class="ft__title">Informations légales</h2>
+        <ul>
+          <li><a href="../legal/index.html">Mentions légales</a></li>
+          <li><a href="../privacy/index.html">Politique de confidentialité</a></li>
+          <li><a href="../cookies/index.html">Politique relative aux cookies</a></li>
+          <li><a href="../cookies/index.html" data-cookie-settings>Paramètres des cookies</a></li>
+        </ul>
+      </nav>
+    </div>
   </div>
   <div class="wrap">
     <div class="ft__bottom">
