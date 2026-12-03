@@ -20,7 +20,7 @@
 .ea__field select,
 .ea__field textarea{
   display:block; width:100%; min-height:48px; padding:.75rem 1rem; font:inherit; font-size:1rem; color:var(--c-ink);
-  background:var(--c-warm); border:1px solid var(--c-line); border-radius:12px; transition:border-color 200ms ease,background-color 200ms ease;
+  background:var(--c-surface); border:1px solid var(--c-line); border-radius:12px; transition:border-color 200ms ease,background-color 200ms ease;
 }
 .ea__field textarea{ min-height:7.5rem; resize:vertical; }
 .ea__field select{ appearance:none; -webkit-appearance:none; padding-right:2.5rem;
@@ -50,7 +50,7 @@ body.home .ea__submit[disabled]:hover span{ transform:none; }
 
 /* Confirmation panel: replaces the form after a successful send */
 .ea__form[hidden],.ea__done[hidden]{ display:none; }
-.ea__done{ display:grid; justify-items:start; gap:1rem; padding:clamp(1.75rem,4vw,2.75rem); background:var(--c-warm); border:1px solid var(--c-line); border-radius:20px; }
+.ea__done{ display:grid; justify-items:start; gap:1rem; padding:clamp(1.75rem,4vw,2.75rem); background:var(--c-surface); border:1px solid var(--c-line); border-radius:20px; }
 .ea__done:focus{ outline:none; }
 .ea__done:focus-visible{ outline:2px solid var(--c-ink); outline-offset:3px; }
 .ea__done-icon{ display:grid; place-items:center; width:56px; height:56px; border-radius:50%; background:var(--c-navy); color:var(--c-white); }

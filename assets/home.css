@@ -104,13 +104,13 @@
 .vband__stage{ position:relative; margin-top:clamp(2rem,4vw,3rem); margin-bottom:0; }
 .vband__stage img{ width:100%; height:auto; aspect-ratio:1983/793; }
 .band--vision .vband__stage img{ aspect-ratio:2.1/1; object-fit:cover; }
-.vband__stage::before{ content:""; position:absolute; z-index:1; inset:0 0 auto 0; height:24%; pointer-events:none; background:linear-gradient(to bottom,var(--c-warm),rgba(247,245,241,0)); }
+.vband__stage::before{ content:""; position:absolute; z-index:1; inset:0 0 auto 0; height:24%; pointer-events:none; background:linear-gradient(to bottom,var(--c-warm),rgba(255,255,255,0)); }
 .vband__models{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:var(--gap); padding:1.5rem var(--gutter) 3rem; text-align:center; background:var(--c-warm); }
 .vband__name{ font-size:var(--fs-h3); font-weight:400; }
 .band--vision .vband__models{ padding-bottom:1rem; }
 .vband__model-actions{ display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:.5rem; margin-top:.75rem; }
 .vband__model-actions .hero__btn{ min-height:44px; padding:.55rem 1rem; font-size:.9rem; }
-.vband__try{ display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:.5rem 1.1rem; border:1.5px solid var(--c-navy); border-radius:999px; background:rgba(247,245,241,.82); color:var(--c-navy); font:inherit; font-size:.9rem; text-decoration:none; cursor:pointer; }
+.vband__try{ display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:.5rem 1.1rem; border:1.5px solid var(--c-navy); border-radius:999px; background:rgba(255,255,255,.82); color:var(--c-navy); font:inherit; font-size:.9rem; text-decoration:none; cursor:pointer; }
 .vband__try:hover{ background:var(--c-navy); color:var(--c-white); }
 .band--vision .glass-cam{ margin:0; padding:.25rem var(--gutter) 1rem; color:var(--c-graphite); font-size:var(--fs-small); text-align:center; }
 .vband__sheet{ margin:0; padding:0 var(--gutter) 2.5rem; text-align:center; }
@@ -255,13 +255,13 @@ html.motion body.home .rband__band-art{ will-change:transform; }
 .pband__media{ position:relative; aspect-ratio:4/3; }
 .pband__media img{ width:100%; height:100%; object-fit:cover; object-position:60% center; }
 /* The photograph dissolves into the warm ground of the next band. */
-.pband__media::after{ content:""; position:absolute; inset:auto 0 0 0; height:90px; pointer-events:none; background:linear-gradient(to bottom,rgba(247,245,241,0),var(--c-warm)); }
+.pband__media::after{ content:""; position:absolute; inset:auto 0 0 0; height:90px; pointer-events:none; background:linear-gradient(to bottom,rgba(255,255,255,0),var(--c-warm)); }
 @media (min-width:48em){ .pband__media{ aspect-ratio:16/9; } }
 @media (min-width:64em){
   .band.pband{ display:flex; align-items:center; padding-block:0; min-height:max(30rem,40vw); }
   .pband__media{ position:absolute; inset:0; aspect-ratio:auto; z-index:0; }
   .pband__media img{ object-position:50% center; }
-  .pband__media::after{ inset:0; height:auto; background:linear-gradient(to bottom,rgba(247,245,241,0),var(--c-warm)) bottom / 100% 90px no-repeat,linear-gradient(90deg,rgba(247,245,241,.6),rgba(247,245,241,0) 45%); }
+  .pband__media::after{ inset:0; height:auto; background:linear-gradient(to bottom,rgba(255,255,255,0),var(--c-warm)) bottom / 100% 90px no-repeat,linear-gradient(90deg,rgba(255,255,255,.6),rgba(255,255,255,0) 45%); }
   .pband__copy{ padding-block:3rem; }
   .pband__copy > *{ max-width:26rem; }
   .pband .band__title{ font-size:clamp(2.5rem,4.6vw,4.75rem); }

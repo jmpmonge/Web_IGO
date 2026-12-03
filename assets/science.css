@@ -626,7 +626,7 @@
 .research-index a { display:flex; align-items:center; gap:.65rem; min-height:44px; border-top:1px solid var(--c-line); padding-top:.6rem; color:var(--c-navy); font-size:.8rem; text-decoration:none; }
 .research-index span { font-size:1rem; color:var(--c-ink); }
 .research-index a:hover span { text-decoration:underline; text-underline-offset:.2em; }
-.page--science .research-block--chain { background:var(--c-warm); color:var(--c-ink); }
+.page--science .research-block--chain { background:var(--c-surface); color:var(--c-ink); }
 .page--science .research-block--chain h2 { color:inherit; max-width:25ch; }
 .page--science .research-steps { counter-reset:research-step; gap:0; margin-block:2rem; }
 .page--science .research-steps li { position:relative; counter-increment:research-step; padding:1.5rem; border:0; border-left:1px solid var(--c-line); border-radius:0; background:transparent; }
@@ -649,7 +649,7 @@
 .research-evidence h3 { margin:0 0 .8rem; font-size:clamp(1.35rem,2vw,1.8rem); font-weight:500; }
 .research-evidence p { max-width:var(--rs-prose); }
 .research-philosophy .wrap { max-width:48rem; }
-.page--science .research-close { background:var(--c-warm); color:var(--c-ink); border-top:1px solid var(--c-line); }
+.page--science .research-close { background:var(--c-surface); color:var(--c-ink); border-top:1px solid var(--c-line); }
 .page--science .research-close h2 { color:var(--c-ink); }
 .page--science .research-close p { color:var(--c-muted); }
 .page--science .research-close .research-btn { background:var(--c-navy); color:var(--c-white); }

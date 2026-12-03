@@ -17,7 +17,8 @@
 :root{
   --c-ink:#141B24;          /* deep black / azul noche */
   --c-graphite:#2B2F35;
-  --c-warm:#F7F5F1;         /* warm white / hueso */
+  --c-warm:#FFFFFF;         /* fondo principal de todas las páginas: blanco */
+  --c-surface:#F7F5F1;      /* gris muy claro, casi imperceptible: tarjetas y bloques que necesitan separarse */
   --c-white:#FFFFFF;
   --c-muted:#5B616B;        /* text on warm white, 6:1 */
   --c-muted-dark:#A9B0BA;   /* text on ink, 8:1 */
@@ -67,8 +68,8 @@ section[tabindex="-1"]:focus{ outline:none; }
 .skip-link:focus-visible{ outline-color:var(--c-white); outline-offset:-4px; }
 
 /* ---------- Header ---------- */
-.site-header{ position:sticky; top:0; z-index:50; background:rgba(247,245,241,.94); border-bottom:1px solid var(--c-line); }
-@supports (backdrop-filter:blur(8px)){ .site-header{ background:rgba(247,245,241,.82); backdrop-filter:blur(8px); } }
+.site-header{ position:sticky; top:0; z-index:50; background:rgba(255,255,255,.94); border-bottom:1px solid var(--c-line); }
+@supports (backdrop-filter:blur(8px)){ .site-header{ background:rgba(255,255,255,.82); backdrop-filter:blur(8px); } }
 .site-header__inner{ display:flex; align-items:center; justify-content:space-between; gap:1rem; min-height:var(--header-h); position:relative; }
 .brand{ display:inline-flex; align-items:center; padding:.25rem 0; text-decoration:none; }
 .brand-mark{ display:block; height:1rem; width:auto; }

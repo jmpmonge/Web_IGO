@@ -6,7 +6,7 @@
   right: 0;
   bottom: 0;
   padding: 1rem max(1rem, env(safe-area-inset-right)) calc(1rem + env(safe-area-inset-bottom)) max(1rem, env(safe-area-inset-left));
-  background: var(--c-warm, #F7F5F1);
+  background: var(--c-surface, #F7F5F1);
   color: var(--c-ink, #141B24);
   border-top: 1px solid var(--c-line, #E6E2DB);
   font-family: var(--font, "Jost", "Avenir Next", system-ui, sans-serif);
@@ -47,7 +47,7 @@
   max-height: min(90svh, 48rem);
   overflow: auto;
   padding: 1.25rem;
-  background: var(--c-warm, #F7F5F1);
+  background: var(--c-surface, #F7F5F1);
   color: var(--c-ink, #141B24);
   border-radius: 16px 16px 0 0;
 }

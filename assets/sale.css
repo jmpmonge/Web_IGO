@@ -1,7 +1,7 @@
 /* The shared header is transparent over photographs. This sheet sits on a light ground, so the bar stays solid. */
 body.page--sale .site-header,
 body.page--sale .site-header.is-scrolled{
-  background:rgba(247,245,241,.96);
+  background:rgba(255,255,255,.96);
   border-bottom-color:var(--c-line);
   -webkit-backdrop-filter:blur(14px) saturate(1.1);
   backdrop-filter:blur(14px) saturate(1.1);
@@ -92,7 +92,7 @@ body.page--sale .site-header.is-scrolled{
   background:var(--c-white);
   cursor:pointer;
 }
-.buy__opt:has(input:checked){ border-color:var(--c-ink); background:var(--c-warm); }
+.buy__opt:has(input:checked){ border-color:var(--c-ink); background:var(--c-surface); }
 .buy__opt input{ accent-color:var(--c-ink); width:1rem; height:1rem; }
 .buy__note{ margin-top:.9rem; max-width:24rem; font-size:.875rem; line-height:1.45; color:var(--c-muted); }
 .buy__cta{

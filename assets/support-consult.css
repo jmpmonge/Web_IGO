@@ -1,11 +1,11 @@
 /* Question form. Reuses the early-access field styles. Loaded only on the support page. */
-body.page.page--support .site-header,
-body.page.page--support .site-header.is-scrolled{
+body.page.page--support .site-header{
   background:rgba(255,255,255,.78);
-  border-bottom-color:rgba(20,27,36,.08);
+  border-bottom-color:transparent;
   -webkit-backdrop-filter:blur(14px) saturate(1.1);
   backdrop-filter:blur(14px) saturate(1.1);
 }
+body.page.page--support .site-header.is-scrolled{ border-bottom-color:rgba(20,27,36,.08); }
 body.page--support .ea__submit{
   justify-self:start; border-radius:999px; min-height:52px;
   background:var(--c-navy); border-color:var(--c-navy); color:var(--c-white);
