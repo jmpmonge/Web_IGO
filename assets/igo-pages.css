@@ -151,7 +151,7 @@ body.page--vision .vision-photo-hero .hero__actions{ margin-top:1.6rem; }
   body.page--vision .vision-photo-hero .hero__actions{ display:flex; justify-content:center; }
 }
 @media(min-width:48em){
-  body.page--vision .vision-showcase__inner{ padding:clamp(.85rem,1.6vw,1.25rem) clamp(2rem,5vw,5rem) clamp(1.25rem,2vw,1.65rem); }
+  body.page--vision .vision-showcase__inner{ padding:clamp(1.25rem,2vw,1.75rem) clamp(2rem,5vw,5rem) clamp(1.25rem,2vw,1.65rem); }
   body.page--vision .vision-models__title{ margin-bottom:0; font-size:clamp(2.4rem,3.8vw,3rem); }
   body.page--vision .vision-models{ margin-top:.45rem; }
   body.page--vision .vision-models .page-item__name{ margin:.15rem 0 .5rem; }
