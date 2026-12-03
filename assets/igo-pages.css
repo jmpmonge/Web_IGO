@@ -202,6 +202,11 @@ body.page--wellness .hero.wellness-hero .hero__sub{ max-width:27rem; color:var(-
   body.page--wellness .hero.wellness-hero .hero__title{ font-size:clamp(2.5rem,10vw,3.75rem); }
 }
 
+/* Mobile Wellness follows its content instead of the shared viewport-height hero. */
+@media (max-width:47.99em){
+  body.page--wellness .hero.wellness-hero{ min-height:0; }
+}
+
 /* Product cards: copy + product on a pedestal on the left, a lifestyle scene on the right. */
 body.page--wellness .wellness-products{ padding-block:clamp(1.5rem,4vw,3rem) clamp(1.25rem,2vw,2rem); }
 body.page--wellness .wellness-products__list{ display:grid; grid-template-columns:minmax(0,1fr); gap:clamp(1rem,2vw,1.75rem); max-width:90rem; padding-inline:clamp(1rem,2.5vw,2rem); }
