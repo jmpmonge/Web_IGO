@@ -122,7 +122,7 @@
   .vband__models li:first-child{ left:28%; }
   .vband__models li:last-child{ left:74%; }
   .band--vision .vband__models{ padding:0; }
-  .band--vision .vband__models li{ bottom:clamp(2.75rem,5.5vw,5rem); }
+  .band--vision .vband__models li{ bottom:clamp(.5rem,2.5vw,2rem); }
   .band--vision .vband__sheet{ position:absolute; z-index:2; left:50%; bottom:clamp(.85rem,2vw,1.35rem); transform:translateX(-50%); padding:0; }
   .band--vision .vband__sheet a{ color:var(--c-graphite); }
   .vband__name{ font-size:clamp(1.125rem,1.5vw,1.75rem); }
@@ -186,6 +186,7 @@
 .rband__ring-mark{ position:absolute; z-index:2; left:52%; top:28%; width:9%; height:auto; opacity:.74; transform:translate(-50%,-50%) rotate(30deg); pointer-events:none; }
 .rband__band-art{ position:relative; z-index:1; display:block; width:80%; height:80%; transform-origin:50% 50%; }
 .rband__band{ display:block; width:100%; height:100%; object-fit:contain; }
+.rband__ring,.rband__band,.rband__ring-mark{ transition:transform .32s cubic-bezier(.2,.7,.25,1),filter .32s ease; }
 .rband__stage--band{ width:min(100%,21rem); height:clamp(13rem,56vw,18rem); }
 .rband__product-copy{ max-width:26rem; margin-inline:auto; }
 .rband__eyebrow{ margin:0 0 .65rem; color:var(--c-muted); font-size:.75rem; font-weight:500; letter-spacing:.22em; text-transform:uppercase; }
@@ -193,6 +194,11 @@
 .rband__product-text{ max-width:24rem; margin:.6rem auto 0; color:var(--c-muted); font-size:1rem; line-height:1.55; text-wrap:balance; }
 html.motion body.home .rband__ring-art{ will-change:transform; }
 html.motion body.home .rband__band-art{ will-change:transform; }
+@media (hover:hover) and (pointer:fine){
+  .rband__ring:hover,.rband__band:hover{ transform:translateY(-9px) scale(1.045); filter:drop-shadow(0 10px 9px rgba(20,27,36,.15)); }
+  .rband__ring-art:has(.rband__ring:hover) .rband__ring-mark{ transform:translate(-50%,-50%) translateY(-9px) rotate(30deg); }
+}
+@media (prefers-reduced-motion:reduce){ .rband__ring,.rband__band,.rband__ring-mark{ transition:none; } }
 @media (min-width:48em){
   .rband__sub{ margin-top:clamp(.75rem,1.2vw,1.25rem); }
   .rband__products{ grid-template-columns:repeat(2,minmax(0,1fr)); align-items:start; gap:clamp(2rem,6vw,6rem); }
@@ -201,11 +207,20 @@ html.motion body.home .rband__band-art{ will-change:transform; }
 }
 
 
-/* Each model sits on the photograph, centered under its own frame. */
+/* Invisible model-shaped hover zones lift the complete glasses photograph. */
 .band--vision .vband__photo{ position:relative; }
-.band--vision .vband__photo > img{ display:block; }
+.band--vision .vband__photo > img{ display:block; transform:translateY(0) scale(1); transition:transform .38s cubic-bezier(.2,.7,.25,1); }
+.band--vision .vband__glass-link{ position:absolute; z-index:3; display:block; cursor:pointer; }
+.band--vision .vband__glass-link--casual{ left:3%; top:41.5%; width:47.5%; height:35.5%; clip-path:polygon(0 10%,4% 5%,10% 4%,18% 7%,27% 9%,37% 14%,45% 21%,51% 27%,58% 27%,66% 20%,76% 18%,88% 21%,97% 26%,100% 34%,100% 70%,97% 82%,91% 91%,81% 96%,70% 98%,61% 96%,55% 90%,51% 83%,47% 83%,43% 92%,37% 99%,27% 100%,17% 97%,10% 91%,5% 80%,2% 63%,0 42%); }
+.band--vision .vband__glass-link--sport{ left:50%; top:40%; width:49.5%; height:37.5%; clip-path:polygon(0 15%,4% 9%,13% 6%,24% 6%,36% 8%,49% 11%,62% 13%,76% 13%,89% 12%,98% 14%,100% 26%,99% 54%,97% 71%,92% 84%,84% 93%,73% 98%,61% 100%,48% 98%,38% 94%,31% 87%,25% 80%,20% 73%,15% 68%,10% 65%,6% 59%,3% 49%,1% 35%); }
+@media (hover:hover) and (pointer:fine){
+  .band--vision .vband__photo:has(.vband__glass-link:is(:hover,:focus-visible)) > img{ transform:translateY(-.65rem) scale(1.015); }
+}
+@media (prefers-reduced-motion:reduce){
+  .band--vision .vband__photo > img{ transition:none; }
+}
 .band--vision .vband__photo::after{ content:""; position:absolute; z-index:1; inset:auto 0 0; height:42%; pointer-events:none; background:linear-gradient(to bottom,transparent 0%,color-mix(in srgb,var(--c-warm) 5%,transparent) 18%,color-mix(in srgb,var(--c-warm) 24%,transparent) 42%,color-mix(in srgb,var(--c-warm) 62%,transparent) 72%,var(--c-warm) 84%); }
-.band--vision .vband__photo figcaption{ position:absolute; z-index:2; inset:0; margin:0; pointer-events:none; }
+.band--vision .vband__photo figcaption{ position:absolute; z-index:4; inset:0; margin:0; pointer-events:none; }
 .band--vision .vband__models{
   position:absolute; z-index:2; inset:0; display:block;
   margin:0; padding:0; background:none; pointer-events:none;
@@ -583,6 +598,7 @@ body.home #early-access{
 @media (max-width:63.99em){
   body.home .band.cband{ padding-bottom:1rem; }
   body.home .band.pband{ padding-top:1rem; }
+  body.home .band.vband{ padding-top:2rem; }
 
   /* En móvil/tablet, fundido y textos permanecen anclados a la foto; se reserva debajo el espacio del CTA. */
   body.home .band--vision .vband__photo{ margin-bottom:clamp(4.5rem,12vw,6rem); }
@@ -593,7 +609,7 @@ body.home #early-access{
     position:absolute; inset:0; display:block; margin:0; padding:0; background:transparent; pointer-events:none;
   }
   body.home .band--vision .vband__models li{
-    position:absolute; top:78%; bottom:auto; transform:translateX(-50%); width:max-content; max-width:40%; margin:0; text-align:center; pointer-events:auto;
+    position:absolute; top:82%; bottom:auto; transform:translateX(-50%); width:max-content; max-width:40%; margin:0; text-align:center; pointer-events:auto;
   }
   body.home .band--vision .vband__models li:first-child{ left:22%; }
   body.home .band--vision .vband__models li:last-child{ left:67%; }
@@ -601,3 +617,46 @@ body.home #early-access{
 
 /* Las flechas del carrusel quedan centradas bajo las tarjetas. */
 body.home .cband__nav{ justify-content:center; }
+
+/* Home glasses: keep the original scene still and animate only each product image. */
+.band--vision .vband__photo--interactive{ position:relative; }
+.band--vision .vband__photo--interactive > .vband__background{ display:block; width:100%; height:auto; aspect-ratio:2.1/1; object-fit:cover; transform:none; transition:none; }
+.band--vision .vband__photo--interactive:has(.vband__glass-link:is(:hover,:focus-visible)) > .vband__background{ transform:none; }
+.band--vision .vband__photo--interactive .vband__glass-link{ position:absolute; z-index:3; display:block; height:auto; overflow:visible; background:transparent; mix-blend-mode:darken; opacity:1; }
+/* Hit targets follow each glasses silhouette so the empty photo area stays inert. */
+.band--vision .vband__photo--interactive .vband__glass-link--casual{ left:11%; top:44%; width:39%; clip-path:polygon(1.5% 22%,7% 21%,15% 19%,25% 17%,38% 14%,51% 12%,59% 12%,64% 14%,69% 19%,74% 25%,78% 29%,79% 33%,78% 37%,81% 40%,85% 40%,89% 38%,94% 35%,97% 31%,99% 33%,99% 48%,98% 62%,96% 72%,94% 78%,91% 81%,89% 81%,87% 76%,85% 68%,83% 59%,81% 52%,79% 47%,77% 44%,74% 43%,71% 44%,68% 47%,66% 53%,64% 62%,62% 71%,60% 79%,57% 84%,54% 85%,50% 85%,46% 85%,42% 84%,38% 82%,34% 80%,31% 77%,29% 72%,27% 66%,25% 59%,23% 51%,21% 45%,18% 42%,14% 40%,10% 40%,7% 39%,5% 36%,3% 32%,2% 28%); }
+.band--vision .vband__photo--interactive .vband__glass-link--sport{ left:52%; top:48%; width:39%; clip-path:polygon(7% 13%,11% 12%,19% 14%,30% 16%,43% 18%,56% 19%,68% 19%,72% 21%,73% 25%,73% 30%,78% 33%,87% 36%,95% 39%,97% 42%,97% 49%,94% 51%,88% 49%,80% 47%,75% 45%,72% 50%,70% 57%,68% 65%,65% 71%,62% 73%,59% 73%,56% 73%,53% 71%,50% 68%,47% 63%,43% 58%,39% 55%,36% 53%,33% 52%,30% 54%,28% 60%,26% 66%,24% 70%,21% 72%,18% 72%,15% 70%,12% 66%,10% 60%,8% 52%,7% 40%,7% 25%); }
+.band--vision .vband__photo--interactive .vband__glass-link > img{ display:block; width:100%; height:auto; aspect-ratio:auto; object-fit:contain; transform:translateY(0) scale(1); transform-origin:50% 80%; transition:transform .38s cubic-bezier(.2,.7,.25,1); }
+.band--vision .vband__photo--interactive .vband__glass-link:is(:hover,:focus-visible) > img{ transform:translateY(-.7rem) scale(1.055); }
+@media (max-width:47.99em){
+  .band--vision .vband__photo--interactive .vband__glass-link--casual{ left:3%; top:48%; width:47%; }
+  .band--vision .vband__photo--interactive .vband__glass-link--sport{ left:50%; top:53%; width:47%; }
+}
+@media (prefers-reduced-motion:reduce){ .band--vision .vband__photo--interactive .vband__glass-link > img{ transition:none; } }
+/* Nombres y botones justo debajo de la línea común de apoyo de las gafas (72%). */
+.band--vision .vband__models li, body.home .band--vision .vband__models li{ top:91.5%; }
+/* Los textos quedan bajo la foto: se reserva su espacio en todas las anchuras. */
+.band--vision .vband__photo--interactive, body.home .band--vision .vband__photo--interactive{ margin-bottom:clamp(5.5rem,8vw,8rem); }
+@media (max-width:47.99em){
+  .band--vision .vband__models li, body.home .band--vision .vband__models li{ top:93.5%; }
+  .band--vision .vband__photo--interactive, body.home .band--vision .vband__photo--interactive{ margin-bottom:clamp(6rem,26vw,7.5rem); }
+}
+
+/* The glasses stay whole; only their invisible, shaped links define the hover zones.
+   Las dos gafas apoyan en la misma línea (88,5 % de la foto; 90,5 % en móvil), sobre el mostrador,
+   y la punta trasera de la patilla queda bajo la línea trasera del mostrador (56,7 %) incluso con hover.
+   top = línea − borde inferior real de cada recorte (casual 86,3 %, sport 73,2 % de su alto). */
+.band--vision .vband__photo--interactive .vband__glass-product{ position:absolute; z-index:3; display:block; height:auto; mix-blend-mode:darken; opacity:1; }
+.band--vision .vband__photo--interactive .vband__glass-product--casual{ left:11%; top:50.8%; width:39%; }
+.band--vision .vband__photo--interactive .vband__glass-product--sport{ left:52%; top:54.8%; width:39%; }
+.band--vision .vband__photo--interactive .vband__glass-product > img{ display:block; width:100%; height:auto; aspect-ratio:auto; object-fit:contain; transform:translateY(0) scale(1); transform-origin:50% 80%; transition:transform .38s cubic-bezier(.2,.7,.25,1); }
+.band--vision .vband__photo--interactive .vband__glass-link{ position:absolute; z-index:1; inset:0; display:block; background:transparent; cursor:pointer; }
+.band--vision .vband__photo--interactive .vband__glass-link--casual{ left:0; top:0; width:100%; height:100%; clip-path:polygon(1.5% 22%,5% 21%,15% 19%,25% 17%,38% 14%,51% 12%,59% 12%,64% 14%,69% 19%,74% 25%,78% 29%,79% 33%,78% 37%,81% 40%,85% 40%,89% 38%,94% 35%,97% 31%,99% 33%,99% 48%,98% 62%,96% 72%,94% 78%,91% 81%,89% 82%,87% 77%,85% 69%,83% 60%,81% 53%,79% 48%,77% 45%,74% 44%,71% 45%,68% 48%,66% 54%,64% 63%,62% 72%,60% 80%,57% 85%,54% 87%,50% 88%,46% 88%,42% 87%,38% 85%,34% 82%,31% 78%,29% 73%,27% 67%,25% 60%,23% 52%,21% 46%,18% 43%,14% 41%,10% 40%,7% 39%,5% 36%,3% 32%,2% 28%); }
+.band--vision .vband__photo--interactive .vband__glass-link--sport{ left:0; top:0; width:100%; height:100%; clip-path:polygon(7% 13%,11% 12%,19% 14%,30% 16%,43% 18%,56% 19%,68% 19%,72% 21%,73% 25%,73% 30%,78% 33%,87% 36%,95% 39%,97% 42%,97% 49%,94% 51%,88% 49%,80% 47%,75% 45%,72% 50%,70% 57%,68% 64%,65% 71%,62% 73%,59% 73%,56% 73%,53% 71%,50% 68%,47% 63%,43% 58%,39% 55%,36% 53%,33% 52%,30% 54%,28% 60%,26% 66%,24% 70%,21% 72%,18% 72%,15% 70%,12% 66%,10% 60%,8% 52%,7% 40%,7% 25%); }
+/* Elevación proporcional al tamaño de la gafa (antes 0,7rem fijos), para que la patilla no supere la línea del mostrador al crecer. */
+.band--vision .vband__photo--interactive .vband__glass-product:has(.vband__glass-link:is(:hover,:focus-visible)) > img{ transform:translateY(-4%) scale(1.055); }
+@media (max-width:47.99em){
+  .band--vision .vband__photo--interactive .vband__glass-product--casual{ left:5%; top:49.9%; width:42%; }
+  .band--vision .vband__photo--interactive .vband__glass-product--sport{ left:52%; top:54.2%; width:42%; }
+}
+@media (prefers-reduced-motion:reduce){ .band--vision .vband__photo--interactive .vband__glass-product > img{ transition:none; } }

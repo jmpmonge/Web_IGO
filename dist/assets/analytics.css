@@ -25,13 +25,13 @@
   font: inherit;
   cursor: pointer;
   border-radius: 999px;
-  border: 1px solid #8C95A3;
+  border: 1px solid #002FA7;
   background: transparent;
-  color: inherit;
+  color: #002FA7;
   min-height: 44px;
   padding: .4rem 1rem;
 }
-.consent button:hover { background: #E9E5DE; border-color: var(--c-ink, #141B24); }
+.consent button:hover { background: rgba(0, 47, 167, .08); border-color: #002789; color: #002789; }
 .consent__dialog {
   position: fixed;
   z-index: 41;

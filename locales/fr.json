@@ -8,22 +8,28 @@
   },
   "nav": {
     "home": "Accueil",
-    "vision": "Lunettes",
-    "wellness": "Bague",
-    "technology": "Collection",
+    "vision": "Vision",
+    "wellness": "Bien-être",
     "science": "Guides",
     "about": "La marque",
+    "support": "Assistance",
     "products": "Produits",
     "sale": "Acheter",
-    "earlyAccess": "Demander l'accès"
+    "earlyAccess": "Rejoindre MONAD"
   },
   "footer": {
     "aria": "Pied de page",
+    "tagline": "La technologie du quotidien au service de votre bien-être.",
+    "join": "Rejoindre MONAD",
+    "exploreTitle": "Explorer",
+    "helpTitle": "Aide et contact",
+    "legalTitle": "Informations légales",
+    "support": "Assistance",
+    "contact": "Contact",
+    "legalNotice": "Mentions légales",
     "privacyPolicy": "Politique de confidentialité",
     "cookiesPolicy": "Politique relative aux cookies",
-    "cookieSettings": "Paramètres des cookies",
-    "legalNotice": "Mentions légales",
-    "contact": "Contact"
+    "cookieSettings": "Paramètres des cookies"
   },
   "home": {
     "meta": {
@@ -63,7 +69,8 @@
       "empty": "La vidéo sera publiée avec la collection."
     },
     "vision": {
-      "title": "Deux façons de les porter.",
+      "eyebrow": "Vision",
+      "title": "Choisissez votre style.",
       "sub": "Une ligne pour la journée. Une autre pour bouger.",
       "cta": "Découvrir Vision",
       "alt": "Lunettes intelligentes casual et sport sur une terrasse de pierre face à la mer",
@@ -248,7 +255,7 @@
       "title": "Fiche lunettes MONAD, casual et sport",
       "description": "Lunettes intelligentes MONAD, casual et sport. La vente n'est pas ouverte : vous pouvez demander l'avis de lancement."
     },
-    "kicker": "Lunettes",
+    "kicker": "Vision",
     "casual": "Casual",
     "mask": "Sport",
     "line": "Des lunettes pour tous les jours.",
@@ -280,8 +287,8 @@
   },
   "form": {
     "kicker": "Lancement",
-    "title": "Nous vous écrivons.",
-    "sub": "Laissez votre e-mail et la ligne qui vous intéresse. La vente n'est pas encore ouverte.",
+    "title": "Rejoignez MONAD",
+    "sub": "Laissez votre e-mail et choisissez la ligne qui vous intéresse. Recevez les nouveautés MONAD et les actualités du lancement.",
     "aria": "Avis de lancement",
     "name": "Nom et prénom",
     "email": "E-mail",
@@ -295,7 +302,7 @@
     "consentBefore": "J'accepte que MONAD utilise mes données pour m'informer du lancement, comme indiqué dans la",
     "consentLink": "politique de confidentialité",
     "consentAfter": ".",
-    "submit": "Demander un accès anticipé",
+    "submit": "Accéder en avant-première",
     "sending": "Envoi en cours…",
     "doneTitle": "Merci, nous avons bien reçu votre demande.",
     "doneBefore": "Nous vous écrirons à",
@@ -494,7 +501,7 @@
       "title": "Lunettes MONAD, casual et sport",
       "description": "Lunettes intelligentes MONAD : une ligne casual pour la journée et une ligne sport. La vente n'est pas ouverte."
     },
-    "lead": "MONAD VISION",
+    "lead": "Vision",
     "h1": "Une nouvelle façon\nde voir",
     "sub": "Des lunettes intelligentes pour votre style de vie.",
     "featureAi": "IA intégrée",
@@ -532,23 +539,92 @@
   },
   "wellness": {
     "meta": {
-      "title": "Bague MONAD, faite pour être portée",
-      "description": "La bague MONAD est une pièce discrète pour la main. La vente n'est pas encore ouverte."
+      "title": "Bague et bracelet connectés MONAD",
+      "description": "Découvrez la ligne bien-être MONAD : une bague et un bracelet connectés pensés pour accompagner le quotidien."
     },
-    "lead": "Bague",
-    "h1": "Pour la main.",
-    "text": "Une petite pièce, faite pour être portée. La vente n'est pas encore ouverte.",
-    "cta": "Demander un accès anticipé",
-    "imageAlt": "Bague MONAD"
-  },
-  "technology": {
-    "meta": {
-      "title": "La collection MONAD en quatre lignes",
-      "description": "MONAD réunit des lunettes casual, des lunettes sport, un bracelet et une bague."
+    "lead": "Bien-être",
+    "h1": "Le bien-être\nà votre rythme",
+    "text": "Deux façons discrètes d’intégrer le bien-être au quotidien.",
+    "cta": "Accès anticipé",
+    "imageAlt": "Bague MONAD",
+    "sub": "Une technologie discrète pensée pour accompagner votre activité, votre repos et votre récupération.",
+    "heroAlt": "Femme marchant en plein air au coucher du soleil, le bracelet MONAD au poignet",
+    "productsAria": "Bague et bracelet MONAD",
+    "ringTitle": "Bague MONAD",
+    "ringText": "Une petite pièce pensée pour accompagner votre journée.",
+    "ringAlt": "Bague MONAD en métal couleur titane",
+    "ringSceneAlt": "Homme se promenant tranquillement dans un jardin, la bague MONAD au doigt",
+    "bandTitle": "Bracelet MONAD",
+    "bandText": "Tissu noir tressé et fermoir métallique, pour bouger à votre rythme.",
+    "bandAlt": "Bracelet MONAD noir en tissu tressé avec fermoir métallique",
+    "bandSceneAlt": "Femme courant dans un parc, le bracelet MONAD au poignet",
+    "daily": {
+      "title": "Pensé pour votre quotidien",
+      "intro": "Deux pièces discrètes qui suivent votre rythme : quand vous bougez, faites une pause ou récupérez.",
+      "bandAlt": "Femme pratiquant le yoga avec le bracelet MONAD au poignet",
+      "bandEyebrow": "BRACELET MONAD",
+      "bandTitle": "Mouvement et récupération",
+      "bandText": "Un bracelet tressé et discret pour vous accompagner pendant vos exercices, vos promenades ou vos pauses.",
+      "bandPoint1": "Tissu léger",
+      "bandPoint2": "Fermoir métallique",
+      "bandPoint3": "Pensé pour votre quotidien",
+      "ringAlt": "Homme utilisant une tablette à une terrasse avec la bague MONAD",
+      "ringEyebrow": "BAGUE MONAD",
+      "ringTitle": "Calme et routine",
+      "ringText": "Une pièce discrète qui vous accompagne dans la journée, au travail ou pendant une promenade.",
+      "ringPoint1": "Design sans écran",
+      "ringPoint2": "Finition couleur titane",
+      "ringPoint3": "Conçue pour être portée au quotidien"
     },
-    "lead": "Collection",
-    "h1": "Quatre lignes.",
-    "text": "Des lunettes pour la journée, des lunettes pour le sport, un bracelet bien-être et une bague. Ce qui n'est pas confirmé n'est pas annoncé ici."
+    "features": {
+      "eyebrow": "BAGUE ET BRACELET MONAD",
+      "title": "Des fonctions pour accompagner votre bien-être",
+      "intro": "Des informations du quotidien pour mieux comprendre vos habitudes.",
+      "more": "En savoir plus",
+      "less": "Afficher moins",
+      "note": "MONAD est un produit de bien-être et ne remplace pas l’avis d’un professionnel de santé.",
+      "sleep": {
+        "title": "Sommeil",
+        "summary": "Observez vos habitudes de repos et leur évolution.",
+        "detail": "L’application rassemble les informations sur le sommeil afin que vous puissiez consulter sa durée et observer l’évolution de vos habitudes au fil du temps."
+      },
+      "heart": {
+        "title": "Rythme cardiaque",
+        "summary": "Consultez l’évolution des mesures enregistrées.",
+        "detail": "Consultez les relevés du rythme cardiaque dans l’application et observez leur évolution à différents moments de votre routine."
+      },
+      "oxygen": {
+        "title": "Oxygène dans le sang",
+        "summary": "Consultez les mesures disponibles dans l’application.",
+        "detail": "Les informations sur l’oxygène dans le sang sont présentées avec les autres relevés disponibles dans l’application."
+      },
+      "temperature": {
+        "title": "Température",
+        "summary": "Observez ses variations au fil du temps.",
+        "detail": "Consultez les variations de température enregistrées et observez leur évolution au fil du temps."
+      },
+      "recovery": {
+        "title": "Récupération",
+        "summary": "Consultez les indicateurs liés au repos.",
+        "detail": "L’application rassemble les informations liées à la récupération afin que vous puissiez les consulter avec vos habitudes de repos."
+      },
+      "cycle": {
+        "title": "Cycle",
+        "summary": "Enregistrez les tendances de votre cycle dans l’application.",
+        "detail": "L’application organise les informations de votre cycle afin que vous puissiez consulter les tendances enregistrées au fil du temps."
+      },
+      "ai": {
+        "title": "Assistant IA",
+        "summary": "Explorez les informations disponibles avec l’aide de l’application.",
+        "detail": "L’assistant IA peut vous aider à consulter les informations disponibles dans l’application et fournir des conseils généraux sur le bien-être."
+      },
+      "app": {
+        "title": "Synchronisation avec l’application",
+        "badge": "Bracelet",
+        "summary": "Consultez vos informations dans l’application.",
+        "detail": "Le bracelet synchronise ses relevés avec l’application afin que vous puissiez les consulter sur votre téléphone."
+      }
+    }
   },
   "about": {
     "meta": {
@@ -582,8 +658,8 @@
       "title": "Contacter MONAD par courriel ici",
       "description": "Envoyez une question sur l’anneau MONAD. Une personne la relit avant qu’une réponse apparaisse ici."
     },
-    "kicker": "Contact",
-    "title": "Écrivez-nous.",
+    "kicker": "Assistance",
+    "title": "Service et assistance",
     "notice": "Ces adresses arrivent à une personne. Le formulaire n'envoie la question que si le canal répond.",
     "formTitle": "Votre question",
     "review": "Votre question attend qu’une personne la relise.",
@@ -614,7 +690,30 @@
     "unavailable": "La question n'a pas été envoyée. Écrivez à support@wearmonad.com.",
     "rejected": "MONAD n’a pas accepté cette question. Vérifiez-la et réessayez.",
     "limited": "Trop de questions depuis ce navigateur. Attendez un moment et réessayez.",
-    "unauthorized": "Ce navigateur ne peut pas poursuivre cette conversation. Commencez-en une nouvelle."
+    "unauthorized": "Ce navigateur ne peut pas poursuivre cette conversation. Commencez-en une nouvelle.",
+    "heroSub": "Nous sommes là pour vous aider avec votre bague ou votre bracelet MONAD, avant et après le lancement.",
+    "optionsAria": "Options d’assistance",
+    "askTitle": "Posez une question",
+    "askText": "Dites-nous ce dont vous avez besoin. Une personne de l’équipe examinera votre demande et vous répondra ici même.",
+    "askLink": "Écrire une demande",
+    "warrantyTitle": "Garantie et retours",
+    "warrantyText": "Nous publierons les conditions de garantie et de retour avant l’ouverture des ventes. Inscrivez-vous à l’accès anticipé pour être prévenu.",
+    "warrantyLink": "Rejoindre l’accès anticipé",
+    "mailTitle": "Écrivez-nous directement",
+    "mailSupport": "Assistance",
+    "mailPrivacy": "Confidentialité",
+    "mailSales": "Commercial",
+    "mailInfo": "Informations générales",
+    "manualTitle": "Guide d’utilisation",
+    "manualSub": "Tout ce qu’il faut pour bien démarrer avec votre bague ou votre bracelet MONAD. Les guides seront disponibles au lancement.",
+    "topicStart": "Premiers pas",
+    "topicCharge": "Recharge",
+    "topicSize": "Taille et ajustement",
+    "topicWater": "Utilisation avec l’eau",
+    "topicApp": "L’app MONAD",
+    "topicData": "Vos données et votre vie privée",
+    "topicDataLink": "Politique de confidentialité",
+    "soon": "Bientôt"
   },
   "consent": {
     "title": "Nous utilisons des cookies à différentes fins",

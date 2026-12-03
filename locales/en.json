@@ -8,22 +8,28 @@
   },
   "nav": {
     "home": "Home",
-    "vision": "Glasses",
-    "wellness": "Ring",
-    "technology": "Collection",
+    "vision": "Vision",
+    "wellness": "Wellness",
     "science": "Guides",
     "about": "The brand",
+    "support": "Support",
     "products": "Products",
     "sale": "Buy",
-    "earlyAccess": "Request access"
+    "earlyAccess": "Join"
   },
   "footer": {
     "aria": "Footer",
+    "tagline": "Everyday technology to support your wellbeing.",
+    "join": "Join MONAD",
+    "exploreTitle": "Explore",
+    "helpTitle": "Help and contact",
+    "legalTitle": "Legal information",
+    "support": "Support",
+    "contact": "Contact",
+    "legalNotice": "Legal notice",
     "privacyPolicy": "Privacy Policy",
     "cookiesPolicy": "Cookie Policy",
-    "cookieSettings": "Cookie settings",
-    "legalNotice": "Legal notice",
-    "contact": "Contact"
+    "cookieSettings": "Cookie settings"
   },
   "home": {
     "meta": {
@@ -63,7 +69,8 @@
       "empty": "The film will be published with the collection."
     },
     "vision": {
-      "title": "Two ways to wear them.",
+      "eyebrow": "Vision",
+      "title": "Choose your style.",
       "sub": "One line for the day. Another for movement.",
       "cta": "Explore Vision",
       "alt": "Casual and sport smart glasses on a stone terrace by the sea",
@@ -248,7 +255,7 @@
       "title": "MONAD glasses page, casual and sport",
       "description": "MONAD smart glasses, casual and sport. Sales are not open: you can ask for launch news."
     },
-    "kicker": "Glasses",
+    "kicker": "Vision",
     "casual": "Casual",
     "mask": "Sport",
     "line": "Glasses for every day.",
@@ -280,8 +287,8 @@
   },
   "form": {
     "kicker": "Launch",
-    "title": "We will write to you.",
-    "sub": "Leave your email and the line you want. Sales are not open yet.",
+    "title": "Join MONAD",
+    "sub": "Leave your email and choose the line you're interested in. You'll receive MONAD news and launch updates.",
     "aria": "Early access request form",
     "name": "Full name",
     "email": "Email",
@@ -295,7 +302,7 @@
     "consentBefore": "I agree that MONAD may use my details to tell me about the launch, as described in the",
     "consentLink": "privacy policy",
     "consentAfter": ".",
-    "submit": "Request early access",
+    "submit": "Get early access",
     "sending": "Sending…",
     "doneTitle": "Received. We will write to you.",
     "doneBefore": "We will write to you at",
@@ -494,7 +501,7 @@
       "title": "MONAD glasses, casual and sport",
       "description": "MONAD smart glasses: a casual line for the day and a sport line. Sales are not open yet."
     },
-    "lead": "MONAD VISION",
+    "lead": "Vision",
     "h1": "A new way\nto see",
     "sub": "Smart glasses for your lifestyle.",
     "featureAi": "Integrated AI",
@@ -532,23 +539,92 @@
   },
   "wellness": {
     "meta": {
-      "title": "The MONAD ring, made to be worn",
-      "description": "The MONAD ring is a quiet piece for the hand. Sales are not open yet on wearmonad.com."
+      "title": "MONAD smart ring and band",
+      "description": "Discover MONAD wellness: a smart ring and band designed to fit naturally into everyday life."
     },
-    "lead": "Ring",
-    "h1": "For the hand.",
-    "text": "A small piece, made to be worn. Sales are not open yet.",
+    "lead": "Wellness",
+    "h1": "Wellness that\nkeeps your pace",
+    "text": "Two discreet ways to bring wellness into your everyday life.",
     "imageAlt": "MONAD ring",
-    "cta": "Request early access"
-  },
-  "technology": {
-    "meta": {
-      "title": "The MONAD collection, four lines",
-      "description": "MONAD brings together casual glasses, sport glasses, a band and a ring."
+    "cta": "Early access",
+    "sub": "Discreet technology designed to accompany your activity, your rest and your recovery.",
+    "heroAlt": "Woman walking outdoors at sunset wearing the MONAD band on her wrist",
+    "productsAria": "MONAD ring and band",
+    "ringTitle": "MONAD Ring",
+    "ringText": "A small piece, made to accompany your day.",
+    "ringAlt": "Titanium-coloured metal MONAD ring",
+    "ringSceneAlt": "Man taking a calm walk through a garden wearing the MONAD ring",
+    "bandTitle": "MONAD Band",
+    "bandText": "Black woven fabric and a metal clasp, made to move at your pace.",
+    "bandAlt": "Black woven MONAD band with a metal clasp",
+    "bandSceneAlt": "Woman running through a park wearing the MONAD band on her wrist",
+    "daily": {
+      "title": "Made for everyday life",
+      "intro": "Two discreet pieces that fit your pace: when you move, pause and recover.",
+      "bandAlt": "Woman practicing yoga while wearing the MONAD band",
+      "bandEyebrow": "MONAD BAND",
+      "bandTitle": "Movement and recovery",
+      "bandText": "A discreet woven band to accompany you when you exercise, walk or take a pause.",
+      "bandPoint1": "Light woven fabric",
+      "bandPoint2": "Metal clasp",
+      "bandPoint3": "Made to fit your daily routine",
+      "ringAlt": "Man using a tablet at an outdoor café while wearing the MONAD ring",
+      "ringEyebrow": "MONAD RING",
+      "ringTitle": "Calm and routine",
+      "ringText": "A discreet piece to accompany you through the day, at work or on a walk.",
+      "ringPoint1": "Screen-free design",
+      "ringPoint2": "Titanium-coloured finish",
+      "ringPoint3": "Designed for everyday wear"
     },
-    "lead": "Collection",
-    "h1": "Four lines.",
-    "text": "Glasses for the day, glasses for sport, a wellness band and a ring. What is not confirmed is not announced here."
+    "features": {
+      "eyebrow": "MONAD RING AND BAND",
+      "title": "Features to support your wellbeing",
+      "intro": "Everyday information to help you understand your habits.",
+      "more": "Learn more",
+      "less": "Show less",
+      "note": "MONAD is a wellness product and does not replace advice from a healthcare professional.",
+      "sleep": {
+        "title": "Sleep",
+        "summary": "See your rest habits and how they change over time.",
+        "detail": "The app brings your sleep information together so you can check its duration and observe how your patterns change over time."
+      },
+      "heart": {
+        "title": "Heart rate",
+        "summary": "Review the changes in your recorded measurements.",
+        "detail": "Review your heart rate records in the app and see how they change at different points in your routine."
+      },
+      "oxygen": {
+        "title": "Blood oxygen",
+        "summary": "Check the measurements available in the app.",
+        "detail": "Blood oxygen information appears alongside your other available records so you can review it in the app."
+      },
+      "temperature": {
+        "title": "Temperature",
+        "summary": "See how it varies over time.",
+        "detail": "Check recorded temperature variations and observe how they change over time."
+      },
+      "recovery": {
+        "title": "Recovery",
+        "summary": "Review indicators related to rest.",
+        "detail": "The app brings together information related to recovery so you can view it alongside your rest habits."
+      },
+      "cycle": {
+        "title": "Cycle",
+        "summary": "Record cycle patterns in the app.",
+        "detail": "The app organizes cycle information so you can review recorded patterns over time."
+      },
+      "ai": {
+        "title": "AI assistant",
+        "summary": "Explore the available information with help from the app.",
+        "detail": "The AI assistant can help you explore information available in the app and provide general wellbeing guidance."
+      },
+      "app": {
+        "title": "App sync",
+        "badge": "Band",
+        "summary": "View your information in the app.",
+        "detail": "The band syncs its records with the app so you can view them on your phone."
+      }
+    }
   },
   "about": {
     "meta": {
@@ -582,8 +658,8 @@
       "title": "Contact MONAD by email, anytime",
       "description": "Write to MONAD. Information, support, privacy and sales each have an address."
     },
-    "kicker": "Contact",
-    "title": "Write to us.",
+    "kicker": "Support",
+    "title": "Service and support",
     "notice": "These addresses reach a person. The form sends a question only if the channel answers.",
     "formTitle": "Your question",
     "review": "Your question waits for a person to review it.",
@@ -614,7 +690,30 @@
     "unavailable": "The question was not sent. Write to support@wearmonad.com.",
     "rejected": "MONAD did not accept this question. Check it and try again.",
     "limited": "Too many questions from this browser. Wait a moment and try again.",
-    "unauthorized": "This browser cannot continue that conversation. Start a new one."
+    "unauthorized": "This browser cannot continue that conversation. Start a new one.",
+    "heroSub": "We are here to help with your MONAD ring or band, before and after launch.",
+    "optionsAria": "Support options",
+    "askTitle": "Ask a question",
+    "askText": "Tell us what you need. A member of the team will review your question and reply right here.",
+    "askLink": "Write a question",
+    "warrantyTitle": "Warranty and returns",
+    "warrantyText": "We will publish the warranty and returns terms before sales open. Join early access and we will let you know.",
+    "warrantyLink": "Join early access",
+    "mailTitle": "Write to us directly",
+    "mailSupport": "Support",
+    "mailPrivacy": "Privacy",
+    "mailSales": "Sales",
+    "mailInfo": "General information",
+    "manualTitle": "User guide",
+    "manualSub": "Everything you need to get started with your MONAD ring or band. The guides will be available at launch.",
+    "topicStart": "Getting started",
+    "topicCharge": "Charging",
+    "topicSize": "Size and fit",
+    "topicWater": "Use around water",
+    "topicApp": "The MONAD app",
+    "topicData": "Your data and privacy",
+    "topicDataLink": "Privacy policy",
+    "soon": "Coming soon"
   },
   "consent": {
     "title": "We use cookies for different purposes",

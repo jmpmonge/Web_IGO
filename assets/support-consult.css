@@ -30,3 +30,6 @@ body.page--support .support__pending{ color:var(--c-ink, #141B24); }
 @media (max-width:720px){
   body.page--support .support__turn{ padding:0.9rem; }
 }
+
+/* Soporte: sección del formulario con menos aire vertical. */
+body.page--support .ea{ padding-block:clamp(2rem,4vw,3rem); }

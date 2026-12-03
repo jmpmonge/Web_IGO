@@ -19,6 +19,7 @@
 <script src="{{root}}assets/igo.js" defer></script>
 <script src="{{root}}assets/hero.js" defer></script>
 <script src="{{root}}assets/lang.js" defer></script>
+<script src="{{root}}assets/wellness.js" defer></script>
 {{analytics}}
 </head>
 <body class="page page--wellness">
@@ -35,9 +36,9 @@
         <li class="site-nav__home"><a href="{{link:home}}">{{nav.home}}</a></li>
         <li><a href="{{link:vision}}">{{nav.vision}}</a></li>
         <li><a href="{{link:wellness}}" aria-current="page">{{nav.wellness}}</a></li>
-        <li><a href="{{link:technology}}">{{nav.technology}}</a></li>
         <li><a href="{{link:science}}">{{nav.science}}</a></li>
         <li><a href="{{link:about}}">{{nav.about}}</a></li>
+        <li><a href="{{link:support}}">{{nav.support}}</a></li>
         <li class="site-nav__products"><a href="{{link:home}}#early-access">{{nav.earlyAccess}}</a></li>
         <li class="site-nav__lang">{{langInline}}</li>
       </ul>
@@ -51,36 +52,206 @@
 
 <main id="main" tabindex="-1">
   <article aria-labelledby="page-title">
-    <header class="page-hero">
-      <div class="wrap">
-        <p class="kicker">{{wellness.lead}}</p>
-        <h1 id="page-title" class="page-hero__title">{{wellness.h1}}</h1>
-        <p>{{wellness.text}}</p>
-        <p><a href="{{link:home}}?producto=ring#early-access">{{wellness.cta}}</a></p>
+    <section class="hero hero--wellness wellness-hero" aria-labelledby="page-title">
+      <div class="hero__media">
+        <picture>
+          <source media="(max-width:47.99em), (orientation:portrait)" srcset="{{root}}assets/images/wellness/wellness_hero_mobile.webp" type="image/webp">
+          <source srcset="{{root}}assets/images/wellness/wellness_hero.webp" type="image/webp">
+          <img class="hero__image" src="{{root}}assets/images/wellness/wellness_hero.webp" alt="{{wellness.heroAlt}}" width="1737" height="611" fetchpriority="high" decoding="async">
+        </picture>
       </div>
-    </header>
-    <section class="page-section" aria-labelledby="ring-title">
-      <div class="wrap">
-        <h2 id="ring-title" class="page-section__title">{{products.ring.line}}</h2>
-        <img src="{{root}}assets/images/images_igo/anillo_recorte-1000.webp" alt="{{wellness.imageAlt}}" width="1000" height="1000" loading="lazy" decoding="async">
+      <div class="wrap hero__copy">
+        <div class="hero__copy-inner">
+          <h1 id="page-title" class="hero__title">{{lines:wellness.h1|hero__line}}</h1>
+          <p class="hero__sub">{{wellness.sub}}</p>
+          <span class="wellness-hero__rule" aria-hidden="true"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="wellness-products" aria-label="{{wellness.productsAria}}">
+      <ul class="wrap wellness-products__list" role="list">
+        <li class="wellness-card wellness-card--ring">
+          <div class="wellness-card__copy">
+            <h2 id="ring-title" class="wellness-card__title">{{wellness.ringTitle}}</h2>
+            <p class="wellness-card__text">{{wellness.ringText}}</p>
+          </div>
+          <div class="wellness-card__product">
+            <div class="wellness-card__ring-art">
+              <img class="wellness-card__ring" src="{{root}}assets/images/images_igo/anillo_monad.webp" alt="{{wellness.ringAlt}}" width="1254" height="1254" loading="lazy" decoding="async">
+              <img class="wellness-card__ring-mark" src="{{root}}assets/monad/MONAD/svg/monad-simbolo-negro-transparente.svg" alt="" aria-hidden="true" width="162" height="162">
+            </div>
+          </div>
+          <div class="wellness-card__scene">
+            <img src="{{root}}assets/images/wellness/anillo_escena.webp" alt="{{wellness.ringSceneAlt}}" width="264" height="413" loading="lazy" decoding="async">
+          </div>
+          <a class="hero__btn wellness-card__cta" href="{{link:home}}?producto=ring#early-access" aria-describedby="ring-title">{{wellness.cta}} <span aria-hidden="true">→</span></a>
+        </li>
+        <li class="wellness-card wellness-card--band">
+          <div class="wellness-card__copy">
+            <h2 id="band-title" class="wellness-card__title">{{wellness.bandTitle}}</h2>
+            <p class="wellness-card__text">{{wellness.bandText}}</p>
+          </div>
+          <div class="wellness-card__product">
+            <img class="wellness-card__band" src="{{root}}assets/images/images_igo/pulsera_wellness.webp" alt="{{wellness.bandAlt}}" width="1050" height="1024" loading="lazy" decoding="async">
+          </div>
+          <div class="wellness-card__scene">
+            <img src="{{root}}assets/images/wellness/pulsera_escena.webp" alt="{{wellness.bandSceneAlt}}" width="249" height="413" loading="lazy" decoding="async">
+          </div>
+          <a class="hero__btn wellness-card__cta" href="{{link:home}}?producto=band#early-access" aria-describedby="band-title">{{wellness.cta}} <span aria-hidden="true">→</span></a>
+        </li>
+      </ul>
+    </section>
+
+    <section class="wellness-daily" aria-labelledby="wellness-daily-title">
+      <div class="wrap wellness-daily__inner">
+        <header class="wellness-daily__header">
+          <h2 id="wellness-daily-title">{{wellness.daily.title}}</h2>
+          <p>{{wellness.daily.intro}}</p>
+        </header>
+        <div class="wellness-daily__rows">
+          <article class="wellness-daily__item wellness-daily__item--band">
+            <img class="wellness-daily__image" src="{{root}}assets/images/wellness/wellness-yoga.webp" alt="{{wellness.daily.bandAlt}}" width="1448" height="1086" loading="lazy" decoding="async">
+            <div class="wellness-daily__copy">
+              <p class="wellness-daily__eyebrow">{{wellness.daily.bandEyebrow}}</p>
+              <h3>{{wellness.daily.bandTitle}}</h3>
+              <p class="wellness-daily__text">{{wellness.daily.bandText}}</p>
+              <ul>
+                <li>{{wellness.daily.bandPoint1}}</li>
+                <li>{{wellness.daily.bandPoint2}}</li>
+                <li>{{wellness.daily.bandPoint3}}</li>
+              </ul>
+            </div>
+          </article>
+          <article class="wellness-daily__item wellness-daily__item--ring">
+            <img class="wellness-daily__image" src="{{root}}assets/images/wellness/wellness-ring-routine.webp" alt="{{wellness.daily.ringAlt}}" width="1448" height="1086" loading="lazy" decoding="async">
+            <div class="wellness-daily__copy">
+              <p class="wellness-daily__eyebrow">{{wellness.daily.ringEyebrow}}</p>
+              <h3>{{wellness.daily.ringTitle}}</h3>
+              <p class="wellness-daily__text">{{wellness.daily.ringText}}</p>
+              <ul>
+                <li>{{wellness.daily.ringPoint1}}</li>
+                <li>{{wellness.daily.ringPoint2}}</li>
+                <li>{{wellness.daily.ringPoint3}}</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="wellness-features" aria-labelledby="wellness-features-title">
+      <div class="wrap wellness-features__inner">
+        <header class="wellness-features__header">
+          <p class="wellness-features__eyebrow">{{wellness.features.eyebrow}}</p>
+          <h2 id="wellness-features-title">{{wellness.features.title}}</h2>
+          <p class="wellness-features__intro">{{wellness.features.intro}}</p>
+        </header>
+
+        <div class="wellness-features__grid">
+          <article class="wellness-feature">
+            <svg class="wellness-feature__icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M22.8 21.2A12 12 0 0 1 11 4.1a12.5 12.5 0 1 0 16.9 15.1 11.6 11.6 0 0 1-5.1 2Z"/></svg>
+            <div class="wellness-feature__content">
+              <h3>{{wellness.features.sleep.title}}</h3>
+              <p class="wellness-feature__summary">{{wellness.features.sleep.summary}}</p>
+              <div class="wellness-feature__disclosure">
+                <div class="wellness-feature__details" id="wellness-detail-sleep" hidden><p>{{wellness.features.sleep.detail}}</p></div>
+                <button class="wellness-feature__toggle" type="button" aria-expanded="false" aria-controls="wellness-detail-sleep"><span data-more>{{wellness.features.more}}</span><span data-less>{{wellness.features.less}}</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="wellness-feature">
+            <svg class="wellness-feature__icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 27S4 20 4 11.8C4 5.8 11.2 3.8 16 9c4.8-5.2 12-3.2 12 2.8C28 20 16 27 16 27Z"/><path d="M7 16h5l2-4 4 9 2-5h5"/></svg>
+            <div class="wellness-feature__content">
+              <h3>{{wellness.features.heart.title}}</h3>
+              <p class="wellness-feature__summary">{{wellness.features.heart.summary}}</p>
+              <div class="wellness-feature__disclosure">
+                <div class="wellness-feature__details" id="wellness-detail-heart" hidden><p>{{wellness.features.heart.detail}}</p></div>
+                <button class="wellness-feature__toggle" type="button" aria-expanded="false" aria-controls="wellness-detail-heart"><span data-more>{{wellness.features.more}}</span><span data-less>{{wellness.features.less}}</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="wellness-feature">
+            <svg class="wellness-feature__icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C12 9 7 14.3 7 20a9 9 0 0 0 18 0c0-5.7-5-11-9-17Z"/><text x="16" y="22" text-anchor="middle" class="wellness-feature__icon-text">O₂</text></svg>
+            <div class="wellness-feature__content">
+              <h3>{{wellness.features.oxygen.title}}</h3>
+              <p class="wellness-feature__summary">{{wellness.features.oxygen.summary}}</p>
+              <div class="wellness-feature__disclosure">
+                <div class="wellness-feature__details" id="wellness-detail-oxygen" hidden><p>{{wellness.features.oxygen.detail}}</p></div>
+                <button class="wellness-feature__toggle" type="button" aria-expanded="false" aria-controls="wellness-detail-oxygen"><span data-more>{{wellness.features.more}}</span><span data-less>{{wellness.features.less}}</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="wellness-feature">
+            <svg class="wellness-feature__icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M13 5a3 3 0 0 1 6 0v14.2a7 7 0 1 1-6 0V5Z"/><path d="M16 10v12"/></svg>
+            <div class="wellness-feature__content">
+              <h3>{{wellness.features.temperature.title}}</h3>
+              <p class="wellness-feature__summary">{{wellness.features.temperature.summary}}</p>
+              <div class="wellness-feature__disclosure">
+                <div class="wellness-feature__details" id="wellness-detail-temperature" hidden><p>{{wellness.features.temperature.detail}}</p></div>
+                <button class="wellness-feature__toggle" type="button" aria-expanded="false" aria-controls="wellness-detail-temperature"><span data-more>{{wellness.features.more}}</span><span data-less>{{wellness.features.less}}</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="wellness-feature">
+            <svg class="wellness-feature__icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M25 12A10 10 0 0 0 8 8L5 11"/><path d="M5 5v6h6M7 20a10 10 0 0 0 17 4l3-3"/><path d="M27 27v-6h-6"/></svg>
+            <div class="wellness-feature__content">
+              <h3>{{wellness.features.recovery.title}}</h3>
+              <p class="wellness-feature__summary">{{wellness.features.recovery.summary}}</p>
+              <div class="wellness-feature__disclosure">
+                <div class="wellness-feature__details" id="wellness-detail-recovery" hidden><p>{{wellness.features.recovery.detail}}</p></div>
+                <button class="wellness-feature__toggle" type="button" aria-expanded="false" aria-controls="wellness-detail-recovery"><span data-more>{{wellness.features.more}}</span><span data-less>{{wellness.features.less}}</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="wellness-feature">
+            <svg class="wellness-feature__icon" viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="7" width="22" height="21" rx="2"/><path d="M10 4v6M22 4v6M5 13h22"/></svg>
+            <div class="wellness-feature__content">
+              <h3>{{wellness.features.cycle.title}}</h3>
+              <p class="wellness-feature__summary">{{wellness.features.cycle.summary}}</p>
+              <div class="wellness-feature__disclosure">
+                <div class="wellness-feature__details" id="wellness-detail-cycle" hidden><p>{{wellness.features.cycle.detail}}</p></div>
+                <button class="wellness-feature__toggle" type="button" aria-expanded="false" aria-controls="wellness-detail-cycle"><span data-more>{{wellness.features.more}}</span><span data-less>{{wellness.features.less}}</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="wellness-feature">
+            <svg class="wellness-feature__icon" viewBox="0 0 32 32" aria-hidden="true"><path d="m16 3 2.6 8.4L27 14l-8.4 2.6L16 25l-2.6-8.4L5 14l8.4-2.6L16 3Z"/><path d="m25 21 1.2 3.8L30 26l-3.8 1.2L25 31l-1.2-3.8L20 26l3.8-1.2L25 21Z"/></svg>
+            <div class="wellness-feature__content">
+              <h3>{{wellness.features.ai.title}}</h3>
+              <p class="wellness-feature__summary">{{wellness.features.ai.summary}}</p>
+              <div class="wellness-feature__disclosure">
+                <div class="wellness-feature__details" id="wellness-detail-ai" hidden><p>{{wellness.features.ai.detail}}</p></div>
+                <button class="wellness-feature__toggle" type="button" aria-expanded="false" aria-controls="wellness-detail-ai"><span data-more>{{wellness.features.more}}</span><span data-less>{{wellness.features.less}}</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="wellness-feature">
+            <svg class="wellness-feature__icon" viewBox="0 0 32 32" aria-hidden="true"><rect x="8" y="3" width="16" height="26" rx="3"/><path d="M13 7h6M14 25h4M12 17a4 4 0 0 1 8 0M16 13v4"/></svg>
+            <div class="wellness-feature__content">
+              <h3>{{wellness.features.app.title}} <span class="wellness-feature__badge">{{wellness.features.app.badge}}</span></h3>
+              <p class="wellness-feature__summary">{{wellness.features.app.summary}}</p>
+              <div class="wellness-feature__disclosure">
+                <div class="wellness-feature__details" id="wellness-detail-app" hidden><p>{{wellness.features.app.detail}}</p></div>
+                <button class="wellness-feature__toggle" type="button" aria-expanded="false" aria-controls="wellness-detail-app"><span data-more>{{wellness.features.more}}</span><span data-less>{{wellness.features.less}}</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="wellness-features__note">{{wellness.features.note}}</p>
       </div>
     </section>
   </article>
 </main>
 
-<footer class="ft">
-  <div class="wrap ft__top">
-    <a class="ft__logo" href="{{link:home}}" aria-label="{{common.brandAria}}"><img class="brand-mark" src="{{root}}assets/monad/monad-logotipo-hueso.svg" alt="MONAD" width="619" height="64"></a>
-    <nav class="ft__nav" aria-label="{{footer.aria}}">
-      <ul>
-        <li><a href="{{link:legal}}">{{footer.legalNotice}}</a></li>
-        <li><a href="{{link:privacy}}">{{footer.privacyPolicy}}</a></li>
-        <li><a href="{{link:cookies}}">{{footer.cookiesPolicy}}</a></li>
-        <li><a href="{{link:cookies}}" data-cookie-settings>{{footer.cookieSettings}}</a></li>
-        <li><a href="mailto:info@wearmonad.com">{{footer.contact}}</a></li>
-      </ul>
-    </nav>
-  </div>
-</footer>
+{{partial:footer}}
 </body>
 </html>

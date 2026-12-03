@@ -36,9 +36,9 @@
         <li class="site-nav__home"><a href="{{link:home}}">{{nav.home}}</a></li>
         <li><a href="{{link:vision}}">{{nav.vision}}</a></li>
         <li><a href="{{link:wellness}}">{{nav.wellness}}</a></li>
-        <li><a href="{{link:technology}}">{{nav.technology}}</a></li>
         <li><a href="{{link:science}}" aria-current="page">{{nav.science}}</a></li>
         <li><a href="{{link:about}}">{{nav.about}}</a></li>
+        <li><a href="{{link:support}}">{{nav.support}}</a></li>
         <li class="site-nav__products"><a href="{{link:home}}#early-access">{{nav.earlyAccess}}</a></li>
         <li class="site-nav__lang">{{langInline}}</li>
       </ul>
@@ -65,19 +65,6 @@
   </div>
 </main>
 
-<footer class="ft">
-  <div class="wrap ft__top">
-    <a class="ft__logo" href="{{link:home}}" aria-label="{{common.brandAria}}"><img class="brand-mark" src="{{root}}assets/monad/monad-logotipo-hueso.svg" alt="MONAD" width="619" height="64"></a>
-    <nav class="ft__nav" aria-label="{{footer.aria}}">
-      <ul>
-        <li><a href="{{link:legal}}">{{footer.legalNotice}}</a></li>
-        <li><a href="{{link:privacy}}">{{footer.privacyPolicy}}</a></li>
-        <li><a href="{{link:cookies}}">{{footer.cookiesPolicy}}</a></li>
-        <li><a href="{{link:cookies}}" data-cookie-settings>{{footer.cookieSettings}}</a></li>
-        <li><a href="mailto:info@wearmonad.com">{{footer.contact}}</a></li>
-      </ul>
-    </nav>
-  </div>
-</footer>
+{{partial:footer}}
 </body>
 </html>

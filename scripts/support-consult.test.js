@@ -273,7 +273,7 @@ test('en local el formulario usa el receptor y fuera no envía; la credencial no
   }
 });
 
-test('la página queda fuera del menú, sin clave y sin dirección de envío; la lista de espera no llama a Formspree', () => {
+test('la página de soporte está enlazada, sin clave y sin dirección de envío; la lista de espera no llama a Formspree', () => {
   for (const lang of ['en', 'es', 'fr']) {
     const html = fs.readFileSync(path.join(DIST, lang, 'support', 'index.html'), 'utf8');
     assert.ok(html.includes('lang="' + lang + '"'), lang);
@@ -298,7 +298,7 @@ test('la página queda fuera del menú, sin clave y sin dirección de envío; la
   assert.ok(!home.includes('formspree.io'));
   assert.ok(home.includes('data-ea-form'));
   assert.ok(home.includes('name="email"'));
-  assert.ok(!home.includes('support/index.html'));
+  assert.ok(home.includes('support/index.html'));
   assert.ok(origen.includes('data-ea-form'));
   assert.ok(!origen.includes('data-support-form'));
   const robots = fs.readFileSync(path.join(DIST, 'robots.txt'), 'utf8');

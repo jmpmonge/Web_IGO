@@ -8,22 +8,28 @@
   },
   "nav": {
     "home": "Inicio",
-    "vision": "Gafas",
-    "wellness": "Anillo",
-    "technology": "Colección",
+    "vision": "Vision",
+    "wellness": "Bienestar",
     "science": "Guías",
     "about": "La marca",
+    "support": "Soporte",
     "products": "Productos",
     "sale": "Comprar",
-    "earlyAccess": "Solicitar acceso"
+    "earlyAccess": "Únete"
   },
   "footer": {
     "aria": "Pie de página",
+    "tagline": "Tecnología cotidiana para acompañar tu bienestar.",
+    "join": "Únete a MONAD",
+    "exploreTitle": "Explora",
+    "helpTitle": "Ayuda y contacto",
+    "legalTitle": "Información legal",
+    "support": "Soporte",
+    "contact": "Contacto",
+    "legalNotice": "Aviso legal",
     "privacyPolicy": "Política de privacidad",
     "cookiesPolicy": "Política de cookies",
-    "cookieSettings": "Configuración de cookies",
-    "legalNotice": "Aviso legal",
-    "contact": "Contacto"
+    "cookieSettings": "Configurar cookies"
   },
   "home": {
     "meta": {
@@ -64,7 +70,8 @@
       "empty": "El vídeo se publicará con la colección."
     },
     "vision": {
-      "title": "Dos formas de llevarlas.",
+      "eyebrow": "Vision",
+      "title": "Elige tu estilo.",
       "sub": "Una línea para el día. Otra para moverte.",
       "cta": "Conocer las gafas",
       "alt": "Gafas inteligentes casuales y deportivas sobre una terraza de piedra frente al mar",
@@ -249,7 +256,7 @@
       "title": "Ficha de gafas MONAD, casual y deporte",
       "description": "Gafas inteligentes MONAD, en línea casual y deportiva. La venta todavía no está abierta: puedes pedir el aviso de lanzamiento."
     },
-    "kicker": "Gafas",
+    "kicker": "Vision",
     "casual": "Casual",
     "mask": "Deporte",
     "line": "Gafas para el día a día.",
@@ -281,8 +288,8 @@
   },
   "form": {
     "kicker": "Lanzamiento",
-    "title": "Te avisamos.",
-    "sub": "Deja tu correo y la línea que te interesa. La venta todavía no está abierta.",
+    "title": "Únete a MONAD",
+    "sub": "Déjanos tu correo y elige la línea que te interesa. Recibirás novedades y avisos de lanzamiento.",
     "aria": "Aviso de lanzamiento",
     "name": "Nombre y apellidos",
     "email": "Correo electrónico",
@@ -296,7 +303,7 @@
     "consentBefore": "Acepto que MONAD use mis datos para informarme del lanzamiento, según la",
     "consentLink": "política de privacidad",
     "consentAfter": ".",
-    "submit": "Solicitar acceso anticipado",
+    "submit": "Quiero acceso anticipado",
     "sending": "Enviando…",
     "doneTitle": "Recibido. Te escribiremos.",
     "doneBefore": "Confirmaremos el aviso en",
@@ -495,7 +502,7 @@
       "title": "Gafas MONAD, casual y de deporte",
       "description": "Gafas inteligentes MONAD: una línea casual para el día y una línea deportiva. La venta todavía no está abierta."
     },
-    "lead": "MONAD VISION",
+    "lead": "Vision",
     "h1": "Una nueva forma\nde ver",
     "sub": "Gafas inteligentes para tu estilo de vida.",
     "featureAi": "IA integrada",
@@ -533,23 +540,92 @@
   },
   "wellness": {
     "meta": {
-      "title": "Anillo MONAD para llevar puesto",
-      "description": "El anillo MONAD es una pieza discreta para llevar en la mano. La venta todavía no está abierta."
+      "title": "Anillo y pulsera inteligentes MONAD",
+      "description": "Descubre la línea MONAD de bienestar: un anillo y una pulsera inteligentes pensados para acompañarte cada día."
     },
-    "lead": "Anillo",
-    "h1": "Para la mano.",
-    "text": "Una pieza pequeña, pensada para llevarla puesta. La venta todavía no está abierta.",
+    "lead": "Bienestar",
+    "h1": "Bienestar que\nsigue tu ritmo",
+    "text": "Dos formas discretas de integrar el bienestar en tu día a día.",
     "imageAlt": "Anillo MONAD",
-    "cta": "Solicitar acceso anticipado"
-  },
-  "technology": {
-    "meta": {
-      "title": "Colección MONAD en cuatro líneas",
-      "description": "MONAD reúne gafas casuales, gafas deportivas, pulsera y anillo en una misma colección."
+    "cta": "Acceso anticipado",
+    "sub": "Tecnología discreta pensada para acompañar tu actividad, tu descanso y tu recuperación.",
+    "heroAlt": "Mujer caminando al aire libre al atardecer con la pulsera MONAD en la muñeca",
+    "productsAria": "Anillo y pulsera MONAD",
+    "ringTitle": "Anillo MONAD",
+    "ringText": "Una pieza pequeña, pensada para acompañar tu día.",
+    "ringAlt": "Anillo MONAD de metal color titanio",
+    "ringSceneAlt": "Hombre paseando con calma por un jardín con el anillo MONAD en la mano",
+    "bandTitle": "Pulsera MONAD",
+    "bandText": "Tejido negro y cierre metálico, para moverte a tu ritmo.",
+    "bandAlt": "Pulsera MONAD negra de tejido con cierre metálico",
+    "bandSceneAlt": "Mujer corriendo por un parque con la pulsera MONAD en la muñeca",
+    "daily": {
+      "title": "Pensado para tu día a día",
+      "intro": "Dos piezas discretas que se adaptan a tu ritmo: cuando te mueves, cuando paras y cuando recuperas.",
+      "bandAlt": "Mujer practicando yoga con la pulsera MONAD",
+      "bandEyebrow": "PULSERA MONAD",
+      "bandTitle": "Movimiento y recuperación",
+      "bandText": "Una pulsera tejida y discreta para acompañarte cuando entrenas, caminas o haces una pausa.",
+      "bandPoint1": "Tejido ligero",
+      "bandPoint2": "Cierre metálico",
+      "bandPoint3": "Para acompañar tu rutina diaria",
+      "ringAlt": "Hombre usando una tableta en una terraza con el anillo MONAD",
+      "ringEyebrow": "ANILLO MONAD",
+      "ringTitle": "Calma y rutina",
+      "ringText": "Una pieza discreta que te acompaña en el día, en el trabajo o mientras paseas.",
+      "ringPoint1": "Diseño sin pantalla",
+      "ringPoint2": "Acabado en tono titanio",
+      "ringPoint3": "Pensado para la rutina diaria"
     },
-    "lead": "Colección",
-    "h1": "Cuatro líneas.",
-    "text": "Gafas para el día, gafas para el deporte, pulsera de bienestar y anillo. Lo que aún no está confirmado no se anuncia aquí."
+    "features": {
+      "eyebrow": "ANILLO Y PULSERA MONAD",
+      "title": "Funciones para acompañar tu bienestar",
+      "intro": "Información cotidiana para conocer mejor tus hábitos.",
+      "more": "Más información",
+      "less": "Mostrar menos",
+      "note": "MONAD es un producto de bienestar y no sustituye el consejo de un profesional sanitario.",
+      "sleep": {
+        "title": "Sueño",
+        "summary": "Observa tus hábitos de descanso y cómo cambian con el tiempo.",
+        "detail": "La app reúne la información del sueño para que puedas consultar su duración y observar cómo varían tus patrones con el tiempo."
+      },
+      "heart": {
+        "title": "Ritmo cardíaco",
+        "summary": "Consulta la evolución de las mediciones registradas.",
+        "detail": "Revisa los registros del ritmo cardíaco en la app y observa cómo evolucionan en distintos momentos de tu rutina."
+      },
+      "oxygen": {
+        "title": "Oxígeno en sangre",
+        "summary": "Consulta las mediciones disponibles en la app.",
+        "detail": "La información sobre oxígeno en sangre se presenta junto con los demás registros disponibles para que puedas consultarla en la app."
+      },
+      "temperature": {
+        "title": "Temperatura",
+        "summary": "Observa sus variaciones a lo largo del tiempo.",
+        "detail": "Consulta las variaciones de temperatura registradas y observa cómo cambian a lo largo del tiempo."
+      },
+      "recovery": {
+        "title": "Recuperación",
+        "summary": "Consulta indicadores relacionados con el descanso.",
+        "detail": "La app reúne información relacionada con la recuperación para que puedas observarla junto con tus hábitos de descanso."
+      },
+      "cycle": {
+        "title": "Ciclo",
+        "summary": "Registra patrones de tu ciclo en la aplicación.",
+        "detail": "La aplicación organiza la información del ciclo para que puedas revisar los patrones registrados a lo largo del tiempo."
+      },
+      "ai": {
+        "title": "Asistente con IA",
+        "summary": "Explora la información disponible con ayuda de la app.",
+        "detail": "El asistente con IA puede ayudarte a consultar la información disponible en la app y ofrecer respuestas orientativas sobre bienestar."
+      },
+      "app": {
+        "title": "Sincronización con la app",
+        "badge": "Pulsera",
+        "summary": "Consulta la información desde la aplicación.",
+        "detail": "La pulsera sincroniza sus registros con la aplicación para que puedas consultarlos desde el móvil."
+      }
+    }
   },
   "about": {
     "meta": {
@@ -583,8 +659,8 @@
       "title": "Contacto con MONAD, por correo",
       "description": "Escribe a MONAD. Información, soporte, privacidad y comercial tienen su propio correo."
     },
-    "kicker": "Contacto",
-    "title": "Escríbenos.",
+    "kicker": "Soporte",
+    "title": "Servicio y soporte",
     "notice": "Estos correos llegan a una persona. El formulario solo envía la consulta si el canal responde.",
     "formTitle": "Consulta",
     "review": "Tu consulta queda a la espera de que una persona la revise.",
@@ -615,7 +691,30 @@
     "unavailable": "La consulta no se ha enviado. Escribe a support@wearmonad.com.",
     "rejected": "No hemos podido aceptar esta consulta. Revísala o escribe a support@wearmonad.com.",
     "limited": "Demasiadas consultas desde este navegador. Espera un momento e inténtalo de nuevo.",
-    "unauthorized": "Este navegador no puede continuar esa conversación. Empieza una nueva."
+    "unauthorized": "Este navegador no puede continuar esa conversación. Empieza una nueva.",
+    "heroSub": "Estamos aquí para ayudarte con tu anillo o tu pulsera MONAD, antes y después del lanzamiento.",
+    "optionsAria": "Opciones de soporte",
+    "askTitle": "Haz una consulta",
+    "askText": "Cuéntanos qué necesitas. Una persona del equipo revisará tu consulta y te responderá aquí mismo.",
+    "askLink": "Escribir una consulta",
+    "warrantyTitle": "Garantía y devoluciones",
+    "warrantyText": "Publicaremos las condiciones de garantía y devolución antes de abrir la venta. Si te apuntas al acceso anticipado, te avisaremos.",
+    "warrantyLink": "Unirme al acceso anticipado",
+    "mailTitle": "Escríbenos directamente",
+    "mailSupport": "Soporte",
+    "mailPrivacy": "Privacidad",
+    "mailSales": "Comercial",
+    "mailInfo": "Información general",
+    "manualTitle": "Manual de uso",
+    "manualSub": "Todo lo necesario para empezar con tu anillo o tu pulsera MONAD. Las guías estarán disponibles con el lanzamiento.",
+    "topicStart": "Primeros pasos",
+    "topicCharge": "Carga",
+    "topicSize": "Talla y ajuste",
+    "topicWater": "Uso con agua",
+    "topicApp": "La app MONAD",
+    "topicData": "Tus datos y privacidad",
+    "topicDataLink": "Política de privacidad",
+    "soon": "Próximamente"
   },
   "consent": {
     "title": "Utilizamos cookies con diversos fines",

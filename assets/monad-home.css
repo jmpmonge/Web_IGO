@@ -1,13 +1,13 @@
 /* Reference-led MONAD homepage. Kept separate from shared inner-page styles. */
 @font-face{font-family:Geist;src:url('fonts/geist-latin.woff2') format('woff2');font-style:normal;font-weight:100 900;font-display:swap}
-body.home--monad{--c-warm:#fff;--c-ink:#080f19;--c-navy:#004a73;--c-navy-hover:#003552;background:#fff;color:#080f19;font-family:Geist,Arial,sans-serif}
+body.home--monad{--c-warm:#fff;--c-ink:#080f19;--c-navy:#002FA7;--c-navy-hover:#002789;background:#fff;color:#080f19;font-family:Geist,Arial,sans-serif}
 body.home--monad .site-header,body.home--monad .site-header.is-scrolled{position:relative;background:#fff;border-bottom:1px solid #eef0f2;backdrop-filter:none}
 body.home--monad .site-header__inner{max-width:1600px;min-height:84px;width:90%;display:flex;justify-content:space-between;gap:24px}
 body.home--monad .brand-mark{width:218px;height:auto;filter:brightness(0)}
 body.home--monad .site-nav{margin:0}
 body.home--monad .site-nav ul{gap:clamp(20px,3.4vw,56px)}
 body.home--monad .site-nav a{font-size:18px;letter-spacing:-.03em}
-body.home--monad .header-cta{margin:0;font:500 16px Geist,Arial,sans-serif;background:#004a73;padding:10px 18px}
+body.home--monad .header-cta{margin:0;font:500 16px Geist,Arial,sans-serif;background:#002FA7;padding:10px 18px}
 body.home--monad .site-header__tools{display:none}
 body.home--monad .site-nav__lang{display:list-item}
 @media(min-width:60em){body.home--monad .site-nav__lang{position:absolute;right:5%;top:calc(100% + 12px);z-index:3}body.home--monad .site-nav__lang a{font-size:13px}body.home--monad .site-nav__lang .lang-inline{gap:8px}}
@@ -19,12 +19,12 @@ body.home--monad .monad-search-toggle{display:none}
 .monad-hero h1{max-width:680px;margin:0;font-size:clamp(42px,4.05vw,72px);line-height:1.04;font-weight:650;letter-spacing:-.055em;text-wrap:balance}
 .monad-hero__copy>p{max-width:650px;font-size:clamp(20px,1.8vw,30px);line-height:1.3;letter-spacing:-.035em;margin:24px 0 34px}
 .monad-button{display:inline-flex;align-items:center;justify-content:center;gap:16px;min-height:48px;padding:12px 24px;border:1px solid transparent;border-radius:999px;font:550 18px/1.2 Geist,Arial,sans-serif;text-decoration:none;letter-spacing:-.035em;cursor:pointer;transition:background .18s,color .18s,transform .18s;text-align:center}
-.monad-button--primary{background:#004a73;color:white;padding:18px 40px;font-size:23px}
-.monad-button--primary:hover{background:#003552}
-.monad-button--outline{color:#004373;background:rgba(255,255,255,.78);border-color:#004373}
-.monad-button--outline:hover{background:#e8f3fa}
+.monad-button--primary{background:#002FA7;color:white;padding:18px 40px;font-size:23px}
+.monad-button--primary:hover{background:#002789}
+.monad-button--outline{color:#002FA7;background:rgba(255,255,255,.78);border-color:#002FA7}
+.monad-button--outline:hover{background:rgba(0,47,167,.08)}
 .monad-button svg{width:34px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
-.monad-button:focus-visible,.monad-search-toggle:focus-visible{outline:3px solid #008bd0;outline-offset:4px}
+.monad-button:focus-visible,.monad-search-toggle:focus-visible{outline:3px solid #002FA7;outline-offset:4px}
 .monad-products{width:92.4%;max-width:1600px;margin:26px auto 0;display:grid;grid-template-columns:1fr 1fr;gap:26px}
 .monad-products__shot{grid-column:1 / -1;margin:0}
 .monad-products__shot img{display:block;width:100%;height:auto;border-radius:22px}

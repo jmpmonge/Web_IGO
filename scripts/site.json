@@ -11,23 +11,80 @@
   },
   "seo": {
     "publish": false,
-    "title": { "warnMin": 30, "warnMax": 60 },
-    "description": { "warnMin": 70, "warnMax": 160 },
+    "title": {
+      "warnMin": 30,
+      "warnMax": 60
+    },
+    "description": {
+      "warnMin": 70,
+      "warnMax": 160
+    },
     "pages": {
-      "home": { "provisional": false, "index": true, "follow": true },
-      "products": { "provisional": false, "index": true, "follow": true },
-      "sale": { "provisional": false, "index": true, "follow": true },
-      "science": { "provisional": false, "index": true, "follow": true },
-      "scienceLibrary": { "provisional": false, "index": true, "follow": true },
-      "scienceArticle": { "provisional": false, "index": true, "follow": true },
-      "legal": { "provisional": false, "index": true, "follow": true },
-      "privacy": { "provisional": false, "index": true, "follow": true },
-      "cookies": { "provisional": false, "index": true, "follow": true },
-      "vision": { "provisional": false, "index": true, "follow": true },
-      "wellness": { "provisional": false, "index": true, "follow": true },
-      "technology": { "provisional": false, "index": true, "follow": true },
-      "about": { "provisional": false, "index": true, "follow": true },
-      "support": { "provisional": true, "index": false, "follow": true }
+      "home": {
+        "provisional": false,
+        "index": true,
+        "follow": true
+      },
+      "products": {
+        "provisional": false,
+        "index": true,
+        "follow": true
+      },
+      "sale": {
+        "provisional": false,
+        "index": true,
+        "follow": true
+      },
+      "science": {
+        "provisional": false,
+        "index": true,
+        "follow": true
+      },
+      "scienceLibrary": {
+        "provisional": false,
+        "index": true,
+        "follow": true
+      },
+      "scienceArticle": {
+        "provisional": false,
+        "index": true,
+        "follow": true
+      },
+      "legal": {
+        "provisional": false,
+        "index": true,
+        "follow": true
+      },
+      "privacy": {
+        "provisional": false,
+        "index": true,
+        "follow": true
+      },
+      "cookies": {
+        "provisional": false,
+        "index": true,
+        "follow": true
+      },
+      "vision": {
+        "provisional": false,
+        "index": true,
+        "follow": true
+      },
+      "wellness": {
+        "provisional": false,
+        "index": true,
+        "follow": true
+      },
+      "about": {
+        "provisional": false,
+        "index": true,
+        "follow": true
+      },
+      "support": {
+        "provisional": true,
+        "index": false,
+        "follow": true
+      }
     }
   },
   "formEndpoint": "",

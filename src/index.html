@@ -38,9 +38,9 @@
         <li class="site-nav__home"><a href="#hero" aria-current="page">{{nav.home}}</a></li>
         <li><a href="{{link:vision}}">{{nav.vision}}</a></li>
         <li><a href="{{link:wellness}}">{{nav.wellness}}</a></li>
-        <li><a href="{{link:technology}}">{{nav.technology}}</a></li>
         <li><a href="{{link:science}}">{{nav.science}}</a></li>
         <li><a href="{{link:about}}">{{nav.about}}</a></li>
+        <li><a href="{{link:support}}">{{nav.support}}</a></li>
         <li class="site-nav__products"><a href="#early-access">{{nav.earlyAccess}}</a></li>
         <li class="site-nav__lang">{{langInline}}</li>
       </ul>
@@ -84,30 +84,38 @@
   <!-- Gafas -->
   <section id="vision" class="scene band band--vision vband" aria-labelledby="vision-title" tabindex="-1">
     <div class="wrap vband__head" data-motion="text">
-      <p class="kicker">{{nav.vision}}</p>
+      <p class="kicker">{{home.vision.eyebrow}}</p>
       <h2 id="vision-title" class="band__title">{{home.vision.title}}</h2>
       <p class="vband__sub">{{home.vision.sub}}</p>
       <p class="vband__cta"><a class="hero__btn" href="#early-access">{{cta.request}} <span aria-hidden="true">→</span></a></p>
     </div>
     <figure class="vband__stage" data-motion="visual">
-      <div class="vband__photo">
-        <img src="{{root}}assets/images/monad-home/gafas-home-alineadas.png" alt="{{home.vision.alt}}" width="1774" height="887" loading="lazy" decoding="async">
-        <figcaption>
-          <ul class="vband__models" role="list">
-            <li>
-              <h3 class="vband__name">{{sale.casual}}</h3>
-              <p class="vband__desc">{{home.vision.casual}}</p>
-              <button class="vband__try" type="button" data-probar="{{root}}probador/index.html?modelo=vision&amp;lang={{lang}}&amp;camara=1" data-cam-denied="{{vision.camDenied}}">{{home.landing.try}}</button>
-            </li>
-            <li>
-              <h3 class="vband__name">{{vision.sportTitle}}</h3>
-              <p class="vband__desc">{{home.vision.mask}}</p>
-              <button class="vband__try" type="button" data-probar="{{root}}probador/index.html?modelo=shield&amp;lang={{lang}}&amp;camara=1" data-cam-denied="{{vision.camDenied}}">{{home.landing.try}}</button>
-            </li>
-          </ul>
-        </figcaption>
+    <div class="vband__photo vband__photo--interactive">
+      <img class="vband__background" src="{{root}}assets/images/monad-home/home-scene-background.webp" alt="" aria-hidden="true" width="1774" height="887" loading="lazy" decoding="async">
+      <div class="vband__glass-product vband__glass-product--casual">
+        <img src="{{root}}assets/images/monad-home/home-casual-crop.webp" alt="{{home.landing.casualAlt}}" width="1536" height="820" loading="lazy" decoding="async">
+        <a class="vband__glass-link vband__glass-link--casual" href="{{link:vision}}#models" aria-label="{{sale.casual}} — {{nav.vision}}"></a>
       </div>
-    </figure>
+      <div class="vband__glass-product vband__glass-product--sport">
+        <img src="{{root}}assets/images/monad-home/home-sport-crop.webp" alt="{{home.landing.sportAlt}}" width="1050" height="590" loading="lazy" decoding="async">
+        <a class="vband__glass-link vband__glass-link--sport" href="{{link:vision}}#models" aria-label="{{vision.sportTitle}} — {{nav.vision}}"></a>
+      </div>
+      <figcaption>
+        <ul class="vband__models" role="list">
+          <li>
+            <h3 class="vband__name">{{sale.casual}}</h3>
+            <p class="vband__desc">{{home.vision.casual}}</p>
+            <button class="vband__try" type="button" data-probar="{{root}}probador/index.html?modelo=vision&amp;lang={{lang}}&amp;camara=1" data-cam-denied="{{vision.camDenied}}">{{home.landing.try}}</button>
+          </li>
+          <li>
+            <h3 class="vband__name">{{vision.sportTitle}}</h3>
+            <p class="vband__desc">{{home.vision.mask}}</p>
+            <button class="vband__try" type="button" data-probar="{{root}}probador/index.html?modelo=shield&amp;lang={{lang}}&amp;camara=1" data-cam-denied="{{vision.camDenied}}">{{home.landing.try}}</button>
+          </li>
+        </ul>
+      </figcaption>
+    </div>
+  </figure>
     <p class="glass-cam" id="camara-aviso" role="status" hidden></p>
   </section>
 
@@ -373,19 +381,6 @@
   </section>
 </main>
 
-<footer class="ft">
-  <div class="wrap ft__top">
-    <a class="ft__logo" href="{{link:home}}" aria-label="{{common.brandAria}}"><img class="brand-mark" src="{{root}}assets/monad/monad-logotipo-hueso.svg" alt="MONAD" width="619" height="64"></a>
-    <nav class="ft__nav" aria-label="{{footer.aria}}">
-      <ul>
-        <li><a href="{{link:legal}}">{{footer.legalNotice}}</a></li>
-        <li><a href="{{link:privacy}}">{{footer.privacyPolicy}}</a></li>
-        <li><a href="{{link:cookies}}">{{footer.cookiesPolicy}}</a></li>
-        <li><a href="{{link:cookies}}" data-cookie-settings>{{footer.cookieSettings}}</a></li>
-        <li><a href="mailto:info@wearmonad.com">{{footer.contact}}</a></li>
-      </ul>
-    </nav>
-  </div>
-</footer>
+{{partial:footer}}
 </body>
 </html>

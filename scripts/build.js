@@ -30,11 +30,10 @@ const PAGES = [
   { id: 'cookies', file: 'cookies/index.html' },
   { id: 'vision', file: 'vision/index.html' },
   { id: 'wellness', file: 'wellness/index.html' },
-  { id: 'technology', file: 'technology/index.html' },
   { id: 'about', file: 'about/index.html' },
   { id: 'support', file: 'support/index.html' }
 ];
-const COPY_AS_IS = [];   /* pages not migrated to templates yet: src/<name>/index.html copied unchanged to dist/<name>/ (vision, wellness, technology, about now use the shared template header) */
+const COPY_AS_IS = [];   /* pages not migrated to templates yet: src/<name>/index.html copied unchanged to dist/<name>/ */
 const COPY_DIRS = ['probador'];   /* <name>/ at the project root, copied as-is to dist/<name>/ (virtual try-on prototype) */
 
 const research = require('./research');
@@ -118,7 +117,7 @@ function metaFor(page, lang) {
 }
 function imageFor(page) {
   if (page.id === 'sale') return 'assets/images/images_igo/card_vision-1000.webp';
-  if (['home', 'products', 'legal', 'privacy', 'cookies', 'vision', 'wellness', 'technology', 'about', 'support'].includes(page.id)) return 'assets/images/images_igo/home_hero.webp';
+  if (['home', 'products', 'legal', 'privacy', 'cookies', 'vision', 'wellness', 'about', 'support'].includes(page.id)) return 'assets/images/images_igo/home_hero.webp';
   return 'assets/research/research-hero-concept-1200.webp';
 }
 function seo(page, lang) {
@@ -242,8 +241,12 @@ function withAccessDialog(tpl) {
   const partial = fs.readFileSync(path.join(SRC, 'partials', 'acceso.html'), 'utf8');
   return html.includes('</body>') ? html.replace('</body>', partial + '\n</body>') : html + partial;
 }
+/* {{partial:name}} is replaced by src/partials/name.html before rendering, so its tokens are resolved for each page and language. */
+function withPartials(tpl) {
+  return tpl.replace(/\{\{partial:([a-z0-9-]+)\}\}/g, (m, name) => fs.readFileSync(path.join(SRC, 'partials', name + '.html'), 'utf8').replace(/\n$/, ''));
+}
 function emit(page, generated) {
-  const tpl = withAccessDialog(fs.readFileSync(path.join(SRC, page.template || page.file), 'utf8'));
+  const tpl = withPartials(withAccessDialog(fs.readFileSync(path.join(SRC, page.template || page.file), 'utf8')));
   LANGS.forEach((l) => {
     const html = render(page, l.code, tpl);
     const left = html.match(/\{\{[^}]*\}\}/);
