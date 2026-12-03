@@ -16,12 +16,14 @@
 <link rel="stylesheet" href="{{root}}assets/hero.css">
 <link rel="stylesheet" href="{{root}}assets/lang.css">
 <link rel="stylesheet" href="{{root}}assets/early-access.css">
+<link rel="stylesheet" href="{{root}}assets/vision-detail.css">
 <link rel="preload" as="image" href="{{root}}assets/images/images_igo/home_hero.webp" type="image/webp" media="(min-width:48em) and (orientation:landscape)">
 <script src="{{root}}assets/motion-boot.js"></script>
 <script src="{{root}}assets/igo.js" defer></script>
 <script src="{{root}}assets/hero.js" defer></script>
 <script src="{{root}}assets/lang.js" defer></script>
 <script src="{{root}}assets/early-access.js" defer></script>
+<script src="{{root}}assets/vision-detail.js" defer></script>
 {{analytics}}
 </head>
 <body class="home">
@@ -92,13 +94,13 @@
     <figure class="vband__stage" data-motion="visual">
     <div class="vband__photo vband__photo--interactive">
       <img class="vband__background" src="{{root}}assets/images/monad-home/home-scene-background.webp" alt="" aria-hidden="true" width="1774" height="887" loading="lazy" decoding="async">
-      <div class="vband__glass-product vband__glass-product--casual">
+      <div class="vband__glass-product vband__glass-product--casual" data-product-card="casual" data-model-title="{{vision.casualTitle}}" data-model-description="{{vision.casualText}}" data-model-interest="vision_casual" data-detail-image="{{root}}assets/images/monad-home/casual.jpg" data-detail-alt="{{home.landing.casualAlt}}" data-detail-probar="{{root}}probador/index.html?modelo=vision&amp;lang={{lang}}&amp;camara=1" data-cam-denied="{{vision.camDenied}}">
         <img src="{{root}}assets/images/monad-home/home-casual-crop.webp" alt="{{home.landing.casualAlt}}" width="1536" height="820" loading="lazy" decoding="async">
-        <a class="vband__glass-link vband__glass-link--casual" href="{{link:vision}}#models" aria-label="{{sale.casual}} — {{nav.vision}}"></a>
+        <a class="vband__glass-link vband__glass-link--casual" href="{{link:vision}}?ficha=casual" data-product-detail="casual" aria-label="{{vision.detailsCasual}}"></a>
       </div>
-      <div class="vband__glass-product vband__glass-product--sport">
+      <div class="vband__glass-product vband__glass-product--sport" data-product-card="sport" data-model-title="{{vision.sportTitle}}" data-model-description="{{vision.sportText}}" data-model-interest="vision_sport" data-detail-image="{{root}}assets/images/monad-home/sport.jpg" data-detail-alt="{{home.landing.sportAlt}}" data-detail-probar="{{root}}probador/index.html?modelo=shield&amp;lang={{lang}}&amp;camara=1" data-cam-denied="{{vision.camDenied}}">
         <img src="{{root}}assets/images/monad-home/home-sport-crop.webp" alt="{{home.landing.sportAlt}}" width="1050" height="590" loading="lazy" decoding="async">
-        <a class="vband__glass-link vband__glass-link--sport" href="{{link:vision}}#models" aria-label="{{vision.sportTitle}} — {{nav.vision}}"></a>
+        <a class="vband__glass-link vband__glass-link--sport" href="{{link:vision}}?ficha=sport" data-product-detail="sport" aria-label="{{vision.detailsSport}}"></a>
       </div>
       <figcaption>
         <ul class="vband__models" role="list">
@@ -380,6 +382,9 @@
     </div>
   </section>
 </main>
+
+<!-- Ficha de producto de las gafas: la misma que en la página de Vision. -->
+{{partial:vision-detail}}
 
 {{partial:footer}}
 </body>

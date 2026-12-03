@@ -654,9 +654,18 @@ body.home .cband__nav{ justify-content:center; }
 .band--vision .vband__photo--interactive .vband__glass-link--casual{ left:0; top:0; width:100%; height:100%; clip-path:polygon(1.5% 22%,5% 21%,15% 19%,25% 17%,38% 14%,51% 12%,59% 12%,64% 14%,69% 19%,74% 25%,78% 29%,79% 33%,78% 37%,81% 40%,85% 40%,89% 38%,94% 35%,97% 31%,99% 33%,99% 48%,98% 62%,96% 72%,94% 78%,91% 81%,89% 82%,87% 77%,85% 69%,83% 60%,81% 53%,79% 48%,77% 45%,74% 44%,71% 45%,68% 48%,66% 54%,64% 63%,62% 72%,60% 80%,57% 85%,54% 87%,50% 88%,46% 88%,42% 87%,38% 85%,34% 82%,31% 78%,29% 73%,27% 67%,25% 60%,23% 52%,21% 46%,18% 43%,14% 41%,10% 40%,7% 39%,5% 36%,3% 32%,2% 28%); }
 .band--vision .vband__photo--interactive .vband__glass-link--sport{ left:0; top:0; width:100%; height:100%; clip-path:polygon(7% 13%,11% 12%,19% 14%,30% 16%,43% 18%,56% 19%,68% 19%,72% 21%,73% 25%,73% 30%,78% 33%,87% 36%,95% 39%,97% 42%,97% 49%,94% 51%,88% 49%,80% 47%,75% 45%,72% 50%,70% 57%,68% 64%,65% 71%,62% 73%,59% 73%,56% 73%,53% 71%,50% 68%,47% 63%,43% 58%,39% 55%,36% 53%,33% 52%,30% 54%,28% 60%,26% 66%,24% 70%,21% 72%,18% 72%,15% 70%,12% 66%,10% 60%,8% 52%,7% 40%,7% 25%); }
 /* Elevación proporcional al tamaño de la gafa (antes 0,7rem fijos), para que la patilla no supere la línea del mostrador al crecer. */
-.band--vision .vband__photo--interactive .vband__glass-product:has(.vband__glass-link:is(:hover,:focus-visible)) > img{ transform:translateY(-4%) scale(1.055); }
+.band--vision .vband__photo--interactive .vband__glass-product:has(.vband__glass-link:is(:hover,:focus-visible)) > img{ transform:scale(1.015); }
 @media (max-width:47.99em){
   .band--vision .vband__photo--interactive .vband__glass-product--casual{ left:5%; top:49.9%; width:42%; }
   .band--vision .vband__photo--interactive .vband__glass-product--sport{ left:52%; top:54.2%; width:42%; }
 }
 @media (prefers-reduced-motion:reduce){ .band--vision .vband__photo--interactive .vband__glass-product > img{ transition:none; } }
+
+/* Gafas de la home: sin recuadro al pulsar o tocar. Con teclado, el foco se ve con la misma elevación del hover. */
+.band--vision .vband__glass-link{ -webkit-tap-highlight-color:transparent; outline:none; }
+.band--vision .vband__glass-link:focus, .band--vision .vband__glass-link:focus-visible{ outline:none; }
+
+/* «Diseño preciso» con zoom muy alejado / pantallas muy anchas (en pantallas normales no cambia nada):
+   máximo 160rem (2560px) de ancho, centrada, y altura que no pasa de 64rem (1024px). */
+body.home .band.pband{ max-width:160rem; margin-inline:auto; }
+@media (min-width:64em){ body.home .band.pband{ min-height:max(30rem,min(40vw,64rem)); } }

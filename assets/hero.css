@@ -267,3 +267,10 @@ body.page--vision .hero--vision.vision-photo-hero .hero__actions{ display:flex; 
 @media (min-width:40em) and (max-width:47.99em), (min-width:40em) and (orientation:portrait){
   body.page--vision .hero--vision.vision-photo-hero .hero__copy{ margin-top:-.75rem; }
 }
+
+/* Zoom muy alejado / pantallas muy anchas (en pantallas normales no cambia nada):
+   las imágenes a sangre no pasan de 160rem (2560px) y se centran sobre el fondo de la web;
+   el hero sigue llenando la pantalla, pero sin pasar de 75rem (1200px) de alto. */
+:is(body.home,body.page--vision,body.page--wellness) .hero,
+body.home .band--vision .vband__stage{ max-width:160rem; margin-inline:auto; }
+:is(body.home,body.page--vision,body.page--wellness) .hero{ min-height:min(max(680px,100svh),75rem); }

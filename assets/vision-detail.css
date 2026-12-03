@@ -1,0 +1,36 @@
+/* Ficha de producto de las gafas: compartida por la home y la página de Vision. */
+:is(body.home,body.page--vision) .vision-detail{ position:fixed; inset:0; width:min(94vw,86rem); max-width:none; max-height:min(96svh,58rem); margin:auto; padding:0; overflow:auto; color:var(--c-ink); background:#fff; border:1px solid rgba(20,27,36,.12); border-radius:1.25rem; box-shadow:0 24px 80px rgba(10,18,30,.28); }
+:is(body.home,body.page--vision) .vision-detail::backdrop{ background:rgba(13,20,30,.58); backdrop-filter:blur(3px); }
+:is(body.home,body.page--vision) .vision-detail__layout{ display:grid; grid-template-columns:minmax(0,1.42fr) minmax(20rem,.9fr); gap:clamp(1.25rem,3vw,3rem); min-height:100%; padding:clamp(1rem,2vw,2rem); }
+:is(body.home,body.page--vision) .vision-detail__close{ position:absolute; z-index:2; top:.75rem; right:.75rem; display:grid; place-items:center; width:2.6rem; height:2.6rem; padding:0; color:var(--c-ink); background:rgba(255,255,255,.92); border:1px solid rgba(20,27,36,.12); border-radius:50%; font:inherit; font-size:1.8rem; line-height:1; cursor:pointer; }
+:is(body.home,body.page--vision) .vision-detail__gallery{ display:flex; flex-direction:column; min-width:0; }
+:is(body.home,body.page--vision) .vision-detail__trybar{ display:flex; justify-content:center; margin:0 0 clamp(.75rem,2vw,1.5rem); }
+:is(body.home,body.page--vision) .vision-detail__try{ display:inline-flex; align-items:center; justify-content:center; gap:.65rem; min-height:3rem; padding:.55rem 1.25rem; color:#002FA7; background:#fff; border:1.5px solid #002FA7; border-radius:999px; font:inherit; font-weight:600; cursor:pointer; }
+:is(body.home,body.page--vision) .vision-detail__try .glasses-icon{ display:inline-flex; width:1.5rem; }
+:is(body.home,body.page--vision) .vision-detail__try .glasses-icon svg{ width:100%; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+:is(body.home,body.page--vision) .vision-detail__image-wrap{ display:grid; place-items:center; flex:1; min-height:20rem; overflow:hidden; background:#fff; }
+:is(body.home,body.page--vision) .vision-detail__image{ display:block; width:100%; max-height:65svh; object-fit:contain; object-position:center; }
+:is(body.home,body.page--vision) .vision-detail__panel{ display:flex; flex-direction:column; min-width:0; padding:clamp(1rem,1.8vw,1.5rem); background:#fbfaf8; border:1px solid #e8e4de; border-radius:1rem; }
+:is(body.home,body.page--vision) .vision-detail__eyebrow{ margin:0 0 .45rem; color:#1235d9; font-size:.75rem; font-weight:650; letter-spacing:.18em; text-transform:uppercase; }
+:is(body.home,body.page--vision) .vision-detail__panel h2{ margin:0; font-size:clamp(2rem,4vw,3rem); font-weight:520; line-height:1.05; }
+:is(body.home,body.page--vision) .vision-detail__intro{ margin:.55rem 0 .85rem; color:var(--c-muted); font-size:1rem; line-height:1.4; }
+:is(body.home,body.page--vision) .vision-detail__features-title{ margin:0 0 .35rem; padding-top:.9rem; border-top:1px solid #dcdfe5; font-size:1rem; font-weight:650; }
+:is(body.home,body.page--vision) .vision-detail__features{ display:grid; gap:0; margin:0; padding:0; list-style:none; }
+:is(body.home,body.page--vision) .vision-detail__features li{ display:grid; grid-template-columns:2rem minmax(0,1fr); align-items:center; gap:.7rem; min-width:0; padding:.55rem 0; border-bottom:1px solid #e5e6e9; text-align:left; }
+:is(body.home,body.page--vision) .vision-detail__features svg{ width:1.65rem; height:1.65rem; fill:none; stroke:#1235d9; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+:is(body.home,body.page--vision) .vision-detail__features span{ display:flex; flex-direction:column; gap:.12rem; min-width:0; }
+:is(body.home,body.page--vision) .vision-detail__features strong{ font-size:.93rem; font-weight:620; line-height:1.25; }
+:is(body.home,body.page--vision) .vision-detail__features small{ color:var(--c-muted); font-size:.82rem; line-height:1.35; }
+:is(body.home,body.page--vision) .vision-detail__access{ display:flex; align-items:center; justify-content:center; gap:.7rem; min-height:3.25rem; margin-top:auto; padding:.65rem 1rem; color:#fff; background:#244f70; border:1px solid #244f70; border-radius:999px; font-size:.98rem; font-weight:600; text-align:center; text-decoration:none; }
+:is(body.home,body.page--vision) .vision-detail__access:hover{ background:#193d59; }
+:is(body.home,body.page--vision) .vision-detail__access span{ font-size:1.3em; line-height:.7; }
+@media(max-width:47.99em){
+  :is(body.home,body.page--vision) .vision-detail{ inset:0; width:100vw; height:100dvh; max-height:100dvh; border:0; border-radius:0; }
+  :is(body.home,body.page--vision) .vision-detail__layout{ grid-template-columns:minmax(0,1fr); gap:1rem; padding:4rem 1rem 1rem; }
+  :is(body.home,body.page--vision) .vision-detail__trybar{ justify-content:center; margin-bottom:.5rem; }
+  :is(body.home,body.page--vision) .vision-detail__image-wrap{ min-height:0; height:clamp(12rem,35svh,20rem); }
+  :is(body.home,body.page--vision) .vision-detail__image{ max-height:100%; }
+  :is(body.home,body.page--vision) .vision-detail__panel{ padding:1.1rem; }
+  :is(body.home,body.page--vision) .vision-detail__panel h2{ font-size:2rem; }
+  :is(body.home,body.page--vision) .vision-detail__intro{ margin-bottom:.8rem; }
+}
