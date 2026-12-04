@@ -504,9 +504,9 @@
     "lead": "Vision",
     "h1": "A new way\nto see",
     "sub": "Smart glasses for your lifestyle.",
-    "featureAi": "Integrated AI",
-    "featureCapture": "High-quality capture",
-    "featureAudio": "Immersive audio",
+    "featureAi": "AI assistance",
+    "featureCapture": "Built-in camera",
+    "featureAudio": "Built-in audio",
     "tryLink": "Try them on",
     "modelsTitle": "Choose your style",
     "casualTitle": "Casual",
@@ -526,17 +526,72 @@
     "detailFeaturesTitle": "Features and functions",
     "detailCameraTitle": "Capture moments",
     "detailCameraText": "13 MP camera · 1600 × 1200 video at 30 fps",
-    "detailAiTitle": "AI services",
-    "detailAiText": "Integrated smart features",
+    "detailAiTitle": "AI assistance",
+    "detailAiText": "Available through compatible services",
     "detailTranslateTitle": "Translation",
-    "detailTranslateText": "Up to 164 languages",
+    "detailTranslateText": "Supported languages to be confirmed",
     "detailConnectTitle": "Connectivity",
     "detailConnectText": "Wi‑Fi 6 · Bluetooth 5.4",
     "detailAudioTitle": "Integrated audio",
-    "detailAudioText": "2 microphones · integrated speakers",
+    "detailAudioText": "Built-in microphones and speakers",
     "detailWaterTitle": "Water resistance",
     "detailWaterText": "IP rating to be confirmed",
-    "techNote": "Camera, audio and artificial intelligence are distinct features. Check each model's details to see what it includes and how it works."
+    "techNote": "Camera, audio and artificial intelligence are distinct features. Check each model's details to see what it includes and how it works.",
+    "daily": {
+      "title": "Technology that keeps your pace",
+      "intro": "Two styles bring capture, audio and connected assistance into different moments of your day.",
+      "casualAlt": "Woman wearing MONAD Casual glasses by the sea at sunset",
+      "casualTitle": "Connected to everyday life",
+      "casualText": "A classic frame for capturing moments, listening to audio and keeping your hands free throughout your routine.",
+      "casualPoint1": "Photos and video from your point of view",
+      "casualPoint2": "Built-in audio for music and calls",
+      "casualPoint3": "Voice assistance and translation through compatible services",
+      "technologyAlt": "Close-up of the integrated camera and audio components in the MONAD frame",
+      "technologyEyebrow": "Integrated technology",
+      "technologyTitle": "Functions built into the frame",
+      "technologyText": "The camera, microphones and audio are built into the glasses so you can capture, listen and communicate throughout the day.",
+      "technologyPoint1": "Discreet camera integrated into the frame front",
+      "technologyPoint2": "Audio and microphones built into the frame",
+      "technologyPoint3": "Phone connection for compatible features"
+    },
+    "functions": {
+      "eyebrow": "Features and technology",
+      "title": "More than eyewear",
+      "intro": "Camera, audio and connected services come together in a frame designed to fit the way you move through your day.",
+      "more": "Learn more",
+      "less": "Show less",
+      "capture": {
+        "title": "Capture from your perspective",
+        "summary": "13 MP camera and video up to 1600 × 1200 pixels at 30 fps.",
+        "detail": "Take photos and short clips from the wearer's point of view. The model sheet also lists software stabilisation; the final result depends on camera settings and movement."
+      },
+      "handsFree": {
+        "title": "Hands-free actions",
+        "summary": "Use compatible voice commands to ask, capture and control features.",
+        "detail": "The camera, microphones and built-in audio let you interact without taking out your phone every time. Some actions require the glasses to be paired with a phone and the relevant app to be available."
+      },
+      "ai": {
+        "title": "AI assistance",
+        "summary": "The model sheet lists voice assistance and visual recognition features.",
+        "detail": "AI services can help interpret a question or captured content. Availability depends on a compatible app, an internet connection and the services enabled in the final version."
+      },
+      "translate": {
+        "title": "Voice and text translation",
+        "summary": "Assisted translation features for conversations and written content.",
+        "detail": "Translation runs through compatible services and may require an internet connection and mobile app. Supported languages and usage modes will be confirmed for the final version."
+      },
+      "audio": {
+        "title": "Listen and communicate",
+        "summary": "Built-in speakers and microphones for audio, calls and voice responses.",
+        "detail": "Connect the glasses to your phone over Bluetooth to listen to content and take calls. Open-ear audio also lets you hear your surroundings; volume and battery life depend on use."
+      },
+      "connect": {
+        "title": "Connect to your phone",
+        "summary": "Bluetooth 5.4 and Wi-Fi 6, according to the supplier's technical sheet.",
+        "detail": "Your phone connects the glasses for setup, media transfer and features that use the internet. Final compatibility will depend on operating system, app and region."
+      },
+      "note": "Specifications are based on the preliminary sheet for the model under evaluation. Battery life, supported languages, compatible apps and final features will be confirmed before launch."
+    }
   },
   "wellness": {
     "meta": {

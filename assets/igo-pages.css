@@ -210,7 +210,9 @@ body.page--wellness .hero.wellness-hero .hero__sub{ max-width:27rem; color:var(-
 /* Product cards: copy + product on a pedestal on the left, a lifestyle scene on the right. */
 body.page--wellness .wellness-products{ padding-block:clamp(1.5rem,4vw,3rem) clamp(1.25rem,2vw,2rem); }
 body.page--wellness .wellness-products__list{ display:grid; grid-template-columns:minmax(0,1fr); gap:clamp(1rem,2vw,1.75rem); max-width:90rem; padding-inline:clamp(1rem,2.5vw,2rem); }
-body.page--wellness .wellness-card{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); grid-template-areas:"copy copy" "product scene" "cta cta"; gap:1rem; padding:clamp(1.25rem,3vw,2.25rem); background:#F2ECE4; border:1px solid rgba(20,27,36,.05); border-radius:1.25rem; overflow:hidden; }
+body.page--wellness .wellness-card{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); grid-template-areas:"copy copy" "product scene" "cta scene"; gap:1rem; padding:clamp(1.25rem,3vw,2.25rem); background:#fff; border:0; border-radius:1.25rem; overflow:hidden; transition:background-color .2s ease; }
+body.page--wellness .wellness-card:has(.wellness-card__ring-art:hover),
+body.page--wellness .wellness-card:has(.wellness-card__band:hover){ background:#F5F6F8; }
 body.page--wellness .wellness-card__copy{ grid-area:copy; min-width:0; }
 body.page--wellness .wellness-card__title{ font-size:clamp(1.75rem,1.3rem + 1.6vw,2.6rem); font-weight:500; letter-spacing:-.025em; }
 body.page--wellness .wellness-card__text{ margin-top:.5rem; max-width:30ch; color:var(--c-graphite); font-size:clamp(1rem,.95rem + .25vw,1.1875rem); line-height:1.45; }
@@ -256,6 +258,7 @@ body.page--wellness .wellness-daily__rows{ display:grid; gap:clamp(2rem,3.5vw,3r
 body.page--wellness .wellness-daily__item{ display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr); grid-template-areas:"image copy"; align-items:center; gap:clamp(1.75rem,4vw,3.5rem); }
 body.page--wellness .wellness-daily__item--ring{ grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr); grid-template-areas:"copy image"; }
 body.page--wellness .wellness-daily__image{ grid-area:image; display:block; width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:.75rem; }
+body.page--wellness .wellness-daily__item--band .wellness-daily__image{ height:auto; aspect-ratio:auto; object-fit:contain; }
 body.page--wellness .wellness-daily__item--band .wellness-daily__image{ justify-self:start; }
 body.page--wellness .wellness-daily__item--ring .wellness-daily__image{ justify-self:end; }
 body.page--wellness .wellness-daily__copy{ grid-area:copy; min-width:0; }
@@ -368,7 +371,7 @@ body.page--wellness .wellness-daily__inner{ max-width:76rem; padding-inline:var(
 @media (min-width:64em){ body.page--wellness .wellness-products__list{ grid-template-columns:repeat(2,minmax(0,1fr)); } }
 
 /* 2. Tarjetas: el botón se alinea con el texto, el producto gana presencia. */
-body.page--wellness .wellness-card .hero__btn.wellness-card__cta{ justify-self:start; }
+body.page--wellness .wellness-card .hero__btn.wellness-card__cta{ justify-self:center; }
 body.page--wellness .wellness-card__ring-art{ width:min(66%,11rem); }
 body.page--wellness .wellness-card__band{ width:min(92%,15rem); }
 body.page--wellness .wellness-card__product{ place-items:center; }
@@ -437,3 +440,66 @@ body.page--wellness .wellness-reading .wellness-reading__inner > header.wellness
 body.page--wellness .wellness-reading .wellness-reading__head h2{ margin:0; }
 body.page--wellness .wellness-reading .wellness-reading__inner > header.wellness-reading__head > p:last-child{ color:var(--c-graphite); }
 @media (max-width:47.99em){ body.page--wellness .wellness-reading ol.wellness-reading__steps li{ row-gap:.35rem; } }
+
+/* Vision follows the same editorial rhythm as Wellness: use cases, then an open feature index. */
+body.page--vision .vision-daily{ padding-block:clamp(2rem,4vw,3.5rem); background:#fff; }
+body.page--vision .vision-daily__inner{ max-width:76rem; }
+body.page--vision .vision-daily__header{ max-width:46rem; margin:0 auto clamp(2.5rem,5vw,4rem); text-align:center; }
+body.page--vision .vision-daily__header h2{ font-size:clamp(2rem,3.8vw,3rem); font-weight:500; letter-spacing:-.035em; line-height:1.08; }
+body.page--vision .vision-daily__header>p{ max-width:48ch; margin:.75rem auto 0; color:var(--c-graphite); font-size:clamp(1rem,1.3vw,1.2rem); line-height:1.5; }
+body.page--vision .vision-daily__rows{ display:grid; gap:clamp(3rem,6vw,5.5rem); }
+body.page--vision .vision-daily__item{ display:grid; grid-template-columns:minmax(0,7fr) minmax(0,5fr); align-items:center; gap:clamp(2rem,5vw,4.5rem); }
+body.page--vision .vision-daily__image{ display:block; width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:.75rem; }
+body.page--vision .vision-daily__item--technology .vision-daily__image{ aspect-ratio:4/3; object-fit:cover; background:#f7f7f7; }
+body.page--vision .vision-daily__copy{ min-width:0; }
+body.page--vision .vision-daily__eyebrow{ margin-bottom:.45rem; color:#002FA7; font-size:.78rem; font-weight:620; letter-spacing:.2em; text-transform:uppercase; }
+body.page--vision .vision-daily__copy h3{ font-size:clamp(1.9rem,2.5vw,2.5rem); font-weight:500; letter-spacing:-.03em; line-height:1.12; }
+body.page--vision .vision-daily__text{ max-width:48ch; margin-top:.65rem; color:var(--c-graphite); line-height:1.55; }
+body.page--vision .vision-daily__copy ul{ display:grid; gap:.45rem; margin-top:1rem; }
+body.page--vision .vision-daily__copy li{ position:relative; padding-left:1rem; color:var(--c-graphite); font-size:.95rem; line-height:1.45; }
+body.page--vision .vision-daily__copy li::before{ content:""; position:absolute; top:.62em; left:0; width:.34rem; height:.34rem; border-radius:50%; background:#002FA7; }
+body.page--vision .vision-daily__item--technology{ grid-template-columns:minmax(0,5fr) minmax(0,7fr); }
+body.page--vision .vision-daily__item--technology .vision-daily__image{ grid-column:2; grid-row:1; }
+body.page--vision .vision-daily__item--technology .vision-daily__copy{ grid-column:1; grid-row:1; }
+body.page--vision .vision-functions{ padding:clamp(2.5rem,5vw,4rem) 0; background:#F5F6F8; }
+body.page--vision .vision-functions__inner{ max-width:76rem; }
+body.page--vision .vision-functions__header{ max-width:54rem; margin:0 auto clamp(2.5rem,5vw,4rem); text-align:center; }
+body.page--vision .vision-functions__eyebrow{ margin-bottom:.8rem; color:#002FA7; font-size:.78rem; font-weight:600; letter-spacing:.18em; text-transform:uppercase; }
+body.page--vision .vision-functions__header h2{ font-size:clamp(2.15rem,4vw,3.5rem); font-weight:500; letter-spacing:-.035em; line-height:1.08; }
+body.page--vision .vision-functions__intro{ margin-top:.75rem; color:var(--c-graphite); font-size:clamp(1.05rem,1.35vw,1.25rem); line-height:1.5; }
+body.page--vision .vision-functions__grid{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); align-items:start; column-gap:clamp(2rem,7vw,6.5rem); row-gap:clamp(1.75rem,3.5vw,3rem); }
+body.page--vision .vision-function{ display:grid; grid-template-columns:2.5rem minmax(0,1fr); align-items:start; gap:1.15rem; min-width:0; }
+body.page--vision .vision-function__icon{ width:2.1rem; height:2.1rem; margin-top:.1rem; fill:none; stroke:#141B24; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+body.page--vision .vision-function__content{ min-width:0; }
+body.page--vision .vision-function h3{ font-size:clamp(1.3rem,1.65vw,1.75rem); font-weight:600; letter-spacing:-.02em; line-height:1.18; }
+body.page--vision .vision-function__summary{ margin-top:.45rem; color:#4e535b; font-size:1rem; line-height:1.5; }
+body.page--vision .vision-function__disclosure{ margin-top:.55rem; }
+body.page--vision .vision-function__disclosure summary{ display:inline-flex; align-items:center; gap:.35rem; min-height:2.5rem; color:#002FA7; font-size:.98rem; font-weight:500; line-height:1.3; cursor:pointer; list-style:none; }
+body.page--vision .vision-function__disclosure summary::-webkit-details-marker{ display:none; }
+body.page--vision .vision-function__disclosure summary:hover{ text-decoration:underline; text-underline-offset:.2em; }
+body.page--vision .vision-function__disclosure summary:focus-visible{ outline:2px solid #002FA7; outline-offset:3px; border-radius:2px; }
+body.page--vision .vision-function__disclosure summary svg{ width:.9rem; height:.9rem; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; transition:transform .2s ease; }
+body.page--vision .vision-function__disclosure[open] summary svg{ transform:rotate(180deg); }
+body.page--vision .vision-function__disclosure>p{ max-width:58ch; margin:.4rem 0 0; color:#4e535b; font-size:.97rem; line-height:1.55; }
+body.page--vision .vision-function__disclosure summary [data-less]{ display:none; }
+body.page--vision .vision-function__disclosure[open] summary [data-more]{ display:none; }
+body.page--vision .vision-function__disclosure[open] summary [data-less]{ display:inline; }
+body.page--vision .vision-functions__note{ max-width:70rem; margin:clamp(2rem,4vw,3rem) auto 0; color:var(--c-muted); font-size:.88rem; line-height:1.5; text-align:center; }
+@media(max-width:47.99em){
+  body.page--vision .vision-daily{ padding-block:1.5rem 2.5rem; }
+  body.page--vision .vision-daily__header{ margin:0 0 2.25rem; text-align:left; }
+  body.page--vision .vision-daily__header>p{ margin-inline:0; }
+  body.page--vision .vision-daily__rows{ gap:2.75rem; }
+  body.page--vision .vision-daily__item,
+  body.page--vision .vision-daily__item--technology{ grid-template-columns:minmax(0,1fr); grid-template-areas:"image" "copy"; gap:1.25rem; }
+  body.page--vision .vision-daily__item .vision-daily__image,
+  body.page--vision .vision-daily__item--technology .vision-daily__image{ grid-column:1; grid-row:1; }
+  body.page--vision .vision-daily__item .vision-daily__copy,
+  body.page--vision .vision-daily__item--technology .vision-daily__copy{ grid-column:1; grid-row:2; }
+  body.page--vision .vision-functions{ padding:2.5rem 0; }
+  body.page--vision .vision-functions__header{ margin:0 0 2.5rem; text-align:left; }
+  body.page--vision .vision-functions__grid{ grid-template-columns:minmax(0,1fr); row-gap:2rem; }
+  body.page--vision .vision-function{ grid-template-columns:2.1rem minmax(0,1fr); gap:.9rem; }
+  body.page--vision .vision-function__icon{ width:1.8rem; height:1.8rem; }
+  body.page--vision .vision-functions__note{ margin-top:2.25rem; text-align:left; }
+}

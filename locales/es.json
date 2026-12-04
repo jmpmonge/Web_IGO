@@ -505,9 +505,9 @@
     "lead": "Vision",
     "h1": "Una nueva forma\nde ver",
     "sub": "Gafas inteligentes para tu estilo de vida.",
-    "featureAi": "IA integrada",
-    "featureCapture": "Captura de alta calidad",
-    "featureAudio": "Audio inmersivo",
+    "featureAi": "Asistencia con IA",
+    "featureCapture": "Cámara integrada",
+    "featureAudio": "Audio integrado",
     "tryLink": "Pruébatelas",
     "modelsTitle": "Elige tu estilo",
     "casualTitle": "Casual",
@@ -527,17 +527,72 @@
     "detailFeaturesTitle": "Funciones y características",
     "detailCameraTitle": "Captura momentos",
     "detailCameraText": "Cámara de 13 MP · vídeo 1600 × 1200 a 30 fps",
-    "detailAiTitle": "Servicios de IA",
-    "detailAiText": "Funciones inteligentes integradas",
+    "detailAiTitle": "Asistencia con IA",
+    "detailAiText": "Disponible mediante servicios compatibles",
     "detailTranslateTitle": "Traducción",
-    "detailTranslateText": "En hasta 164 idiomas",
+    "detailTranslateText": "Idiomas compatibles por confirmar",
     "detailConnectTitle": "Conectividad",
     "detailConnectText": "Wi‑Fi 6 · Bluetooth 5.4",
     "detailAudioTitle": "Audio integrado",
-    "detailAudioText": "2 micrófonos · altavoces integrados",
+    "detailAudioText": "Micrófonos y altavoces integrados",
     "detailWaterTitle": "Resistencia al agua",
     "detailWaterText": "Grado IP por confirmar",
-    "techNote": "Cámara, audio e inteligencia artificial son funciones distintas. Consulta la ficha de cada modelo para saber qué incluye y cómo funciona."
+    "techNote": "Cámara, audio e inteligencia artificial son funciones distintas. Consulta la ficha de cada modelo para saber qué incluye y cómo funciona.",
+    "daily": {
+      "title": "La tecnología sigue tu ritmo",
+      "intro": "Dos estilos para incorporar captura, audio y asistencia conectada a momentos distintos del día.",
+      "casualAlt": "Mujer con gafas MONAD Casual junto al mar al atardecer",
+      "casualTitle": "Conectadas a tu día a día",
+      "casualText": "Una montura de líneas clásicas para guardar momentos, escuchar audio y mantener las manos libres en tus rutinas.",
+      "casualPoint1": "Fotografía y vídeo desde tu punto de vista",
+      "casualPoint2": "Audio integrado para música y llamadas",
+      "casualPoint3": "Asistencia por voz y traducción mediante servicios compatibles",
+      "technologyAlt": "Detalle de la cámara integrada y los componentes de audio en la montura MONAD",
+      "technologyEyebrow": "Tecnología integrada",
+      "technologyTitle": "Funciones dentro de la montura",
+      "technologyText": "La cámara, los micrófonos y el audio se integran en las gafas para que puedas capturar, escuchar y comunicarte durante el día.",
+      "technologyPoint1": "Cámara discreta integrada en el frontal",
+      "technologyPoint2": "Audio y micrófonos incorporados en la montura",
+      "technologyPoint3": "Conexión al móvil para acceder a funciones compatibles"
+    },
+    "functions": {
+      "eyebrow": "Funciones y tecnología",
+      "title": "Más que unas gafas",
+      "intro": "Cámara, audio y servicios conectados se integran en una montura pensada para acompañar tu forma de vivir el día.",
+      "more": "Más información",
+      "less": "Mostrar menos",
+      "capture": {
+        "title": "Captura desde tu perspectiva",
+        "summary": "Cámara de 13 MP y vídeo de hasta 1600 × 1200 píxeles a 30 fps.",
+        "detail": "Haz fotografías y clips breves desde el punto de vista de quien lleva las gafas. La ficha del modelo también contempla estabilización por software; el resultado final depende de la configuración de cámara y del movimiento."
+      },
+      "handsFree": {
+        "title": "Acciones con manos libres",
+        "summary": "Consulta, captura y controla funciones mediante comandos de voz compatibles.",
+        "detail": "La cámara, los micrófonos y el audio integrado permiten interactuar sin tener que sacar el teléfono en cada momento. Algunas acciones requieren que las gafas estén emparejadas con el móvil y que la aplicación correspondiente esté disponible."
+      },
+      "ai": {
+        "title": "Asistencia con inteligencia artificial",
+        "summary": "La ficha del modelo contempla asistencia por voz y funciones de reconocimiento visual.",
+        "detail": "Los servicios de IA pueden ayudar a interpretar una consulta o el contenido capturado. Su funcionamiento depende de la aplicación compatible, la conexión a internet y los servicios que se activen en la versión final."
+      },
+      "translate": {
+        "title": "Traducción de voz y texto",
+        "summary": "Funciones de traducción asistida para conversaciones y contenido escrito.",
+        "detail": "La traducción se procesa mediante servicios compatibles y puede requerir conexión a internet y la aplicación móvil. Los idiomas disponibles y el modo de uso se confirmarán para la versión final."
+      },
+      "audio": {
+        "title": "Escucha y comunicación",
+        "summary": "Altavoces y micrófonos integrados para audio, llamadas y respuestas de voz.",
+        "detail": "Conecta las gafas al teléfono por Bluetooth para escuchar contenido y atender llamadas. El diseño de audio abierto permite oír también el entorno; el volumen y la autonomía dependen del uso."
+      },
+      "connect": {
+        "title": "Conexión con tu móvil",
+        "summary": "Bluetooth 5.4 y Wi‑Fi 6 según la ficha técnica del proveedor.",
+        "detail": "El teléfono sirve como punto de conexión para configurar las gafas, transferir capturas y acceder a funciones que usan internet. La compatibilidad final dependerá del sistema operativo, la aplicación y la región."
+      },
+      "note": "Las especificaciones se basan en la ficha preliminar del modelo en evaluación. La autonomía, los idiomas, las aplicaciones compatibles y las funciones finales se confirmarán antes del lanzamiento."
+    }
   },
   "wellness": {
     "meta": {

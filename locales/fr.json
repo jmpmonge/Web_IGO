@@ -504,9 +504,9 @@
     "lead": "Vision",
     "h1": "Une nouvelle façon\nde voir",
     "sub": "Des lunettes intelligentes pour votre style de vie.",
-    "featureAi": "IA intégrée",
-    "featureCapture": "Capture haute qualité",
-    "featureAudio": "Audio immersif",
+    "featureAi": "Assistance par IA",
+    "featureCapture": "Caméra intégrée",
+    "featureAudio": "Audio intégré",
     "tryLink": "Les essayer",
     "modelsTitle": "Choisissez votre style",
     "casualTitle": "Casual",
@@ -526,17 +526,72 @@
     "detailFeaturesTitle": "Fonctions et caractéristiques",
     "detailCameraTitle": "Capturez vos moments",
     "detailCameraText": "Caméra 13 MP · vidéo 1600 × 1200 à 30 fps",
-    "detailAiTitle": "Services d’IA",
-    "detailAiText": "Fonctions intelligentes intégrées",
+    "detailAiTitle": "Assistance par IA",
+    "detailAiText": "Disponible via des services compatibles",
     "detailTranslateTitle": "Traduction",
-    "detailTranslateText": "Jusqu’à 164 langues",
+    "detailTranslateText": "Langues prises en charge à confirmer",
     "detailConnectTitle": "Connectivité",
     "detailConnectText": "Wi‑Fi 6 · Bluetooth 5.4",
     "detailAudioTitle": "Audio intégré",
-    "detailAudioText": "2 microphones · haut-parleurs intégrés",
+    "detailAudioText": "Microphones et haut-parleurs intégrés",
     "detailWaterTitle": "Résistance à l’eau",
     "detailWaterText": "Indice IP à confirmer",
-    "techNote": "La caméra, l’audio et l’intelligence artificielle sont des fonctions distinctes. Consultez la fiche de chaque modèle pour connaître ses fonctions et leur fonctionnement."
+    "techNote": "La caméra, l’audio et l’intelligence artificielle sont des fonctions distinctes. Consultez la fiche de chaque modèle pour connaître ses fonctions et leur fonctionnement.",
+    "daily": {
+      "title": "La technologie suit votre rythme",
+      "intro": "Deux styles pour intégrer la capture, l’audio et l’assistance connectée à différents moments de la journée.",
+      "casualAlt": "Femme portant les lunettes MONAD Casual au bord de la mer au coucher du soleil",
+      "casualTitle": "Connectées au quotidien",
+      "casualText": "Une monture aux lignes classiques pour immortaliser des moments, écouter de l’audio et garder les mains libres au fil de vos activités.",
+      "casualPoint1": "Photos et vidéos depuis votre point de vue",
+      "casualPoint2": "Audio intégré pour la musique et les appels",
+      "casualPoint3": "Assistance vocale et traduction via des services compatibles",
+      "technologyAlt": "Gros plan sur la caméra intégrée et les composants audio de la monture MONAD",
+      "technologyEyebrow": "Technologie intégrée",
+      "technologyTitle": "Des fonctions intégrées à la monture",
+      "technologyText": "La caméra, les microphones et l’audio sont intégrés aux lunettes pour capturer, écouter et communiquer tout au long de la journée.",
+      "technologyPoint1": "Caméra discrète intégrée à la monture avant",
+      "technologyPoint2": "Audio et microphones intégrés à la monture",
+      "technologyPoint3": "Connexion au téléphone pour les fonctions compatibles"
+    },
+    "functions": {
+      "eyebrow": "Fonctions et technologie",
+      "title": "Bien plus que des lunettes",
+      "intro": "Caméra, audio et services connectés réunis dans une monture pensée pour accompagner votre quotidien.",
+      "more": "En savoir plus",
+      "less": "Afficher moins",
+      "capture": {
+        "title": "Capturez depuis votre point de vue",
+        "summary": "Caméra de 13 MP et vidéo jusqu’à 1600 × 1200 pixels à 30 fps.",
+        "detail": "Prenez des photos et de courtes vidéos depuis le point de vue de la personne qui porte les lunettes. La fiche du modèle indique aussi une stabilisation logicielle ; le résultat dépend des réglages de la caméra et du mouvement."
+      },
+      "handsFree": {
+        "title": "Des actions mains libres",
+        "summary": "Commandes vocales compatibles pour interroger, capturer et contrôler certaines fonctions.",
+        "detail": "La caméra, les microphones et l’audio intégré permettent d’interagir sans sortir le téléphone à chaque instant. Certaines actions nécessitent le jumelage avec un téléphone et la disponibilité de l’application correspondante."
+      },
+      "ai": {
+        "title": "Assistance par intelligence artificielle",
+        "summary": "La fiche du modèle prévoit une assistance vocale et des fonctions de reconnaissance visuelle.",
+        "detail": "Les services d’IA peuvent aider à interpréter une question ou un contenu capturé. Leur fonctionnement dépend d’une application compatible, d’une connexion internet et des services activés dans la version finale."
+      },
+      "translate": {
+        "title": "Traduction vocale et textuelle",
+        "summary": "Des fonctions de traduction assistée pour les conversations et les contenus écrits.",
+        "detail": "La traduction passe par des services compatibles et peut nécessiter une connexion internet et l’application mobile. Les langues prises en charge et les modes d’utilisation seront confirmés pour la version finale."
+      },
+      "audio": {
+        "title": "Écouter et communiquer",
+        "summary": "Haut-parleurs et microphones intégrés pour l’audio, les appels et les réponses vocales.",
+        "detail": "Connectez les lunettes à votre téléphone en Bluetooth pour écouter du contenu et prendre des appels. L’audio ouvert permet aussi d’entendre votre environnement ; le volume et l’autonomie varient selon l’utilisation."
+      },
+      "connect": {
+        "title": "Connexion au téléphone",
+        "summary": "Bluetooth 5.4 et Wi-Fi 6 selon la fiche technique du fournisseur.",
+        "detail": "Le téléphone sert à configurer les lunettes, transférer les contenus et accéder aux fonctions nécessitant internet. La compatibilité finale dépendra du système d’exploitation, de l’application et de la région."
+      },
+      "note": "Les spécifications reposent sur la fiche préliminaire du modèle à l’étude. L’autonomie, les langues prises en charge, les applications compatibles et les fonctions finales seront confirmées avant le lancement."
+    }
   },
   "wellness": {
     "meta": {
