@@ -28,6 +28,7 @@
     "contact": "Contact",
     "legalNotice": "Legal notice",
     "privacyPolicy": "Privacy Policy",
+    "termsOfUse": "Terms of Service",
     "cookiesPolicy": "Cookie Policy",
     "cookieSettings": "Cookie settings"
   },
@@ -340,6 +341,38 @@
     "rightsTitle": "Your rights",
     "rights": "You may exercise your rights of access, rectification, erasure, objection, restriction and portability, and withdraw your consent, by writing to",
     "complaint": "You may also lodge a complaint with the Spanish Data Protection Agency",
+    "back": "Back to home"
+  },
+  "terms": {
+    "meta": {
+      "title": "Terms of Service | MONAD",
+      "description": "Terms that govern the use of the MONAD website and official channels."
+    },
+    "title": "Terms of Service",
+    "sub": "Rules for using the MONAD website and official channels.",
+    "updated": "Last updated: 5 December 2026.",
+    "intro": "These terms govern the use of the wearmonad.com website and of MONAD's official social media profiles. By using the site, you accept these terms.",
+    "ownerTitle": "Owner",
+    "owner": "José Manuel Pérez Monge, founder of MONAD.",
+    "contactLabel": "Contact:",
+    "purposeTitle": "Purpose of the site",
+    "purpose": "The website is dedicated to the promotion and sale of MONAD products.",
+    "useTitle": "Use of the site",
+    "use": "You agree to use the site lawfully, not to harm its operation and not to attempt unauthorised access to its systems or to other people's data.",
+    "productsTitle": "Products and purchases",
+    "products": "Product features, availability and prices may change. The terms of each purchase (price, payment, shipping, returns and warranties) are shown before the order is confirmed. Information on the site is not medical advice.",
+    "ipTitle": "Content and intellectual property",
+    "ip": "Texts, images, videos, logos and designs belong to MONAD or are used with their owners' permission. They may not be reproduced, distributed or used without permission, except where the law allows it.",
+    "socialTitle": "Publishing on social media",
+    "social": "MONAD uses its own tools to publish its content to its official accounts, for example on TikTok, YouTube, Bluesky or LinkedIn. These tools act only on MONAD's accounts, with the permission of their administrators, and do not access other people's accounts or data. Each network's own terms also apply.",
+    "linksTitle": "External links",
+    "links": "The site may link to third-party websites. MONAD is not responsible for their content.",
+    "liabilityTitle": "Liability",
+    "liability": "MONAD aims to keep the information accurate and the site available, but does not guarantee that it is free of errors or interruptions.",
+    "changesTitle": "Changes to these terms",
+    "changes": "These terms may be updated. The version in force is the one published on this page, with its update date.",
+    "lawTitle": "Governing law",
+    "law": "These terms are governed by Spanish law.",
     "back": "Back to home"
   },
   "science": {

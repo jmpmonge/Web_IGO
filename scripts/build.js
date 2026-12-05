@@ -27,6 +27,7 @@ const PAGES = [
   { id: 'science', file: 'science/index.html' },
   { id: 'legal', file: 'legal/index.html' },
   { id: 'privacy', file: 'privacy/index.html' },
+  { id: 'terms', file: 'terms/index.html' },
   { id: 'cookies', file: 'cookies/index.html' },
   { id: 'vision', file: 'vision/index.html' },
   { id: 'wellness', file: 'wellness/index.html' },
@@ -117,7 +118,7 @@ function metaFor(page, lang) {
 }
 function imageFor(page) {
   if (page.id === 'sale') return 'assets/images/images_igo/card_vision-1000.webp';
-  if (['home', 'products', 'legal', 'privacy', 'cookies', 'vision', 'wellness', 'support'].includes(page.id)) return 'assets/images/images_igo/home_hero.webp';
+  if (['home', 'products', 'legal', 'privacy', 'terms', 'cookies', 'vision', 'wellness', 'support'].includes(page.id)) return 'assets/images/images_igo/home_hero.webp';
   return 'assets/research/research-hero-concept-1200.webp';
 }
 function seo(page, lang) {

@@ -63,6 +63,11 @@
         "index": true,
         "follow": true
       },
+      "terms": {
+        "provisional": false,
+        "index": true,
+        "follow": true
+      },
       "cookies": {
         "provisional": false,
         "index": true,

@@ -28,6 +28,7 @@
     "contact": "Contacto",
     "legalNotice": "Aviso legal",
     "privacyPolicy": "Política de privacidad",
+    "termsOfUse": "Condiciones de uso",
     "cookiesPolicy": "Política de cookies",
     "cookieSettings": "Configurar cookies"
   },
@@ -341,6 +342,38 @@
     "rightsTitle": "Tus derechos",
     "rights": "Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad, así como retirar tu consentimiento, escribiendo a",
     "complaint": "También puedes presentar una reclamación ante la Agencia Española de Protección de Datos",
+    "back": "Volver al inicio"
+  },
+  "terms": {
+    "meta": {
+      "title": "Condiciones de uso | MONAD",
+      "description": "Condiciones que regulan el uso del sitio web y de los canales oficiales de MONAD."
+    },
+    "title": "Condiciones de uso",
+    "sub": "Normas para usar el sitio web y los canales oficiales de MONAD.",
+    "updated": "Última actualización: 5 de diciembre de 2026.",
+    "intro": "Estas condiciones regulan el uso del sitio web wearmonad.com y de los perfiles oficiales de MONAD en redes sociales. Al usar el sitio aceptas estas condiciones.",
+    "ownerTitle": "Titular",
+    "owner": "José Manuel Pérez Monge, fundador de MONAD.",
+    "contactLabel": "Contacto:",
+    "purposeTitle": "Finalidad del sitio",
+    "purpose": "El sitio web se dedica a la promoción y venta de los artículos de MONAD.",
+    "useTitle": "Uso del sitio",
+    "use": "Te comprometes a usar el sitio de forma lícita, a no dañar su funcionamiento y a no intentar acceder sin permiso a sus sistemas o a los datos de otras personas.",
+    "productsTitle": "Productos y compras",
+    "products": "Las características, la disponibilidad y los precios de los artículos pueden cambiar. Las condiciones de cada compra (precio, pago, envío, devoluciones y garantías) se indican antes de confirmar el pedido. La información del sitio no constituye consejo médico.",
+    "ipTitle": "Contenido y propiedad intelectual",
+    "ip": "Los textos, imágenes, vídeos, logotipos y diseños pertenecen a MONAD o se utilizan con autorización de sus titulares. No está permitida su reproducción, distribución o uso sin autorización, salvo en los casos permitidos por la ley.",
+    "socialTitle": "Publicación en redes sociales",
+    "social": "MONAD utiliza herramientas propias para publicar su contenido en sus cuentas oficiales, por ejemplo en TikTok, YouTube, Bluesky o LinkedIn. Estas herramientas solo actúan sobre las cuentas de MONAD, con permiso de sus administradores, y no acceden a cuentas ni a datos de otras personas. El uso de cada red se rige además por sus propias condiciones.",
+    "linksTitle": "Enlaces externos",
+    "links": "El sitio puede incluir enlaces a sitios de terceros. MONAD no es responsable de su contenido.",
+    "liabilityTitle": "Responsabilidad",
+    "liability": "MONAD procura que la información sea correcta y que el sitio esté disponible, pero no garantiza la ausencia de errores o interrupciones.",
+    "changesTitle": "Cambios en estas condiciones",
+    "changes": "Estas condiciones pueden actualizarse. La versión vigente es la publicada en esta página, con su fecha de actualización.",
+    "lawTitle": "Legislación aplicable",
+    "law": "Estas condiciones se rigen por la legislación española.",
     "back": "Volver al inicio"
   },
   "science": {
