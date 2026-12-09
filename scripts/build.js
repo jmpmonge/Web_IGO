@@ -315,7 +315,7 @@ function build() {
 
   /* neutral entry: detects the language, never overrides a specific URL */
   const codes = LANGS.map((l) => l.code);
-  const entry = '<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="UTF-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<link rel="icon" href="assets/monad/MONAD/favicon/favicon.ico" type="image/x-icon">\n<meta name="robots" content="noindex, follow">\n<title>MONAD</title>\n'
+  const entry = '<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="UTF-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<link rel="icon" href="assets/monad/simbolo-v4/favicon.ico" type="image/x-icon">\n<meta name="robots" content="noindex, follow">\n<title>MONAD</title>\n'
     + LANGS.map((l) => '<link rel="alternate" hreflang="' + l.code + '" href="' + (siteUrl ? siteUrl + '/' + l.code + '/' : l.code + '/index.html') + '">').join('\n') + '\n'
     + '<link rel="alternate" hreflang="x-default" href="' + (siteUrl ? siteUrl + '/' : 'index.html') + '">\n'
     + '<noscript><meta http-equiv="refresh" content="0;url=' + SOURCE + '/index.html"></noscript>\n'
