@@ -23,8 +23,19 @@ function hostOficial(dominio, hostname) {
   return host === nombre || host === 'www.' + nombre;
 }
 
+const GTM_OFICIAL = 'GTM-W5DJVRVL';
+
+function idGtmOficial(id) {
+  return id === GTM_OFICIAL;
+}
+
 function puedeCargar(config, hostname, consentimiento) {
-  return !!(config && config.enabled === true && config.gtmId && consentimiento && consentimiento.analytics === true && hostOficial(config.domain, hostname));
+  return !!(config && config.enabled === true && idGtmOficial(config.gtmId) && consentimiento && consentimiento.analytics === true && hostOficial(config.domain, hostname));
+}
+
+function urlDeCarga(config, hostname, consentimiento) {
+  if (!puedeCargar(config, hostname, consentimiento)) return '';
+  return 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(config.gtmId);
 }
 
 function estadoConsentimiento(config, guardado) {
@@ -34,7 +45,10 @@ function estadoConsentimiento(config, guardado) {
     analytics_storage: analitica ? 'granted' : 'denied',
     ad_storage: anuncios ? 'granted' : 'denied',
     ad_user_data: anuncios ? 'granted' : 'denied',
-    ad_personalization: anuncios ? 'granted' : 'denied'
+    ad_personalization: anuncios ? 'granted' : 'denied',
+    functionality_storage: 'denied',
+    personalization_storage: 'denied',
+    security_storage: 'granted'
   };
 }
 
@@ -56,4 +70,4 @@ function fragmento(config, root, textos) {
   ].join('\n');
 }
 
-module.exports = { configuracion, hostOficial, puedeCargar, estadoConsentimiento, fragmento };
+module.exports = { configuracion, hostOficial, idGtmOficial, puedeCargar, urlDeCarga, estadoConsentimiento, fragmento };

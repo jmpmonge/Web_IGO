@@ -7,7 +7,29 @@
   if (typeof document !== 'undefined') api.iniciar(document, root);
 })(typeof globalThis !== 'undefined' ? globalThis : this, function () {
   var CLAVE = 'monad-consent-v1';
-  var PRIVADO = { email: 1, mail: 1, nombre: 1, name: 1, phone: 1, telefono: 1, token: 1, consulta: 1, message: 1, health: 1, biometric: 1, password: 1 };
+  var PRIVADO = { email: 1, mail: 1, correo: 1, nombre: 1, name: 1, firstname: 1, lastname: 1, apellido: 1, phone: 1, telefono: 1, telephone: 1, address: 1, direccion: 1, token: 1, consulta: 1, message: 1, health: 1, biometric: 1, password: 1, sleep: 1, sueno: 1, hrv: 1, heart: 1, heartrate: 1, heart_rate: 1, pulso: 1 };
+  PRIVADO['sueño'] = 1;
+  var CAMPANA = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
+  var ITEM = ['items', 'item_id', 'item_list_id', 'item_list_name', 'product_concept'];
+  var CATALOGO = {
+    page_view: ['page_path', 'page_title'],
+    select_content: ['content_type', 'content_id'],
+    view_item: ITEM,
+    select_item: ITEM,
+    view_item_list: ITEM,
+    begin_checkout: ITEM,
+    purchase: ITEM,
+    generate_lead: ['method', 'product_concept', 'item_id'],
+    contact_click: ['method', 'contact_id'],
+    language_change: ['language_to'],
+    product_video_start: ['video_id', 'product_concept'],
+    product_video_complete: ['video_id', 'product_concept'],
+    product_interest: ['item_id', 'product_concept'],
+    sign_up: ['method', 'item_id', 'product_concept'],
+    support_request: ['method'],
+    tryon_interaction: ['action', 'item_id', 'model', 'product_concept'],
+    amazon_click: ['item_id', 'item_category', 'product_concept']
+  };
   var TEXTOS = {
     es: { title: 'Utilizamos cookies con diversos fines', banner: 'Utilizamos cookies y tecnologías similares necesarias para garantizar el correcto funcionamiento de nuestro sitio web. También podemos utilizar cookies opcionales de analítica y estadísticas, y de marketing y redes sociales, para mejorar tu experiencia y ofrecerte contenidos relevantes.', policyLink: 'Para más información, consulta nuestra Política de cookies.', accept: 'Aceptar', reject: 'Rechazar', configure: 'Configurar', save: 'Guardar preferencias', close: 'Cerrar', necessary: 'Necesarias', necessaryHelp: 'Permiten el funcionamiento del sitio web y la gestión de tus preferencias de privacidad.', analytics: 'Analítica y estadísticas', analyticsHelp: 'Permiten conocer cómo se utiliza nuestro sitio web y mejorar sus contenidos y servicios.', marketing: 'Marketing y redes sociales', marketingHelp: 'Permiten ofrecer contenidos y comunicaciones publicitarias relevantes, medir campañas y facilitar la interacción con redes sociales.', always: 'Siempre activas', manage: 'Configuración de cookies', manageTip: 'Configuración de cookies', privacy: 'Política de cookies' },
     en: { title: 'We use cookies for different purposes', banner: 'We use cookies and similar technologies that are necessary for our website to function properly. We may also use optional analytics and statistics, and marketing and social media cookies to improve your experience and offer relevant content.', policyLink: 'For more information, read our Cookie Policy.', accept: 'Accept', reject: 'Reject', configure: 'Settings', save: 'Save preferences', close: 'Close', necessary: 'Necessary', necessaryHelp: 'Enable the website to function and manage your privacy choices.', analytics: 'Analytics and statistics', analyticsHelp: 'Help us understand how our website is used and improve its content and services.', marketing: 'Marketing and social media', marketingHelp: 'Help provide relevant content and advertising, measure campaigns and enable interaction with social networks.', always: 'Always active', manage: 'Cookie settings', manageTip: 'Cookie settings', privacy: 'Cookie Policy' },
@@ -21,8 +43,16 @@
     var host = String(hostname || '').toLowerCase();
     return host === nombre || host === 'www.' + nombre;
   }
+  var GTM_OFICIAL = 'GTM-W5DJVRVL';
+  function idGtmOficial(id) {
+    return id === GTM_OFICIAL;
+  }
   function puedeCargar(config, hostname, consentimiento) {
-    return !!(config && config.enabled === true && config.gtmId && consentimiento && consentimiento.analytics === true && hostOficial(config.domain, hostname));
+    return !!(config && config.enabled === true && idGtmOficial(config.gtmId) && consentimiento && consentimiento.analytics === true && hostOficial(config.domain, hostname));
+  }
+  function urlDeCarga(config, hostname, consentimiento) {
+    if (!puedeCargar(config, hostname, consentimiento)) return '';
+    return 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(config.gtmId);
   }
   function esCookieAnalitica(nombre) {
     return nombre === '_gid' || nombre === '_gat' || nombre === '_gcl_au' || nombre.indexOf('_ga') === 0 || nombre.indexOf('_gac_') === 0;
@@ -98,7 +128,10 @@
       analytics_storage: analitica ? 'granted' : 'denied',
       ad_storage: anuncios ? 'granted' : 'denied',
       ad_user_data: anuncios ? 'granted' : 'denied',
-      ad_personalization: anuncios ? 'granted' : 'denied'
+      ad_personalization: anuncios ? 'granted' : 'denied',
+      functionality_storage: 'denied',
+      personalization_storage: 'denied',
+      security_storage: 'granted'
     };
   }
   function sanear(datos) {
@@ -177,7 +210,34 @@
     if (concepto) limpio.product_concept = concepto;
     else delete limpio.product_concept;
     limpio.event = nombre;
-    return limpio;
+    return filtrarEvento(nombre, limpio);
+  }
+  function filtrarEvento(nombre, datos) {
+    var permitidos = { event: 1, page_language: 1 };
+    CAMPANA.forEach(function (clave) { permitidos[clave] = 1; });
+    (CATALOGO[nombre] || []).forEach(function (clave) { permitidos[clave] = 1; });
+    var salida = {};
+    Object.keys(datos).forEach(function (clave) {
+      if (permitidos[clave]) salida[clave] = datos[clave];
+    });
+    return salida;
+  }
+  function contactoDe(href) {
+    var raw = String(href || '');
+    var method = /^mailto:/i.test(raw) ? 'email' : (/^tel:/i.test(raw) ? 'phone' : '');
+    if (!method) return null;
+    var local = raw.replace(/^(mailto:|tel:)/i, '').split('?')[0].split('@')[0].toLowerCase();
+    var id = 'other';
+    if (method === 'email' && /^(info|support|privacy|social|sales|comercial)$/.test(local)) id = local === 'comercial' ? 'sales' : local;
+    return { method: method, contact_id: id };
+  }
+  function videoDe(src) {
+    var name = String(src || '').split('?')[0].split('/').pop().replace(/\.mp4$/i, '');
+    var ids = { card_camara: 'camara', card_captura: 'captura', card_app: 'sensores', card_pulsera_monad: 'pulsera', card_manoslibres: 'manoslibres', card_sensores: 'sensores' };
+    return ids[name] || '';
+  }
+  function aceptaGenerateLead(detail) {
+    return !!(detail && detail.firstConfirmation === true && typeof detail.leadEventId === 'string' && /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(detail.leadEventId));
   }
 
   function iniciar(doc, win) {
@@ -232,13 +292,14 @@
       if (win.scrollX !== punto.x || win.scrollY !== punto.y) win.scrollTo(punto.x, punto.y);
     }
     function cargarGtm() {
-      if (doc.getElementById('monad-gtm') || !config.gtmId) return;
+      var url = urlDeCarga(config, win.location.hostname, guardado);
+      if (doc.getElementById('monad-gtm') || !url) return;
       win.dataLayer = win.dataLayer || [];
       win.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
       var script = doc.createElement('script');
       script.id = 'monad-gtm';
       script.async = true;
-      script.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(config.gtmId);
+      script.src = url;
       doc.head.appendChild(script);
     }
     function emitir(nombre, datos) {
@@ -281,14 +342,26 @@
       var punto = posicion();
       guardar(dato);
       aplicar();
-      if (guardado.analytics) verRuta(win.location.pathname);
+      if (guardado.analytics) {
+        verPagina();
+        verRuta(win.location.pathname);
+      }
       quedarse(punto);
       win.requestAnimationFrame(function () { quedarse(punto); });
     }, reserva);
     if (guardado) aplicar();
-    if (guardado && guardado.analytics) verRuta(win.location.pathname);
-    escuchar(doc, win, emitir, verProducto);
+    if (guardado && guardado.analytics) {
+      verPagina();
+      verRuta(win.location.pathname);
+    }
+    escuchar(doc, win, emitir, verProducto, unaVez);
 
+    function verPagina() {
+      unaVez('page:' + (win.location.pathname || ''), 'page_view', {
+        page_path: String(win.location.pathname || '').slice(0, 120),
+        page_title: String(doc.title || '').slice(0, 120)
+      });
+    }
     function verRuta(ruta) {
       var s = String(ruta || '').toLowerCase();
       if (s.indexOf('/vision') >= 0) verProducto('gafas');
@@ -451,10 +524,16 @@
     return vertical ? (ver.scrollY || ver.pageYOffset || 0) : (ver.scrollX || ver.pageXOffset || 0);
   }
 
-  function escuchar(doc, win, emitir, verProducto) {
+  function escuchar(doc, win, emitir, verProducto, unaVez) {
+    var una = unaVez || function () {};
     doc.addEventListener('click', function (e) {
       var nodo = e.target && e.target.closest ? e.target.closest('a, button') : null;
       if (!nodo) return;
+      var contacto = contactoDe(nodo.getAttribute('href') || '');
+      if (contacto) {
+        emitir('contact_click', contacto);
+        return;
+      }
       if (nodo.hasAttribute('data-lang-switch')) {
         emitir('language_change', { language_to: nodo.getAttribute('data-lang-switch') || '' });
         return;
@@ -489,7 +568,7 @@
       if (!campo) return;
       if (campo.id === 'ea-interest') {
         var interes = productoDe(campo.value);
-        if (interes) emitir('select_item', prepararEvento('select_item', [interes], { id: 'interes', nombre: 'Interés' }));
+        if (interes) emitir('product_interest', conConcepto({ item_id: interes.item_id }, campo.value));
       }
       if (campo.name === 'sale-model') {
         var modelo = productoDe(campo.value);
@@ -507,16 +586,22 @@
       emitir('support_request', { method: 'support', conversion: false });
     });
     doc.addEventListener('monad:confirmed', function (e) {
-      if (!e.detail || e.detail.firstConfirmation !== true) return;
-      var clave = e.detail.leadEventId || 'confirmacion';
-      if (vistos[clave]) return;
-      vistos[clave] = true;
-      emitir('generate_lead', { method: 'waitlist', conversion: true });
+      if (!aceptaGenerateLead(e.detail)) return;
+      una('lead:' + e.detail.leadEventId, 'generate_lead', { method: 'waitlist' });
+    });
+    [].forEach.call(doc.querySelectorAll('video[data-card-video]'), function (video) {
+      var source = video.querySelector('source');
+      var id = videoDe(source && source.getAttribute('src'));
+      if (!id) return;
+      var datos = { video_id: id };
+      if (id === 'pulsera') datos.product_concept = 'band';
+      video.addEventListener('play', function () { una('video-start:' + id, 'product_video_start', datos); });
+      video.addEventListener('ended', function () { una('video-end:' + id, 'product_video_complete', datos); });
     });
     ['#vision', '#wellness'].forEach(function (sel) {
       if (doc.querySelector(sel)) verProducto(sel === '#vision' ? 'gafas' : 'anillo');
     });
   }
 
-  return { hostOficial: hostOficial, puedeCargar: puedeCargar, estadoConsentimiento: estadoConsentimiento, serviciosOpcionales: serviciosOpcionales, faltaDecision: faltaDecision, textoAviso: textoAviso, decidir: decidir, limpiarCookiesAnaliticas: limpiarCookiesAnaliticas, sanear: sanear, productoDe: productoDe, conceptoDe: conceptoDe, eventoDatos: eventoDatos, rutaSinMedicion: rutaSinMedicion, urlSinToken: urlSinToken, prepararEvento: prepararEvento, iniciar: iniciar };
+  return { hostOficial: hostOficial, idGtmOficial: idGtmOficial, puedeCargar: puedeCargar, urlDeCarga: urlDeCarga, estadoConsentimiento: estadoConsentimiento, serviciosOpcionales: serviciosOpcionales, faltaDecision: faltaDecision, textoAviso: textoAviso, decidir: decidir, limpiarCookiesAnaliticas: limpiarCookiesAnaliticas, sanear: sanear, productoDe: productoDe, conceptoDe: conceptoDe, eventoDatos: eventoDatos, contactoDe: contactoDe, videoDe: videoDe, aceptaGenerateLead: aceptaGenerateLead, rutaSinMedicion: rutaSinMedicion, urlSinToken: urlSinToken, prepararEvento: prepararEvento, iniciar: iniciar };
 });

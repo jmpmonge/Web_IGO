@@ -1,0 +1,4019 @@
+[
+ {
+  "market": "US",
+  "area": "cross_category",
+  "terms": [
+   "smart glasses",
+   "smart ring",
+   "fitness tracker",
+   "smart band",
+   "camera glasses"
+  ],
+  "time": "today 5-y",
+  "geo": "US",
+  "explore_status": 200,
+  "explore_url": "https://trends.google.com/trends/api/explore?hl=en-US&tz=-60&req=%7B%22comparisonItem%22%3A%20%5B%7B%22keyword%22%3A%20%22smart%20glasses%22%2C%20%22geo%22%3A%20%22US%22%2C%20%22time%22%3A%20%22today%205-y%22%7D%2C%20%7B%22keyword%22%3A%20%22smart%20ring%22%2C%20%22geo%22%3A%20%22US%22%2C%20%22time%22%3A%20%22today%205-y%22%7D%2C%20%7B%22keyword%22%3A%20%22fitness%20tracker%22%2C%20%22geo%22%3A%20%22US%22%2C%20%22time%22%3A%20%22today%205-y%22%7D%2C%20%7B%22keyword%22%3A%20%22smart%20band%22%2C%20%22geo%22%3A%20%22US%22%2C%20%22time%22%3A%20%22today%205-y%22%7D%2C%20%7B%22keyword%22%3A%20%22camera%20glasses%22%2C%20%22geo%22%3A%20%22US%22%2C%20%22time%22%3A%20%22today%205-y%22%7D%5D%2C%20%22category%22%3A%200%2C%20%22property%22%3A%20%22%22%7D",
+  "consulted": "2026-12-13T00:09:03+01:00",
+  "timeseries": [
+   {
+    "time": "Dec 12 – 18, 2021",
+    "ts": "1639267200",
+    "values": [
+     2,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Dec 19 – 25, 2021",
+    "ts": "1639872000",
+    "values": [
+     3,
+     2,
+     4,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Dec 26, 2021 – Jan 1, 2022",
+    "ts": "1640476800",
+    "values": [
+     2,
+     2,
+     5,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jan 2 – 8, 2022",
+    "ts": "1641081600",
+    "values": [
+     2,
+     2,
+     5,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jan 9 – 15, 2022",
+    "ts": "1641686400",
+    "values": [
+     2,
+     2,
+     4,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jan 16 – 22, 2022",
+    "ts": "1642291200",
+    "values": [
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jan 23 – 29, 2022",
+    "ts": "1642896000",
+    "values": [
+     1,
+     2,
+     4,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jan 30 – Feb 5, 2022",
+    "ts": "1643500800",
+    "values": [
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Feb 6 – 12, 2022",
+    "ts": "1644105600",
+    "values": [
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Feb 13 – 19, 2022",
+    "ts": "1644710400",
+    "values": [
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Feb 20 – 26, 2022",
+    "ts": "1645315200",
+    "values": [
+     1,
+     2,
+     4,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Feb 27 – Mar 5, 2022",
+    "ts": "1645920000",
+    "values": [
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Mar 6 – 12, 2022",
+    "ts": "1646524800",
+    "values": [
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Mar 13 – 19, 2022",
+    "ts": "1647129600",
+    "values": [
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Mar 20 – 26, 2022",
+    "ts": "1647734400",
+    "values": [
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Mar 27 – Apr 2, 2022",
+    "ts": "1648339200",
+    "values": [
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Apr 3 – 9, 2022",
+    "ts": "1648944000",
+    "values": [
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Apr 10 – 16, 2022",
+    "ts": "1649548800",
+    "values": [
+     2,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Apr 17 – 23, 2022",
+    "ts": "1650153600",
+    "values": [
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Apr 24 – 30, 2022",
+    "ts": "1650758400",
+    "values": [
+     2,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "May 1 – 7, 2022",
+    "ts": "1651363200",
+    "values": [
+     2,
+     1,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "May 8 – 14, 2022",
+    "ts": "1651968000",
+    "values": [
+     2,
+     1,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "May 15 – 21, 2022",
+    "ts": "1652572800",
+    "values": [
+     2,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "May 22 – 28, 2022",
+    "ts": "1653177600",
+    "values": [
+     2,
+     1,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "May 29 – Jun 4, 2022",
+    "ts": "1653782400",
+    "values": [
+     2,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jun 5 – 11, 2022",
+    "ts": "1654387200",
+    "values": [
+     1,
+     2,
+     4,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jun 12 – 18, 2022",
+    "ts": "1654992000",
+    "values": [
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jun 19 – 25, 2022",
+    "ts": "1655596800",
+    "values": [
+     1,
+     1,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jun 26 – Jul 2, 2022",
+    "ts": "1656201600",
+    "values": [
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jul 3 – 9, 2022",
+    "ts": "1656806400",
+    "values": [
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jul 10 – 16, 2022",
+    "ts": "1657411200",
+    "values": [
+     1,
+     2,
+     4,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jul 17 – 23, 2022",
+    "ts": "1658016000",
+    "values": [
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jul 24 – 30, 2022",
+    "ts": "1658620800",
+    "values": [
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jul 31 – Aug 6, 2022",
+    "ts": "1659225600",
+    "values": [
+     1,
+     1,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Aug 7 – 13, 2022",
+    "ts": "1659830400",
+    "values": [
+     1,
+     1,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Aug 14 – 20, 2022",
+    "ts": "1660435200",
+    "values": [
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Aug 21 – 27, 2022",
+    "ts": "1661040000",
+    "values": [
+     2,
+     1,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Aug 28 – Sep 3, 2022",
+    "ts": "1661644800",
+    "values": [
+     1,
+     1,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Sep 4 – 10, 2022",
+    "ts": "1662249600",
+    "values": [
+     1,
+     1,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Sep 11 – 17, 2022",
+    "ts": "1662854400",
+    "values": [
+     1,
+     1,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Sep 18 – 24, 2022",
+    "ts": "1663459200",
+    "values": [
+     1,
+     1,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Sep 25 – Oct 1, 2022",
+    "ts": "1664064000",
+    "values": [
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Oct 2 – 8, 2022",
+    "ts": "1664668800",
+    "values": [
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Oct 9 – 15, 2022",
+    "ts": "1665273600",
+    "values": [
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Oct 16 – 22, 2022",
+    "ts": "1665878400",
+    "values": [
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Oct 23 – 29, 2022",
+    "ts": "1666483200",
+    "values": [
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Oct 30 – Nov 5, 2022",
+    "ts": "1667088000",
+    "values": [
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Nov 6 – 12, 2022",
+    "ts": "1667692800",
+    "values": [
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Nov 13 – 19, 2022",
+    "ts": "1668297600",
+    "values": [
+     2,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Nov 20 – 26, 2022",
+    "ts": "1668902400",
+    "values": [
+     3,
+     3,
+     4,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Nov 27 – Dec 3, 2022",
+    "ts": "1669507200",
+    "values": [
+     3,
+     2,
+     4,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Dec 4 – 10, 2022",
+    "ts": "1670112000",
+    "values": [
+     3,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Dec 11 – 17, 2022",
+    "ts": "1670716800",
+    "values": [
+     2,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Dec 18 – 24, 2022",
+    "ts": "1671321600",
+    "values": [
+     2,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Dec 25 – 31, 2022",
+    "ts": "1671926400",
+    "values": [
+     2,
+     2,
+     4,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jan 1 – 7, 2023",
+    "ts": "1672531200",
+    "values": [
+     2,
+     1,
+     4,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jan 8 – 14, 2023",
+    "ts": "1673136000",
+    "values": [
+     2,
+     2,
+     4,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jan 15 – 21, 2023",
+    "ts": "1673740800",
+    "values": [
+     1,
+     1,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jan 22 – 28, 2023",
+    "ts": "1674345600",
+    "values": [
+     1,
+     1,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jan 29 – Feb 4, 2023",
+    "ts": "1674950400",
+    "values": [
+     1,
+     1,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Feb 5 – 11, 2023",
+    "ts": "1675555200",
+    "values": [
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Feb 12 – 18, 2023",
+    "ts": "1676160000",
+    "values": [
+     1,
+     1,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Feb 19 – 25, 2023",
+    "ts": "1676764800",
+    "values": [
+     1,
+     1,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Feb 26 – Mar 4, 2023",
+    "ts": "1677369600",
+    "values": [
+     1,
+     1,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Mar 5 – 11, 2023",
+    "ts": "1677974400",
+    "values": [
+     1,
+     1,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Mar 12 – 18, 2023",
+    "ts": "1678579200",
+    "values": [
+     1,
+     1,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Mar 19 – 25, 2023",
+    "ts": "1679184000",
+    "values": [
+     1,
+     1,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Mar 26 – Apr 1, 2023",
+    "ts": "1679788800",
+    "values": [
+     1,
+     1,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Apr 2 – 8, 2023",
+    "ts": "1680393600",
+    "values": [
+     1,
+     1,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Apr 9 – 15, 2023",
+    "ts": "1680998400",
+    "values": [
+     1,
+     1,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Apr 16 – 22, 2023",
+    "ts": "1681603200",
+    "values": [
+     1,
+     1,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Apr 23 – 29, 2023",
+    "ts": "1682208000",
+    "values": [
+     1,
+     1,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Apr 30 – May 6, 2023",
+    "ts": "1682812800",
+    "values": [
+     1,
+     1,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "May 7 – 13, 2023",
+    "ts": "1683417600",
+    "values": [
+     1,
+     1,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "May 14 – 20, 2023",
+    "ts": "1684022400",
+    "values": [
+     1,
+     1,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "May 21 – 27, 2023",
+    "ts": "1684627200",
+    "values": [
+     1,
+     1,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "May 28 – Jun 3, 2023",
+    "ts": "1685232000",
+    "values": [
+     1,
+     1,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jun 4 – 10, 2023",
+    "ts": "1685836800",
+    "values": [
+     1,
+     1,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jun 11 – 17, 2023",
+    "ts": "1686441600",
+    "values": [
+     1,
+     1,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jun 18 – 24, 2023",
+    "ts": "1687046400",
+    "values": [
+     1,
+     1,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jun 25 – Jul 1, 2023",
+    "ts": "1687651200",
+    "values": [
+     1,
+     1,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jul 2 – 8, 2023",
+    "ts": "1688256000",
+    "values": [
+     1,
+     1,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jul 9 – 15, 2023",
+    "ts": "1688860800",
+    "values": [
+     1,
+     2,
+     4,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jul 16 – 22, 2023",
+    "ts": "1689465600",
+    "values": [
+     1,
+     1,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jul 23 – 29, 2023",
+    "ts": "1690070400",
+    "values": [
+     1,
+     1,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jul 30 – Aug 5, 2023",
+    "ts": "1690675200",
+    "values": [
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Aug 6 – 12, 2023",
+    "ts": "1691280000",
+    "values": [
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Aug 13 – 19, 2023",
+    "ts": "1691884800",
+    "values": [
+     1,
+     1,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Aug 20 – 26, 2023",
+    "ts": "1692489600",
+    "values": [
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Aug 27 – Sep 2, 2023",
+    "ts": "1693094400",
+    "values": [
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Sep 3 – 9, 2023",
+    "ts": "1693699200",
+    "values": [
+     1,
+     1,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Sep 10 – 16, 2023",
+    "ts": "1694304000",
+    "values": [
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Sep 17 – 23, 2023",
+    "ts": "1694908800",
+    "values": [
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Sep 24 – 30, 2023",
+    "ts": "1695513600",
+    "values": [
+     6,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Oct 1 – 7, 2023",
+    "ts": "1696118400",
+    "values": [
+     5,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Oct 8 – 14, 2023",
+    "ts": "1696723200",
+    "values": [
+     2,
+     2,
+     3,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Oct 15 – 21, 2023",
+    "ts": "1697328000",
+    "values": [
+     3,
+     2,
+     2,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Oct 22 – 28, 2023",
+    "ts": "1697932800",
+    "values": [
+     4,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Oct 29 – Nov 4, 2023",
+    "ts": "1698537600",
+    "values": [
+     3,
+     2,
+     2,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Nov 5 – 11, 2023",
+    "ts": "1699142400",
+    "values": [
+     3,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Nov 12 – 18, 2023",
+    "ts": "1699747200",
+    "values": [
+     4,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Nov 19 – 25, 2023",
+    "ts": "1700352000",
+    "values": [
+     5,
+     3,
+     4,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Nov 26 – Dec 2, 2023",
+    "ts": "1700956800",
+    "values": [
+     5,
+     3,
+     3,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Dec 3 – 9, 2023",
+    "ts": "1701561600",
+    "values": [
+     6,
+     2,
+     3,
+     1,
+     4
+    ],
+    "partial": false
+   },
+   {
+    "time": "Dec 10 – 16, 2023",
+    "ts": "1702166400",
+    "values": [
+     7,
+     2,
+     3,
+     1,
+     3
+    ],
+    "partial": false
+   },
+   {
+    "time": "Dec 17 – 23, 2023",
+    "ts": "1702771200",
+    "values": [
+     7,
+     3,
+     3,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Dec 24 – 30, 2023",
+    "ts": "1703376000",
+    "values": [
+     6,
+     2,
+     3,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Dec 31, 2023 – Jan 6, 2024",
+    "ts": "1703980800",
+    "values": [
+     3,
+     2,
+     4,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jan 7 – 13, 2024",
+    "ts": "1704585600",
+    "values": [
+     3,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jan 14 – 20, 2024",
+    "ts": "1705190400",
+    "values": [
+     3,
+     3,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jan 21 – 27, 2024",
+    "ts": "1705795200",
+    "values": [
+     3,
+     2,
+     3,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jan 28 – Feb 3, 2024",
+    "ts": "1706400000",
+    "values": [
+     3,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Feb 4 – 10, 2024",
+    "ts": "1707004800",
+    "values": [
+     3,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Feb 11 – 17, 2024",
+    "ts": "1707609600",
+    "values": [
+     3,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Feb 18 – 24, 2024",
+    "ts": "1708214400",
+    "values": [
+     3,
+     2,
+     2,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Feb 25 – Mar 2, 2024",
+    "ts": "1708819200",
+    "values": [
+     3,
+     3,
+     2,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Mar 3 – 9, 2024",
+    "ts": "1709424000",
+    "values": [
+     2,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Mar 10 – 16, 2024",
+    "ts": "1710028800",
+    "values": [
+     2,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Mar 17 – 23, 2024",
+    "ts": "1710633600",
+    "values": [
+     2,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Mar 24 – 30, 2024",
+    "ts": "1711238400",
+    "values": [
+     2,
+     3,
+     2,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Mar 31 – Apr 6, 2024",
+    "ts": "1711843200",
+    "values": [
+     2,
+     2,
+     2,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Apr 7 – 13, 2024",
+    "ts": "1712448000",
+    "values": [
+     2,
+     2,
+     2,
+     1,
+     8
+    ],
+    "partial": false
+   },
+   {
+    "time": "Apr 14 – 20, 2024",
+    "ts": "1713052800",
+    "values": [
+     2,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Apr 21 – 27, 2024",
+    "ts": "1713657600",
+    "values": [
+     3,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Apr 28 – May 4, 2024",
+    "ts": "1714262400",
+    "values": [
+     2,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "May 5 – 11, 2024",
+    "ts": "1714867200",
+    "values": [
+     2,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "May 12 – 18, 2024",
+    "ts": "1715472000",
+    "values": [
+     2,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "May 19 – 25, 2024",
+    "ts": "1716076800",
+    "values": [
+     3,
+     2,
+     2,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "May 26 – Jun 1, 2024",
+    "ts": "1716681600",
+    "values": [
+     4,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jun 2 – 8, 2024",
+    "ts": "1717286400",
+    "values": [
+     4,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jun 9 – 15, 2024",
+    "ts": "1717891200",
+    "values": [
+     4,
+     3,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jun 16 – 22, 2024",
+    "ts": "1718496000",
+    "values": [
+     6,
+     3,
+     3,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jun 23 – 29, 2024",
+    "ts": "1719100800",
+    "values": [
+     6,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jun 30 – Jul 6, 2024",
+    "ts": "1719705600",
+    "values": [
+     6,
+     3,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jul 7 – 13, 2024",
+    "ts": "1720310400",
+    "values": [
+     6,
+     4,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jul 14 – 20, 2024",
+    "ts": "1720915200",
+    "values": [
+     6,
+     3,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jul 21 – 27, 2024",
+    "ts": "1721520000",
+    "values": [
+     6,
+     3,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jul 28 – Aug 3, 2024",
+    "ts": "1722124800",
+    "values": [
+     4,
+     3,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Aug 4 – 10, 2024",
+    "ts": "1722729600",
+    "values": [
+     3,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Aug 11 – 17, 2024",
+    "ts": "1723334400",
+    "values": [
+     4,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Aug 18 – 24, 2024",
+    "ts": "1723939200",
+    "values": [
+     4,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Aug 25 – 31, 2024",
+    "ts": "1724544000",
+    "values": [
+     3,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Sep 1 – 7, 2024",
+    "ts": "1725148800",
+    "values": [
+     4,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Sep 8 – 14, 2024",
+    "ts": "1725753600",
+    "values": [
+     4,
+     3,
+     2,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Sep 15 – 21, 2024",
+    "ts": "1726358400",
+    "values": [
+     4,
+     2,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Sep 22 – 28, 2024",
+    "ts": "1726963200",
+    "values": [
+     5,
+     3,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Sep 29 – Oct 5, 2024",
+    "ts": "1727568000",
+    "values": [
+     5,
+     3,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Oct 6 – 12, 2024",
+    "ts": "1728172800",
+    "values": [
+     5,
+     3,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Oct 13 – 19, 2024",
+    "ts": "1728777600",
+    "values": [
+     5,
+     3,
+     2,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Oct 20 – 26, 2024",
+    "ts": "1729382400",
+    "values": [
+     5,
+     3,
+     2,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Oct 27 – Nov 2, 2024",
+    "ts": "1729987200",
+    "values": [
+     5,
+     3,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Nov 3 – 9, 2024",
+    "ts": "1730592000",
+    "values": [
+     5,
+     3,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Nov 10 – 16, 2024",
+    "ts": "1731196800",
+    "values": [
+     6,
+     4,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Nov 17 – 23, 2024",
+    "ts": "1731801600",
+    "values": [
+     6,
+     4,
+     3,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Nov 24 – 30, 2024",
+    "ts": "1732406400",
+    "values": [
+     11,
+     6,
+     4,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Dec 1 – 7, 2024",
+    "ts": "1733011200",
+    "values": [
+     7,
+     5,
+     4,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Dec 8 – 14, 2024",
+    "ts": "1733616000",
+    "values": [
+     7,
+     5,
+     3,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Dec 15 – 21, 2024",
+    "ts": "1734220800",
+    "values": [
+     8,
+     4,
+     3,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Dec 22 – 28, 2024",
+    "ts": "1734825600",
+    "values": [
+     8,
+     5,
+     3,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Dec 29, 2024 – Jan 4, 2025",
+    "ts": "1735430400",
+    "values": [
+     6,
+     5,
+     4,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jan 5 – 11, 2025",
+    "ts": "1736035200",
+    "values": [
+     9,
+     4,
+     3,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jan 12 – 18, 2025",
+    "ts": "1736640000",
+    "values": [
+     6,
+     4,
+     3,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jan 19 – 25, 2025",
+    "ts": "1737244800",
+    "values": [
+     4,
+     4,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jan 26 – Feb 1, 2025",
+    "ts": "1737849600",
+    "values": [
+     4,
+     3,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Feb 2 – 8, 2025",
+    "ts": "1738454400",
+    "values": [
+     4,
+     3,
+     3,
+     1,
+     1
+    ],
+    "partial": false
+   },
+   {
+    "time": "Feb 9 – 15, 2025",
+    "ts": "1739059200",
+    "values": [
+     5,
+     3,
+     2,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Feb 16 – 22, 2025",
+    "ts": "1739664000",
+    "values": [
+     5,
+     3,
+     2,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Feb 23 – Mar 1, 2025",
+    "ts": "1740268800",
+    "values": [
+     5,
+     3,
+     3,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Mar 2 – 8, 2025",
+    "ts": "1740873600",
+    "values": [
+     4,
+     3,
+     3,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Mar 9 – 15, 2025",
+    "ts": "1741478400",
+    "values": [
+     4,
+     4,
+     3,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Mar 16 – 22, 2025",
+    "ts": "1742083200",
+    "values": [
+     4,
+     4,
+     3,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Mar 23 – 29, 2025",
+    "ts": "1742688000",
+    "values": [
+     4,
+     4,
+     3,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Mar 30 – Apr 5, 2025",
+    "ts": "1743292800",
+    "values": [
+     4,
+     4,
+     3,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Apr 6 – 12, 2025",
+    "ts": "1743897600",
+    "values": [
+     4,
+     3,
+     3,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Apr 13 – 19, 2025",
+    "ts": "1744502400",
+    "values": [
+     4,
+     3,
+     2,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Apr 20 – 26, 2025",
+    "ts": "1745107200",
+    "values": [
+     4,
+     4,
+     3,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Apr 27 – May 3, 2025",
+    "ts": "1745712000",
+    "values": [
+     4,
+     4,
+     3,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "May 4 – 10, 2025",
+    "ts": "1746316800",
+    "values": [
+     5,
+     4,
+     3,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "May 11 – 17, 2025",
+    "ts": "1746921600",
+    "values": [
+     4,
+     4,
+     3,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "May 18 – 24, 2025",
+    "ts": "1747526400",
+    "values": [
+     5,
+     3,
+     2,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "May 25 – 31, 2025",
+    "ts": "1748131200",
+    "values": [
+     4,
+     4,
+     3,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jun 1 – 7, 2025",
+    "ts": "1748736000",
+    "values": [
+     5,
+     4,
+     3,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jun 8 – 14, 2025",
+    "ts": "1749340800",
+    "values": [
+     6,
+     4,
+     4,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jun 15 – 21, 2025",
+    "ts": "1749945600",
+    "values": [
+     6,
+     4,
+     3,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jun 22 – 28, 2025",
+    "ts": "1750550400",
+    "values": [
+     5,
+     4,
+     5,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jun 29 – Jul 5, 2025",
+    "ts": "1751155200",
+    "values": [
+     6,
+     4,
+     3,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jul 6 – 12, 2025",
+    "ts": "1751760000",
+    "values": [
+     7,
+     5,
+     4,
+     2,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jul 13 – 19, 2025",
+    "ts": "1752364800",
+    "values": [
+     7,
+     5,
+     4,
+     2,
+     3
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jul 20 – 26, 2025",
+    "ts": "1752969600",
+    "values": [
+     8,
+     6,
+     4,
+     3,
+     3
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jul 27 – Aug 2, 2025",
+    "ts": "1753574400",
+    "values": [
+     9,
+     7,
+     4,
+     4,
+     3
+    ],
+    "partial": false
+   },
+   {
+    "time": "Aug 3 – 9, 2025",
+    "ts": "1754179200",
+    "values": [
+     7,
+     5,
+     3,
+     2,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Aug 10 – 16, 2025",
+    "ts": "1754784000",
+    "values": [
+     5,
+     5,
+     3,
+     2,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Aug 17 – 23, 2025",
+    "ts": "1755388800",
+    "values": [
+     6,
+     4,
+     3,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Aug 24 – 30, 2025",
+    "ts": "1755993600",
+    "values": [
+     6,
+     4,
+     3,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Aug 31 – Sep 6, 2025",
+    "ts": "1756598400",
+    "values": [
+     5,
+     4,
+     3,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Sep 7 – 13, 2025",
+    "ts": "1757203200",
+    "values": [
+     4,
+     4,
+     3,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Sep 14 – 20, 2025",
+    "ts": "1757808000",
+    "values": [
+     13,
+     4,
+     3,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Sep 21 – 27, 2025",
+    "ts": "1758412800",
+    "values": [
+     7,
+     4,
+     3,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Sep 28 – Oct 4, 2025",
+    "ts": "1759017600",
+    "values": [
+     5,
+     4,
+     3,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Oct 5 – 11, 2025",
+    "ts": "1759622400",
+    "values": [
+     5,
+     4,
+     3,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Oct 12 – 18, 2025",
+    "ts": "1760227200",
+    "values": [
+     5,
+     4,
+     2,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Oct 19 – 25, 2025",
+    "ts": "1760832000",
+    "values": [
+     5,
+     4,
+     2,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Oct 26 – Nov 1, 2025",
+    "ts": "1761436800",
+    "values": [
+     5,
+     5,
+     3,
+     1,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Nov 2 – 8, 2025",
+    "ts": "1762041600",
+    "values": [
+     6,
+     6,
+     3,
+     2,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Nov 9 – 15, 2025",
+    "ts": "1762646400",
+    "values": [
+     6,
+     6,
+     3,
+     2,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Nov 16 – 22, 2025",
+    "ts": "1763251200",
+    "values": [
+     7,
+     7,
+     6,
+     3,
+     3
+    ],
+    "partial": false
+   },
+   {
+    "time": "Nov 23 – 29, 2025",
+    "ts": "1763856000",
+    "values": [
+     11,
+     10,
+     6,
+     3,
+     4
+    ],
+    "partial": false
+   },
+   {
+    "time": "Nov 30 – Dec 6, 2025",
+    "ts": "1764460800",
+    "values": [
+     10,
+     10,
+     4,
+     2,
+     3
+    ],
+    "partial": false
+   },
+   {
+    "time": "Dec 7 – 13, 2025",
+    "ts": "1765065600",
+    "values": [
+     11,
+     8,
+     4,
+     2,
+     3
+    ],
+    "partial": false
+   },
+   {
+    "time": "Dec 14 – 20, 2025",
+    "ts": "1765670400",
+    "values": [
+     10,
+     8,
+     3,
+     3,
+     3
+    ],
+    "partial": false
+   },
+   {
+    "time": "Dec 21 – 27, 2025",
+    "ts": "1766275200",
+    "values": [
+     13,
+     11,
+     4,
+     3,
+     4
+    ],
+    "partial": false
+   },
+   {
+    "time": "Dec 28, 2025 – Jan 3, 2026",
+    "ts": "1766880000",
+    "values": [
+     10,
+     11,
+     5,
+     2,
+     3
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jan 4 – 10, 2026",
+    "ts": "1767484800",
+    "values": [
+     9,
+     10,
+     4,
+     2,
+     3
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jan 11 – 17, 2026",
+    "ts": "1768089600",
+    "values": [
+     9,
+     9,
+     4,
+     2,
+     3
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jan 18 – 24, 2026",
+    "ts": "1768694400",
+    "values": [
+     8,
+     9,
+     4,
+     2,
+     3
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jan 25 – 31, 2026",
+    "ts": "1769299200",
+    "values": [
+     8,
+     8,
+     4,
+     3,
+     3
+    ],
+    "partial": false
+   },
+   {
+    "time": "Feb 1 – 7, 2026",
+    "ts": "1769904000",
+    "values": [
+     8,
+     8,
+     4,
+     3,
+     3
+    ],
+    "partial": false
+   },
+   {
+    "time": "Feb 8 – 14, 2026",
+    "ts": "1770508800",
+    "values": [
+     10,
+     10,
+     4,
+     4,
+     3
+    ],
+    "partial": false
+   },
+   {
+    "time": "Feb 15 – 21, 2026",
+    "ts": "1771113600",
+    "values": [
+     12,
+     10,
+     4,
+     4,
+     3
+    ],
+    "partial": false
+   },
+   {
+    "time": "Feb 22 – 28, 2026",
+    "ts": "1771718400",
+    "values": [
+     10,
+     10,
+     4,
+     3,
+     3
+    ],
+    "partial": false
+   },
+   {
+    "time": "Mar 1 – 7, 2026",
+    "ts": "1772323200",
+    "values": [
+     11,
+     8,
+     4,
+     3,
+     3
+    ],
+    "partial": false
+   },
+   {
+    "time": "Mar 8 – 14, 2026",
+    "ts": "1772928000",
+    "values": [
+     10,
+     8,
+     4,
+     2,
+     4
+    ],
+    "partial": false
+   },
+   {
+    "time": "Mar 15 – 21, 2026",
+    "ts": "1773532800",
+    "values": [
+     11,
+     11,
+     6,
+     4,
+     4
+    ],
+    "partial": false
+   },
+   {
+    "time": "Mar 22 – 28, 2026",
+    "ts": "1774137600",
+    "values": [
+     14,
+     27,
+     14,
+     11,
+     6
+    ],
+    "partial": false
+   },
+   {
+    "time": "Mar 29 – Apr 4, 2026",
+    "ts": "1774742400",
+    "values": [
+     35,
+     63,
+     30,
+     23,
+     17
+    ],
+    "partial": false
+   },
+   {
+    "time": "Apr 5 – 11, 2026",
+    "ts": "1775347200",
+    "values": [
+     44,
+     89,
+     41,
+     34,
+     21
+    ],
+    "partial": false
+   },
+   {
+    "time": "Apr 12 – 18, 2026",
+    "ts": "1775952000",
+    "values": [
+     49,
+     100,
+     48,
+     37,
+     22
+    ],
+    "partial": false
+   },
+   {
+    "time": "Apr 19 – 25, 2026",
+    "ts": "1776556800",
+    "values": [
+     35,
+     70,
+     36,
+     27,
+     15
+    ],
+    "partial": false
+   },
+   {
+    "time": "Apr 26 – May 2, 2026",
+    "ts": "1777161600",
+    "values": [
+     25,
+     49,
+     26,
+     17,
+     12
+    ],
+    "partial": false
+   },
+   {
+    "time": "May 3 – 9, 2026",
+    "ts": "1777766400",
+    "values": [
+     25,
+     52,
+     31,
+     20,
+     11
+    ],
+    "partial": false
+   },
+   {
+    "time": "May 10 – 16, 2026",
+    "ts": "1778371200",
+    "values": [
+     37,
+     73,
+     33,
+     25,
+     14
+    ],
+    "partial": false
+   },
+   {
+    "time": "May 17 – 23, 2026",
+    "ts": "1778976000",
+    "values": [
+     41,
+     69,
+     20,
+     21,
+     13
+    ],
+    "partial": false
+   },
+   {
+    "time": "May 24 – 30, 2026",
+    "ts": "1779580800",
+    "values": [
+     28,
+     44,
+     15,
+     14,
+     9
+    ],
+    "partial": false
+   },
+   {
+    "time": "May 31 – Jun 6, 2026",
+    "ts": "1780185600",
+    "values": [
+     29,
+     47,
+     18,
+     14,
+     11
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jun 7 – 13, 2026",
+    "ts": "1780790400",
+    "values": [
+     33,
+     61,
+     21,
+     17,
+     12
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jun 14 – 20, 2026",
+    "ts": "1781395200",
+    "values": [
+     31,
+     53,
+     16,
+     14,
+     11
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jun 21 – 27, 2026",
+    "ts": "1782000000",
+    "values": [
+     32,
+     58,
+     20,
+     17,
+     12
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jun 28 – Jul 4, 2026",
+    "ts": "1782604800",
+    "values": [
+     15,
+     16,
+     8,
+     6,
+     5
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jul 5 – 11, 2026",
+    "ts": "1783209600",
+    "values": [
+     12,
+     13,
+     7,
+     4,
+     4
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jul 12 – 18, 2026",
+    "ts": "1783814400",
+    "values": [
+     7,
+     7,
+     3,
+     2,
+     3
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jul 19 – 25, 2026",
+    "ts": "1784419200",
+    "values": [
+     7,
+     7,
+     4,
+     4,
+     3
+    ],
+    "partial": false
+   },
+   {
+    "time": "Jul 26 – Aug 1, 2026",
+    "ts": "1785024000",
+    "values": [
+     7,
+     6,
+     4,
+     2,
+     3
+    ],
+    "partial": false
+   },
+   {
+    "time": "Aug 2 – 8, 2026",
+    "ts": "1785628800",
+    "values": [
+     7,
+     7,
+     3,
+     2,
+     3
+    ],
+    "partial": false
+   },
+   {
+    "time": "Aug 9 – 15, 2026",
+    "ts": "1786233600",
+    "values": [
+     7,
+     6,
+     4,
+     2,
+     3
+    ],
+    "partial": false
+   },
+   {
+    "time": "Aug 16 – 22, 2026",
+    "ts": "1786838400",
+    "values": [
+     6,
+     6,
+     3,
+     2,
+     3
+    ],
+    "partial": false
+   },
+   {
+    "time": "Aug 23 – 29, 2026",
+    "ts": "1787443200",
+    "values": [
+     6,
+     6,
+     3,
+     2,
+     3
+    ],
+    "partial": false
+   },
+   {
+    "time": "Aug 30 – Sep 5, 2026",
+    "ts": "1788048000",
+    "values": [
+     6,
+     6,
+     3,
+     2,
+     3
+    ],
+    "partial": false
+   },
+   {
+    "time": "Sep 6 – 12, 2026",
+    "ts": "1788652800",
+    "values": [
+     6,
+     6,
+     3,
+     2,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Sep 13 – 19, 2026",
+    "ts": "1789257600",
+    "values": [
+     6,
+     5,
+     4,
+     2,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Sep 20 – 26, 2026",
+    "ts": "1789862400",
+    "values": [
+     7,
+     7,
+     5,
+     2,
+     3
+    ],
+    "partial": false
+   },
+   {
+    "time": "Sep 27 – Oct 3, 2026",
+    "ts": "1790467200",
+    "values": [
+     6,
+     6,
+     13,
+     2,
+     3
+    ],
+    "partial": false
+   },
+   {
+    "time": "Oct 4 – 10, 2026",
+    "ts": "1791072000",
+    "values": [
+     6,
+     7,
+     4,
+     2,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Oct 11 – 17, 2026",
+    "ts": "1791676800",
+    "values": [
+     6,
+     6,
+     8,
+     2,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Oct 18 – 24, 2026",
+    "ts": "1792281600",
+    "values": [
+     6,
+     6,
+     3,
+     2,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Oct 25 – 31, 2026",
+    "ts": "1792886400",
+    "values": [
+     6,
+     6,
+     4,
+     2,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Nov 1 – 7, 2026",
+    "ts": "1793491200",
+    "values": [
+     6,
+     6,
+     6,
+     2,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Nov 8 – 14, 2026",
+    "ts": "1794096000",
+    "values": [
+     7,
+     6,
+     7,
+     2,
+     2
+    ],
+    "partial": false
+   },
+   {
+    "time": "Nov 15 – 21, 2026",
+    "ts": "1794700800",
+    "values": [
+     8,
+     8,
+     8,
+     2,
+     3
+    ],
+    "partial": false
+   },
+   {
+    "time": "Nov 22 – 28, 2026",
+    "ts": "1795305600",
+    "values": [
+     8,
+     9,
+     10,
+     2,
+     3
+    ],
+    "partial": false
+   },
+   {
+    "time": "Nov 29 – Dec 5, 2026",
+    "ts": "1795910400",
+    "values": [
+     8,
+     7,
+     7,
+     2,
+     3
+    ],
+    "partial": false
+   },
+   {
+    "time": "Dec 6 – 12, 2026",
+    "ts": "1796515200",
+    "values": [
+     8,
+     6,
+     5,
+     2,
+     3
+    ],
+    "partial": true
+   }
+  ],
+  "related": {
+   "smart glasses": {
+    "url": "https://trends.google.com/trends/api/widgetdata/relatedsearches?hl=en-US&tz=-60&req=%7B%22restriction%22%3A%20%7B%22geo%22%3A%20%7B%22country%22%3A%20%22US%22%7D%2C%20%22time%22%3A%20%222021-12-12%202026-12-12%22%2C%20%22originalTimeRangeForExploreUrl%22%3A%20%22today%205-y%22%2C%20%22complexKeywordsRestriction%22%3A%20%7B%22keyword%22%3A%20%5B%7B%22type%22%3A%20%22BROAD%22%2C%20%22value%22%3A%20%22smart%20glasses%22%7D%5D%7D%7D%2C%20%22keywordType%22%3A%20%22QUERY%22%2C%20%22metric%22%3A%20%5B%22TOP%22%2C%20%22RISING%22%5D%2C%20%22trendinessSettings%22%3A%20%7B%22compareTime%22%3A%20%222016-12-11%202021-12-11%22%7D%2C%20%22requestOptions%22%3A%20%7B%22property%22%3A%20%22%22%2C%20%22backend%22%3A%20%22IZG%22%2C%20%22category%22%3A%200%7D%2C%20%22language%22%3A%20%22en%22%2C%20%22userCountryCode%22%3A%20%22ES%22%2C%20%22userConfig%22%3A%20%7B%22userType%22%3A%20%22USER_TYPE_SCRAPER%22%7D%7D&token=AL0vPtgAAAAAax8ljwdOhUiYLk3iDWXZU7Q0WE89kJhL",
+    "top": [
+     [
+      "meta smart glasses",
+      100
+     ],
+     [
+      "meta glasses",
+      90
+     ],
+     [
+      "ai smart glasses",
+      55
+     ],
+     [
+      "ai glasses",
+      54
+     ],
+     [
+      "ray ban smart glasses",
+      50
+     ],
+     [
+      "ray ban glasses",
+      50
+     ],
+     [
+      "ray ban",
+      50
+     ],
+     [
+      "ray-ban smart glasses",
+      42
+     ],
+     [
+      "smart camera glasses",
+      36
+     ],
+     [
+      "ray-ban meta smart glasses",
+      36
+     ],
+     [
+      "camera glasses",
+      33
+     ],
+     [
+      "best smart glasses",
+      32
+     ],
+     [
+      "meta ray ban smart glasses",
+      24
+     ],
+     [
+      "smart glasses with camera",
+      21
+     ],
+     [
+      "apple glasses",
+      20
+     ],
+     [
+      "apple smart glasses",
+      20
+     ],
+     [
+      "rayban smart glasses",
+      19
+     ],
+     [
+      "smart prescription glasses",
+      16
+     ],
+     [
+      "smart sunglasses",
+      15
+     ],
+     [
+      "google smart glasses",
+      15
+     ],
+     [
+      "smart ar glasses",
+      14
+     ],
+     [
+      "google glasses",
+      14
+     ],
+     [
+      "smart glasses 2024",
+      14
+     ],
+     [
+      "ar glasses",
+      13
+     ],
+     [
+      "meta ai glasses",
+      13
+     ]
+    ],
+    "rising": [
+     [
+      "ray-ban meta smart glasses",
+      "Breakout"
+     ],
+     [
+      "rayban meta smart glasses",
+      "Breakout"
+     ],
+     [
+      "best smart glasses 2026",
+      "Breakout"
+     ],
+     [
+      "ray-ban meta wayfarer smart glasses",
+      "Breakout"
+     ],
+     [
+      "ray-ban meta smart glasses price",
+      "Breakout"
+     ],
+     [
+      "meta oakley smart glasses",
+      "Breakout"
+     ],
+     [
+      "meta ray ban smart glasses",
+      "Breakout"
+     ],
+     [
+      "even g2 smart glasses",
+      "Breakout"
+     ],
+     [
+      "even g1 smart glasses",
+      "Breakout"
+     ],
+     [
+      "smart glasses 2024",
+      "Breakout"
+     ],
+     [
+      "halliday smart glasses",
+      "Breakout"
+     ],
+     [
+      "weariq smart glasses",
+      "Breakout"
+     ],
+     [
+      "smart glasses 2023",
+      "Breakout"
+     ],
+     [
+      "even realities g2",
+      "Breakout"
+     ],
+     [
+      "meta ai glasses",
+      "Breakout"
+     ],
+     [
+      "shop deals on ray-ban meta smart glasses",
+      "Breakout"
+     ],
+     [
+      "meta smart glasses",
+      "Breakout"
+     ],
+     [
+      "meta glasses",
+      "Breakout"
+     ],
+     [
+      "ai glasses",
+      "Breakout"
+     ],
+     [
+      "ai smart glasses",
+      "Breakout"
+     ],
+     [
+      "ray-ban smart glasses",
+      "+3,800%"
+     ],
+     [
+      "rayban smart glasses",
+      "+900%"
+     ],
+     [
+      "smart glasses with camera",
+      "+800%"
+     ],
+     [
+      "smart camera glasses",
+      "+450%"
+     ],
+     [
+      "camera glasses",
+      "+400%"
+     ]
+    ]
+   },
+   "smart ring": {
+    "url": "https://trends.google.com/trends/api/widgetdata/relatedsearches?hl=en-US&tz=-60&req=%7B%22restriction%22%3A%20%7B%22geo%22%3A%20%7B%22country%22%3A%20%22US%22%7D%2C%20%22time%22%3A%20%222021-12-12%202026-12-12%22%2C%20%22originalTimeRangeForExploreUrl%22%3A%20%22today%205-y%22%2C%20%22complexKeywordsRestriction%22%3A%20%7B%22keyword%22%3A%20%5B%7B%22type%22%3A%20%22BROAD%22%2C%20%22value%22%3A%20%22smart%20ring%22%7D%5D%7D%7D%2C%20%22keywordType%22%3A%20%22QUERY%22%2C%20%22metric%22%3A%20%5B%22TOP%22%2C%20%22RISING%22%5D%2C%20%22trendinessSettings%22%3A%20%7B%22compareTime%22%3A%20%222016-12-11%202021-12-11%22%7D%2C%20%22requestOptions%22%3A%20%7B%22property%22%3A%20%22%22%2C%20%22backend%22%3A%20%22IZG%22%2C%20%22category%22%3A%200%7D%2C%20%22language%22%3A%20%22en%22%2C%20%22userCountryCode%22%3A%20%22ES%22%2C%20%22userConfig%22%3A%20%7B%22userType%22%3A%20%22USER_TYPE_SCRAPER%22%7D%7D&token=AL0vPtgAAAAAax8ljwC4NHGgPpSsXEWWb8DE4a1a25Dm",
+    "top": [
+     [
+      "oura",
+      100
+     ],
+     [
+      "oura ring",
+      100
+     ],
+     [
+      "smart ring oura",
+      100
+     ],
+     [
+      "best smart ring",
+      59
+     ],
+     [
+      "smart watch",
+      58
+     ],
+     [
+      "smart health ring",
+      58
+     ],
+     [
+      "oura ring 4 smart ring",
+      55
+     ],
+     [
+      "oura ring 4",
+      55
+     ],
+     [
+      "apple smart ring",
+      52
+     ],
+     [
+      "apple ring",
+      52
+     ],
+     [
+      "ring camera",
+      50
+     ],
+     [
+      "samsung ring",
+      49
+     ],
+     [
+      "smart ring samsung",
+      49
+     ],
+     [
+      "fitness ring",
+      45
+     ],
+     [
+      "smart ring for women",
+      31
+     ],
+     [
+      "ringconn",
+      28
+     ],
+     [
+      "ringconn smart ring",
+      28
+     ],
+     [
+      "smart doorbell",
+      26
+     ],
+     [
+      "ring doorbell",
+      26
+     ],
+     [
+      "smart ring for men",
+      26
+     ],
+     [
+      "smart lock",
+      25
+     ],
+     [
+      "ring smart lock",
+      25
+     ],
+     [
+      "smart ring health tracker",
+      24
+     ],
+     [
+      "smart rings",
+      24
+     ],
+     [
+      "halo ring smart ring",
+      21
+     ]
+    ],
+    "rising": [
+     [
+      "ringconn",
+      "Breakout"
+     ],
+     [
+      "ringconn smart ring",
+      "Breakout"
+     ],
+     [
+      "ringconn gen 2",
+      "Breakout"
+     ],
+     [
+      "ultrahuman",
+      "Breakout"
+     ],
+     [
+      "ultrahuman ring",
+      "Breakout"
+     ],
+     [
+      "oura ring 5 smart ring ring",
+      "Breakout"
+     ],
+     [
+      "oura ring 5",
+      "Breakout"
+     ],
+     [
+      "best smart ring 2025",
+      "Breakout"
+     ],
+     [
+      "herz p1 smart ring",
+      "Breakout"
+     ],
+     [
+      "colmi smart ring",
+      "Breakout"
+     ],
+     [
+      "amazfit helio smart ring",
+      "Breakout"
+     ],
+     [
+      "livup smart ring",
+      "Breakout"
+     ],
+     [
+      "oura ring 4 smart ring",
+      "Breakout"
+     ],
+     [
+      "oura ring 4",
+      "Breakout"
+     ],
+     [
+      "femometer smart ring",
+      "Breakout"
+     ],
+     [
+      "ultra human ring",
+      "Breakout"
+     ],
+     [
+      "lg oled evo ai c5 4k smart tv",
+      "Breakout"
+     ],
+     [
+      "smart ring health tracker",
+      "+4,150%"
+     ],
+     [
+      "smart health ring",
+      "+1,850%"
+     ],
+     [
+      "smart ring for women",
+      "+1,600%"
+     ],
+     [
+      "halo ring smart ring",
+      "+1,300%"
+     ],
+     [
+      "halo smart ring",
+      "+1,300%"
+     ],
+     [
+      "halo ring",
+      "+1,300%"
+     ],
+     [
+      "smart ring for men",
+      "+900%"
+     ],
+     [
+      "fitness ring",
+      "+700%"
+     ]
+    ]
+   },
+   "fitness tracker": {
+    "url": "https://trends.google.com/trends/api/widgetdata/relatedsearches?hl=en-US&tz=-60&req=%7B%22restriction%22%3A%20%7B%22geo%22%3A%20%7B%22country%22%3A%20%22US%22%7D%2C%20%22time%22%3A%20%222021-12-12%202026-12-12%22%2C%20%22originalTimeRangeForExploreUrl%22%3A%20%22today%205-y%22%2C%20%22complexKeywordsRestriction%22%3A%20%7B%22keyword%22%3A%20%5B%7B%22type%22%3A%20%22BROAD%22%2C%20%22value%22%3A%20%22fitness%20tracker%22%7D%5D%7D%7D%2C%20%22keywordType%22%3A%20%22QUERY%22%2C%20%22metric%22%3A%20%5B%22TOP%22%2C%20%22RISING%22%5D%2C%20%22trendinessSettings%22%3A%20%7B%22compareTime%22%3A%20%222016-12-11%202021-12-11%22%7D%2C%20%22requestOptions%22%3A%20%7B%22property%22%3A%20%22%22%2C%20%22backend%22%3A%20%22IZG%22%2C%20%22category%22%3A%200%7D%2C%20%22language%22%3A%20%22en%22%2C%20%22userCountryCode%22%3A%20%22ES%22%2C%20%22userConfig%22%3A%20%7B%22userType%22%3A%20%22USER_TYPE_SCRAPER%22%7D%7D&token=AL0vPtgAAAAAax8lj8YWaEl0hiT6-RuMt8ZB-FPjvcTD",
+    "top": [
+     [
+      "fitness tracker watch",
+      100
+     ],
+     [
+      "fitness watch",
+      99
+     ],
+     [
+      "fitbit",
+      95
+     ],
+     [
+      "best fitness tracker",
+      92
+     ],
+     [
+      "fitbit fitness tracker",
+      91
+     ],
+     [
+      "fitness ring tracker",
+      46
+     ],
+     [
+      "apple fitness tracker",
+      40
+     ],
+     [
+      "garmin",
+      32
+     ],
+     [
+      "fitness tracker app",
+      32
+     ],
+     [
+      "garmin fitness tracker",
+      32
+     ],
+     [
+      "smart watch fitness tracker",
+      31
+     ],
+     [
+      "fitness band tracker",
+      29
+     ],
+     [
+      "whoop fitness tracker",
+      27
+     ],
+     [
+      "best fitness watch",
+      27
+     ],
+     [
+      "whoop",
+      26
+     ],
+     [
+      "apple watch fitness tracker",
+      24
+     ],
+     [
+      "apple watch",
+      23
+     ],
+     [
+      "best fitness tracker watch",
+      23
+     ],
+     [
+      "fitbit charge 6",
+      23
+     ],
+     [
+      "fitbit charge 6 fitness tracker",
+      23
+     ],
+     [
+      "fitness tracker review",
+      20
+     ],
+     [
+      "google fitness tracker",
+      19
+     ],
+     [
+      "waterproof fitness tracker",
+      19
+     ],
+     [
+      "oura ring",
+      17
+     ],
+     [
+      "samsung fitness tracker",
+      16
+     ]
+    ],
+    "rising": [
+     [
+      "fitbit inspire 3 health & fitness tracker",
+      "Breakout"
+     ],
+     [
+      "best fitness tracker 2024",
+      "Breakout"
+     ],
+     [
+      "best fitness tracker 2025",
+      "Breakout"
+     ],
+     [
+      "amazfit helio strap fitness tracker",
+      "Breakout"
+     ],
+     [
+      "fitvii slim fitness tracker",
+      "Breakout"
+     ],
+     [
+      "whoop 5.0 peak 12-month membership – health and fitness tracker",
+      "Breakout"
+     ],
+     [
+      "vital fitness tracker reviews",
+      "Breakout"
+     ],
+     [
+      "fitbit charge 6",
+      "Breakout"
+     ],
+     [
+      "fitbit charge 6 fitness tracker",
+      "Breakout"
+     ],
+     [
+      "google fitbit air fitness tracker",
+      "Breakout"
+     ],
+     [
+      "oura ring",
+      "+1,400%"
+     ],
+     [
+      "fitness ring tracker",
+      "+600%"
+     ],
+     [
+      "whoop fitness tracker",
+      "+300%"
+     ],
+     [
+      "whoop",
+      "+300%"
+     ],
+     [
+      "wearable fitness tracker",
+      "+170%"
+     ],
+     [
+      "google fitness tracker",
+      "+150%"
+     ],
+     [
+      "smart watch fitness tracker",
+      "+130%"
+     ],
+     [
+      "fitness band tracker",
+      "+80%"
+     ],
+     [
+      "apple fitness tracker",
+      "+70%"
+     ]
+    ]
+   },
+   "smart band": {
+    "url": "https://trends.google.com/trends/api/widgetdata/relatedsearches?hl=en-US&tz=-60&req=%7B%22restriction%22%3A%20%7B%22geo%22%3A%20%7B%22country%22%3A%20%22US%22%7D%2C%20%22time%22%3A%20%222021-12-12%202026-12-12%22%2C%20%22originalTimeRangeForExploreUrl%22%3A%20%22today%205-y%22%2C%20%22complexKeywordsRestriction%22%3A%20%7B%22keyword%22%3A%20%5B%7B%22type%22%3A%20%22BROAD%22%2C%20%22value%22%3A%20%22smart%20band%22%7D%5D%7D%7D%2C%20%22keywordType%22%3A%20%22QUERY%22%2C%20%22metric%22%3A%20%5B%22TOP%22%2C%20%22RISING%22%5D%2C%20%22trendinessSettings%22%3A%20%7B%22compareTime%22%3A%20%222016-12-11%202021-12-11%22%7D%2C%20%22requestOptions%22%3A%20%7B%22property%22%3A%20%22%22%2C%20%22backend%22%3A%20%22IZG%22%2C%20%22category%22%3A%200%7D%2C%20%22language%22%3A%20%22en%22%2C%20%22userCountryCode%22%3A%20%22ES%22%2C%20%22userConfig%22%3A%20%7B%22userType%22%3A%20%22USER_TYPE_SCRAPER%22%7D%7D&token=AL0vPtgAAAAAax8lj_9-qqW6RHzXich4oMig2x9UoEKN",
+    "top": [
+     [
+      "smart band watch",
+      100
+     ],
+     [
+      "smart watch",
+      89
+     ],
+     [
+      "xiaomi smart band",
+      28
+     ],
+     [
+      "apple watch",
+      27
+     ],
+     [
+      "apple watch band",
+      26
+     ],
+     [
+      "smart wedding band",
+      21
+     ],
+     [
+      "garmin smart band",
+      12
+     ],
+     [
+      "xiaomi smart band 9",
+      10
+     ],
+     [
+      "mi smart band",
+      10
+     ],
+     [
+      "xiaomi smart band 10",
+      8
+     ],
+     [
+      "smart band fitness tracker",
+      8
+     ],
+     [
+      "xiaomi smart band 8",
+      5
+     ],
+     [
+      "xiaomi smart band 7",
+      3
+     ],
+     [
+      "cirqa smart band",
+      3
+     ],
+     [
+      "garmin cirqa smart band",
+      2
+     ],
+     [
+      "xiaomi smart band 9 active",
+      2
+     ],
+     [
+      "xiaomi smart band 7 pro",
+      1
+     ]
+    ],
+    "rising": [
+     [
+      "xiaomi smart band 9",
+      "Breakout"
+     ],
+     [
+      "xiaomi smart band 8",
+      "Breakout"
+     ],
+     [
+      "xiaomi smart band 7",
+      "Breakout"
+     ],
+     [
+      "cirqa smart band",
+      "Breakout"
+     ],
+     [
+      "garmin cirqa smart band",
+      "Breakout"
+     ],
+     [
+      "xiaomi smart band 9 active",
+      "Breakout"
+     ],
+     [
+      "xiaomi smart band 7 pro",
+      "Breakout"
+     ],
+     [
+      "xiaomi smart band 10",
+      "Breakout"
+     ],
+     [
+      "smart wedding band",
+      "+850%"
+     ],
+     [
+      "xiaomi smart band",
+      "+300%"
+     ],
+     [
+      "garmin smart band",
+      "+110%"
+     ],
+     [
+      "apple watch",
+      "+80%"
+     ],
+     [
+      "apple watch band",
+      "+70%"
+     ]
+    ]
+   },
+   "camera glasses": {
+    "url": "https://trends.google.com/trends/api/widgetdata/relatedsearches?hl=en-US&tz=-60&req=%7B%22restriction%22%3A%20%7B%22geo%22%3A%20%7B%22country%22%3A%20%22US%22%7D%2C%20%22time%22%3A%20%222021-12-12%202026-12-12%22%2C%20%22originalTimeRangeForExploreUrl%22%3A%20%22today%205-y%22%2C%20%22complexKeywordsRestriction%22%3A%20%7B%22keyword%22%3A%20%5B%7B%22type%22%3A%20%22BROAD%22%2C%20%22value%22%3A%20%22camera%20glasses%22%7D%5D%7D%7D%2C%20%22keywordType%22%3A%20%22QUERY%22%2C%20%22metric%22%3A%20%5B%22TOP%22%2C%20%22RISING%22%5D%2C%20%22trendinessSettings%22%3A%20%7B%22compareTime%22%3A%20%222016-12-11%202021-12-11%22%7D%2C%20%22requestOptions%22%3A%20%7B%22property%22%3A%20%22%22%2C%20%22backend%22%3A%20%22IZG%22%2C%20%22category%22%3A%200%7D%2C%20%22language%22%3A%20%22en%22%2C%20%22userCountryCode%22%3A%20%22ES%22%2C%20%22userConfig%22%3A%20%7B%22userType%22%3A%20%22USER_TYPE_SCRAPER%22%7D%7D&token=AL0vPtgAAAAAax8lj86Cj0ccNpxtR0H3TGfMkRQm8abw",
+    "top": [
+     [
+      "glasses with camera",
+      100
+     ],
+     [
+      "camera for glasses",
+      66
+     ],
+     [
+      "smart glasses",
+      61
+     ],
+     [
+      "smart camera glasses",
+      61
+     ],
+     [
+      "camera in glasses",
+      37
+     ],
+     [
+      "smart glasses with camera",
+      36
+     ],
+     [
+      "meta camera glasses",
+      33
+     ],
+     [
+      "ai glasses",
+      33
+     ],
+     [
+      "camera glasses ray ban",
+      25
+     ],
+     [
+      "ai smart glasses",
+      22
+     ],
+     [
+      "best camera glasses",
+      20
+     ],
+     [
+      "video camera glasses",
+      20
+     ],
+     [
+      "ai glasses with camera",
+      19
+     ],
+     [
+      "bluetooth camera glasses",
+      16
+     ],
+     [
+      "camera glasses 4k",
+      14
+     ],
+     [
+      "glasses with a camera",
+      11
+     ],
+     [
+      "meta glasses with camera",
+      11
+     ],
+     [
+      "rayban camera glasses",
+      11
+     ]
+    ],
+    "rising": [
+     [
+      "meta glasses with camera",
+      "Breakout"
+     ],
+     [
+      "ai smart glasses",
+      "Breakout"
+     ],
+     [
+      "meta camera glasses",
+      "Breakout"
+     ],
+     [
+      "ai glasses with camera",
+      "Breakout"
+     ],
+     [
+      "ai glasses",
+      "Breakout"
+     ],
+     [
+      "smart glasses with camera",
+      "+1,500%"
+     ],
+     [
+      "rayban camera glasses",
+      "+1,300%"
+     ],
+     [
+      "smart glasses",
+      "+900%"
+     ],
+     [
+      "smart camera glasses",
+      "+900%"
+     ],
+     [
+      "camera glasses 4k",
+      "+500%"
+     ],
+     [
+      "camera glasses ray ban",
+      "+450%"
+     ],
+     [
+      "bluetooth camera glasses",
+      "+250%"
+     ],
+     [
+      "glasses with camera",
+      "+90%"
+     ],
+     [
+      "camera for glasses",
+      "+80%"
+     ],
+     [
+      "camera in glasses",
+      "+60%"
+     ]
+    ]
+   }
+  },
+  "timeseries_url": "https://trends.google.com/trends/api/widgetdata/multiline?hl=en-US&tz=-60&req=%7B%22time%22%3A%20%222021-12-12%202026-12-12%22%2C%20%22resolution%22%3A%20%22WEEK%22%2C%20%22locale%22%3A%20%22en-US%22%2C%20%22comparisonItem%22%3A%20%5B%7B%22geo%22%3A%20%7B%22country%22%3A%20%22US%22%7D%2C%20%22complexKeywordsRestriction%22%3A%20%7B%22keyword%22%3A%20%5B%7B%22type%22%3A%20%22BROAD%22%2C%20%22value%22%3A%20%22smart%20glasses%22%7D%5D%7D%7D%2C%20%7B%22geo%22%3A%20%7B%22country%22%3A%20%22US%22%7D%2C%20%22complexKeywordsRestriction%22%3A%20%7B%22keyword%22%3A%20%5B%7B%22type%22%3A%20%22BROAD%22%2C%20%22value%22%3A%20%22smart%20ring%22%7D%5D%7D%7D%2C%20%7B%22geo%22%3A%20%7B%22country%22%3A%20%22US%22%7D%2C%20%22complexKeywordsRestriction%22%3A%20%7B%22keyword%22%3A%20%5B%7B%22type%22%3A%20%22BROAD%22%2C%20%22value%22%3A%20%22fitness%20tracker%22%7D%5D%7D%7D%2C%20%7B%22geo%22%3A%20%7B%22country%22%3A%20%22US%22%7D%2C%20%22complexKeywordsRestriction%22%3A%20%7B%22keyword%22%3A%20%5B%7B%22type%22%3A%20%22BROAD%22%2C%20%22value%22%3A%20%22smart%20band%22%7D%5D%7D%7D%2C%20%7B%22geo%22%3A%20%7B%22country%22%3A%20%22US%22%7D%2C%20%22complexKeywordsRestriction%22%3A%20%7B%22keyword%22%3A%20%5B%7B%22type%22%3A%20%22BROAD%22%2C%20%22value%22%3A%20%22camera%20glasses%22%7D%5D%7D%7D%5D%2C%20%22requestOptions%22%3A%20%7B%22property%22%3A%20%22%22%2C%20%22backend%22%3A%20%22IZG%22%2C%20%22category%22%3A%200%7D%2C%20%22userConfig%22%3A%20%7B%22userType%22%3A%20%22USER_TYPE_SCRAPER%22%7D%7D&token=AL0vPtgAAAAAax8lj392uZSdJ3XQiRiRH_I_NUrpoUgG",
+  "timeseries_status": 200
+ }
+]

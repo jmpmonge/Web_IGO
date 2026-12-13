@@ -1,0 +1,70 @@
+{
+  "fecha": "2026-12-13",
+  "huella": "a2a50876db7ac1be9ad80dfb61db3ca90054341351ac14bd30202de9ddf2204d",
+  "copiaLocal": "copias-seguridad/monad-seo-cierre-2026-12-13/monad-seo-cierre.zip",
+  "enGit": false,
+  "filasBing": 4989,
+  "porFuente": {
+    "Bing Webmaster Tools Keyword Research": 9,
+    "Bing Webmaster Tools Keyword Research related": 17,
+    "Bing Webmaster API GetKeyword": 189,
+    "Bing Webmaster API GetRelatedKeywords": 4774
+  },
+  "impresionesExactasCero": 122,
+  "volume": null,
+  "metrica": "Impresiones acumuladas del 2024-12-12 al 2026-12-11. No es volumen mensual.",
+  "apisGoogle": {
+    "searchConsole": {
+      "connected": false,
+      "lastQuery": null,
+      "caducidad": null,
+      "motivo": "Este equipo no tiene un access_token OAuth de social@wearmonad.com fuera del repositorio. La cuenta de gcloud local es el proyecto seivol y no se ha usado."
+    },
+    "analytics": {
+      "connected": false,
+      "lastQuery": null,
+      "caducidad": null,
+      "motivo": "Misma ausencia de token. analytics.enabled sigue en false. Leer la Data API no encendería la medición, pero no hay autorización que consultar."
+    },
+    "cuentaServicio": "aplazada",
+    "oauthPublicada": false
+  },
+  "gtm": {
+    "contenedor": "GTM-W5DJVRVL",
+    "publicado": false,
+    "exportacionEnRepositorio": false,
+    "validador": "incompatible: falta send_page_view false y el recorrido del JSON marca la clave estructural name"
+  },
+  "integraciones": {
+    "searchConsole": {
+      "local": "propiedad sc-domain:wearmonad.com en el registro; la API del módulo no está conectada",
+      "externo": "verificada por DNS; sin sitemaps; la home sigue excluida por noindex",
+      "produccion": "no conectada",
+      "nota": "Conexión no activa. Última consulta: sin consulta. Caducidad: sin autorización vigente. No hay token OAuth en este equipo."
+    },
+    "analytics": {
+      "local": "medición apagada en site.json",
+      "externo": "propiedad 566159681, flujo 16435696764, G-RR0S2QTXYE; social@ es Editor; el vínculo con Search Console existe desde el 2026-11-28",
+      "produccion": "medición desactivada",
+      "nota": "Conexión no activa. Última consulta: sin consulta. Caducidad: sin autorización vigente. La compartición de datos sigue pendiente de revisión."
+    },
+    "bing": {
+      "local": "4989 filas importadas; volume vacío",
+      "externo": "https://wearmonad.com/ verificado por CNAME el 2026-12-13",
+      "produccion": "sin sitemaps ni IndexNow",
+      "nota": "Conexión de la clave no activa en este equipo. Última consulta de la API desde el módulo: sin consulta. Las impresiones vienen de la importación, no de una llamada nueva."
+    },
+    "tagManager": {
+      "local": "GTM-W5DJVRVL preparado y sin cargar mientras analytics.enabled es false",
+      "externo": "espacio MONAD prelaunch consent sin publicar; Live = v1 Empty Container",
+      "produccion": "sin publicar",
+      "nota": "La exportación oficial no supera el contrato local y no está en el repositorio."
+    },
+    "merchant": {
+      "local": "no hay feed",
+      "externo": "fase futura",
+      "produccion": "no configurado",
+      "nota": "Sin precio ni disponibilidad."
+    }
+  }
+}

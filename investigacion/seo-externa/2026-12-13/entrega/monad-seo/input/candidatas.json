@@ -1,0 +1,1298 @@
+[
+  {
+    "area": "marca",
+    "lang": "es",
+    "term": "monad",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": "Nombre de marca"
+  },
+  {
+    "area": "marca",
+    "lang": "es",
+    "term": "gafas monad",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "marca",
+    "lang": "es",
+    "term": "anillo monad",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "marca",
+    "lang": "es",
+    "term": "pulsera monad",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "marca",
+    "lang": "es",
+    "term": "monad criptomoneda",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": "Ambigüedad del nombre"
+  },
+  {
+    "area": "marca",
+    "lang": "es",
+    "term": "monad blockchain",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": "Ambigüedad del nombre"
+  },
+  {
+    "area": "marca",
+    "lang": "en",
+    "term": "monad",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": "Brand name"
+  },
+  {
+    "area": "marca",
+    "lang": "en",
+    "term": "monad glasses",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "marca",
+    "lang": "en",
+    "term": "monad smart glasses",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "marca",
+    "lang": "en",
+    "term": "monad ring",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "marca",
+    "lang": "en",
+    "term": "monad band",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "marca",
+    "lang": "en",
+    "term": "monad crypto",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": "Name ambiguity"
+  },
+  {
+    "area": "marca",
+    "lang": "en",
+    "term": "monad blockchain",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": "Name ambiguity"
+  },
+  {
+    "area": "marca",
+    "lang": "fr",
+    "term": "monad",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": "Nom de marque"
+  },
+  {
+    "area": "marca",
+    "lang": "fr",
+    "term": "lunettes monad",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "marca",
+    "lang": "fr",
+    "term": "bague monad",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "marca",
+    "lang": "fr",
+    "term": "bracelet monad",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "marca",
+    "lang": "fr",
+    "term": "monad crypto",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": "Ambiguïté du nom"
+  },
+  {
+    "area": "marca",
+    "lang": "fr",
+    "term": "monad blockchain",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": "Ambiguïté du nom"
+  },
+  {
+    "area": "casual",
+    "lang": "es",
+    "term": "gafas inteligentes",
+    "origen": "igo-2026-10-29",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "casual",
+    "lang": "es",
+    "term": "gafas inteligentes graduadas",
+    "origen": "igo-2026-10-29",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "casual",
+    "lang": "es",
+    "term": "gafas para el día a día",
+    "origen": "igo-2026-10-29",
+    "intencionHipotesis": "informational",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "casual",
+    "lang": "es",
+    "term": "gafas para uso diario",
+    "origen": "igo-2026-10-29",
+    "intencionHipotesis": "informational",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "casual",
+    "lang": "es",
+    "term": "gafas inteligentes de diseño clásico",
+    "origen": "igo-2026-10-29",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "casual",
+    "lang": "es",
+    "term": "gafas inteligentes de diseño discreto",
+    "origen": "igo-2026-10-29",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "casual",
+    "lang": "es",
+    "term": "lentes para gafas inteligentes",
+    "origen": "igo-2026-10-29",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "casual",
+    "lang": "es",
+    "term": "accesorios para gafas inteligentes",
+    "origen": "igo-2026-10-29",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "casual",
+    "lang": "es",
+    "term": "probador virtual de gafas inteligentes",
+    "origen": "igo-2026-10-29",
+    "intencionHipotesis": "transactional",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "casual",
+    "lang": "es",
+    "term": "ray-ban meta",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": "Competidor"
+  },
+  {
+    "area": "casual",
+    "lang": "es",
+    "term": "gafas ray-ban meta",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": "Competidor"
+  },
+  {
+    "area": "casual",
+    "lang": "es",
+    "term": "even realities",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": "Competidor"
+  },
+  {
+    "area": "casual",
+    "lang": "en",
+    "term": "smart glasses",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "casual",
+    "lang": "en",
+    "term": "everyday smart glasses",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "casual",
+    "lang": "en",
+    "term": "prescription smart glasses",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "casual",
+    "lang": "en",
+    "term": "classic smart glasses",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "casual",
+    "lang": "en",
+    "term": "discreet smart glasses",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "casual",
+    "lang": "en",
+    "term": "smart glasses lenses",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "casual",
+    "lang": "en",
+    "term": "ray-ban meta",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": "Competitor"
+  },
+  {
+    "area": "casual",
+    "lang": "en",
+    "term": "ray-ban meta glasses",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": "Competitor"
+  },
+  {
+    "area": "casual",
+    "lang": "en",
+    "term": "even realities",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": "Competitor"
+  },
+  {
+    "area": "casual",
+    "lang": "fr",
+    "term": "lunettes intelligentes",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "casual",
+    "lang": "fr",
+    "term": "lunettes connectées",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "casual",
+    "lang": "fr",
+    "term": "lunettes intelligentes quotidiennes",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "casual",
+    "lang": "fr",
+    "term": "lunettes intelligentes à la vue",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "casual",
+    "lang": "fr",
+    "term": "lunettes intelligentes discrètes",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "casual",
+    "lang": "fr",
+    "term": "verres pour lunettes intelligentes",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "casual",
+    "lang": "fr",
+    "term": "ray-ban meta",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": "Concurrent"
+  },
+  {
+    "area": "casual",
+    "lang": "fr",
+    "term": "lunettes ray-ban meta",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": "Concurrent"
+  },
+  {
+    "area": "casual",
+    "lang": "fr",
+    "term": "even realities",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": "Concurrent"
+  },
+  {
+    "area": "sport",
+    "lang": "es",
+    "term": "gafas inteligentes deportivas",
+    "origen": "igo-2026-10-29",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "sport",
+    "lang": "es",
+    "term": "gafas de sol inteligentes",
+    "origen": "igo-2026-10-29",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "sport",
+    "lang": "es",
+    "term": "gafas inteligentes fotocromáticas",
+    "origen": "igo-2026-10-29",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "sport",
+    "lang": "es",
+    "term": "guía de lentes para gafas inteligentes",
+    "origen": "igo-2026-10-29",
+    "intencionHipotesis": "informational",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "sport",
+    "lang": "es",
+    "term": "lentes de sol para gafas inteligentes",
+    "origen": "igo-2026-10-29",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "sport",
+    "lang": "es",
+    "term": "oakley meta",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": "Competidor"
+  },
+  {
+    "area": "sport",
+    "lang": "es",
+    "term": "gafas oakley meta",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": "Competidor"
+  },
+  {
+    "area": "sport",
+    "lang": "es",
+    "term": "solos gafas",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": "Competidor"
+  },
+  {
+    "area": "sport",
+    "lang": "en",
+    "term": "sports smart glasses",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "sport",
+    "lang": "en",
+    "term": "smart sports sunglasses",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "sport",
+    "lang": "en",
+    "term": "photochromic smart glasses",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "sport",
+    "lang": "en",
+    "term": "smart glasses lens guide",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "informational",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "sport",
+    "lang": "en",
+    "term": "oakley meta",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": "Competitor"
+  },
+  {
+    "area": "sport",
+    "lang": "en",
+    "term": "oakley meta glasses",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": "Competitor"
+  },
+  {
+    "area": "sport",
+    "lang": "en",
+    "term": "solos smart glasses",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": "Competitor"
+  },
+  {
+    "area": "sport",
+    "lang": "fr",
+    "term": "lunettes intelligentes de sport",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "sport",
+    "lang": "fr",
+    "term": "lunettes de soleil intelligentes",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "sport",
+    "lang": "fr",
+    "term": "lunettes intelligentes photochromiques",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "sport",
+    "lang": "fr",
+    "term": "guide de verres lunettes intelligentes",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "informational",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "sport",
+    "lang": "fr",
+    "term": "oakley meta",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": "Concurrent"
+  },
+  {
+    "area": "sport",
+    "lang": "fr",
+    "term": "lunettes oakley meta",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": "Concurrent"
+  },
+  {
+    "area": "sport",
+    "lang": "fr",
+    "term": "solos lunettes",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": "Concurrent"
+  },
+  {
+    "area": "camara",
+    "lang": "es",
+    "term": "gafas con cámara",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "camara",
+    "nota": "Prestación no confirmada"
+  },
+  {
+    "area": "camara",
+    "lang": "es",
+    "term": "gafas con audio",
+    "origen": "igo-2026-10-29",
+    "intencionHipotesis": "commercial",
+    "prestacion": "audio",
+    "nota": "Prestación no confirmada"
+  },
+  {
+    "area": "camara",
+    "lang": "es",
+    "term": "gafas Bluetooth",
+    "origen": "igo-2026-10-29",
+    "intencionHipotesis": "commercial",
+    "prestacion": "audio",
+    "nota": "Prestación no confirmada"
+  },
+  {
+    "area": "camara",
+    "lang": "es",
+    "term": "gafas con asistente de voz",
+    "origen": "igo-2026-10-29",
+    "intencionHipotesis": "informational",
+    "prestacion": "ia",
+    "nota": "Prestación no confirmada"
+  },
+  {
+    "area": "camara",
+    "lang": "es",
+    "term": "gafas con inteligencia artificial",
+    "origen": "igo-2026-10-29",
+    "intencionHipotesis": "commercial",
+    "prestacion": "ia",
+    "nota": "Prestación no confirmada"
+  },
+  {
+    "area": "camara",
+    "lang": "es",
+    "term": "gafas deportivas con IA",
+    "origen": "igo-2026-10-29",
+    "intencionHipotesis": "commercial",
+    "prestacion": "ia",
+    "nota": "Prestación no confirmada"
+  },
+  {
+    "area": "camara",
+    "lang": "es",
+    "term": "gafas de ciclismo con audio",
+    "origen": "igo-2026-10-29",
+    "intencionHipotesis": "commercial",
+    "prestacion": "audio",
+    "nota": "Prestación no confirmada"
+  },
+  {
+    "area": "camara",
+    "lang": "es",
+    "term": "gafas deportivas Bluetooth",
+    "origen": "igo-2026-10-29",
+    "intencionHipotesis": "commercial",
+    "prestacion": "audio",
+    "nota": "Prestación no confirmada"
+  },
+  {
+    "area": "camara",
+    "lang": "en",
+    "term": "smart glasses with camera",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "camara",
+    "nota": "Unconfirmed feature"
+  },
+  {
+    "area": "camara",
+    "lang": "en",
+    "term": "audio smart glasses",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "audio",
+    "nota": "Unconfirmed feature"
+  },
+  {
+    "area": "camara",
+    "lang": "en",
+    "term": "bluetooth glasses",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "audio",
+    "nota": "Unconfirmed feature"
+  },
+  {
+    "area": "camara",
+    "lang": "en",
+    "term": "smart glasses voice assistant",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "informational",
+    "prestacion": "ia",
+    "nota": "Unconfirmed feature"
+  },
+  {
+    "area": "camara",
+    "lang": "en",
+    "term": "AI smart glasses",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "ia",
+    "nota": "Unconfirmed feature"
+  },
+  {
+    "area": "camara",
+    "lang": "en",
+    "term": "AI sports glasses",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "ia",
+    "nota": "Unconfirmed feature"
+  },
+  {
+    "area": "camara",
+    "lang": "en",
+    "term": "cycling glasses with audio",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "audio",
+    "nota": "Unconfirmed feature"
+  },
+  {
+    "area": "camara",
+    "lang": "fr",
+    "term": "lunettes avec caméra",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "camara",
+    "nota": "Prestation non confirmée"
+  },
+  {
+    "area": "camara",
+    "lang": "fr",
+    "term": "lunettes audio",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "audio",
+    "nota": "Prestation non confirmée"
+  },
+  {
+    "area": "camara",
+    "lang": "fr",
+    "term": "lunettes Bluetooth",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "audio",
+    "nota": "Prestation non confirmée"
+  },
+  {
+    "area": "camara",
+    "lang": "fr",
+    "term": "lunettes avec assistant vocal",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "informational",
+    "prestacion": "ia",
+    "nota": "Prestation non confirmée"
+  },
+  {
+    "area": "camara",
+    "lang": "fr",
+    "term": "lunettes avec intelligence artificielle",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "ia",
+    "nota": "Prestation non confirmée"
+  },
+  {
+    "area": "camara",
+    "lang": "fr",
+    "term": "lunettes de sport avec IA",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "ia",
+    "nota": "Prestation non confirmée"
+  },
+  {
+    "area": "camara",
+    "lang": "fr",
+    "term": "lunettes de cyclisme avec audio",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "audio",
+    "nota": "Prestation non confirmée"
+  },
+  {
+    "area": "ring",
+    "lang": "es",
+    "term": "anillo inteligente",
+    "origen": "igo-2026-10-29",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "ring",
+    "lang": "es",
+    "term": "anillo inteligente de titanio",
+    "origen": "igo-2026-10-29",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "ring",
+    "lang": "es",
+    "term": "anillo para el bienestar",
+    "origen": "igo-2026-10-29",
+    "intencionHipotesis": "informational",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "ring",
+    "lang": "es",
+    "term": "kit de tallas de anillo",
+    "origen": "igo-2026-10-29",
+    "intencionHipotesis": "transactional",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "ring",
+    "lang": "es",
+    "term": "guía de tallas de anillo inteligente",
+    "origen": "igo-2026-10-29",
+    "intencionHipotesis": "informational",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "ring",
+    "lang": "es",
+    "term": "cómo funcionan los anillos inteligentes",
+    "origen": "igo-2026-10-29",
+    "intencionHipotesis": "informational",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "ring",
+    "lang": "es",
+    "term": "guía de limpieza y mantenimiento de anillo inteligente",
+    "origen": "igo-2026-10-29",
+    "intencionHipotesis": "informational",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "ring",
+    "lang": "es",
+    "term": "anillos inteligentes y accesorios",
+    "origen": "igo-2026-10-29",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "ring",
+    "lang": "es",
+    "term": "anillo inteligente salud",
+    "origen": "igo-2026-10-29",
+    "intencionHipotesis": "informational",
+    "prestacion": "monitor",
+    "nota": "Prestación no confirmada"
+  },
+  {
+    "area": "ring",
+    "lang": "es",
+    "term": "anillo para monitorizar el sueño",
+    "origen": "igo-2026-10-29",
+    "intencionHipotesis": "informational",
+    "prestacion": "monitor",
+    "nota": "Prestación no confirmada"
+  },
+  {
+    "area": "ring",
+    "lang": "es",
+    "term": "anillo con HRV",
+    "origen": "igo-2026-10-29",
+    "intencionHipotesis": "informational",
+    "prestacion": "monitor",
+    "nota": "Prestación no confirmada"
+  },
+  {
+    "area": "ring",
+    "lang": "es",
+    "term": "oura ring",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": "Competidor"
+  },
+  {
+    "area": "ring",
+    "lang": "es",
+    "term": "anillo oura",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": "Competidor"
+  },
+  {
+    "area": "ring",
+    "lang": "es",
+    "term": "ultrahuman ring",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": "Competidor"
+  },
+  {
+    "area": "ring",
+    "lang": "es",
+    "term": "ringconn",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": "Competidor"
+  },
+  {
+    "area": "ring",
+    "lang": "en",
+    "term": "smart ring",
+    "origen": "igo-2026-10-29",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "ring",
+    "lang": "en",
+    "term": "titanium smart ring",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "ring",
+    "lang": "en",
+    "term": "wellness ring",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "informational",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "ring",
+    "lang": "en",
+    "term": "smart ring sizing kit",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "transactional",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "ring",
+    "lang": "en",
+    "term": "how smart rings work",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "informational",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "ring",
+    "lang": "en",
+    "term": "sleep tracking ring",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "informational",
+    "prestacion": "monitor",
+    "nota": "Unconfirmed feature"
+  },
+  {
+    "area": "ring",
+    "lang": "en",
+    "term": "HRV ring",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "informational",
+    "prestacion": "monitor",
+    "nota": "Unconfirmed feature"
+  },
+  {
+    "area": "ring",
+    "lang": "en",
+    "term": "oura ring",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": "Competitor"
+  },
+  {
+    "area": "ring",
+    "lang": "en",
+    "term": "ultrahuman ring",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": "Competitor"
+  },
+  {
+    "area": "ring",
+    "lang": "en",
+    "term": "ringconn",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": "Competitor"
+  },
+  {
+    "area": "ring",
+    "lang": "fr",
+    "term": "bague intelligente",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "ring",
+    "lang": "fr",
+    "term": "bague connectée",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "ring",
+    "lang": "fr",
+    "term": "bague intelligente en titane",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "ring",
+    "lang": "fr",
+    "term": "bague bien-être",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "informational",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "ring",
+    "lang": "fr",
+    "term": "kit de tailles bague intelligente",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "transactional",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "ring",
+    "lang": "fr",
+    "term": "comment fonctionne une bague intelligente",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "informational",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "ring",
+    "lang": "fr",
+    "term": "bague suivi du sommeil",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "informational",
+    "prestacion": "monitor",
+    "nota": "Prestation non confirmée"
+  },
+  {
+    "area": "ring",
+    "lang": "fr",
+    "term": "bague VFC",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "informational",
+    "prestacion": "monitor",
+    "nota": "Prestation non confirmée"
+  },
+  {
+    "area": "ring",
+    "lang": "fr",
+    "term": "bague oura",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": "Concurrent"
+  },
+  {
+    "area": "ring",
+    "lang": "fr",
+    "term": "oura ring",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": "Concurrent"
+  },
+  {
+    "area": "ring",
+    "lang": "fr",
+    "term": "ultrahuman ring",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": "Concurrent"
+  },
+  {
+    "area": "band",
+    "lang": "es",
+    "term": "pulsera inteligente",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "band",
+    "lang": "es",
+    "term": "pulsera de actividad",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "band",
+    "lang": "es",
+    "term": "smartband",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "band",
+    "lang": "es",
+    "term": "pulsera de bienestar",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "informational",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "band",
+    "lang": "es",
+    "term": "whoop pulsera",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": "Competidor"
+  },
+  {
+    "area": "band",
+    "lang": "en",
+    "term": "smart band",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "band",
+    "lang": "en",
+    "term": "fitness tracker band",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "band",
+    "lang": "en",
+    "term": "smart bracelet",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "band",
+    "lang": "en",
+    "term": "wellness band",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "informational",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "band",
+    "lang": "en",
+    "term": "whoop band",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": "Competitor"
+  },
+  {
+    "area": "band",
+    "lang": "fr",
+    "term": "bracelet intelligent",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "band",
+    "lang": "fr",
+    "term": "bracelet connecté",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "band",
+    "lang": "fr",
+    "term": "bracelet d'activité",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "commercial",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "band",
+    "lang": "fr",
+    "term": "bracelet bien-être",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "informational",
+    "prestacion": "",
+    "nota": ""
+  },
+  {
+    "area": "band",
+    "lang": "fr",
+    "term": "bracelet whoop",
+    "origen": "candidata-monad",
+    "intencionHipotesis": "navigational",
+    "prestacion": "",
+    "nota": "Concurrent"
+  }
+]

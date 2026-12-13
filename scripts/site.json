@@ -1,9 +1,13 @@
 {
   "siteUrl": "https://wearmonad.com",
+  "account": "social@wearmonad.com",
   "analytics": {
     "enabled": false,
-    "gtmId": "GTM-N656B4XV",
+    "provider": "gtm",
+    "gtmId": "GTM-W5DJVRVL",
     "ga4Id": "G-RR0S2QTXYE",
+    "ga4PropertyId": "566159681",
+    "ga4StreamId": "16435696764",
     "domain": "https://wearmonad.com",
     "adsEnabled": false,
     "socialEnabled": false,
@@ -27,12 +31,12 @@
       },
       "products": {
         "provisional": false,
-        "index": true,
+        "index": false,
         "follow": true
       },
       "sale": {
         "provisional": false,
-        "index": true,
+        "index": false,
         "follow": true
       },
       "science": {

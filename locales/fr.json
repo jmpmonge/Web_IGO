@@ -34,8 +34,8 @@
   },
   "home": {
     "meta": {
-      "title": "MONAD — Lunettes, bracelet et bague",
-      "description": "MONAD présente des lunettes intelligentes casual et sport, un bracelet et une bague. Découvrez la collection et demandez l'avis de lancement."
+      "title": "MONAD — Lunettes connectées, bracelet et bague",
+      "description": "MONAD présente des lunettes connectées casual et sport, un bracelet et une bague. Découvrez la collection et demandez l'avis de lancement."
     },
     "hero": {
       "alt": "Personne avec des lunettes intelligentes et une bague, face à une ville côtière au coucher du soleil",
@@ -531,8 +531,8 @@
   },
   "vision": {
     "meta": {
-      "title": "Lunettes MONAD, casual et sport",
-      "description": "Lunettes intelligentes MONAD : une ligne casual pour la journée et une ligne sport. La vente n'est pas ouverte."
+      "title": "Lunettes connectées MONAD — Casual et sport",
+      "description": "Découvrez les lunettes connectées MONAD. Deux collections, casual et sport, conçues pour vous accompagner au quotidien. Prochainement."
     },
     "lead": "Vision",
     "h1": "Une nouvelle façon\nde voir",
@@ -757,7 +757,7 @@
   "support": {
     "meta": {
       "title": "Contacter MONAD par courriel ici",
-      "description": "Envoyez une question sur l’anneau MONAD. Une personne la relit avant qu’une réponse apparaisse ici."
+      "description": "Écrivez à MONAD. L’information, le support, la confidentialité et le commercial ont chacun leur adresse."
     },
     "kicker": "Assistance",
     "title": "Service et assistance",

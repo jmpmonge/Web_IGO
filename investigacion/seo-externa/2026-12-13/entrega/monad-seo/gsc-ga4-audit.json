@@ -1,0 +1,672 @@
+{
+  "project": "MONAD",
+  "domain": "wearmonad.com",
+  "generatedAt": "2026-12-13T00:02:12+01:00",
+  "timezone": "Europe/Madrid",
+  "language": "es",
+  "restricciones": "Solo lectura. No se enviaron/borraron sitemaps, no se solicitó indexación, no se añadieron/eliminaron sitios, no se cambiaron usuarios, privacidad, señales, retención ni vínculos, no se crearon propiedades ni flujos.",
+  "cambiosRealizados": [],
+  "herramientasUsadas": [
+    "search-console: list_sites,get_site,list_sitemaps,query_search_analytics,inspect_url",
+    "analytics: list_account_summaries,get_config(account,property,data_stream,data_retention,data_sharing,key_event,custom_dimension,custom_metric,google_ads_link,firebase_link),search_change_history,run_access_report,run_report,run_realtime_report,list_annotations"
+  ],
+  "resumen": {
+    "sorpresas": [
+      "La home ya es rastreada por Googlebot (último rastreo 2026-12-12 23:30 Madrid) y devuelve noindex: correcto, pero el sitio está accesible públicamente.",
+      "Canonical declarada /en/ ≠ canonical de Google /.",
+      "Propiedad GA4 llamada monad-8d217; configurada con jmpmonge@gmail.com, no social@wearmonad.com.",
+      "Compartición de datos con Google/otros activa por defecto en la cuenta GA4.",
+      "Dimensiones personalizadas mencionan amazon_click y tryon_interaction, fuera del catálogo del brief.",
+      "No hay herramienta en el conector para vínculo GA4↔Search Console: queda para la UI."
+    ]
+  },
+  "items": [
+    {
+      "id": "gsc-propiedad",
+      "area": "GSC",
+      "status": "verificado",
+      "result": {
+        "siteUrl": "sc-domain:wearmonad.com",
+        "permissionLevel": "siteOwner",
+        "propiedadesVisibles": 1
+      },
+      "evidence": "list_sites; get_site",
+      "checkedAt": "2026-12-13T00:02:12+01:00",
+      "nota": "Única propiedad visible. La cuenta Google conectada no se muestra en la API; no se puede afirmar que sea social@wearmonad.com."
+    },
+    {
+      "id": "gsc-cuenta-conectada",
+      "area": "GSC",
+      "status": "pendiente",
+      "result": "no comprobable con las herramientas disponibles",
+      "evidence": "list_sites (no devuelve email)",
+      "checkedAt": "2026-12-13T00:02:12+01:00",
+      "requiere": "UI de Search Console > Ajustes > Usuarios y permisos, o selector de cuenta en el navegador"
+    },
+    {
+      "id": "gsc-verificacion-dns",
+      "area": "GSC",
+      "status": "verificado",
+      "result": {
+        "inferido": "La propiedad de dominio aparece con siteOwner; la API solo la lista si la verificación está vigente",
+        "limite": "No se ve el token TXT ni la fecha de verificación"
+      },
+      "evidence": "list_sites; get_site",
+      "checkedAt": "2026-12-13T00:02:12+01:00"
+    },
+    {
+      "0": "S",
+      "1": "i",
+      "2": "n",
+      "3": " ",
+      "4": "s",
+      "5": "i",
+      "6": "t",
+      "7": "e",
+      "8": "m",
+      "9": "a",
+      "10": "p",
+      "11": "s",
+      "12": " ",
+      "13": "p",
+      "14": "r",
+      "15": "e",
+      "16": "v",
+      "17": "i",
+      "18": "o",
+      "19": "s",
+      "20": ".",
+      "21": " ",
+      "22": "N",
+      "23": "o",
+      "24": " ",
+      "25": "s",
+      "26": "e",
+      "27": " ",
+      "28": "e",
+      "29": "n",
+      "30": "v",
+      "31": "i",
+      "32": "ó",
+      "33": " ",
+      "34": "n",
+      "35": "i",
+      "36": " ",
+      "37": "b",
+      "38": "o",
+      "39": "r",
+      "40": "r",
+      "41": "ó",
+      "42": " ",
+      "43": "n",
+      "44": "i",
+      "45": "n",
+      "46": "g",
+      "47": "u",
+      "48": "n",
+      "49": "o",
+      "50": ".",
+      "id": "gsc-sitemaps",
+      "area": "GSC",
+      "status": "verificado",
+      "result": {
+        "sitemapsEnviados": 0,
+        "respuesta": {}
+      },
+      "evidence": "list_sitemaps",
+      "checkedAt": "2026-12-13T00:02:12+01:00"
+    },
+    {
+      "0": "S",
+      "1": "i",
+      "2": "n",
+      "3": " ",
+      "4": "i",
+      "5": "m",
+      "6": "p",
+      "7": "r",
+      "8": "e",
+      "9": "s",
+      "10": "i",
+      "11": "o",
+      "12": "n",
+      "13": "e",
+      "14": "s",
+      "15": " ",
+      "16": "n",
+      "17": "i",
+      "18": " ",
+      "19": "p",
+      "20": "á",
+      "21": "g",
+      "22": "i",
+      "23": "n",
+      "24": "a",
+      "25": "s",
+      "26": " ",
+      "27": "e",
+      "28": "n",
+      "29": " ",
+      "30": "t",
+      "31": "o",
+      "32": "d",
+      "33": "o",
+      "34": " ",
+      "35": "e",
+      "36": "l",
+      "37": " ",
+      "38": "p",
+      "39": "e",
+      "40": "r",
+      "41": "i",
+      "42": "o",
+      "43": "d",
+      "44": "o",
+      "45": " ",
+      "46": "d",
+      "47": "i",
+      "48": "s",
+      "49": "p",
+      "50": "o",
+      "51": "n",
+      "52": "i",
+      "53": "b",
+      "54": "l",
+      "55": "e",
+      "56": " ",
+      "57": "(",
+      "58": "≈",
+      "59": "1",
+      "60": "6",
+      "61": " ",
+      "62": "m",
+      "63": "e",
+      "64": "s",
+      "65": "e",
+      "66": "s",
+      "67": ")",
+      "68": ".",
+      "id": "gsc-rendimiento",
+      "area": "GSC",
+      "status": "verificado",
+      "result": {
+        "periodo": "2025-08-01..2026-12-13 (dataState=all)",
+        "clicks": 0,
+        "impresiones": 0,
+        "ctr": 0,
+        "posicion": 0,
+        "filasPorPagina": 0
+      },
+      "evidence": "query_search_analytics (total y dimensión page)",
+      "checkedAt": "2026-12-13T00:02:12+01:00"
+    },
+    {
+      "id": "gsc-inspeccion-home",
+      "area": "GSC",
+      "status": "verificado",
+      "result": {
+        "url": "https://wearmonad.com/",
+        "veredicto": "NEUTRAL",
+        "cobertura": "Excluded by ‘noindex’ tag",
+        "estadoIndexacion": "BLOCKED_BY_META_TAG",
+        "robotsTxt": "ALLOWED",
+        "pageFetchState": "SUCCESSFUL",
+        "ultimoRastreo": "2026-12-12T22:30:17Z (= 2026-12-12 23:30 Europe/Madrid)",
+        "canonicalGoogle": "https://wearmonad.com/",
+        "canonicalDeclarada": "https://wearmonad.com/en/",
+        "rastreadoComo": "MOBILE",
+        "usabilidadMovil": "VERDICT_UNSPECIFIED"
+      },
+      "evidence": "inspect_url (solo lectura)",
+      "checkedAt": "2026-12-13T00:02:12+01:00",
+      "hallazgos": [
+        "La home es pública y Googlebot ya la rastrea, pese a que no se ha desplegado en esta sesión: la web está accesible.",
+        "noindex activo: coherente con indexación desactivada.",
+        "Canonical declarada (/en/) distinta de la elegida por Google (/): revisar cuando se lance (home sin idioma vs /en/, hreflang y redirección)."
+      ]
+    },
+    {
+      "id": "gsc-no-api",
+      "area": "GSC",
+      "status": "pendiente",
+      "result": {
+        "usuarios": "no comprobable con las herramientas disponibles",
+        "accionesManuales": "no comprobable con las herramientas disponibles",
+        "problemasSeguridad": "no comprobable con las herramientas disponibles",
+        "asociaciones": "no comprobable con las herramientas disponibles",
+        "mensajes": "no comprobable con las herramientas disponibles",
+        "ajustesPropiedad": "no comprobable con las herramientas disponibles"
+      },
+      "evidence": "ninguna (la API no los expone)",
+      "checkedAt": "2026-12-13T00:02:12+01:00",
+      "requiere": "Navegador con sesión en Search Console: Ajustes > Usuarios y permisos; Seguridad y acciones manuales; Ajustes > Asociaciones; Indexación > Páginas"
+    },
+    {
+      "id": "ga4-cuenta",
+      "area": "GA4",
+      "status": "verificado",
+      "result": {
+        "account": "accounts/417659653",
+        "displayName": "Monad",
+        "regionCode": "ES",
+        "createTime": "2026-11-28T14:02:35Z"
+      },
+      "evidence": "list_account_summaries; get_config(account)",
+      "checkedAt": "2026-12-13T00:02:12+01:00",
+      "nota": "El usuario conectado ve otras 2 cuentas ajenas (Momento Psicoanalisis, Atención psicoanalítica), sin relación con MONAD; no se tocaron."
+    },
+    {
+      "id": "ga4-propiedad",
+      "area": "GA4",
+      "status": "verificado",
+      "result": {
+        "property": "properties/566159681",
+        "displayName": "monad-8d217",
+        "timeZone": "Europe/Madrid",
+        "currencyCode": "EUR",
+        "serviceLevel": "GOOGLE_ANALYTICS_STANDARD",
+        "propertyType": "PROPERTY_TYPE_ORDINARY",
+        "createTime": "2026-11-28T14:02:38Z",
+        "updateTime": "2026-11-28T16:34:05Z",
+        "canEdit": true
+      },
+      "evidence": "get_config(property); list_account_summaries",
+      "checkedAt": "2026-12-13T00:02:12+01:00",
+      "hallazgos": [
+        "El nombre de la propiedad es 'monad-8d217' (nombre técnico de Firebase), no 'MONAD'. Cosmético; renombrar sería un cambio (no hecho)."
+      ]
+    },
+    {
+      "0": "C",
+      "1": "o",
+      "2": "i",
+      "3": "n",
+      "4": "c",
+      "5": "i",
+      "6": "d",
+      "7": "e",
+      "8": " ",
+      "9": "c",
+      "10": "o",
+      "11": "n",
+      "12": " ",
+      "13": "l",
+      "14": "o",
+      "15": "s",
+      "16": " ",
+      "17": "i",
+      "18": "d",
+      "19": "e",
+      "20": "n",
+      "21": "t",
+      "22": "i",
+      "23": "f",
+      "24": "i",
+      "25": "c",
+      "26": "a",
+      "27": "d",
+      "28": "o",
+      "29": "r",
+      "30": "e",
+      "31": "s",
+      "32": " ",
+      "33": "o",
+      "34": "f",
+      "35": "i",
+      "36": "c",
+      "37": "i",
+      "38": "a",
+      "39": "l",
+      "40": "e",
+      "41": "s",
+      "42": ".",
+      "id": "ga4-flujo-web",
+      "area": "GA4",
+      "status": "verificado",
+      "result": {
+        "stream": "properties/566159681/dataStreams/16435696764",
+        "displayName": "Monad web",
+        "type": "WEB_DATA_STREAM",
+        "measurementId": "G-RR0S2QTXYE",
+        "defaultUri": "https://wearmonad.com",
+        "createTime": "2026-11-28T16:14:19Z",
+        "flujosTotales": 1
+      },
+      "evidence": "get_config(data_stream)",
+      "checkedAt": "2026-12-13T00:02:12+01:00"
+    },
+    {
+      "id": "ga4-medicion-mejorada",
+      "area": "GA4",
+      "status": "pendiente",
+      "result": "no comprobable con las herramientas disponibles",
+      "evidence": "get_config no expone enhancedMeasurementSettings",
+      "checkedAt": "2026-12-13T00:02:12+01:00",
+      "requiere": "UI de GA4 > Administrador > Flujos de datos > Monad web > Medición mejorada (o API Admin enhancedMeasurementSettings con otro cliente)"
+    },
+    {
+      "id": "ga4-retencion",
+      "area": "GA4",
+      "status": "verificado",
+      "result": {
+        "eventDataRetention": "FOURTEEN_MONTHS",
+        "userDataRetention": "FOURTEEN_MONTHS"
+      },
+      "evidence": "get_config(data_retention_settings); search_change_history",
+      "checkedAt": "2026-12-13T00:02:12+01:00",
+      "nota": "Cambiado de 2 a 14 meses el 2026-11-28 17:36 (Madrid) por jmpmonge@gmail.com. No modificado ahora."
+    },
+    {
+      "id": "ga4-intercambio-datos",
+      "area": "GA4",
+      "status": "verificado",
+      "result": {
+        "sharingWithGoogleSupportEnabled": true,
+        "sharingWithGoogleAssignedSalesEnabled": true,
+        "sharingWithOthersEnabled": true
+      },
+      "evidence": "get_config(data_sharing_settings)",
+      "checkedAt": "2026-12-13T00:02:12+01:00",
+      "hallazgos": [
+        "Los tres ajustes de compartición de datos están activos (valores por defecto de GA4). Para una marca con prioridad en privacidad conviene revisarlos; NO se modificaron. Requiere decisión del usuario."
+      ]
+    },
+    {
+      "id": "ga4-senales-google",
+      "area": "GA4",
+      "status": "pendiente",
+      "result": "no comprobable con las herramientas disponibles",
+      "evidence": "el conector no expone googleSignalsSettings",
+      "checkedAt": "2026-12-13T00:02:12+01:00",
+      "requiere": "UI: Administrador > Configuración de la propiedad > Recogida de datos (Señales de Google, personalización de anuncios)"
+    },
+    {
+      "id": "ga4-eventos-clave",
+      "area": "GA4",
+      "status": "verificado",
+      "result": {
+        "keyEvents": [
+          {
+            "eventName": "purchase",
+            "countingMethod": "ONCE_PER_EVENT",
+            "createTime": "2026-11-28T16:14:19Z",
+            "origen": "creado por defecto con el flujo"
+          },
+          {
+            "eventName": "generate_lead",
+            "countingMethod": "ONCE_PER_EVENT",
+            "custom": true,
+            "createTime": "2026-11-28T16:36:06Z"
+          }
+        ]
+      },
+      "evidence": "get_config(key_event)",
+      "checkedAt": "2026-12-13T00:02:12+01:00",
+      "nota": "purchase es de e-commerce futuro; está marcado clave por defecto (inofensivo mientras no se envíe)."
+    },
+    {
+      "id": "ga4-dimensiones-personalizadas",
+      "area": "GA4",
+      "status": "verificado",
+      "result": {
+        "total": 6,
+        "todasAmbito": "EVENT",
+        "lista": [
+          "language_to (Idioma destino)",
+          "page_language (Idioma de página)",
+          "action (Acción del probador)",
+          "model (Modelo probado)",
+          "item_id (ID de producto evento)",
+          "product_concept (Concepto de producto)"
+        ]
+      },
+      "evidence": "get_config(custom_dimension)",
+      "checkedAt": "2026-12-13T00:02:12+01:00",
+      "hallazgos": [
+        "Descripciones aluden a eventos amazon_click y tryon_interaction (probador virtual) que no figuran en el catálogo de eventos del brief; confirmar con Cursor que se enviarán y que no contienen datos personales.",
+        "Faltan dimensiones para eventos del catálogo como product_video_* / product_interest si se parametrizan."
+      ]
+    },
+    {
+      "id": "ga4-metricas-personalizadas",
+      "area": "GA4",
+      "status": "verificado",
+      "result": {
+        "total": 0
+      },
+      "evidence": "get_config(custom_metric)",
+      "checkedAt": "2026-12-13T00:02:12+01:00"
+    },
+    {
+      "0": "S",
+      "1": "i",
+      "2": "n",
+      "3": " ",
+      "4": "e",
+      "5": "n",
+      "6": "l",
+      "7": "a",
+      "8": "c",
+      "9": "e",
+      "10": "s",
+      "11": " ",
+      "12": "c",
+      "13": "o",
+      "14": "n",
+      "15": " ",
+      "16": "G",
+      "17": "o",
+      "18": "o",
+      "19": "g",
+      "20": "l",
+      "21": "e",
+      "22": " ",
+      "23": "A",
+      "24": "d",
+      "25": "s",
+      "26": ".",
+      "id": "ga4-enlaces-google-ads",
+      "area": "GA4",
+      "status": "verificado",
+      "result": {
+        "total": 0
+      },
+      "evidence": "get_config(google_ads_link)",
+      "checkedAt": "2026-12-13T00:02:12+01:00"
+    },
+    {
+      "id": "ga4-enlaces-firebase",
+      "area": "GA4",
+      "status": "verificado",
+      "result": {
+        "total": 1,
+        "firebaseLink": "properties/566159681/firebaseLinks/16435046989",
+        "project": "projects/14162899956",
+        "createTime": "2026-11-28T14:02:39Z",
+        "nota": "Es el número de proyecto; que corresponda a monad-8d217 no se ha verificado (se infiere del nombre de la propiedad)."
+      },
+      "evidence": "get_config(firebase_link)",
+      "checkedAt": "2026-12-13T00:02:12+01:00"
+    },
+    {
+      "id": "ga4-enlace-search-console",
+      "area": "GA4",
+      "status": "pendiente",
+      "result": {
+        "existe": "no comprobable con las herramientas disponibles",
+        "disponibilidadHerramienta": "NO: el conector no ofrece lectura ni creación de vínculos con Search Console (resources de get_config/update_config no incluyen search_ads/search_console_link). No se creó nada."
+      },
+      "evidence": "definiciones de get_config / update_config",
+      "checkedAt": "2026-12-13T00:02:12+01:00",
+      "requiere": "UI GA4: Administrador > Vínculos de productos > Search Console. Gratuito en GA4 (confirmado por el usuario por separado antes de crear)."
+    },
+    {
+      "id": "ga4-otros-vinculos",
+      "area": "GA4",
+      "status": "pendiente",
+      "result": {
+        "bigQuery": "no comprobable con las herramientas disponibles",
+        "searchAds360": "no comprobable con las herramientas disponibles",
+        "merchantCenter": "no comprobable con las herramientas disponibles",
+        "displayVideo360": "no comprobable con las herramientas disponibles"
+      },
+      "evidence": "no expuesto por el conector",
+      "checkedAt": "2026-12-13T00:02:12+01:00",
+      "requiere": "UI GA4 > Vínculos de productos"
+    },
+    {
+      "id": "ga4-accesos",
+      "area": "GA4",
+      "status": "pendiente",
+      "result": {
+        "accessBindings": "no comprobable con las herramientas disponibles",
+        "runAccessReport": "rechazado (400): solo disponible en Analytics 360"
+      },
+      "evidence": "run_access_report (error 400)",
+      "checkedAt": "2026-12-13T00:02:12+01:00",
+      "requiere": "UI GA4 > Administrador > Gestión de acceso a la cuenta/propiedad"
+    },
+    {
+      "id": "ga4-filtros-trafico-interno",
+      "area": "GA4",
+      "status": "pendiente",
+      "result": "no comprobable con las herramientas disponibles",
+      "evidence": "no expuesto",
+      "checkedAt": "2026-12-13T00:02:12+01:00",
+      "requiere": "UI GA4 > Flujos de datos > Configurar ajustes de etiqueta > Definir tráfico interno / Filtros de datos"
+    },
+    {
+      "id": "ga4-historial-cambios",
+      "area": "GA4",
+      "status": "verificado",
+      "result": {
+        "eventos": 7,
+        "primero": "2026-11-28T14:02:39Z",
+        "ultimo": "2026-11-28T16:36:06Z",
+        "actor": "jmpmonge@gmail.com (todos los cambios por usuario)",
+        "cambiosClave": [
+          "Creación propiedad + Firebase link",
+          "Creación flujo web y key event purchase",
+          "Zona horaria Etc/GMT-1 → Europe/Madrid y moneda USD → EUR",
+          "Retención de eventos 2 → 14 meses",
+          "Key event generate_lead"
+        ]
+      },
+      "evidence": "search_change_history",
+      "checkedAt": "2026-12-13T00:02:12+01:00",
+      "hallazgos": [
+        "Toda la configuración se hizo con jmpmonge@gmail.com (cuenta personal), no con social@wearmonad.com; el brief pide usar la cuenta oficial. Revisar propiedad/acceso de social@ en la UI."
+      ]
+    },
+    {
+      "id": "ga4-anotaciones",
+      "area": "GA4",
+      "status": "verificado",
+      "result": {
+        "total": 0
+      },
+      "evidence": "list_annotations",
+      "checkedAt": "2026-12-13T00:02:12+01:00"
+    },
+    {
+      "0": "S",
+      "1": "i",
+      "2": "n",
+      "3": " ",
+      "4": "d",
+      "5": "a",
+      "6": "t",
+      "7": "o",
+      "8": "s",
+      "9": " ",
+      "10": "e",
+      "11": "n",
+      "12": "t",
+      "13": "r",
+      "14": "a",
+      "15": "n",
+      "16": "t",
+      "17": "e",
+      "18": "s",
+      "19": ":",
+      "20": " ",
+      "21": "c",
+      "22": "o",
+      "23": "h",
+      "24": "e",
+      "25": "r",
+      "26": "e",
+      "27": "n",
+      "28": "t",
+      "29": "e",
+      "30": " ",
+      "31": "c",
+      "32": "o",
+      "33": "n",
+      "34": " ",
+      "35": "a",
+      "36": "n",
+      "37": "a",
+      "38": "l",
+      "39": "y",
+      "40": "t",
+      "41": "i",
+      "42": "c",
+      "43": "s",
+      "44": ".",
+      "45": "e",
+      "46": "n",
+      "47": "a",
+      "48": "b",
+      "49": "l",
+      "50": "e",
+      "51": "d",
+      "52": "=",
+      "53": "f",
+      "54": "a",
+      "55": "l",
+      "56": "s",
+      "57": "e",
+      "58": ".",
+      "id": "ga4-datos-28d",
+      "area": "GA4",
+      "status": "verificado",
+      "result": {
+        "periodo": "últimos 28 días (hasta ayer)",
+        "sessions": "sin filas",
+        "eventCount": "sin filas",
+        "activeUsers": "sin filas",
+        "eventosPorNombre": "sin filas",
+        "tiempoReal": "sin filas",
+        "cuotaCoreRestante": "199997/200000 tokens día"
+      },
+      "evidence": "run_report (x2); run_realtime_report",
+      "checkedAt": "2026-12-13T00:02:12+01:00"
+    },
+    {
+      "id": "ga4-consent-privacidad-ui",
+      "area": "GA4",
+      "status": "pendiente",
+      "result": {
+        "señalesGoogle": "no comprobable con las herramientas disponibles",
+        "personalizacionAnuncios": "no comprobable con las herramientas disponibles",
+        "reconocimientoRecopilacionDatosUsuario": "no comprobable con las herramientas disponibles",
+        "ipAnonymization": "no comprobable con las herramientas disponibles"
+      },
+      "evidence": "no expuesto",
+      "checkedAt": "2026-12-13T00:02:12+01:00",
+      "requiere": "UI GA4"
+    },
+    {
+      "id": "ga4-api-access",
+      "area": "GA4",
+      "status": "pendiente",
+      "result": {
+        "apisHabilitadasEnProyectoGCP": "no comprobable con las herramientas disponibles"
+      },
+      "evidence": "no expuesto",
+      "checkedAt": "2026-12-13T00:02:12+01:00",
+      "requiere": "Consola GCP del proyecto elegido (APIs y servicios)"
+    }
+  ]
+}

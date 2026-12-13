@@ -1,4 +1,14 @@
 .DS_Store
+.env
+.env.*
+*credentials*.json
+client_secret*.json
+service-account*.json
+application_default_credentials.json
+*.token.json
+bing-webmaster-api-key
+__pycache__/
+*.pyc
 *.docx
 *.yaml
 *.yml

@@ -1,0 +1,3156 @@
+# batch,marca,geo=ES,time=today 5-y,valores relativos al máximo del lote
+week,monad,gafas monad,anillo monad,pulsera monad,monad criptomoneda,isPartial
+12–18 dic 2021,0,0,0,0,0,False
+19–25 dic 2021,0,0,0,0,0,False
+26 dic 2021 – 1 ene 2022,0,0,0,0,0,False
+2–8 ene 2022,0,0,0,0,0,False
+9–15 ene 2022,0,0,0,0,0,False
+16–22 ene 2022,0,0,0,0,0,False
+23–29 ene 2022,0,0,0,0,0,False
+30 ene – 5 feb 2022,0,0,0,0,0,False
+6–12 feb 2022,0,0,0,0,0,False
+13–19 feb 2022,0,0,0,0,0,False
+20–26 feb 2022,0,0,0,0,0,False
+27 feb – 5 mar 2022,0,0,0,0,0,False
+6–12 mar 2022,0,0,0,0,0,False
+13–19 mar 2022,0,0,0,0,0,False
+20–26 mar 2022,0,0,0,0,0,False
+27 mar – 2 abr 2022,0,0,0,0,0,False
+3–9 abr 2022,0,0,0,0,0,False
+10–16 abr 2022,0,0,0,0,0,False
+17–23 abr 2022,0,0,0,0,0,False
+24–30 abr 2022,0,0,0,0,0,False
+1–7 may 2022,0,0,0,0,0,False
+8–14 may 2022,0,0,0,0,0,False
+15–21 may 2022,0,0,0,0,0,False
+22–28 may 2022,0,0,0,0,0,False
+29 may – 4 jun 2022,0,0,0,0,0,False
+5–11 jun 2022,0,0,0,0,0,False
+12–18 jun 2022,0,0,0,0,0,False
+19–25 jun 2022,0,0,0,0,0,False
+26 jun – 2 jul 2022,0,0,0,0,0,False
+3–9 jul 2022,0,0,0,0,12,False
+10–16 jul 2022,0,0,0,0,0,False
+17–23 jul 2022,0,0,0,0,0,False
+24–30 jul 2022,0,0,0,0,0,False
+31 jul – 6 ago 2022,0,0,0,0,0,False
+7–13 ago 2022,0,0,0,0,0,False
+14–20 ago 2022,0,0,0,0,0,False
+21–27 ago 2022,0,0,0,0,0,False
+28 ago – 3 sept 2022,12,0,0,0,0,False
+4–10 sept 2022,14,0,0,0,0,False
+11–17 sept 2022,0,0,12,0,0,False
+18–24 sept 2022,0,0,0,0,0,False
+25 sept – 1 oct 2022,0,0,0,0,0,False
+2–8 oct 2022,0,0,0,0,0,False
+9–15 oct 2022,0,0,0,0,0,False
+16–22 oct 2022,0,0,0,0,0,False
+23–29 oct 2022,0,0,0,0,0,False
+30 oct – 5 nov 2022,0,0,0,0,0,False
+6–12 nov 2022,0,0,0,0,0,False
+13–19 nov 2022,0,0,0,0,0,False
+20–26 nov 2022,0,0,0,0,0,False
+27 nov – 3 dic 2022,0,0,0,0,0,False
+4–10 dic 2022,0,0,0,0,0,False
+11–17 dic 2022,0,0,0,0,0,False
+18–24 dic 2022,0,0,0,0,0,False
+25–31 dic 2022,0,0,0,0,0,False
+1–7 ene 2023,0,0,0,0,0,False
+8–14 ene 2023,0,0,0,0,0,False
+15–21 ene 2023,0,0,0,0,0,False
+22–28 ene 2023,0,0,0,0,0,False
+29 ene – 4 feb 2023,0,0,0,0,0,False
+5–11 feb 2023,0,0,0,0,0,False
+12–18 feb 2023,0,0,0,0,0,False
+19–25 feb 2023,0,0,0,0,0,False
+26 feb – 4 mar 2023,0,0,0,0,0,False
+5–11 mar 2023,0,0,0,0,0,False
+12–18 mar 2023,0,0,0,0,0,False
+19–25 mar 2023,0,0,0,0,0,False
+26 mar – 1 abr 2023,0,0,0,0,0,False
+2–8 abr 2023,0,0,0,0,0,False
+9–15 abr 2023,0,0,0,0,0,False
+16–22 abr 2023,0,0,0,0,0,False
+23–29 abr 2023,0,0,0,0,0,False
+30 abr – 6 may 2023,0,0,0,0,0,False
+7–13 may 2023,0,0,0,0,0,False
+14–20 may 2023,0,0,0,0,0,False
+21–27 may 2023,0,0,0,0,0,False
+28 may – 3 jun 2023,0,0,0,0,0,False
+4–10 jun 2023,0,0,0,0,0,False
+11–17 jun 2023,0,0,0,0,0,False
+18–24 jun 2023,0,0,0,0,0,False
+25 jun – 1 jul 2023,0,0,0,0,0,False
+2–8 jul 2023,0,0,0,0,0,False
+9–15 jul 2023,0,0,0,0,0,False
+16–22 jul 2023,0,0,0,0,0,False
+23–29 jul 2023,0,0,0,0,0,False
+30 jul – 5 ago 2023,0,0,0,0,0,False
+6–12 ago 2023,0,0,0,0,0,False
+13–19 ago 2023,0,0,0,0,0,False
+20–26 ago 2023,0,0,0,0,0,False
+27 ago – 2 sept 2023,0,0,0,0,0,False
+3–9 sept 2023,0,0,0,0,0,False
+10–16 sept 2023,0,0,0,0,0,False
+17–23 sept 2023,0,0,0,0,0,False
+24–30 sept 2023,0,0,0,0,0,False
+1–7 oct 2023,0,0,0,0,0,False
+8–14 oct 2023,14,0,0,0,0,False
+15–21 oct 2023,0,0,0,0,0,False
+22–28 oct 2023,0,0,0,0,0,False
+29 oct – 4 nov 2023,0,0,0,0,0,False
+5–11 nov 2023,0,0,0,0,0,False
+12–18 nov 2023,0,0,0,0,0,False
+19–25 nov 2023,0,0,0,0,0,False
+26 nov – 2 dic 2023,0,0,0,0,0,False
+3–9 dic 2023,13,0,0,0,0,False
+10–16 dic 2023,12,0,0,0,0,False
+17–23 dic 2023,15,0,0,0,0,False
+24–30 dic 2023,0,0,0,0,0,False
+31 dic 2023 – 6 ene 2024,0,0,0,0,0,False
+7–13 ene 2024,17,0,0,0,0,False
+14–20 ene 2024,0,0,0,0,0,False
+21–27 ene 2024,0,0,0,0,0,False
+28 ene – 3 feb 2024,0,0,0,0,0,False
+4–10 feb 2024,0,0,0,19,0,False
+11–17 feb 2024,17,0,0,0,0,False
+18–24 feb 2024,21,0,0,0,0,False
+25 feb – 2 mar 2024,15,0,0,0,0,False
+3–9 mar 2024,0,0,0,0,0,False
+10–16 mar 2024,0,0,0,0,0,False
+17–23 mar 2024,19,0,0,0,0,False
+24–30 mar 2024,18,0,0,0,0,False
+31 mar – 6 abr 2024,18,0,0,0,0,False
+7–13 abr 2024,28,0,0,0,0,False
+14–20 abr 2024,18,0,0,0,0,False
+21–27 abr 2024,0,0,0,0,0,False
+28 abr – 4 may 2024,0,0,0,0,0,False
+5–11 may 2024,0,0,0,0,0,False
+12–18 may 2024,0,0,0,0,0,False
+19–25 may 2024,0,0,0,0,0,False
+26 may – 1 jun 2024,0,0,0,0,0,False
+2–8 jun 2024,0,0,0,0,0,False
+9–15 jun 2024,0,0,0,0,0,False
+16–22 jun 2024,0,0,0,0,0,False
+23–29 jun 2024,0,0,0,0,0,False
+30 jun – 6 jul 2024,0,0,0,0,0,False
+7–13 jul 2024,0,0,0,0,0,False
+14–20 jul 2024,0,0,0,0,0,False
+21–27 jul 2024,0,0,0,0,0,False
+28 jul – 3 ago 2024,0,0,0,0,0,False
+4–10 ago 2024,0,0,0,0,0,False
+11–17 ago 2024,0,0,0,0,0,False
+18–24 ago 2024,0,0,0,0,0,False
+25–31 ago 2024,0,0,0,0,0,False
+1–7 sept 2024,0,0,0,0,0,False
+8–14 sept 2024,0,0,0,0,0,False
+15–21 sept 2024,0,0,0,0,0,False
+22–28 sept 2024,0,0,0,0,0,False
+29 sept – 5 oct 2024,0,0,0,0,0,False
+6–12 oct 2024,0,0,0,0,0,False
+13–19 oct 2024,0,0,0,0,0,False
+20–26 oct 2024,0,0,0,0,0,False
+27 oct – 2 nov 2024,0,0,0,0,0,False
+3–9 nov 2024,0,0,0,0,0,False
+10–16 nov 2024,0,0,0,0,0,False
+17–23 nov 2024,0,0,0,0,0,False
+24–30 nov 2024,0,0,0,0,0,False
+1–7 dic 2024,0,0,0,0,0,False
+8–14 dic 2024,0,0,0,0,0,False
+15–21 dic 2024,0,0,0,0,0,False
+22–28 dic 2024,0,0,0,0,0,False
+29 dic 2024 – 4 ene 2025,0,0,0,0,0,False
+5–11 ene 2025,0,0,0,0,0,False
+12–18 ene 2025,0,0,0,0,0,False
+19–25 ene 2025,19,0,0,0,0,False
+26 ene – 1 feb 2025,0,0,0,0,0,False
+2–8 feb 2025,0,0,0,0,0,False
+9–15 feb 2025,0,0,0,0,0,False
+16–22 feb 2025,15,0,0,0,0,False
+23 feb – 1 mar 2025,41,0,0,0,0,False
+2–8 mar 2025,0,0,0,0,0,False
+9–15 mar 2025,21,0,0,0,0,False
+16–22 mar 2025,16,0,0,0,0,False
+23–29 mar 2025,23,0,0,0,0,False
+30 mar – 5 abr 2025,0,0,0,0,0,False
+6–12 abr 2025,0,0,0,0,0,False
+13–19 abr 2025,18,0,0,0,0,False
+20–26 abr 2025,0,0,0,0,0,False
+27 abr – 3 may 2025,0,0,0,0,0,False
+4–10 may 2025,0,0,0,0,0,False
+11–17 may 2025,0,0,0,0,0,False
+18–24 may 2025,0,0,0,0,0,False
+25–31 may 2025,0,0,0,0,0,False
+1–7 jun 2025,0,0,0,0,0,False
+8–14 jun 2025,0,0,0,0,0,False
+15–21 jun 2025,0,0,0,0,0,False
+22–28 jun 2025,0,0,0,0,0,False
+29 jun – 5 jul 2025,0,0,0,0,0,False
+6–12 jul 2025,0,0,0,0,0,False
+13–19 jul 2025,0,0,0,0,0,False
+20–26 jul 2025,0,0,0,0,0,False
+27 jul – 2 ago 2025,0,0,0,0,0,False
+3–9 ago 2025,0,0,0,0,0,False
+10–16 ago 2025,0,0,0,0,0,False
+17–23 ago 2025,0,0,0,0,0,False
+24–30 ago 2025,0,0,0,0,0,False
+31 ago – 6 sept 2025,0,0,0,0,0,False
+7–13 sept 2025,0,17,0,0,0,False
+14–20 sept 2025,0,0,0,0,0,False
+21–27 sept 2025,0,0,0,0,0,False
+28 sept – 4 oct 2025,0,0,0,0,0,False
+5–11 oct 2025,17,0,0,0,0,False
+12–18 oct 2025,32,0,0,0,0,False
+19–25 oct 2025,16,0,0,0,0,False
+26 oct – 1 nov 2025,17,0,0,0,0,False
+2–8 nov 2025,22,0,0,0,0,False
+9–15 nov 2025,33,0,0,0,0,False
+16–22 nov 2025,35,0,0,0,0,False
+23–29 nov 2025,100,0,0,0,0,False
+30 nov – 6 dic 2025,35,0,0,0,0,False
+7–13 dic 2025,0,0,0,0,0,False
+14–20 dic 2025,24,0,0,0,0,False
+21–27 dic 2025,24,0,0,0,0,False
+28 dic 2025 – 3 ene 2026,24,0,0,0,0,False
+4–10 ene 2026,18,0,0,0,0,False
+11–17 ene 2026,0,0,0,0,0,False
+18–24 ene 2026,18,0,0,0,0,False
+25–31 ene 2026,22,0,0,0,0,False
+1–7 feb 2026,16,0,0,0,0,False
+8–14 feb 2026,17,0,0,0,0,False
+15–21 feb 2026,28,0,0,0,0,False
+22–28 feb 2026,0,0,0,0,0,False
+1–7 mar 2026,23,0,0,0,0,False
+8–14 mar 2026,0,0,0,0,0,False
+15–21 mar 2026,16,0,0,0,0,False
+22–28 mar 2026,0,0,0,0,0,False
+29 mar – 4 abr 2026,20,0,0,0,0,False
+5–11 abr 2026,27,0,0,0,0,False
+12–18 abr 2026,26,0,0,0,0,False
+19–25 abr 2026,0,0,0,0,0,False
+26 abr – 2 may 2026,0,0,0,0,0,False
+3–9 may 2026,0,0,0,0,0,False
+10–16 may 2026,0,0,0,0,0,False
+17–23 may 2026,0,0,0,0,0,False
+24–30 may 2026,20,0,0,0,0,False
+31 may – 6 jun 2026,26,0,0,0,0,False
+7–13 jun 2026,0,0,0,0,0,False
+14–20 jun 2026,23,0,0,0,0,False
+21–27 jun 2026,0,0,0,0,0,False
+28 jun – 4 jul 2026,17,0,0,0,0,False
+5–11 jul 2026,24,0,0,0,0,False
+12–18 jul 2026,0,0,0,0,0,False
+19–25 jul 2026,0,0,0,0,0,False
+26 jul – 1 ago 2026,0,0,0,0,0,False
+2–8 ago 2026,0,0,0,0,0,False
+9–15 ago 2026,0,0,0,0,0,False
+16–22 ago 2026,0,0,0,0,0,False
+23–29 ago 2026,0,0,0,0,0,False
+30 ago – 5 sept 2026,0,0,0,0,0,False
+6–12 sept 2026,0,0,0,0,0,False
+13–19 sept 2026,23,0,0,0,0,False
+20–26 sept 2026,0,0,0,0,0,False
+27 sept – 3 oct 2026,0,0,0,0,0,False
+4–10 oct 2026,0,0,0,0,0,False
+11–17 oct 2026,0,0,0,0,0,False
+18–24 oct 2026,0,0,0,0,0,False
+25–31 oct 2026,0,0,0,0,0,False
+1–7 nov 2026,0,0,0,0,0,False
+8–14 nov 2026,0,0,0,0,0,False
+15–21 nov 2026,0,0,0,0,0,False
+22–28 nov 2026,0,0,0,0,0,False
+29 nov – 5 dic 2026,7,0,0,0,0,False
+6–12 dic 2026,7,0,0,0,0,True
+# batch,casual,geo=ES,time=today 5-y,valores relativos al máximo del lote
+week,gafas inteligentes,gafas inteligentes graduadas,gafas para el día a día,gafas para uso diario,gafas inteligentes de diseño clásico,isPartial
+12–18 dic 2021,0,0,0,0,0,False
+19–25 dic 2021,0,0,0,0,0,False
+26 dic 2021 – 1 ene 2022,0,0,0,0,0,False
+2–8 ene 2022,0,0,0,0,0,False
+9–15 ene 2022,0,0,0,0,0,False
+16–22 ene 2022,0,0,0,0,0,False
+23–29 ene 2022,0,0,0,0,0,False
+30 ene – 5 feb 2022,0,0,0,0,0,False
+6–12 feb 2022,0,0,0,0,0,False
+13–19 feb 2022,0,0,0,0,0,False
+20–26 feb 2022,0,0,0,0,0,False
+27 feb – 5 mar 2022,0,0,0,0,0,False
+6–12 mar 2022,0,0,0,0,0,False
+13–19 mar 2022,0,0,0,0,0,False
+20–26 mar 2022,2,0,0,0,0,False
+27 mar – 2 abr 2022,0,0,0,0,0,False
+3–9 abr 2022,2,0,0,0,0,False
+10–16 abr 2022,0,0,0,0,0,False
+17–23 abr 2022,0,0,0,0,0,False
+24–30 abr 2022,0,0,0,0,0,False
+1–7 may 2022,2,0,0,0,0,False
+8–14 may 2022,2,0,0,0,0,False
+15–21 may 2022,2,0,0,0,0,False
+22–28 may 2022,0,0,0,0,0,False
+29 may – 4 jun 2022,0,0,0,0,0,False
+5–11 jun 2022,0,0,0,0,0,False
+12–18 jun 2022,0,0,0,0,0,False
+19–25 jun 2022,0,0,0,0,0,False
+26 jun – 2 jul 2022,0,0,0,0,0,False
+3–9 jul 2022,0,0,0,0,0,False
+10–16 jul 2022,0,0,0,0,0,False
+17–23 jul 2022,0,0,0,0,0,False
+24–30 jul 2022,0,0,0,0,0,False
+31 jul – 6 ago 2022,3,0,0,0,0,False
+7–13 ago 2022,5,0,0,0,0,False
+14–20 ago 2022,12,0,0,0,0,False
+21–27 ago 2022,11,0,0,0,0,False
+28 ago – 3 sept 2022,8,0,0,0,0,False
+4–10 sept 2022,2,0,0,0,0,False
+11–17 sept 2022,0,0,0,0,0,False
+18–24 sept 2022,2,0,0,0,0,False
+25 sept – 1 oct 2022,0,0,0,0,0,False
+2–8 oct 2022,0,0,0,0,0,False
+9–15 oct 2022,0,0,0,0,0,False
+16–22 oct 2022,0,0,0,0,0,False
+23–29 oct 2022,0,0,0,0,0,False
+30 oct – 5 nov 2022,0,0,0,0,0,False
+6–12 nov 2022,2,0,0,0,0,False
+13–19 nov 2022,0,0,0,0,0,False
+20–26 nov 2022,0,0,0,0,0,False
+27 nov – 3 dic 2022,0,0,0,0,0,False
+4–10 dic 2022,0,0,0,0,0,False
+11–17 dic 2022,0,0,0,0,0,False
+18–24 dic 2022,0,0,0,0,0,False
+25–31 dic 2022,0,0,0,0,0,False
+1–7 ene 2023,2,0,0,0,0,False
+8–14 ene 2023,0,0,0,0,2,False
+15–21 ene 2023,0,0,0,0,0,False
+22–28 ene 2023,0,0,0,0,0,False
+29 ene – 4 feb 2023,2,0,0,0,0,False
+5–11 feb 2023,0,0,0,0,0,False
+12–18 feb 2023,2,0,0,0,0,False
+19–25 feb 2023,0,0,0,0,0,False
+26 feb – 4 mar 2023,0,0,0,0,0,False
+5–11 mar 2023,0,0,0,0,0,False
+12–18 mar 2023,2,0,0,0,0,False
+19–25 mar 2023,0,0,0,0,0,False
+26 mar – 1 abr 2023,0,0,0,0,0,False
+2–8 abr 2023,3,0,0,0,0,False
+9–15 abr 2023,2,0,0,0,0,False
+16–22 abr 2023,2,0,0,0,0,False
+23–29 abr 2023,2,0,0,0,0,False
+30 abr – 6 may 2023,0,0,0,0,2,False
+7–13 may 2023,0,0,0,0,0,False
+14–20 may 2023,3,0,0,0,0,False
+21–27 may 2023,0,0,0,0,0,False
+28 may – 3 jun 2023,4,0,0,0,0,False
+4–10 jun 2023,2,0,0,0,0,False
+11–17 jun 2023,0,0,0,0,0,False
+18–24 jun 2023,0,0,0,0,0,False
+25 jun – 1 jul 2023,0,0,0,0,0,False
+2–8 jul 2023,2,0,0,0,0,False
+9–15 jul 2023,0,0,0,0,0,False
+16–22 jul 2023,0,0,0,0,0,False
+23–29 jul 2023,0,0,0,0,0,False
+30 jul – 5 ago 2023,0,0,0,0,0,False
+6–12 ago 2023,0,0,0,0,0,False
+13–19 ago 2023,0,0,0,0,0,False
+20–26 ago 2023,0,0,0,0,0,False
+27 ago – 2 sept 2023,0,0,0,0,0,False
+3–9 sept 2023,0,0,0,0,0,False
+10–16 sept 2023,0,0,0,0,0,False
+17–23 sept 2023,0,0,0,0,0,False
+24–30 sept 2023,0,0,0,0,0,False
+1–7 oct 2023,2,0,0,0,0,False
+8–14 oct 2023,0,0,0,0,0,False
+15–21 oct 2023,0,0,0,0,0,False
+22–28 oct 2023,0,0,0,0,0,False
+29 oct – 4 nov 2023,0,0,0,0,0,False
+5–11 nov 2023,0,0,0,0,0,False
+12–18 nov 2023,0,0,0,0,0,False
+19–25 nov 2023,0,0,0,0,0,False
+26 nov – 2 dic 2023,2,0,0,0,0,False
+3–9 dic 2023,2,0,0,0,0,False
+10–16 dic 2023,2,0,0,0,0,False
+17–23 dic 2023,2,0,0,0,0,False
+24–30 dic 2023,2,0,0,0,0,False
+31 dic 2023 – 6 ene 2024,0,0,0,0,0,False
+7–13 ene 2024,0,0,0,0,0,False
+14–20 ene 2024,0,0,0,0,0,False
+21–27 ene 2024,0,0,0,0,0,False
+28 ene – 3 feb 2024,2,0,0,0,0,False
+4–10 feb 2024,4,0,0,0,0,False
+11–17 feb 2024,3,0,0,0,0,False
+18–24 feb 2024,2,0,0,0,0,False
+25 feb – 2 mar 2024,0,0,0,0,0,False
+3–9 mar 2024,3,0,0,0,0,False
+10–16 mar 2024,0,0,0,0,0,False
+17–23 mar 2024,3,0,0,0,0,False
+24–30 mar 2024,0,0,0,0,0,False
+31 mar – 6 abr 2024,0,0,0,0,0,False
+7–13 abr 2024,0,0,0,0,0,False
+14–20 abr 2024,3,0,0,0,0,False
+21–27 abr 2024,2,0,0,0,0,False
+28 abr – 4 may 2024,0,0,0,0,0,False
+5–11 may 2024,2,0,0,0,0,False
+12–18 may 2024,0,0,0,0,0,False
+19–25 may 2024,0,0,0,0,0,False
+26 may – 1 jun 2024,0,0,0,0,0,False
+2–8 jun 2024,2,0,0,0,0,False
+9–15 jun 2024,0,0,0,0,0,False
+16–22 jun 2024,2,0,0,0,0,False
+23–29 jun 2024,0,0,0,0,0,False
+30 jun – 6 jul 2024,0,0,0,0,0,False
+7–13 jul 2024,2,0,0,0,0,False
+14–20 jul 2024,0,0,0,0,0,False
+21–27 jul 2024,0,0,0,0,0,False
+28 jul – 3 ago 2024,0,0,0,0,0,False
+4–10 ago 2024,3,0,0,0,0,False
+11–17 ago 2024,3,0,0,0,0,False
+18–24 ago 2024,0,0,0,0,0,False
+25–31 ago 2024,0,0,0,0,0,False
+1–7 sept 2024,0,0,0,0,0,False
+8–14 sept 2024,0,0,0,0,0,False
+15–21 sept 2024,2,0,0,0,0,False
+22–28 sept 2024,3,0,0,0,0,False
+29 sept – 5 oct 2024,0,0,0,0,0,False
+6–12 oct 2024,3,0,0,0,0,False
+13–19 oct 2024,4,0,0,0,0,False
+20–26 oct 2024,3,0,0,0,0,False
+27 oct – 2 nov 2024,0,0,0,0,0,False
+3–9 nov 2024,3,0,0,0,0,False
+10–16 nov 2024,3,0,0,0,0,False
+17–23 nov 2024,3,0,0,0,0,False
+24–30 nov 2024,5,0,0,0,0,False
+1–7 dic 2024,6,0,0,0,0,False
+8–14 dic 2024,5,0,0,0,0,False
+15–21 dic 2024,5,0,0,0,0,False
+22–28 dic 2024,4,0,0,0,0,False
+29 dic 2024 – 4 ene 2025,3,0,0,0,0,False
+5–11 ene 2025,4,0,0,0,0,False
+12–18 ene 2025,3,0,0,0,0,False
+19–25 ene 2025,3,0,0,0,0,False
+26 ene – 1 feb 2025,2,0,2,0,0,False
+2–8 feb 2025,4,0,0,0,0,False
+9–15 feb 2025,3,0,0,0,0,False
+16–22 feb 2025,3,0,0,0,0,False
+23 feb – 1 mar 2025,3,0,0,0,0,False
+2–8 mar 2025,3,0,0,0,0,False
+9–15 mar 2025,3,0,0,0,0,False
+16–22 mar 2025,2,0,0,0,0,False
+23–29 mar 2025,7,0,0,0,0,False
+30 mar – 5 abr 2025,5,0,0,0,2,False
+6–12 abr 2025,4,0,0,0,0,False
+13–19 abr 2025,5,0,0,0,0,False
+20–26 abr 2025,5,0,0,0,0,False
+27 abr – 3 may 2025,3,0,0,0,0,False
+4–10 may 2025,5,0,0,0,0,False
+11–17 may 2025,4,0,0,0,0,False
+18–24 may 2025,8,0,0,0,0,False
+25–31 may 2025,7,0,0,0,0,False
+1–7 jun 2025,3,0,2,0,0,False
+8–14 jun 2025,5,0,0,0,0,False
+15–21 jun 2025,7,0,0,0,0,False
+22–28 jun 2025,6,0,0,0,0,False
+29 jun – 5 jul 2025,6,0,0,0,0,False
+6–12 jul 2025,7,0,0,0,0,False
+13–19 jul 2025,7,0,0,0,0,False
+20–26 jul 2025,7,0,0,0,0,False
+27 jul – 2 ago 2025,10,0,0,0,0,False
+3–9 ago 2025,9,0,0,0,0,False
+10–16 ago 2025,8,0,0,0,0,False
+17–23 ago 2025,6,0,0,0,0,False
+24–30 ago 2025,9,0,0,0,0,False
+31 ago – 6 sept 2025,8,0,0,0,0,False
+7–13 sept 2025,9,0,0,0,0,False
+14–20 sept 2025,8,0,0,0,0,False
+21–27 sept 2025,10,0,0,2,0,False
+28 sept – 4 oct 2025,6,0,0,0,0,False
+5–11 oct 2025,6,0,0,0,0,False
+12–18 oct 2025,6,0,0,0,0,False
+19–25 oct 2025,8,0,0,0,0,False
+26 oct – 1 nov 2025,8,0,0,0,0,False
+2–8 nov 2025,7,0,0,0,0,False
+9–15 nov 2025,6,0,0,0,0,False
+16–22 nov 2025,5,0,0,0,0,False
+23–29 nov 2025,11,0,0,0,0,False
+30 nov – 6 dic 2025,7,0,0,0,0,False
+7–13 dic 2025,9,0,0,0,0,False
+14–20 dic 2025,9,0,0,0,0,False
+21–27 dic 2025,10,0,0,0,0,False
+28 dic 2025 – 3 ene 2026,9,0,0,0,0,False
+4–10 ene 2026,8,0,0,0,0,False
+11–17 ene 2026,9,0,0,0,0,False
+18–24 ene 2026,9,0,0,0,0,False
+25–31 ene 2026,9,0,0,0,0,False
+1–7 feb 2026,8,0,0,0,0,False
+8–14 feb 2026,7,0,0,0,0,False
+15–21 feb 2026,7,0,0,0,0,False
+22–28 feb 2026,8,0,0,0,0,False
+1–7 mar 2026,13,0,0,0,0,False
+8–14 mar 2026,10,0,0,0,0,False
+15–21 mar 2026,8,0,0,0,0,False
+22–28 mar 2026,7,0,0,0,0,False
+29 mar – 4 abr 2026,8,0,0,0,0,False
+5–11 abr 2026,100,0,0,0,0,False
+12–18 abr 2026,12,0,0,0,0,False
+19–25 abr 2026,11,0,0,0,0,False
+26 abr – 2 may 2026,11,0,0,0,0,False
+3–9 may 2026,11,0,0,0,0,False
+10–16 may 2026,11,0,0,0,0,False
+17–23 may 2026,16,0,0,0,0,False
+24–30 may 2026,13,0,0,0,0,False
+31 may – 6 jun 2026,11,0,0,0,0,False
+7–13 jun 2026,13,0,0,0,0,False
+14–20 jun 2026,10,0,0,0,0,False
+21–27 jun 2026,9,0,0,0,0,False
+28 jun – 4 jul 2026,10,0,0,0,0,False
+5–11 jul 2026,12,0,0,0,0,False
+12–18 jul 2026,11,0,0,0,0,False
+19–25 jul 2026,16,0,0,0,0,False
+26 jul – 1 ago 2026,22,0,3,0,0,False
+2–8 ago 2026,12,0,10,0,0,False
+9–15 ago 2026,15,0,13,0,0,False
+16–22 ago 2026,14,0,0,0,0,False
+23–29 ago 2026,15,0,0,0,0,False
+30 ago – 5 sept 2026,18,0,0,0,0,False
+6–12 sept 2026,14,0,0,0,0,False
+13–19 sept 2026,13,0,0,0,0,False
+20–26 sept 2026,16,0,0,0,0,False
+27 sept – 3 oct 2026,12,0,0,0,0,False
+4–10 oct 2026,13,0,0,0,0,False
+11–17 oct 2026,12,0,0,0,0,False
+18–24 oct 2026,13,0,0,0,0,False
+25–31 oct 2026,9,0,0,0,0,False
+1–7 nov 2026,10,0,0,0,0,False
+8–14 nov 2026,17,0,0,0,0,False
+15–21 nov 2026,12,0,0,0,0,False
+22–28 nov 2026,12,0,0,0,0,False
+29 nov – 5 dic 2026,10,0,0,0,0,False
+6–12 dic 2026,12,0,0,0,0,True
+# batch,casual,geo=ES,time=today 5-y,valores relativos al máximo del lote
+week,gafas inteligentes de diseño discreto,lentes para gafas inteligentes,accesorios para gafas inteligentes,probador virtual de gafas inteligentes,ray-ban meta,isPartial
+12–18 dic 2021,0,0,0,0,0,False
+19–25 dic 2021,0,0,0,0,0,False
+26 dic 2021 – 1 ene 2022,13,0,0,0,0,False
+2–8 ene 2022,0,0,0,0,0,False
+9–15 ene 2022,0,0,0,0,0,False
+16–22 ene 2022,0,0,0,0,0,False
+23–29 ene 2022,0,0,0,0,0,False
+30 ene – 5 feb 2022,0,0,0,0,0,False
+6–12 feb 2022,0,0,0,0,0,False
+13–19 feb 2022,0,0,0,0,0,False
+20–26 feb 2022,0,0,0,0,0,False
+27 feb – 5 mar 2022,0,0,0,0,0,False
+6–12 mar 2022,0,0,0,0,0,False
+13–19 mar 2022,0,0,0,0,0,False
+20–26 mar 2022,0,0,0,0,0,False
+27 mar – 2 abr 2022,0,0,0,0,0,False
+3–9 abr 2022,0,0,0,0,0,False
+10–16 abr 2022,0,0,0,0,0,False
+17–23 abr 2022,0,0,0,0,0,False
+24–30 abr 2022,0,0,0,0,0,False
+1–7 may 2022,0,0,0,0,0,False
+8–14 may 2022,0,0,0,0,0,False
+15–21 may 2022,0,0,0,0,0,False
+22–28 may 2022,0,0,0,0,0,False
+29 may – 4 jun 2022,0,0,0,0,0,False
+5–11 jun 2022,0,0,0,0,0,False
+12–18 jun 2022,0,0,0,0,0,False
+19–25 jun 2022,0,0,0,0,0,False
+26 jun – 2 jul 2022,0,0,0,0,0,False
+3–9 jul 2022,0,0,0,0,0,False
+10–16 jul 2022,0,0,0,0,0,False
+17–23 jul 2022,0,0,0,0,0,False
+24–30 jul 2022,0,0,0,0,0,False
+31 jul – 6 ago 2022,0,0,0,0,0,False
+7–13 ago 2022,0,0,0,0,0,False
+14–20 ago 2022,0,0,0,0,0,False
+21–27 ago 2022,0,0,0,0,0,False
+28 ago – 3 sept 2022,0,0,0,0,0,False
+4–10 sept 2022,0,0,0,0,0,False
+11–17 sept 2022,0,0,0,0,0,False
+18–24 sept 2022,0,0,0,0,9,False
+25 sept – 1 oct 2022,0,0,0,0,0,False
+2–8 oct 2022,0,0,0,0,0,False
+9–15 oct 2022,0,0,0,0,0,False
+16–22 oct 2022,0,0,0,0,0,False
+23–29 oct 2022,0,0,0,0,0,False
+30 oct – 5 nov 2022,0,0,0,0,0,False
+6–12 nov 2022,0,0,0,0,0,False
+13–19 nov 2022,0,0,0,0,0,False
+20–26 nov 2022,0,0,0,0,0,False
+27 nov – 3 dic 2022,0,0,0,0,0,False
+4–10 dic 2022,0,0,0,0,0,False
+11–17 dic 2022,0,0,0,0,0,False
+18–24 dic 2022,0,0,0,0,0,False
+25–31 dic 2022,0,0,0,0,0,False
+1–7 ene 2023,0,0,0,0,0,False
+8–14 ene 2023,0,0,0,0,0,False
+15–21 ene 2023,0,0,0,0,0,False
+22–28 ene 2023,0,0,0,0,0,False
+29 ene – 4 feb 2023,0,0,0,0,0,False
+5–11 feb 2023,0,0,0,0,0,False
+12–18 feb 2023,0,0,0,0,0,False
+19–25 feb 2023,0,0,0,0,0,False
+26 feb – 4 mar 2023,0,0,0,0,0,False
+5–11 mar 2023,0,0,0,0,0,False
+12–18 mar 2023,0,0,0,0,0,False
+19–25 mar 2023,0,0,0,0,0,False
+26 mar – 1 abr 2023,0,0,0,0,0,False
+2–8 abr 2023,0,0,0,0,0,False
+9–15 abr 2023,0,0,0,0,0,False
+16–22 abr 2023,0,0,0,0,0,False
+23–29 abr 2023,0,0,0,0,0,False
+30 abr – 6 may 2023,0,0,0,0,0,False
+7–13 may 2023,0,0,0,0,0,False
+14–20 may 2023,0,0,0,0,0,False
+21–27 may 2023,0,0,0,0,0,False
+28 may – 3 jun 2023,0,0,0,0,0,False
+4–10 jun 2023,0,0,0,0,0,False
+11–17 jun 2023,0,0,0,0,0,False
+18–24 jun 2023,0,0,0,0,0,False
+25 jun – 1 jul 2023,0,0,0,0,0,False
+2–8 jul 2023,0,0,0,0,0,False
+9–15 jul 2023,0,0,0,0,0,False
+16–22 jul 2023,0,0,0,0,0,False
+23–29 jul 2023,0,0,0,0,0,False
+30 jul – 5 ago 2023,0,0,0,0,0,False
+6–12 ago 2023,0,0,0,0,0,False
+13–19 ago 2023,0,0,0,0,0,False
+20–26 ago 2023,0,0,0,0,0,False
+27 ago – 2 sept 2023,0,0,0,0,0,False
+3–9 sept 2023,0,0,0,0,0,False
+10–16 sept 2023,0,0,0,0,0,False
+17–23 sept 2023,0,0,0,0,0,False
+24–30 sept 2023,0,0,0,0,0,False
+1–7 oct 2023,0,0,0,0,0,False
+8–14 oct 2023,0,0,0,0,0,False
+15–21 oct 2023,0,0,0,0,0,False
+22–28 oct 2023,0,0,0,0,0,False
+29 oct – 4 nov 2023,0,0,0,0,0,False
+5–11 nov 2023,0,0,0,0,0,False
+12–18 nov 2023,0,0,0,0,0,False
+19–25 nov 2023,0,0,0,0,0,False
+26 nov – 2 dic 2023,0,0,0,0,0,False
+3–9 dic 2023,0,0,0,0,0,False
+10–16 dic 2023,0,0,0,0,0,False
+17–23 dic 2023,0,0,0,0,0,False
+24–30 dic 2023,0,0,0,0,0,False
+31 dic 2023 – 6 ene 2024,0,0,0,0,0,False
+7–13 ene 2024,0,0,0,0,0,False
+14–20 ene 2024,0,0,0,0,0,False
+21–27 ene 2024,0,0,0,0,0,False
+28 ene – 3 feb 2024,0,0,0,0,0,False
+4–10 feb 2024,0,0,0,0,0,False
+11–17 feb 2024,0,0,0,0,0,False
+18–24 feb 2024,0,0,0,0,0,False
+25 feb – 2 mar 2024,0,0,0,0,0,False
+3–9 mar 2024,0,0,0,0,0,False
+10–16 mar 2024,0,0,0,0,0,False
+17–23 mar 2024,0,0,0,0,19,False
+24–30 mar 2024,0,0,0,0,0,False
+31 mar – 6 abr 2024,0,0,0,0,0,False
+7–13 abr 2024,0,0,0,0,0,False
+14–20 abr 2024,0,0,0,0,0,False
+21–27 abr 2024,0,0,0,0,0,False
+28 abr – 4 may 2024,0,0,0,0,0,False
+5–11 may 2024,0,0,0,0,0,False
+12–18 may 2024,0,0,0,0,0,False
+19–25 may 2024,0,0,0,0,0,False
+26 may – 1 jun 2024,0,0,0,0,0,False
+2–8 jun 2024,0,0,0,0,0,False
+9–15 jun 2024,0,0,0,0,9,False
+16–22 jun 2024,0,0,0,0,0,False
+23–29 jun 2024,0,0,0,0,0,False
+30 jun – 6 jul 2024,0,0,0,0,0,False
+7–13 jul 2024,0,0,0,0,0,False
+14–20 jul 2024,0,0,0,0,0,False
+21–27 jul 2024,0,0,0,0,0,False
+28 jul – 3 ago 2024,0,0,0,0,0,False
+4–10 ago 2024,0,0,0,0,0,False
+11–17 ago 2024,0,0,0,0,0,False
+18–24 ago 2024,0,0,0,0,0,False
+25–31 ago 2024,0,0,0,0,0,False
+1–7 sept 2024,0,0,0,0,0,False
+8–14 sept 2024,0,0,0,0,0,False
+15–21 sept 2024,0,0,0,0,0,False
+22–28 sept 2024,0,0,0,0,0,False
+29 sept – 5 oct 2024,0,0,0,0,0,False
+6–12 oct 2024,0,0,0,0,9,False
+13–19 oct 2024,0,0,0,0,0,False
+20–26 oct 2024,0,0,0,0,0,False
+27 oct – 2 nov 2024,0,0,0,0,0,False
+3–9 nov 2024,0,0,0,0,0,False
+10–16 nov 2024,0,0,0,0,9,False
+17–23 nov 2024,0,0,0,0,0,False
+24–30 nov 2024,0,0,0,0,12,False
+1–7 dic 2024,0,0,0,0,11,False
+8–14 dic 2024,0,0,0,0,20,False
+15–21 dic 2024,0,0,0,0,0,False
+22–28 dic 2024,0,0,0,0,13,False
+29 dic 2024 – 4 ene 2025,0,0,0,0,24,False
+5–11 ene 2025,0,0,0,0,12,False
+12–18 ene 2025,0,0,0,0,0,False
+19–25 ene 2025,0,0,0,0,0,False
+26 ene – 1 feb 2025,0,0,0,0,0,False
+2–8 feb 2025,0,0,0,0,0,False
+9–15 feb 2025,0,0,0,0,0,False
+16–22 feb 2025,0,0,0,0,10,False
+23 feb – 1 mar 2025,0,0,0,0,0,False
+2–8 mar 2025,0,0,0,0,0,False
+9–15 mar 2025,0,0,0,0,0,False
+16–22 mar 2025,0,0,0,0,0,False
+23–29 mar 2025,0,0,0,0,0,False
+30 mar – 5 abr 2025,0,0,0,0,18,False
+6–12 abr 2025,0,0,0,0,23,False
+13–19 abr 2025,0,0,0,0,20,False
+20–26 abr 2025,0,0,0,0,19,False
+27 abr – 3 may 2025,0,0,0,0,11,False
+4–10 may 2025,0,0,0,0,18,False
+11–17 may 2025,0,0,0,0,18,False
+18–24 may 2025,0,0,0,0,18,False
+25–31 may 2025,0,0,0,0,27,False
+1–7 jun 2025,0,0,0,0,26,False
+8–14 jun 2025,0,0,0,0,21,False
+15–21 jun 2025,0,0,0,0,20,False
+22–28 jun 2025,0,0,0,0,21,False
+29 jun – 5 jul 2025,0,0,0,0,20,False
+6–12 jul 2025,0,0,0,0,22,False
+13–19 jul 2025,0,0,0,0,22,False
+20–26 jul 2025,0,0,0,0,13,False
+27 jul – 2 ago 2025,0,0,0,0,27,False
+3–9 ago 2025,0,0,0,0,17,False
+10–16 ago 2025,0,0,0,0,21,False
+17–23 ago 2025,0,0,0,0,19,False
+24–30 ago 2025,0,0,0,0,0,False
+31 ago – 6 sept 2025,0,0,0,0,12,False
+7–13 sept 2025,0,0,0,0,19,False
+14–20 sept 2025,0,0,0,0,35,False
+21–27 sept 2025,0,0,0,0,27,False
+28 sept – 4 oct 2025,0,0,0,0,17,False
+5–11 oct 2025,0,0,0,0,17,False
+12–18 oct 2025,0,0,0,0,18,False
+19–25 oct 2025,0,0,0,0,20,False
+26 oct – 1 nov 2025,0,0,0,0,31,False
+2–8 nov 2025,0,0,0,0,58,False
+9–15 nov 2025,0,0,0,0,62,False
+16–22 nov 2025,0,0,0,0,54,False
+23–29 nov 2025,0,0,0,0,100,False
+30 nov – 6 dic 2025,0,0,0,0,73,False
+7–13 dic 2025,0,0,0,0,66,False
+14–20 dic 2025,0,0,0,0,83,False
+21–27 dic 2025,0,0,0,0,94,False
+28 dic 2025 – 3 ene 2026,0,0,0,0,87,False
+4–10 ene 2026,0,0,0,0,87,False
+11–17 ene 2026,0,0,0,0,69,False
+18–24 ene 2026,0,0,0,0,58,False
+25–31 ene 2026,0,0,0,0,55,False
+1–7 feb 2026,0,0,0,0,45,False
+8–14 feb 2026,0,0,0,0,53,False
+15–21 feb 2026,0,0,0,0,63,False
+22–28 feb 2026,0,0,0,0,59,False
+1–7 mar 2026,0,0,0,0,68,False
+8–14 mar 2026,0,0,0,0,65,False
+15–21 mar 2026,0,0,0,0,45,False
+22–28 mar 2026,0,0,0,0,41,False
+29 mar – 4 abr 2026,0,0,11,0,54,False
+5–11 abr 2026,0,0,0,0,42,False
+12–18 abr 2026,0,0,0,0,43,False
+19–25 abr 2026,0,0,0,0,42,False
+26 abr – 2 may 2026,0,0,0,0,48,False
+3–9 may 2026,0,0,0,0,58,False
+10–16 may 2026,0,0,0,0,76,False
+17–23 may 2026,0,0,0,0,82,False
+24–30 may 2026,0,0,0,0,74,False
+31 may – 6 jun 2026,0,0,0,0,65,False
+7–13 jun 2026,0,0,0,0,41,False
+14–20 jun 2026,0,0,0,0,43,False
+21–27 jun 2026,0,0,0,0,50,False
+28 jun – 4 jul 2026,0,0,0,0,51,False
+5–11 jul 2026,0,0,0,0,66,False
+12–18 jul 2026,0,0,0,0,34,False
+19–25 jul 2026,0,0,0,0,41,False
+26 jul – 1 ago 2026,0,0,0,0,33,False
+2–8 ago 2026,0,0,0,0,25,False
+9–15 ago 2026,0,0,0,0,30,False
+16–22 ago 2026,0,0,0,0,21,False
+23–29 ago 2026,0,0,0,0,28,False
+30 ago – 5 sept 2026,0,0,0,0,24,False
+6–12 sept 2026,0,0,0,0,22,False
+13–19 sept 2026,0,0,0,0,36,False
+20–26 sept 2026,0,0,0,0,35,False
+27 sept – 3 oct 2026,0,0,0,0,17,False
+4–10 oct 2026,0,0,0,0,11,False
+11–17 oct 2026,0,0,0,0,12,False
+18–24 oct 2026,0,0,0,0,0,False
+25–31 oct 2026,0,0,0,0,12,False
+1–7 nov 2026,0,0,0,0,27,False
+8–14 nov 2026,0,0,0,0,17,False
+15–21 nov 2026,0,0,0,0,30,False
+22–28 nov 2026,0,0,0,0,20,False
+29 nov – 5 dic 2026,0,0,0,0,21,False
+6–12 dic 2026,0,0,0,0,22,True
+# batch,casual,geo=ES,time=today 5-y,valores relativos al máximo del lote
+week,gafas ray-ban meta,even realities,isPartial
+12–18 dic 2021,0,0,False
+19–25 dic 2021,0,0,False
+26 dic 2021 – 1 ene 2022,62,0,False
+2–8 ene 2022,0,0,False
+9–15 ene 2022,0,0,False
+16–22 ene 2022,0,0,False
+23–29 ene 2022,0,0,False
+30 ene – 5 feb 2022,0,0,False
+6–12 feb 2022,0,0,False
+13–19 feb 2022,0,0,False
+20–26 feb 2022,0,0,False
+27 feb – 5 mar 2022,0,0,False
+6–12 mar 2022,0,0,False
+13–19 mar 2022,0,0,False
+20–26 mar 2022,0,0,False
+27 mar – 2 abr 2022,0,0,False
+3–9 abr 2022,0,0,False
+10–16 abr 2022,0,0,False
+17–23 abr 2022,0,0,False
+24–30 abr 2022,0,0,False
+1–7 may 2022,0,0,False
+8–14 may 2022,0,0,False
+15–21 may 2022,0,0,False
+22–28 may 2022,0,0,False
+29 may – 4 jun 2022,0,0,False
+5–11 jun 2022,0,0,False
+12–18 jun 2022,0,0,False
+19–25 jun 2022,0,0,False
+26 jun – 2 jul 2022,0,0,False
+3–9 jul 2022,0,0,False
+10–16 jul 2022,0,0,False
+17–23 jul 2022,0,0,False
+24–30 jul 2022,0,0,False
+31 jul – 6 ago 2022,0,0,False
+7–13 ago 2022,0,0,False
+14–20 ago 2022,0,0,False
+21–27 ago 2022,0,0,False
+28 ago – 3 sept 2022,0,0,False
+4–10 sept 2022,0,0,False
+11–17 sept 2022,0,0,False
+18–24 sept 2022,0,0,False
+25 sept – 1 oct 2022,0,0,False
+2–8 oct 2022,0,0,False
+9–15 oct 2022,0,0,False
+16–22 oct 2022,0,0,False
+23–29 oct 2022,0,0,False
+30 oct – 5 nov 2022,0,0,False
+6–12 nov 2022,0,0,False
+13–19 nov 2022,0,0,False
+20–26 nov 2022,0,0,False
+27 nov – 3 dic 2022,0,0,False
+4–10 dic 2022,0,0,False
+11–17 dic 2022,0,0,False
+18–24 dic 2022,0,0,False
+25–31 dic 2022,0,0,False
+1–7 ene 2023,0,0,False
+8–14 ene 2023,0,0,False
+15–21 ene 2023,0,0,False
+22–28 ene 2023,0,0,False
+29 ene – 4 feb 2023,0,0,False
+5–11 feb 2023,0,0,False
+12–18 feb 2023,0,0,False
+19–25 feb 2023,0,0,False
+26 feb – 4 mar 2023,0,0,False
+5–11 mar 2023,0,0,False
+12–18 mar 2023,0,0,False
+19–25 mar 2023,0,0,False
+26 mar – 1 abr 2023,0,0,False
+2–8 abr 2023,0,0,False
+9–15 abr 2023,0,0,False
+16–22 abr 2023,0,0,False
+23–29 abr 2023,0,0,False
+30 abr – 6 may 2023,0,0,False
+7–13 may 2023,0,0,False
+14–20 may 2023,0,0,False
+21–27 may 2023,0,0,False
+28 may – 3 jun 2023,0,0,False
+4–10 jun 2023,0,0,False
+11–17 jun 2023,0,0,False
+18–24 jun 2023,0,0,False
+25 jun – 1 jul 2023,0,0,False
+2–8 jul 2023,0,0,False
+9–15 jul 2023,0,0,False
+16–22 jul 2023,0,0,False
+23–29 jul 2023,0,0,False
+30 jul – 5 ago 2023,0,0,False
+6–12 ago 2023,0,0,False
+13–19 ago 2023,0,0,False
+20–26 ago 2023,0,0,False
+27 ago – 2 sept 2023,0,0,False
+3–9 sept 2023,0,0,False
+10–16 sept 2023,0,0,False
+17–23 sept 2023,0,0,False
+24–30 sept 2023,0,0,False
+1–7 oct 2023,0,0,False
+8–14 oct 2023,0,0,False
+15–21 oct 2023,0,0,False
+22–28 oct 2023,0,0,False
+29 oct – 4 nov 2023,0,0,False
+5–11 nov 2023,0,0,False
+12–18 nov 2023,0,0,False
+19–25 nov 2023,0,0,False
+26 nov – 2 dic 2023,0,0,False
+3–9 dic 2023,0,0,False
+10–16 dic 2023,0,0,False
+17–23 dic 2023,0,0,False
+24–30 dic 2023,0,0,False
+31 dic 2023 – 6 ene 2024,0,0,False
+7–13 ene 2024,0,0,False
+14–20 ene 2024,0,0,False
+21–27 ene 2024,0,0,False
+28 ene – 3 feb 2024,0,0,False
+4–10 feb 2024,0,0,False
+11–17 feb 2024,0,0,False
+18–24 feb 2024,0,0,False
+25 feb – 2 mar 2024,0,0,False
+3–9 mar 2024,0,0,False
+10–16 mar 2024,0,0,False
+17–23 mar 2024,0,0,False
+24–30 mar 2024,0,0,False
+31 mar – 6 abr 2024,0,0,False
+7–13 abr 2024,0,0,False
+14–20 abr 2024,0,0,False
+21–27 abr 2024,0,0,False
+28 abr – 4 may 2024,0,0,False
+5–11 may 2024,0,0,False
+12–18 may 2024,0,0,False
+19–25 may 2024,0,0,False
+26 may – 1 jun 2024,0,0,False
+2–8 jun 2024,0,0,False
+9–15 jun 2024,0,0,False
+16–22 jun 2024,0,0,False
+23–29 jun 2024,0,0,False
+30 jun – 6 jul 2024,0,0,False
+7–13 jul 2024,0,0,False
+14–20 jul 2024,0,0,False
+21–27 jul 2024,0,0,False
+28 jul – 3 ago 2024,0,0,False
+4–10 ago 2024,0,0,False
+11–17 ago 2024,0,0,False
+18–24 ago 2024,0,0,False
+25–31 ago 2024,0,0,False
+1–7 sept 2024,0,0,False
+8–14 sept 2024,0,0,False
+15–21 sept 2024,0,0,False
+22–28 sept 2024,0,0,False
+29 sept – 5 oct 2024,0,0,False
+6–12 oct 2024,0,0,False
+13–19 oct 2024,0,0,False
+20–26 oct 2024,0,0,False
+27 oct – 2 nov 2024,0,0,False
+3–9 nov 2024,0,0,False
+10–16 nov 2024,0,0,False
+17–23 nov 2024,0,0,False
+24–30 nov 2024,0,0,False
+1–7 dic 2024,0,0,False
+8–14 dic 2024,0,0,False
+15–21 dic 2024,0,0,False
+22–28 dic 2024,0,0,False
+29 dic 2024 – 4 ene 2025,0,53,False
+5–11 ene 2025,0,0,False
+12–18 ene 2025,0,0,False
+19–25 ene 2025,0,0,False
+26 ene – 1 feb 2025,0,0,False
+2–8 feb 2025,0,0,False
+9–15 feb 2025,0,0,False
+16–22 feb 2025,0,0,False
+23 feb – 1 mar 2025,0,0,False
+2–8 mar 2025,0,0,False
+9–15 mar 2025,0,0,False
+16–22 mar 2025,0,0,False
+23–29 mar 2025,0,0,False
+30 mar – 5 abr 2025,0,0,False
+6–12 abr 2025,65,0,False
+13–19 abr 2025,70,0,False
+20–26 abr 2025,49,0,False
+27 abr – 3 may 2025,0,0,False
+4–10 may 2025,0,0,False
+11–17 may 2025,0,0,False
+18–24 may 2025,0,0,False
+25–31 may 2025,0,0,False
+1–7 jun 2025,0,0,False
+8–14 jun 2025,0,0,False
+15–21 jun 2025,0,0,False
+22–28 jun 2025,53,0,False
+29 jun – 5 jul 2025,74,0,False
+6–12 jul 2025,0,0,False
+13–19 jul 2025,0,0,False
+20–26 jul 2025,0,0,False
+27 jul – 2 ago 2025,59,62,False
+3–9 ago 2025,0,0,False
+10–16 ago 2025,0,100,False
+17–23 ago 2025,70,0,False
+24–30 ago 2025,0,0,False
+31 ago – 6 sept 2025,0,0,False
+7–13 sept 2025,53,0,False
+14–20 sept 2025,0,0,False
+21–27 sept 2025,0,0,False
+28 sept – 4 oct 2025,0,0,False
+5–11 oct 2025,0,0,False
+12–18 oct 2025,0,0,False
+19–25 oct 2025,0,0,False
+26 oct – 1 nov 2025,0,0,False
+2–8 nov 2025,61,0,False
+9–15 nov 2025,54,0,False
+16–22 nov 2025,53,0,False
+23–29 nov 2025,70,0,False
+30 nov – 6 dic 2025,59,61,False
+7–13 dic 2025,0,0,False
+14–20 dic 2025,70,57,False
+21–27 dic 2025,54,0,False
+28 dic 2025 – 3 ene 2026,64,0,False
+4–10 ene 2026,72,0,False
+11–17 ene 2026,56,0,False
+18–24 ene 2026,62,0,False
+25–31 ene 2026,44,0,False
+1–7 feb 2026,0,0,False
+8–14 feb 2026,51,0,False
+15–21 feb 2026,69,0,False
+22–28 feb 2026,53,0,False
+1–7 mar 2026,59,0,False
+8–14 mar 2026,63,0,False
+15–21 mar 2026,52,0,False
+22–28 mar 2026,57,0,False
+29 mar – 4 abr 2026,53,0,False
+5–11 abr 2026,0,0,False
+12–18 abr 2026,50,0,False
+19–25 abr 2026,0,0,False
+26 abr – 2 may 2026,63,56,False
+3–9 may 2026,48,0,False
+10–16 may 2026,62,0,False
+17–23 may 2026,0,0,False
+24–30 may 2026,70,0,False
+31 may – 6 jun 2026,52,0,False
+7–13 jun 2026,48,0,False
+14–20 jun 2026,83,0,False
+21–27 jun 2026,70,0,False
+28 jun – 4 jul 2026,53,0,False
+5–11 jul 2026,0,0,False
+12–18 jul 2026,0,0,False
+19–25 jul 2026,0,0,False
+26 jul – 1 ago 2026,70,0,False
+2–8 ago 2026,0,51,False
+9–15 ago 2026,61,0,False
+16–22 ago 2026,0,0,False
+23–29 ago 2026,0,0,False
+30 ago – 5 sept 2026,0,0,False
+6–12 sept 2026,0,0,False
+13–19 sept 2026,0,0,False
+20–26 sept 2026,0,0,False
+27 sept – 3 oct 2026,64,0,False
+4–10 oct 2026,0,0,False
+11–17 oct 2026,0,0,False
+18–24 oct 2026,0,48,False
+25–31 oct 2026,0,0,False
+1–7 nov 2026,0,0,False
+8–14 nov 2026,53,48,False
+15–21 nov 2026,0,52,False
+22–28 nov 2026,5,3,False
+29 nov – 5 dic 2026,42,28,False
+6–12 dic 2026,31,21,True
+# batch,sport,geo=ES,time=today 5-y,valores relativos al máximo del lote
+week,gafas inteligentes deportivas,gafas de sol inteligentes,gafas inteligentes fotocromáticas,guía de lentes para gafas inteligentes,lentes de sol para gafas inteligentes,isPartial
+12–18 dic 2021,0,0,0,0,0,False
+19–25 dic 2021,0,0,0,0,0,False
+26 dic 2021 – 1 ene 2022,0,0,0,0,0,False
+2–8 ene 2022,0,0,0,0,0,False
+9–15 ene 2022,0,0,0,0,0,False
+16–22 ene 2022,0,0,0,0,0,False
+23–29 ene 2022,0,0,0,0,0,False
+30 ene – 5 feb 2022,0,0,0,0,0,False
+6–12 feb 2022,0,0,0,0,0,False
+13–19 feb 2022,0,0,0,0,0,False
+20–26 feb 2022,0,0,0,0,0,False
+27 feb – 5 mar 2022,0,0,0,0,0,False
+6–12 mar 2022,0,0,0,0,0,False
+13–19 mar 2022,0,0,0,0,0,False
+20–26 mar 2022,0,0,0,0,0,False
+27 mar – 2 abr 2022,0,0,0,0,0,False
+3–9 abr 2022,0,0,0,0,0,False
+10–16 abr 2022,0,0,0,0,0,False
+17–23 abr 2022,0,0,0,0,0,False
+24–30 abr 2022,0,0,0,0,0,False
+1–7 may 2022,0,0,0,0,0,False
+8–14 may 2022,0,0,0,0,0,False
+15–21 may 2022,0,0,0,0,0,False
+22–28 may 2022,0,0,0,0,0,False
+29 may – 4 jun 2022,0,0,0,0,0,False
+5–11 jun 2022,0,0,0,0,0,False
+12–18 jun 2022,0,0,0,0,0,False
+19–25 jun 2022,0,0,0,0,0,False
+26 jun – 2 jul 2022,0,0,0,0,0,False
+3–9 jul 2022,0,0,0,0,0,False
+10–16 jul 2022,0,0,0,0,0,False
+17–23 jul 2022,0,0,0,0,0,False
+24–30 jul 2022,0,0,0,0,0,False
+31 jul – 6 ago 2022,0,0,0,0,0,False
+7–13 ago 2022,0,0,0,0,0,False
+14–20 ago 2022,0,0,0,0,0,False
+21–27 ago 2022,0,0,0,0,0,False
+28 ago – 3 sept 2022,0,0,0,0,0,False
+4–10 sept 2022,0,0,0,0,0,False
+11–17 sept 2022,0,0,0,0,0,False
+18–24 sept 2022,0,0,0,0,0,False
+25 sept – 1 oct 2022,0,0,0,0,0,False
+2–8 oct 2022,0,0,0,0,0,False
+9–15 oct 2022,0,0,0,0,0,False
+16–22 oct 2022,0,0,0,0,0,False
+23–29 oct 2022,0,0,0,0,0,False
+30 oct – 5 nov 2022,0,0,0,0,0,False
+6–12 nov 2022,0,0,0,0,0,False
+13–19 nov 2022,0,0,0,0,0,False
+20–26 nov 2022,0,0,0,0,0,False
+27 nov – 3 dic 2022,0,0,0,0,0,False
+4–10 dic 2022,0,0,0,0,0,False
+11–17 dic 2022,0,0,0,0,0,False
+18–24 dic 2022,0,0,0,0,0,False
+25–31 dic 2022,0,0,0,0,0,False
+1–7 ene 2023,0,0,0,0,0,False
+8–14 ene 2023,0,0,0,0,0,False
+15–21 ene 2023,0,0,0,0,0,False
+22–28 ene 2023,0,0,0,0,0,False
+29 ene – 4 feb 2023,0,0,0,0,0,False
+5–11 feb 2023,0,0,0,0,0,False
+12–18 feb 2023,0,0,0,0,0,False
+19–25 feb 2023,0,0,0,0,0,False
+26 feb – 4 mar 2023,0,0,0,0,80,False
+5–11 mar 2023,0,0,0,0,0,False
+12–18 mar 2023,0,0,0,0,0,False
+19–25 mar 2023,0,0,0,0,0,False
+26 mar – 1 abr 2023,0,0,0,0,0,False
+2–8 abr 2023,0,0,0,0,0,False
+9–15 abr 2023,0,75,0,0,0,False
+16–22 abr 2023,0,0,0,0,0,False
+23–29 abr 2023,0,0,0,0,0,False
+30 abr – 6 may 2023,0,0,0,0,0,False
+7–13 may 2023,0,0,0,0,0,False
+14–20 may 2023,0,0,0,0,0,False
+21–27 may 2023,0,0,0,0,0,False
+28 may – 3 jun 2023,0,0,0,0,0,False
+4–10 jun 2023,0,0,0,0,0,False
+11–17 jun 2023,0,0,0,0,0,False
+18–24 jun 2023,0,0,0,0,0,False
+25 jun – 1 jul 2023,0,0,0,0,0,False
+2–8 jul 2023,0,0,0,0,0,False
+9–15 jul 2023,0,0,0,0,0,False
+16–22 jul 2023,0,0,0,0,0,False
+23–29 jul 2023,0,0,0,0,0,False
+30 jul – 5 ago 2023,0,0,0,0,0,False
+6–12 ago 2023,0,0,0,0,0,False
+13–19 ago 2023,0,0,0,0,0,False
+20–26 ago 2023,0,0,0,0,0,False
+27 ago – 2 sept 2023,0,0,0,0,0,False
+3–9 sept 2023,0,0,0,0,0,False
+10–16 sept 2023,0,0,0,0,0,False
+17–23 sept 2023,0,0,0,0,0,False
+24–30 sept 2023,0,0,0,81,0,False
+1–7 oct 2023,0,0,0,0,0,False
+8–14 oct 2023,0,0,0,0,0,False
+15–21 oct 2023,0,0,0,0,0,False
+22–28 oct 2023,0,0,0,0,0,False
+29 oct – 4 nov 2023,0,0,0,0,0,False
+5–11 nov 2023,0,0,0,0,0,False
+12–18 nov 2023,0,0,0,0,0,False
+19–25 nov 2023,0,0,0,0,0,False
+26 nov – 2 dic 2023,0,0,0,0,0,False
+3–9 dic 2023,0,0,0,0,0,False
+10–16 dic 2023,0,0,0,0,0,False
+17–23 dic 2023,0,0,0,0,0,False
+24–30 dic 2023,0,0,0,0,0,False
+31 dic 2023 – 6 ene 2024,0,0,0,0,0,False
+7–13 ene 2024,0,0,0,0,0,False
+14–20 ene 2024,0,0,0,0,0,False
+21–27 ene 2024,0,0,0,0,0,False
+28 ene – 3 feb 2024,0,0,0,0,0,False
+4–10 feb 2024,0,0,0,0,0,False
+11–17 feb 2024,0,0,0,0,0,False
+18–24 feb 2024,0,0,0,0,0,False
+25 feb – 2 mar 2024,0,0,0,0,0,False
+3–9 mar 2024,0,0,0,0,0,False
+10–16 mar 2024,0,0,0,0,0,False
+17–23 mar 2024,0,0,0,0,0,False
+24–30 mar 2024,0,0,0,0,0,False
+31 mar – 6 abr 2024,0,0,0,0,0,False
+7–13 abr 2024,0,0,0,0,0,False
+14–20 abr 2024,0,0,0,0,0,False
+21–27 abr 2024,0,0,0,0,0,False
+28 abr – 4 may 2024,0,0,0,0,0,False
+5–11 may 2024,0,0,0,0,0,False
+12–18 may 2024,0,0,0,0,0,False
+19–25 may 2024,0,0,0,0,0,False
+26 may – 1 jun 2024,0,0,0,0,0,False
+2–8 jun 2024,0,0,0,0,0,False
+9–15 jun 2024,0,0,0,0,0,False
+16–22 jun 2024,0,0,0,0,0,False
+23–29 jun 2024,0,0,0,0,0,False
+30 jun – 6 jul 2024,0,0,0,0,0,False
+7–13 jul 2024,0,0,0,0,0,False
+14–20 jul 2024,0,0,0,0,0,False
+21–27 jul 2024,0,0,0,0,0,False
+28 jul – 3 ago 2024,0,0,0,0,0,False
+4–10 ago 2024,0,0,0,0,0,False
+11–17 ago 2024,0,0,0,0,0,False
+18–24 ago 2024,0,0,0,0,0,False
+25–31 ago 2024,0,0,0,0,0,False
+1–7 sept 2024,0,0,0,0,0,False
+8–14 sept 2024,0,0,0,0,0,False
+15–21 sept 2024,0,0,0,0,0,False
+22–28 sept 2024,0,0,0,0,0,False
+29 sept – 5 oct 2024,0,0,0,0,0,False
+6–12 oct 2024,0,0,0,0,0,False
+13–19 oct 2024,0,0,0,0,0,False
+20–26 oct 2024,0,0,0,0,0,False
+27 oct – 2 nov 2024,0,0,0,0,0,False
+3–9 nov 2024,0,0,0,0,0,False
+10–16 nov 2024,0,0,0,0,0,False
+17–23 nov 2024,0,0,0,0,0,False
+24–30 nov 2024,0,0,0,0,0,False
+1–7 dic 2024,0,0,0,0,0,False
+8–14 dic 2024,0,0,0,0,0,False
+15–21 dic 2024,0,0,0,0,0,False
+22–28 dic 2024,0,0,0,0,0,False
+29 dic 2024 – 4 ene 2025,0,0,0,0,0,False
+5–11 ene 2025,0,0,0,0,0,False
+12–18 ene 2025,0,0,0,0,0,False
+19–25 ene 2025,0,0,0,0,0,False
+26 ene – 1 feb 2025,0,0,0,0,0,False
+2–8 feb 2025,0,0,0,0,0,False
+9–15 feb 2025,0,0,0,0,0,False
+16–22 feb 2025,0,0,0,0,0,False
+23 feb – 1 mar 2025,0,0,0,0,0,False
+2–8 mar 2025,0,0,0,0,0,False
+9–15 mar 2025,0,0,0,0,0,False
+16–22 mar 2025,0,0,0,0,0,False
+23–29 mar 2025,0,0,100,0,0,False
+30 mar – 5 abr 2025,0,0,0,0,0,False
+6–12 abr 2025,0,0,0,0,0,False
+13–19 abr 2025,0,0,0,0,0,False
+20–26 abr 2025,0,0,0,0,0,False
+27 abr – 3 may 2025,0,0,0,0,0,False
+4–10 may 2025,0,0,0,0,0,False
+11–17 may 2025,0,0,0,0,0,False
+18–24 may 2025,0,0,0,0,0,False
+25–31 may 2025,0,0,0,0,0,False
+1–7 jun 2025,0,0,0,0,0,False
+8–14 jun 2025,0,0,0,0,0,False
+15–21 jun 2025,0,0,0,0,0,False
+22–28 jun 2025,0,0,0,0,0,False
+29 jun – 5 jul 2025,0,0,0,0,0,False
+6–12 jul 2025,0,0,0,0,0,False
+13–19 jul 2025,0,0,0,0,0,False
+20–26 jul 2025,0,0,0,0,0,False
+27 jul – 2 ago 2025,0,0,0,0,0,False
+3–9 ago 2025,0,0,0,0,0,False
+10–16 ago 2025,0,0,0,0,0,False
+17–23 ago 2025,0,0,0,0,0,False
+24–30 ago 2025,0,0,0,0,0,False
+31 ago – 6 sept 2025,0,0,0,0,0,False
+7–13 sept 2025,0,0,0,0,0,False
+14–20 sept 2025,0,0,0,0,0,False
+21–27 sept 2025,0,0,0,0,0,False
+28 sept – 4 oct 2025,0,0,0,0,0,False
+5–11 oct 2025,0,0,0,0,0,False
+12–18 oct 2025,0,0,0,0,0,False
+19–25 oct 2025,0,0,0,0,0,False
+26 oct – 1 nov 2025,0,0,0,0,0,False
+2–8 nov 2025,0,0,0,0,0,False
+9–15 nov 2025,0,0,0,0,0,False
+16–22 nov 2025,0,0,0,0,0,False
+23–29 nov 2025,0,0,0,0,0,False
+30 nov – 6 dic 2025,0,0,0,0,0,False
+7–13 dic 2025,0,0,0,0,0,False
+14–20 dic 2025,0,0,0,0,0,False
+21–27 dic 2025,0,0,0,0,0,False
+28 dic 2025 – 3 ene 2026,0,0,0,0,0,False
+4–10 ene 2026,0,0,0,0,0,False
+11–17 ene 2026,0,0,0,0,0,False
+18–24 ene 2026,0,0,0,0,0,False
+25–31 ene 2026,0,0,0,0,0,False
+1–7 feb 2026,0,0,0,0,0,False
+8–14 feb 2026,0,0,0,0,0,False
+15–21 feb 2026,0,0,0,0,0,False
+22–28 feb 2026,0,0,0,0,0,False
+1–7 mar 2026,0,0,0,0,0,False
+8–14 mar 2026,0,0,0,0,0,False
+15–21 mar 2026,0,0,0,0,0,False
+22–28 mar 2026,0,0,0,0,0,False
+29 mar – 4 abr 2026,0,0,0,0,0,False
+5–11 abr 2026,0,0,0,0,0,False
+12–18 abr 2026,0,0,0,0,0,False
+19–25 abr 2026,0,0,0,0,0,False
+26 abr – 2 may 2026,0,0,0,0,0,False
+3–9 may 2026,0,0,0,0,0,False
+10–16 may 2026,0,0,0,0,0,False
+17–23 may 2026,0,0,0,0,0,False
+24–30 may 2026,0,0,0,0,0,False
+31 may – 6 jun 2026,0,0,0,0,0,False
+7–13 jun 2026,0,0,0,0,0,False
+14–20 jun 2026,0,0,0,0,0,False
+21–27 jun 2026,0,0,0,0,0,False
+28 jun – 4 jul 2026,0,0,0,0,0,False
+5–11 jul 2026,0,0,0,0,0,False
+12–18 jul 2026,0,0,0,0,0,False
+19–25 jul 2026,0,0,0,0,0,False
+26 jul – 1 ago 2026,0,0,0,0,0,False
+2–8 ago 2026,0,0,0,0,0,False
+9–15 ago 2026,0,0,0,0,0,False
+16–22 ago 2026,0,0,0,0,0,False
+23–29 ago 2026,0,0,0,0,0,False
+30 ago – 5 sept 2026,0,0,0,0,0,False
+6–12 sept 2026,0,0,0,0,0,False
+13–19 sept 2026,0,0,0,0,0,False
+20–26 sept 2026,0,0,0,0,0,False
+27 sept – 3 oct 2026,0,0,0,0,0,False
+4–10 oct 2026,0,0,91,0,0,False
+11–17 oct 2026,0,0,0,0,0,False
+18–24 oct 2026,0,0,0,0,0,False
+25–31 oct 2026,0,0,0,0,0,False
+1–7 nov 2026,0,0,0,0,0,False
+8–14 nov 2026,0,0,0,0,0,False
+15–21 nov 2026,0,0,0,0,0,False
+22–28 nov 2026,0,0,0,0,0,False
+29 nov – 5 dic 2026,0,19,0,0,0,False
+6–12 dic 2026,0,20,0,0,0,True
+# batch,sport,geo=ES,time=today 5-y,valores relativos al máximo del lote
+week,oakley meta,gafas oakley meta,solos gafas,isPartial
+12–18 dic 2021,0,0,0,False
+19–25 dic 2021,0,0,0,False
+26 dic 2021 – 1 ene 2022,0,0,0,False
+2–8 ene 2022,0,0,0,False
+9–15 ene 2022,0,0,0,False
+16–22 ene 2022,0,0,0,False
+23–29 ene 2022,0,11,0,False
+30 ene – 5 feb 2022,0,0,0,False
+6–12 feb 2022,0,0,0,False
+13–19 feb 2022,0,0,0,False
+20–26 feb 2022,0,0,0,False
+27 feb – 5 mar 2022,0,0,0,False
+6–12 mar 2022,0,0,0,False
+13–19 mar 2022,0,0,0,False
+20–26 mar 2022,0,0,0,False
+27 mar – 2 abr 2022,0,0,0,False
+3–9 abr 2022,0,0,0,False
+10–16 abr 2022,0,0,0,False
+17–23 abr 2022,0,0,0,False
+24–30 abr 2022,0,0,0,False
+1–7 may 2022,0,0,0,False
+8–14 may 2022,0,0,0,False
+15–21 may 2022,0,0,0,False
+22–28 may 2022,0,0,0,False
+29 may – 4 jun 2022,0,0,0,False
+5–11 jun 2022,0,0,0,False
+12–18 jun 2022,0,0,0,False
+19–25 jun 2022,0,0,0,False
+26 jun – 2 jul 2022,0,0,0,False
+3–9 jul 2022,0,0,0,False
+10–16 jul 2022,0,0,0,False
+17–23 jul 2022,0,0,0,False
+24–30 jul 2022,0,0,0,False
+31 jul – 6 ago 2022,0,0,0,False
+7–13 ago 2022,0,0,0,False
+14–20 ago 2022,0,0,0,False
+21–27 ago 2022,0,0,0,False
+28 ago – 3 sept 2022,0,0,0,False
+4–10 sept 2022,0,0,0,False
+11–17 sept 2022,0,0,0,False
+18–24 sept 2022,0,0,0,False
+25 sept – 1 oct 2022,0,0,0,False
+2–8 oct 2022,0,0,0,False
+9–15 oct 2022,0,0,0,False
+16–22 oct 2022,0,0,0,False
+23–29 oct 2022,0,0,0,False
+30 oct – 5 nov 2022,0,0,0,False
+6–12 nov 2022,0,0,0,False
+13–19 nov 2022,0,0,0,False
+20–26 nov 2022,0,0,0,False
+27 nov – 3 dic 2022,0,0,0,False
+4–10 dic 2022,0,0,0,False
+11–17 dic 2022,0,0,0,False
+18–24 dic 2022,0,0,0,False
+25–31 dic 2022,0,0,0,False
+1–7 ene 2023,0,0,0,False
+8–14 ene 2023,0,0,0,False
+15–21 ene 2023,0,0,0,False
+22–28 ene 2023,0,0,0,False
+29 ene – 4 feb 2023,0,0,0,False
+5–11 feb 2023,0,0,0,False
+12–18 feb 2023,0,0,0,False
+19–25 feb 2023,0,0,0,False
+26 feb – 4 mar 2023,0,0,0,False
+5–11 mar 2023,0,0,0,False
+12–18 mar 2023,0,0,0,False
+19–25 mar 2023,0,0,0,False
+26 mar – 1 abr 2023,0,0,0,False
+2–8 abr 2023,0,0,0,False
+9–15 abr 2023,0,0,0,False
+16–22 abr 2023,0,0,0,False
+23–29 abr 2023,0,0,0,False
+30 abr – 6 may 2023,0,0,0,False
+7–13 may 2023,0,0,0,False
+14–20 may 2023,0,0,0,False
+21–27 may 2023,0,0,0,False
+28 may – 3 jun 2023,0,0,0,False
+4–10 jun 2023,0,0,0,False
+11–17 jun 2023,0,0,0,False
+18–24 jun 2023,0,0,0,False
+25 jun – 1 jul 2023,0,0,0,False
+2–8 jul 2023,0,0,0,False
+9–15 jul 2023,0,0,0,False
+16–22 jul 2023,0,0,0,False
+23–29 jul 2023,0,0,0,False
+30 jul – 5 ago 2023,0,0,0,False
+6–12 ago 2023,0,0,0,False
+13–19 ago 2023,0,0,0,False
+20–26 ago 2023,0,0,0,False
+27 ago – 2 sept 2023,0,0,0,False
+3–9 sept 2023,0,0,0,False
+10–16 sept 2023,0,0,0,False
+17–23 sept 2023,0,0,0,False
+24–30 sept 2023,0,0,0,False
+1–7 oct 2023,0,0,0,False
+8–14 oct 2023,0,0,0,False
+15–21 oct 2023,0,0,0,False
+22–28 oct 2023,0,0,0,False
+29 oct – 4 nov 2023,0,0,0,False
+5–11 nov 2023,0,0,0,False
+12–18 nov 2023,0,0,0,False
+19–25 nov 2023,0,0,0,False
+26 nov – 2 dic 2023,0,0,0,False
+3–9 dic 2023,0,0,0,False
+10–16 dic 2023,0,0,0,False
+17–23 dic 2023,0,0,0,False
+24–30 dic 2023,0,0,0,False
+31 dic 2023 – 6 ene 2024,0,0,0,False
+7–13 ene 2024,0,0,0,False
+14–20 ene 2024,0,0,0,False
+21–27 ene 2024,0,0,0,False
+28 ene – 3 feb 2024,0,0,0,False
+4–10 feb 2024,0,0,0,False
+11–17 feb 2024,0,0,0,False
+18–24 feb 2024,0,0,0,False
+25 feb – 2 mar 2024,0,0,0,False
+3–9 mar 2024,0,0,0,False
+10–16 mar 2024,0,0,0,False
+17–23 mar 2024,0,0,0,False
+24–30 mar 2024,0,0,0,False
+31 mar – 6 abr 2024,0,0,0,False
+7–13 abr 2024,0,0,0,False
+14–20 abr 2024,0,0,0,False
+21–27 abr 2024,0,0,0,False
+28 abr – 4 may 2024,0,0,0,False
+5–11 may 2024,0,0,0,False
+12–18 may 2024,0,0,0,False
+19–25 may 2024,0,0,0,False
+26 may – 1 jun 2024,0,0,0,False
+2–8 jun 2024,0,0,0,False
+9–15 jun 2024,0,0,0,False
+16–22 jun 2024,0,0,0,False
+23–29 jun 2024,0,0,0,False
+30 jun – 6 jul 2024,0,0,0,False
+7–13 jul 2024,0,0,0,False
+14–20 jul 2024,0,0,0,False
+21–27 jul 2024,0,0,0,False
+28 jul – 3 ago 2024,0,0,0,False
+4–10 ago 2024,0,0,0,False
+11–17 ago 2024,0,0,0,False
+18–24 ago 2024,0,0,0,False
+25–31 ago 2024,0,0,0,False
+1–7 sept 2024,0,0,0,False
+8–14 sept 2024,0,0,0,False
+15–21 sept 2024,0,0,0,False
+22–28 sept 2024,0,0,0,False
+29 sept – 5 oct 2024,0,0,0,False
+6–12 oct 2024,0,0,0,False
+13–19 oct 2024,0,0,0,False
+20–26 oct 2024,0,0,0,False
+27 oct – 2 nov 2024,0,0,0,False
+3–9 nov 2024,0,0,0,False
+10–16 nov 2024,0,0,0,False
+17–23 nov 2024,0,0,0,False
+24–30 nov 2024,0,0,0,False
+1–7 dic 2024,0,13,0,False
+8–14 dic 2024,0,0,0,False
+15–21 dic 2024,0,0,0,False
+22–28 dic 2024,0,0,0,False
+29 dic 2024 – 4 ene 2025,0,0,0,False
+5–11 ene 2025,0,0,0,False
+12–18 ene 2025,0,0,0,False
+19–25 ene 2025,0,0,0,False
+26 ene – 1 feb 2025,0,0,0,False
+2–8 feb 2025,0,0,0,False
+9–15 feb 2025,0,0,0,False
+16–22 feb 2025,0,0,0,False
+23 feb – 1 mar 2025,0,0,0,False
+2–8 mar 2025,0,0,0,False
+9–15 mar 2025,0,0,0,False
+16–22 mar 2025,0,0,0,False
+23–29 mar 2025,0,0,0,False
+30 mar – 5 abr 2025,0,0,0,False
+6–12 abr 2025,0,0,0,False
+13–19 abr 2025,0,0,0,False
+20–26 abr 2025,0,0,0,False
+27 abr – 3 may 2025,0,0,0,False
+4–10 may 2025,0,0,0,False
+11–17 may 2025,0,0,0,False
+18–24 may 2025,0,0,0,False
+25–31 may 2025,0,0,0,False
+1–7 jun 2025,0,0,0,False
+8–14 jun 2025,0,0,0,False
+15–21 jun 2025,48,0,0,False
+22–28 jun 2025,56,0,0,False
+29 jun – 5 jul 2025,29,0,0,False
+6–12 jul 2025,27,0,0,False
+13–19 jul 2025,24,0,0,False
+20–26 jul 2025,35,0,0,False
+27 jul – 2 ago 2025,26,0,0,False
+3–9 ago 2025,29,0,0,False
+10–16 ago 2025,42,0,0,False
+17–23 ago 2025,27,0,0,False
+24–30 ago 2025,35,0,0,False
+31 ago – 6 sept 2025,40,0,0,False
+7–13 sept 2025,29,0,0,False
+14–20 sept 2025,100,0,0,False
+21–27 sept 2025,49,0,0,False
+28 sept – 4 oct 2025,39,0,0,False
+5–11 oct 2025,35,0,0,False
+12–18 oct 2025,35,0,0,False
+19–25 oct 2025,65,0,0,False
+26 oct – 1 nov 2025,47,0,0,False
+2–8 nov 2025,35,0,0,False
+9–15 nov 2025,56,13,0,False
+16–22 nov 2025,43,0,0,False
+23–29 nov 2025,70,0,0,False
+30 nov – 6 dic 2025,47,13,0,False
+7–13 dic 2025,64,14,0,False
+14–20 dic 2025,86,18,0,False
+21–27 dic 2025,91,16,0,False
+28 dic 2025 – 3 ene 2026,97,27,0,False
+4–10 ene 2026,84,20,0,False
+11–17 ene 2026,72,12,0,False
+18–24 ene 2026,55,0,0,False
+25–31 ene 2026,44,11,0,False
+1–7 feb 2026,53,13,0,False
+8–14 feb 2026,30,0,0,False
+15–21 feb 2026,53,19,0,False
+22–28 feb 2026,43,0,0,False
+1–7 mar 2026,64,0,0,False
+8–14 mar 2026,56,0,0,False
+15–21 mar 2026,75,24,0,False
+22–28 mar 2026,59,17,0,False
+29 mar – 4 abr 2026,55,15,0,False
+5–11 abr 2026,54,15,0,False
+12–18 abr 2026,77,18,0,False
+19–25 abr 2026,45,0,0,False
+26 abr – 2 may 2026,66,0,0,False
+3–9 may 2026,50,0,0,False
+10–16 may 2026,84,25,0,False
+17–23 may 2026,72,0,0,False
+24–30 may 2026,73,13,0,False
+31 may – 6 jun 2026,72,14,0,False
+7–13 jun 2026,66,0,0,False
+14–20 jun 2026,61,14,0,False
+21–27 jun 2026,66,0,0,False
+28 jun – 4 jul 2026,75,14,0,False
+5–11 jul 2026,71,0,0,False
+12–18 jul 2026,52,0,0,False
+19–25 jul 2026,70,0,0,False
+26 jul – 1 ago 2026,68,14,0,False
+2–8 ago 2026,52,0,0,False
+9–15 ago 2026,50,0,0,False
+16–22 ago 2026,45,0,0,False
+23–29 ago 2026,63,0,0,False
+30 ago – 5 sept 2026,42,0,0,False
+6–12 sept 2026,44,0,0,False
+13–19 sept 2026,35,0,0,False
+20–26 sept 2026,46,0,0,False
+27 sept – 3 oct 2026,36,0,0,False
+4–10 oct 2026,30,0,0,False
+11–17 oct 2026,36,0,0,False
+18–24 oct 2026,24,0,0,False
+25–31 oct 2026,32,0,0,False
+1–7 nov 2026,43,0,0,False
+8–14 nov 2026,32,0,0,False
+15–21 nov 2026,41,0,0,False
+22–28 nov 2026,57,2,0,False
+29 nov – 5 dic 2026,50,11,0,False
+6–12 dic 2026,50,12,0,True
+# batch,camara,geo=ES,time=today 5-y,valores relativos al máximo del lote
+week,gafas con cámara,gafas con audio,gafas Bluetooth,gafas con asistente de voz,gafas con inteligencia artificial,isPartial
+12–18 dic 2021,0,0,0,0,0,False
+19–25 dic 2021,0,0,0,0,0,False
+26 dic 2021 – 1 ene 2022,0,0,0,0,0,False
+2–8 ene 2022,0,0,0,0,0,False
+9–15 ene 2022,0,0,0,0,0,False
+16–22 ene 2022,0,0,0,0,0,False
+23–29 ene 2022,0,0,0,0,0,False
+30 ene – 5 feb 2022,0,0,0,0,0,False
+6–12 feb 2022,0,0,0,0,0,False
+13–19 feb 2022,0,0,0,0,0,False
+20–26 feb 2022,0,0,0,0,0,False
+27 feb – 5 mar 2022,0,0,0,0,0,False
+6–12 mar 2022,0,0,0,0,0,False
+13–19 mar 2022,0,0,0,0,0,False
+20–26 mar 2022,0,0,0,0,0,False
+27 mar – 2 abr 2022,0,0,0,0,0,False
+3–9 abr 2022,0,0,0,0,0,False
+10–16 abr 2022,0,0,0,0,0,False
+17–23 abr 2022,0,0,0,0,0,False
+24–30 abr 2022,0,0,0,0,0,False
+1–7 may 2022,0,0,0,0,0,False
+8–14 may 2022,0,0,11,0,0,False
+15–21 may 2022,0,0,0,0,0,False
+22–28 may 2022,0,0,0,0,0,False
+29 may – 4 jun 2022,0,0,0,0,0,False
+5–11 jun 2022,0,0,0,0,0,False
+12–18 jun 2022,0,0,0,0,0,False
+19–25 jun 2022,0,0,0,0,0,False
+26 jun – 2 jul 2022,0,0,0,0,0,False
+3–9 jul 2022,0,0,0,0,0,False
+10–16 jul 2022,0,0,0,0,0,False
+17–23 jul 2022,0,0,0,0,0,False
+24–30 jul 2022,0,0,15,0,0,False
+31 jul – 6 ago 2022,0,0,0,0,0,False
+7–13 ago 2022,14,0,15,0,0,False
+14–20 ago 2022,0,0,0,0,0,False
+21–27 ago 2022,0,0,19,0,0,False
+28 ago – 3 sept 2022,0,0,0,0,0,False
+4–10 sept 2022,0,0,0,0,0,False
+11–17 sept 2022,0,0,0,0,0,False
+18–24 sept 2022,0,0,0,0,0,False
+25 sept – 1 oct 2022,0,0,0,0,0,False
+2–8 oct 2022,0,0,0,0,0,False
+9–15 oct 2022,0,0,15,0,0,False
+16–22 oct 2022,0,0,0,0,0,False
+23–29 oct 2022,0,0,16,0,0,False
+30 oct – 5 nov 2022,0,0,0,0,0,False
+6–12 nov 2022,0,0,0,0,0,False
+13–19 nov 2022,0,0,0,0,0,False
+20–26 nov 2022,0,0,12,0,0,False
+27 nov – 3 dic 2022,0,0,0,0,0,False
+4–10 dic 2022,0,0,0,0,0,False
+11–17 dic 2022,0,0,0,0,0,False
+18–24 dic 2022,0,0,0,0,0,False
+25–31 dic 2022,0,0,0,0,0,False
+1–7 ene 2023,0,0,0,0,0,False
+8–14 ene 2023,0,0,0,0,0,False
+15–21 ene 2023,0,0,0,0,0,False
+22–28 ene 2023,0,0,0,0,0,False
+29 ene – 4 feb 2023,0,0,0,0,0,False
+5–11 feb 2023,0,0,0,0,0,False
+12–18 feb 2023,0,0,0,0,0,False
+19–25 feb 2023,0,0,0,0,0,False
+26 feb – 4 mar 2023,0,0,0,0,0,False
+5–11 mar 2023,0,0,0,0,0,False
+12–18 mar 2023,0,0,0,0,0,False
+19–25 mar 2023,0,0,0,0,0,False
+26 mar – 1 abr 2023,0,0,0,0,0,False
+2–8 abr 2023,0,0,0,0,0,False
+9–15 abr 2023,0,0,0,0,0,False
+16–22 abr 2023,0,0,0,0,0,False
+23–29 abr 2023,0,0,13,0,0,False
+30 abr – 6 may 2023,0,0,0,12,0,False
+7–13 may 2023,0,0,0,0,0,False
+14–20 may 2023,0,0,0,0,0,False
+21–27 may 2023,0,0,0,0,0,False
+28 may – 3 jun 2023,0,0,100,0,0,False
+4–10 jun 2023,0,0,20,0,0,False
+11–17 jun 2023,0,0,0,0,0,False
+18–24 jun 2023,0,0,0,0,0,False
+25 jun – 1 jul 2023,0,0,0,0,0,False
+2–8 jul 2023,0,0,14,0,0,False
+9–15 jul 2023,0,0,0,0,0,False
+16–22 jul 2023,0,0,14,0,0,False
+23–29 jul 2023,0,0,0,0,0,False
+30 jul – 5 ago 2023,0,0,0,0,0,False
+6–12 ago 2023,0,0,0,0,0,False
+13–19 ago 2023,0,0,0,0,0,False
+20–26 ago 2023,0,0,0,0,0,False
+27 ago – 2 sept 2023,0,0,0,0,0,False
+3–9 sept 2023,0,0,0,0,0,False
+10–16 sept 2023,0,0,0,0,0,False
+17–23 sept 2023,0,0,0,0,0,False
+24–30 sept 2023,0,0,0,0,0,False
+1–7 oct 2023,0,0,0,0,0,False
+8–14 oct 2023,0,0,0,0,0,False
+15–21 oct 2023,0,0,0,0,0,False
+22–28 oct 2023,0,0,0,0,0,False
+29 oct – 4 nov 2023,0,0,0,0,0,False
+5–11 nov 2023,0,0,0,0,0,False
+12–18 nov 2023,0,0,0,0,0,False
+19–25 nov 2023,0,0,0,0,0,False
+26 nov – 2 dic 2023,0,0,0,0,0,False
+3–9 dic 2023,0,0,0,0,0,False
+10–16 dic 2023,0,0,0,0,0,False
+17–23 dic 2023,0,0,0,0,0,False
+24–30 dic 2023,0,0,17,0,0,False
+31 dic 2023 – 6 ene 2024,0,0,0,0,0,False
+7–13 ene 2024,0,0,0,0,0,False
+14–20 ene 2024,0,0,0,0,0,False
+21–27 ene 2024,0,0,34,0,0,False
+28 ene – 3 feb 2024,15,0,0,0,0,False
+4–10 feb 2024,0,0,0,0,0,False
+11–17 feb 2024,0,0,0,0,0,False
+18–24 feb 2024,0,0,0,0,0,False
+25 feb – 2 mar 2024,0,0,0,0,0,False
+3–9 mar 2024,0,0,0,0,0,False
+10–16 mar 2024,0,0,0,0,0,False
+17–23 mar 2024,0,0,0,0,0,False
+24–30 mar 2024,0,0,0,0,0,False
+31 mar – 6 abr 2024,0,0,0,0,0,False
+7–13 abr 2024,0,0,0,0,0,False
+14–20 abr 2024,0,0,0,0,0,False
+21–27 abr 2024,0,0,0,0,0,False
+28 abr – 4 may 2024,0,0,0,0,0,False
+5–11 may 2024,0,0,0,0,0,False
+12–18 may 2024,0,0,0,0,0,False
+19–25 may 2024,0,0,0,0,0,False
+26 may – 1 jun 2024,0,0,0,0,0,False
+2–8 jun 2024,0,0,0,0,0,False
+9–15 jun 2024,0,0,0,0,0,False
+16–22 jun 2024,0,0,0,0,0,False
+23–29 jun 2024,0,0,0,0,0,False
+30 jun – 6 jul 2024,0,0,0,0,0,False
+7–13 jul 2024,0,0,0,0,0,False
+14–20 jul 2024,0,0,0,0,0,False
+21–27 jul 2024,0,0,0,0,0,False
+28 jul – 3 ago 2024,0,0,0,0,0,False
+4–10 ago 2024,29,0,0,0,0,False
+11–17 ago 2024,0,0,0,0,0,False
+18–24 ago 2024,0,0,0,0,0,False
+25–31 ago 2024,0,0,0,0,0,False
+1–7 sept 2024,0,0,0,0,0,False
+8–14 sept 2024,0,0,0,0,0,False
+15–21 sept 2024,0,0,0,0,0,False
+22–28 sept 2024,0,0,0,0,0,False
+29 sept – 5 oct 2024,0,0,0,0,0,False
+6–12 oct 2024,0,0,0,0,0,False
+13–19 oct 2024,0,0,0,0,0,False
+20–26 oct 2024,0,0,0,0,0,False
+27 oct – 2 nov 2024,0,0,0,0,0,False
+3–9 nov 2024,0,0,0,0,0,False
+10–16 nov 2024,0,0,0,0,0,False
+17–23 nov 2024,0,0,0,0,0,False
+24–30 nov 2024,0,0,0,0,0,False
+1–7 dic 2024,0,0,0,0,0,False
+8–14 dic 2024,0,0,0,0,0,False
+15–21 dic 2024,16,0,0,0,0,False
+22–28 dic 2024,0,0,0,0,0,False
+29 dic 2024 – 4 ene 2025,0,0,0,0,0,False
+5–11 ene 2025,0,0,0,0,0,False
+12–18 ene 2025,0,25,0,0,0,False
+19–25 ene 2025,0,0,0,0,0,False
+26 ene – 1 feb 2025,0,0,0,0,0,False
+2–8 feb 2025,0,0,0,0,0,False
+9–15 feb 2025,0,0,0,0,0,False
+16–22 feb 2025,0,0,0,0,0,False
+23 feb – 1 mar 2025,0,0,0,0,0,False
+2–8 mar 2025,0,0,0,0,0,False
+9–15 mar 2025,0,0,0,0,0,False
+16–22 mar 2025,0,0,0,0,0,False
+23–29 mar 2025,0,0,0,0,0,False
+30 mar – 5 abr 2025,0,0,0,0,0,False
+6–12 abr 2025,0,0,16,0,0,False
+13–19 abr 2025,0,0,19,0,0,False
+20–26 abr 2025,0,0,0,0,0,False
+27 abr – 3 may 2025,0,0,0,0,0,False
+4–10 may 2025,0,0,0,0,0,False
+11–17 may 2025,0,0,0,0,0,False
+18–24 may 2025,0,0,0,0,0,False
+25–31 may 2025,0,0,0,0,0,False
+1–7 jun 2025,0,0,0,0,0,False
+8–14 jun 2025,0,0,0,0,0,False
+15–21 jun 2025,0,0,0,0,0,False
+22–28 jun 2025,0,0,0,0,0,False
+29 jun – 5 jul 2025,0,0,0,0,0,False
+6–12 jul 2025,0,0,0,0,0,False
+13–19 jul 2025,0,0,0,0,0,False
+20–26 jul 2025,0,0,0,0,0,False
+27 jul – 2 ago 2025,0,0,0,0,0,False
+3–9 ago 2025,0,0,0,0,0,False
+10–16 ago 2025,0,0,0,0,0,False
+17–23 ago 2025,0,0,0,0,0,False
+24–30 ago 2025,0,0,0,0,0,False
+31 ago – 6 sept 2025,0,0,0,0,0,False
+7–13 sept 2025,0,0,0,0,0,False
+14–20 sept 2025,0,0,0,0,0,False
+21–27 sept 2025,0,0,0,0,0,False
+28 sept – 4 oct 2025,0,0,18,0,0,False
+5–11 oct 2025,0,0,0,0,0,False
+12–18 oct 2025,0,0,0,0,0,False
+19–25 oct 2025,0,0,0,0,0,False
+26 oct – 1 nov 2025,0,0,0,0,0,False
+2–8 nov 2025,0,0,0,0,0,False
+9–15 nov 2025,0,0,0,0,0,False
+16–22 nov 2025,18,0,0,0,0,False
+23–29 nov 2025,0,0,0,0,0,False
+30 nov – 6 dic 2025,0,0,0,0,0,False
+7–13 dic 2025,0,0,0,35,0,False
+14–20 dic 2025,0,0,0,0,0,False
+21–27 dic 2025,0,0,0,0,0,False
+28 dic 2025 – 3 ene 2026,0,0,0,0,0,False
+4–10 ene 2026,0,0,21,0,0,False
+11–17 ene 2026,0,0,0,0,0,False
+18–24 ene 2026,0,0,0,0,0,False
+25–31 ene 2026,0,0,0,0,0,False
+1–7 feb 2026,16,0,0,0,0,False
+8–14 feb 2026,0,0,15,0,0,False
+15–21 feb 2026,0,0,0,0,0,False
+22–28 feb 2026,0,0,0,0,16,False
+1–7 mar 2026,26,0,0,0,0,False
+8–14 mar 2026,0,0,0,0,0,False
+15–21 mar 2026,0,0,18,0,0,False
+22–28 mar 2026,20,0,0,0,0,False
+29 mar – 4 abr 2026,18,0,0,0,0,False
+5–11 abr 2026,0,0,0,0,0,False
+12–18 abr 2026,0,0,0,0,0,False
+19–25 abr 2026,0,0,18,0,0,False
+26 abr – 2 may 2026,0,0,0,0,17,False
+3–9 may 2026,0,0,17,0,0,False
+10–16 may 2026,19,0,0,0,0,False
+17–23 may 2026,22,0,0,0,0,False
+24–30 may 2026,0,0,19,0,0,False
+31 may – 6 jun 2026,24,0,23,0,0,False
+7–13 jun 2026,0,23,0,0,0,False
+14–20 jun 2026,25,0,0,0,0,False
+21–27 jun 2026,0,0,0,0,0,False
+28 jun – 4 jul 2026,0,0,28,0,0,False
+5–11 jul 2026,0,0,0,0,0,False
+12–18 jul 2026,0,0,0,0,0,False
+19–25 jul 2026,0,0,0,0,0,False
+26 jul – 1 ago 2026,0,0,0,0,0,False
+2–8 ago 2026,0,0,0,0,0,False
+9–15 ago 2026,53,19,17,0,0,False
+16–22 ago 2026,0,0,0,0,0,False
+23–29 ago 2026,0,0,0,0,0,False
+30 ago – 5 sept 2026,0,0,0,0,0,False
+6–12 sept 2026,0,0,0,0,0,False
+13–19 sept 2026,0,0,0,0,0,False
+20–26 sept 2026,28,0,0,0,0,False
+27 sept – 3 oct 2026,0,0,0,0,0,False
+4–10 oct 2026,0,0,0,0,0,False
+11–17 oct 2026,16,0,0,0,0,False
+18–24 oct 2026,0,0,0,0,0,False
+25–31 oct 2026,0,0,0,0,0,False
+1–7 nov 2026,17,0,0,0,0,False
+8–14 nov 2026,0,0,0,0,0,False
+15–21 nov 2026,0,0,0,0,0,False
+22–28 nov 2026,1,0,2,0,0,False
+29 nov – 5 dic 2026,11,5,7,0,2,False
+6–12 dic 2026,9,4,8,0,2,True
+# batch,camara,geo=ES,time=today 5-y,valores relativos al máximo del lote
+week,gafas deportivas con IA,gafas de ciclismo con audio,gafas deportivas Bluetooth,isPartial
+12–18 dic 2021,0,0,0,False
+19–25 dic 2021,0,0,0,False
+26 dic 2021 – 1 ene 2022,0,0,0,False
+2–8 ene 2022,0,0,0,False
+9–15 ene 2022,0,0,0,False
+16–22 ene 2022,0,0,0,False
+23–29 ene 2022,0,0,0,False
+30 ene – 5 feb 2022,0,0,0,False
+6–12 feb 2022,0,0,0,False
+13–19 feb 2022,0,0,0,False
+20–26 feb 2022,0,0,0,False
+27 feb – 5 mar 2022,0,0,0,False
+6–12 mar 2022,0,0,0,False
+13–19 mar 2022,0,0,0,False
+20–26 mar 2022,0,0,0,False
+27 mar – 2 abr 2022,0,0,0,False
+3–9 abr 2022,0,0,0,False
+10–16 abr 2022,0,0,0,False
+17–23 abr 2022,0,0,0,False
+24–30 abr 2022,0,0,0,False
+1–7 may 2022,0,0,0,False
+8–14 may 2022,0,0,0,False
+15–21 may 2022,0,0,0,False
+22–28 may 2022,0,0,0,False
+29 may – 4 jun 2022,0,0,0,False
+5–11 jun 2022,0,0,0,False
+12–18 jun 2022,0,0,0,False
+19–25 jun 2022,0,0,0,False
+26 jun – 2 jul 2022,0,0,0,False
+3–9 jul 2022,0,0,0,False
+10–16 jul 2022,0,0,0,False
+17–23 jul 2022,0,0,0,False
+24–30 jul 2022,0,0,0,False
+31 jul – 6 ago 2022,0,0,0,False
+7–13 ago 2022,0,0,0,False
+14–20 ago 2022,0,0,0,False
+21–27 ago 2022,0,0,0,False
+28 ago – 3 sept 2022,0,0,0,False
+4–10 sept 2022,0,0,0,False
+11–17 sept 2022,0,0,0,False
+18–24 sept 2022,0,0,0,False
+25 sept – 1 oct 2022,0,0,0,False
+2–8 oct 2022,0,0,0,False
+9–15 oct 2022,0,0,0,False
+16–22 oct 2022,0,0,0,False
+23–29 oct 2022,0,0,0,False
+30 oct – 5 nov 2022,0,0,0,False
+6–12 nov 2022,0,0,0,False
+13–19 nov 2022,0,0,0,False
+20–26 nov 2022,0,0,0,False
+27 nov – 3 dic 2022,0,61,0,False
+4–10 dic 2022,0,0,0,False
+11–17 dic 2022,0,0,0,False
+18–24 dic 2022,0,0,0,False
+25–31 dic 2022,0,0,0,False
+1–7 ene 2023,0,0,0,False
+8–14 ene 2023,0,0,0,False
+15–21 ene 2023,0,0,0,False
+22–28 ene 2023,0,0,0,False
+29 ene – 4 feb 2023,0,0,0,False
+5–11 feb 2023,0,0,0,False
+12–18 feb 2023,0,0,0,False
+19–25 feb 2023,0,0,0,False
+26 feb – 4 mar 2023,0,0,0,False
+5–11 mar 2023,0,0,0,False
+12–18 mar 2023,0,0,0,False
+19–25 mar 2023,0,0,0,False
+26 mar – 1 abr 2023,0,0,0,False
+2–8 abr 2023,0,0,0,False
+9–15 abr 2023,0,0,0,False
+16–22 abr 2023,0,0,0,False
+23–29 abr 2023,0,0,0,False
+30 abr – 6 may 2023,0,0,0,False
+7–13 may 2023,0,0,0,False
+14–20 may 2023,0,0,0,False
+21–27 may 2023,0,0,0,False
+28 may – 3 jun 2023,0,0,0,False
+4–10 jun 2023,0,0,0,False
+11–17 jun 2023,0,0,0,False
+18–24 jun 2023,0,0,0,False
+25 jun – 1 jul 2023,0,0,0,False
+2–8 jul 2023,0,0,0,False
+9–15 jul 2023,87,0,0,False
+16–22 jul 2023,0,0,0,False
+23–29 jul 2023,0,0,0,False
+30 jul – 5 ago 2023,0,0,0,False
+6–12 ago 2023,0,0,0,False
+13–19 ago 2023,0,0,0,False
+20–26 ago 2023,0,0,0,False
+27 ago – 2 sept 2023,0,0,0,False
+3–9 sept 2023,0,0,0,False
+10–16 sept 2023,0,0,0,False
+17–23 sept 2023,0,0,0,False
+24–30 sept 2023,0,0,0,False
+1–7 oct 2023,0,0,0,False
+8–14 oct 2023,0,0,0,False
+15–21 oct 2023,0,0,0,False
+22–28 oct 2023,0,0,0,False
+29 oct – 4 nov 2023,0,0,0,False
+5–11 nov 2023,0,0,0,False
+12–18 nov 2023,0,0,0,False
+19–25 nov 2023,0,0,0,False
+26 nov – 2 dic 2023,0,0,0,False
+3–9 dic 2023,0,0,0,False
+10–16 dic 2023,0,0,0,False
+17–23 dic 2023,0,0,0,False
+24–30 dic 2023,0,0,0,False
+31 dic 2023 – 6 ene 2024,0,0,0,False
+7–13 ene 2024,0,0,0,False
+14–20 ene 2024,0,0,0,False
+21–27 ene 2024,0,0,0,False
+28 ene – 3 feb 2024,0,0,0,False
+4–10 feb 2024,0,0,0,False
+11–17 feb 2024,0,0,0,False
+18–24 feb 2024,0,0,0,False
+25 feb – 2 mar 2024,0,0,0,False
+3–9 mar 2024,0,0,0,False
+10–16 mar 2024,0,0,0,False
+17–23 mar 2024,0,0,0,False
+24–30 mar 2024,0,0,0,False
+31 mar – 6 abr 2024,0,0,0,False
+7–13 abr 2024,0,0,0,False
+14–20 abr 2024,0,0,0,False
+21–27 abr 2024,0,0,0,False
+28 abr – 4 may 2024,0,0,0,False
+5–11 may 2024,0,0,0,False
+12–18 may 2024,0,0,0,False
+19–25 may 2024,0,0,0,False
+26 may – 1 jun 2024,0,0,0,False
+2–8 jun 2024,0,0,0,False
+9–15 jun 2024,0,0,0,False
+16–22 jun 2024,0,0,0,False
+23–29 jun 2024,0,0,0,False
+30 jun – 6 jul 2024,0,0,0,False
+7–13 jul 2024,0,0,0,False
+14–20 jul 2024,0,0,0,False
+21–27 jul 2024,0,0,0,False
+28 jul – 3 ago 2024,0,0,0,False
+4–10 ago 2024,0,0,0,False
+11–17 ago 2024,0,0,0,False
+18–24 ago 2024,0,0,0,False
+25–31 ago 2024,0,0,0,False
+1–7 sept 2024,0,0,0,False
+8–14 sept 2024,0,0,0,False
+15–21 sept 2024,0,0,0,False
+22–28 sept 2024,0,0,0,False
+29 sept – 5 oct 2024,0,0,0,False
+6–12 oct 2024,0,0,0,False
+13–19 oct 2024,0,0,0,False
+20–26 oct 2024,0,0,0,False
+27 oct – 2 nov 2024,0,0,0,False
+3–9 nov 2024,0,0,0,False
+10–16 nov 2024,0,0,0,False
+17–23 nov 2024,0,0,0,False
+24–30 nov 2024,0,0,0,False
+1–7 dic 2024,0,0,0,False
+8–14 dic 2024,0,0,0,False
+15–21 dic 2024,0,0,0,False
+22–28 dic 2024,0,0,0,False
+29 dic 2024 – 4 ene 2025,0,0,0,False
+5–11 ene 2025,0,0,0,False
+12–18 ene 2025,0,0,0,False
+19–25 ene 2025,0,0,0,False
+26 ene – 1 feb 2025,0,0,0,False
+2–8 feb 2025,0,0,0,False
+9–15 feb 2025,0,0,0,False
+16–22 feb 2025,0,0,0,False
+23 feb – 1 mar 2025,0,0,0,False
+2–8 mar 2025,0,0,0,False
+9–15 mar 2025,0,0,0,False
+16–22 mar 2025,0,0,0,False
+23–29 mar 2025,0,0,0,False
+30 mar – 5 abr 2025,0,0,0,False
+6–12 abr 2025,0,0,0,False
+13–19 abr 2025,0,0,0,False
+20–26 abr 2025,0,0,0,False
+27 abr – 3 may 2025,0,0,0,False
+4–10 may 2025,0,0,0,False
+11–17 may 2025,0,0,0,False
+18–24 may 2025,0,0,0,False
+25–31 may 2025,0,0,0,False
+1–7 jun 2025,0,88,0,False
+8–14 jun 2025,0,0,0,False
+15–21 jun 2025,0,0,0,False
+22–28 jun 2025,0,0,0,False
+29 jun – 5 jul 2025,0,0,0,False
+6–12 jul 2025,0,0,0,False
+13–19 jul 2025,0,0,0,False
+20–26 jul 2025,0,0,0,False
+27 jul – 2 ago 2025,0,0,0,False
+3–9 ago 2025,0,0,0,False
+10–16 ago 2025,0,0,0,False
+17–23 ago 2025,0,0,0,False
+24–30 ago 2025,0,0,0,False
+31 ago – 6 sept 2025,0,0,0,False
+7–13 sept 2025,0,0,0,False
+14–20 sept 2025,0,0,0,False
+21–27 sept 2025,0,0,0,False
+28 sept – 4 oct 2025,0,0,0,False
+5–11 oct 2025,0,0,0,False
+12–18 oct 2025,0,0,0,False
+19–25 oct 2025,0,0,0,False
+26 oct – 1 nov 2025,0,0,0,False
+2–8 nov 2025,0,0,0,False
+9–15 nov 2025,0,0,0,False
+16–22 nov 2025,0,0,0,False
+23–29 nov 2025,0,0,0,False
+30 nov – 6 dic 2025,0,0,0,False
+7–13 dic 2025,0,0,0,False
+14–20 dic 2025,0,0,0,False
+21–27 dic 2025,0,0,0,False
+28 dic 2025 – 3 ene 2026,0,0,0,False
+4–10 ene 2026,0,0,100,False
+11–17 ene 2026,0,0,0,False
+18–24 ene 2026,0,0,0,False
+25–31 ene 2026,0,0,0,False
+1–7 feb 2026,0,0,0,False
+8–14 feb 2026,0,0,0,False
+15–21 feb 2026,0,0,0,False
+22–28 feb 2026,0,0,0,False
+1–7 mar 2026,0,0,0,False
+8–14 mar 2026,0,0,0,False
+15–21 mar 2026,0,0,0,False
+22–28 mar 2026,0,0,0,False
+29 mar – 4 abr 2026,0,0,0,False
+5–11 abr 2026,0,0,0,False
+12–18 abr 2026,0,0,0,False
+19–25 abr 2026,0,0,0,False
+26 abr – 2 may 2026,0,0,0,False
+3–9 may 2026,0,0,0,False
+10–16 may 2026,0,0,0,False
+17–23 may 2026,0,0,0,False
+24–30 may 2026,0,0,0,False
+31 may – 6 jun 2026,0,0,0,False
+7–13 jun 2026,0,0,0,False
+14–20 jun 2026,0,0,0,False
+21–27 jun 2026,0,0,0,False
+28 jun – 4 jul 2026,0,0,0,False
+5–11 jul 2026,0,0,0,False
+12–18 jul 2026,0,0,0,False
+19–25 jul 2026,0,0,0,False
+26 jul – 1 ago 2026,0,0,0,False
+2–8 ago 2026,0,0,0,False
+9–15 ago 2026,0,0,0,False
+16–22 ago 2026,0,0,0,False
+23–29 ago 2026,0,0,0,False
+30 ago – 5 sept 2026,0,0,0,False
+6–12 sept 2026,0,0,0,False
+13–19 sept 2026,0,0,0,False
+20–26 sept 2026,0,0,0,False
+27 sept – 3 oct 2026,0,0,0,False
+4–10 oct 2026,0,0,0,False
+11–17 oct 2026,0,0,0,False
+18–24 oct 2026,0,0,0,False
+25–31 oct 2026,0,0,0,False
+1–7 nov 2026,0,0,0,False
+8–14 nov 2026,0,0,0,False
+15–21 nov 2026,0,0,0,False
+22–28 nov 2026,0,0,0,False
+29 nov – 5 dic 2026,0,0,0,False
+6–12 dic 2026,0,0,0,True
+# batch,ring,geo=ES,time=today 5-y,valores relativos al máximo del lote
+week,anillo inteligente,anillo inteligente de titanio,anillo para el bienestar,kit de tallas de anillo,guía de tallas de anillo inteligente,isPartial
+12–18 dic 2021,0,0,0,0,0,False
+19–25 dic 2021,0,0,0,0,0,False
+26 dic 2021 – 1 ene 2022,0,0,0,0,0,False
+2–8 ene 2022,0,0,0,0,0,False
+9–15 ene 2022,0,0,0,0,0,False
+16–22 ene 2022,0,0,0,0,0,False
+23–29 ene 2022,0,0,0,0,0,False
+30 ene – 5 feb 2022,0,0,0,0,0,False
+6–12 feb 2022,0,0,0,0,0,False
+13–19 feb 2022,0,0,0,0,0,False
+20–26 feb 2022,0,0,0,0,0,False
+27 feb – 5 mar 2022,0,0,0,0,0,False
+6–12 mar 2022,0,0,0,0,0,False
+13–19 mar 2022,0,0,0,0,0,False
+20–26 mar 2022,0,0,0,0,0,False
+27 mar – 2 abr 2022,6,0,0,0,0,False
+3–9 abr 2022,0,0,0,0,0,False
+10–16 abr 2022,0,0,0,0,0,False
+17–23 abr 2022,6,0,0,0,0,False
+24–30 abr 2022,5,0,0,0,0,False
+1–7 may 2022,5,0,0,0,0,False
+8–14 may 2022,5,0,0,0,0,False
+15–21 may 2022,0,0,0,0,0,False
+22–28 may 2022,0,0,0,0,0,False
+29 may – 4 jun 2022,0,0,0,0,0,False
+5–11 jun 2022,0,0,0,0,0,False
+12–18 jun 2022,0,0,0,0,0,False
+19–25 jun 2022,0,0,0,0,0,False
+26 jun – 2 jul 2022,0,0,0,0,0,False
+3–9 jul 2022,0,0,0,0,0,False
+10–16 jul 2022,7,0,0,0,0,False
+17–23 jul 2022,0,0,0,0,0,False
+24–30 jul 2022,0,0,0,0,0,False
+31 jul – 6 ago 2022,0,0,0,0,0,False
+7–13 ago 2022,0,0,0,0,0,False
+14–20 ago 2022,6,0,0,0,0,False
+21–27 ago 2022,0,0,0,0,0,False
+28 ago – 3 sept 2022,0,0,0,0,0,False
+4–10 sept 2022,0,0,0,0,0,False
+11–17 sept 2022,0,0,0,0,0,False
+18–24 sept 2022,0,0,0,0,0,False
+25 sept – 1 oct 2022,0,0,0,0,0,False
+2–8 oct 2022,0,0,0,0,0,False
+9–15 oct 2022,0,0,0,0,0,False
+16–22 oct 2022,0,0,0,0,0,False
+23–29 oct 2022,0,0,0,0,0,False
+30 oct – 5 nov 2022,0,0,0,0,0,False
+6–12 nov 2022,0,0,0,0,0,False
+13–19 nov 2022,0,0,0,0,0,False
+20–26 nov 2022,0,0,0,0,0,False
+27 nov – 3 dic 2022,6,0,0,0,0,False
+4–10 dic 2022,0,0,0,0,0,False
+11–17 dic 2022,6,0,0,0,0,False
+18–24 dic 2022,0,0,0,0,0,False
+25–31 dic 2022,0,0,0,0,0,False
+1–7 ene 2023,0,0,0,0,0,False
+8–14 ene 2023,0,0,0,0,0,False
+15–21 ene 2023,0,0,0,0,0,False
+22–28 ene 2023,0,0,0,0,0,False
+29 ene – 4 feb 2023,0,0,0,0,0,False
+5–11 feb 2023,0,0,0,0,0,False
+12–18 feb 2023,0,0,0,0,0,False
+19–25 feb 2023,0,0,0,0,0,False
+26 feb – 4 mar 2023,0,0,0,0,0,False
+5–11 mar 2023,0,0,0,0,0,False
+12–18 mar 2023,0,0,0,0,0,False
+19–25 mar 2023,0,0,0,0,0,False
+26 mar – 1 abr 2023,0,0,0,0,0,False
+2–8 abr 2023,0,0,0,0,0,False
+9–15 abr 2023,0,0,0,0,0,False
+16–22 abr 2023,0,0,0,0,0,False
+23–29 abr 2023,0,0,0,0,0,False
+30 abr – 6 may 2023,0,0,0,0,0,False
+7–13 may 2023,0,0,0,0,0,False
+14–20 may 2023,0,0,0,0,0,False
+21–27 may 2023,0,0,0,0,0,False
+28 may – 3 jun 2023,0,0,0,0,0,False
+4–10 jun 2023,0,0,0,0,0,False
+11–17 jun 2023,0,0,0,0,0,False
+18–24 jun 2023,0,0,0,0,0,False
+25 jun – 1 jul 2023,0,0,0,0,0,False
+2–8 jul 2023,8,0,0,0,0,False
+9–15 jul 2023,7,0,0,0,0,False
+16–22 jul 2023,7,0,0,0,0,False
+23–29 jul 2023,0,0,0,0,0,False
+30 jul – 5 ago 2023,24,0,0,0,0,False
+6–12 ago 2023,9,0,0,0,0,False
+13–19 ago 2023,0,0,0,0,0,False
+20–26 ago 2023,0,0,0,0,0,False
+27 ago – 2 sept 2023,8,0,0,0,0,False
+3–9 sept 2023,0,0,0,0,0,False
+10–16 sept 2023,21,0,0,0,0,False
+17–23 sept 2023,8,0,0,0,0,False
+24–30 sept 2023,0,0,0,0,0,False
+1–7 oct 2023,0,0,0,0,0,False
+8–14 oct 2023,0,7,0,0,0,False
+15–21 oct 2023,0,0,0,0,0,False
+22–28 oct 2023,0,0,0,0,0,False
+29 oct – 4 nov 2023,0,0,0,0,0,False
+5–11 nov 2023,11,0,0,0,0,False
+12–18 nov 2023,0,0,0,0,0,False
+19–25 nov 2023,7,0,0,0,0,False
+26 nov – 2 dic 2023,8,0,0,0,0,False
+3–9 dic 2023,9,0,0,0,0,False
+10–16 dic 2023,0,0,0,0,0,False
+17–23 dic 2023,0,0,0,0,0,False
+24–30 dic 2023,8,0,0,0,0,False
+31 dic 2023 – 6 ene 2024,9,0,0,0,0,False
+7–13 ene 2024,16,0,0,0,0,False
+14–20 ene 2024,20,0,0,0,0,False
+21–27 ene 2024,13,0,0,0,0,False
+28 ene – 3 feb 2024,19,0,0,0,0,False
+4–10 feb 2024,13,0,0,0,0,False
+11–17 feb 2024,9,0,0,0,0,False
+18–24 feb 2024,6,0,0,0,0,False
+25 feb – 2 mar 2024,83,0,0,0,0,False
+3–9 mar 2024,38,0,0,0,0,False
+10–16 mar 2024,25,0,0,0,0,False
+17–23 mar 2024,18,0,0,0,0,False
+24–30 mar 2024,13,0,0,0,0,False
+31 mar – 6 abr 2024,15,0,0,0,0,False
+7–13 abr 2024,10,0,0,0,0,False
+14–20 abr 2024,10,0,0,0,0,False
+21–27 abr 2024,12,0,0,0,0,False
+28 abr – 4 may 2024,11,0,0,0,0,False
+5–11 may 2024,17,0,0,0,0,False
+12–18 may 2024,8,0,0,0,0,False
+19–25 may 2024,7,0,0,0,0,False
+26 may – 1 jun 2024,0,0,0,0,0,False
+2–8 jun 2024,14,0,0,0,0,False
+9–15 jun 2024,10,0,0,0,0,False
+16–22 jun 2024,14,0,0,0,0,False
+23–29 jun 2024,10,0,7,0,0,False
+30 jun – 6 jul 2024,8,0,0,0,0,False
+7–13 jul 2024,17,0,0,0,0,False
+14–20 jul 2024,8,0,0,0,0,False
+21–27 jul 2024,14,0,0,0,0,False
+28 jul – 3 ago 2024,0,0,0,0,0,False
+4–10 ago 2024,10,0,0,0,0,False
+11–17 ago 2024,12,0,0,0,0,False
+18–24 ago 2024,14,0,0,0,0,False
+25–31 ago 2024,15,0,0,0,0,False
+1–7 sept 2024,12,0,0,0,0,False
+8–14 sept 2024,12,0,0,0,0,False
+15–21 sept 2024,16,0,0,0,0,False
+22–28 sept 2024,16,0,0,0,0,False
+29 sept – 5 oct 2024,24,0,0,0,0,False
+6–12 oct 2024,21,0,0,0,0,False
+13–19 oct 2024,19,0,0,0,0,False
+20–26 oct 2024,17,0,0,0,0,False
+27 oct – 2 nov 2024,10,0,0,0,0,False
+3–9 nov 2024,17,0,0,0,0,False
+10–16 nov 2024,24,0,0,0,0,False
+17–23 nov 2024,23,0,0,0,0,False
+24–30 nov 2024,24,0,0,0,0,False
+1–7 dic 2024,26,0,0,0,0,False
+8–14 dic 2024,24,0,0,0,0,False
+15–21 dic 2024,27,0,0,0,0,False
+22–28 dic 2024,21,0,0,0,0,False
+29 dic 2024 – 4 ene 2025,32,0,0,0,0,False
+5–11 ene 2025,23,0,0,0,0,False
+12–18 ene 2025,36,0,0,0,0,False
+19–25 ene 2025,31,0,0,0,0,False
+26 ene – 1 feb 2025,29,0,0,0,0,False
+2–8 feb 2025,15,0,0,0,0,False
+9–15 feb 2025,18,0,0,0,0,False
+16–22 feb 2025,13,0,0,0,0,False
+23 feb – 1 mar 2025,18,0,0,0,0,False
+2–8 mar 2025,14,0,0,0,0,False
+9–15 mar 2025,11,0,0,0,0,False
+16–22 mar 2025,21,0,0,0,0,False
+23–29 mar 2025,25,0,0,0,0,False
+30 mar – 5 abr 2025,22,0,0,0,0,False
+6–12 abr 2025,18,0,0,0,0,False
+13–19 abr 2025,16,0,0,0,0,False
+20–26 abr 2025,20,8,0,0,0,False
+27 abr – 3 may 2025,21,0,0,0,0,False
+4–10 may 2025,18,0,0,0,0,False
+11–17 may 2025,15,0,0,0,0,False
+18–24 may 2025,17,0,0,0,0,False
+25–31 may 2025,16,0,0,0,0,False
+1–7 jun 2025,20,0,0,0,0,False
+8–14 jun 2025,12,0,0,0,0,False
+15–21 jun 2025,10,0,0,0,0,False
+22–28 jun 2025,10,0,0,0,0,False
+29 jun – 5 jul 2025,12,0,0,0,0,False
+6–12 jul 2025,12,0,0,0,0,False
+13–19 jul 2025,18,0,0,0,0,False
+20–26 jul 2025,12,0,0,0,0,False
+27 jul – 2 ago 2025,15,0,0,0,0,False
+3–9 ago 2025,12,0,0,0,0,False
+10–16 ago 2025,12,0,0,0,0,False
+17–23 ago 2025,14,0,0,0,0,False
+24–30 ago 2025,17,0,0,0,0,False
+31 ago – 6 sept 2025,13,0,0,0,0,False
+7–13 sept 2025,13,0,0,0,0,False
+14–20 sept 2025,16,0,0,0,0,False
+21–27 sept 2025,14,0,0,0,0,False
+28 sept – 4 oct 2025,17,0,0,0,0,False
+5–11 oct 2025,14,0,0,0,0,False
+12–18 oct 2025,19,0,0,0,0,False
+19–25 oct 2025,17,0,0,0,0,False
+26 oct – 1 nov 2025,0,0,0,0,0,False
+2–8 nov 2025,10,0,0,0,0,False
+9–15 nov 2025,11,0,0,0,0,False
+16–22 nov 2025,14,8,0,0,0,False
+23–29 nov 2025,98,0,0,0,0,False
+30 nov – 6 dic 2025,33,0,0,0,0,False
+7–13 dic 2025,32,0,0,0,0,False
+14–20 dic 2025,63,0,0,0,0,False
+21–27 dic 2025,42,0,0,0,0,False
+28 dic 2025 – 3 ene 2026,38,0,0,0,0,False
+4–10 ene 2026,32,0,0,0,0,False
+11–17 ene 2026,25,0,0,0,0,False
+18–24 ene 2026,23,0,0,0,0,False
+25–31 ene 2026,27,0,0,0,0,False
+1–7 feb 2026,25,0,0,0,0,False
+8–14 feb 2026,36,0,0,0,0,False
+15–21 feb 2026,33,0,0,0,0,False
+22–28 feb 2026,16,0,0,0,0,False
+1–7 mar 2026,16,0,0,0,0,False
+8–14 mar 2026,100,0,0,0,0,False
+15–21 mar 2026,31,0,0,0,0,False
+22–28 mar 2026,35,0,0,0,0,False
+29 mar – 4 abr 2026,19,0,0,0,0,False
+5–11 abr 2026,24,0,0,0,0,False
+12–18 abr 2026,34,0,0,0,0,False
+19–25 abr 2026,27,0,0,0,0,False
+26 abr – 2 may 2026,26,0,0,0,0,False
+3–9 may 2026,29,0,0,0,0,False
+10–16 may 2026,26,0,0,0,0,False
+17–23 may 2026,27,0,0,0,0,False
+24–30 may 2026,28,0,0,0,0,False
+31 may – 6 jun 2026,18,0,0,0,0,False
+7–13 jun 2026,24,0,0,0,0,False
+14–20 jun 2026,19,0,0,0,0,False
+21–27 jun 2026,21,0,0,0,0,False
+28 jun – 4 jul 2026,16,0,0,0,0,False
+5–11 jul 2026,13,0,0,0,0,False
+12–18 jul 2026,22,0,0,0,0,False
+19–25 jul 2026,24,0,0,0,0,False
+26 jul – 1 ago 2026,24,0,0,0,0,False
+2–8 ago 2026,19,0,0,0,0,False
+9–15 ago 2026,24,0,0,0,0,False
+16–22 ago 2026,15,0,0,0,0,False
+23–29 ago 2026,20,0,0,0,0,False
+30 ago – 5 sept 2026,15,0,0,0,0,False
+6–12 sept 2026,17,0,0,0,0,False
+13–19 sept 2026,33,0,0,0,0,False
+20–26 sept 2026,18,0,0,0,0,False
+27 sept – 3 oct 2026,19,0,0,0,0,False
+4–10 oct 2026,14,0,0,0,0,False
+11–17 oct 2026,23,0,0,0,0,False
+18–24 oct 2026,22,0,0,0,0,False
+25–31 oct 2026,20,0,0,0,0,False
+1–7 nov 2026,39,0,0,0,0,False
+8–14 nov 2026,27,0,0,0,0,False
+15–21 nov 2026,24,0,0,0,0,False
+22–28 nov 2026,37,0,0,0,0,False
+29 nov – 5 dic 2026,26,0,0,0,0,False
+6–12 dic 2026,35,0,0,0,0,True
+# batch,ring,geo=ES,time=today 5-y,valores relativos al máximo del lote
+week,cómo funcionan los anillos inteligentes,guía de limpieza y mantenimiento de anillo inteligente,anillos inteligentes y accesorios,anillo inteligente salud,anillo para monitorizar el sueño,isPartial
+12–18 dic 2021,0,0,0,0,0,False
+19–25 dic 2021,0,0,0,0,0,False
+26 dic 2021 – 1 ene 2022,0,0,0,0,0,False
+2–8 ene 2022,0,0,0,0,0,False
+9–15 ene 2022,0,0,0,0,0,False
+16–22 ene 2022,0,0,0,0,0,False
+23–29 ene 2022,0,0,0,0,0,False
+30 ene – 5 feb 2022,0,0,0,100,0,False
+6–12 feb 2022,0,0,0,0,0,False
+13–19 feb 2022,0,0,0,0,0,False
+20–26 feb 2022,0,0,0,0,0,False
+27 feb – 5 mar 2022,0,0,0,0,0,False
+6–12 mar 2022,0,0,0,0,0,False
+13–19 mar 2022,0,0,0,0,0,False
+20–26 mar 2022,0,0,0,0,0,False
+27 mar – 2 abr 2022,0,0,0,0,0,False
+3–9 abr 2022,0,0,0,0,0,False
+10–16 abr 2022,0,0,0,0,0,False
+17–23 abr 2022,0,0,0,0,0,False
+24–30 abr 2022,0,0,0,0,0,False
+1–7 may 2022,0,0,0,0,0,False
+8–14 may 2022,0,0,0,0,0,False
+15–21 may 2022,0,0,0,0,0,False
+22–28 may 2022,0,0,0,0,0,False
+29 may – 4 jun 2022,0,0,0,0,0,False
+5–11 jun 2022,0,0,0,0,0,False
+12–18 jun 2022,0,0,0,0,0,False
+19–25 jun 2022,0,0,0,0,0,False
+26 jun – 2 jul 2022,0,0,0,0,0,False
+3–9 jul 2022,0,0,0,0,0,False
+10–16 jul 2022,0,0,0,0,0,False
+17–23 jul 2022,0,0,0,0,0,False
+24–30 jul 2022,0,0,0,0,0,False
+31 jul – 6 ago 2022,0,0,0,0,0,False
+7–13 ago 2022,0,0,0,0,0,False
+14–20 ago 2022,0,0,0,0,0,False
+21–27 ago 2022,0,0,0,0,0,False
+28 ago – 3 sept 2022,0,0,0,0,0,False
+4–10 sept 2022,0,0,0,0,0,False
+11–17 sept 2022,0,0,0,0,0,False
+18–24 sept 2022,0,0,0,0,0,False
+25 sept – 1 oct 2022,0,0,0,0,0,False
+2–8 oct 2022,0,0,0,0,0,False
+9–15 oct 2022,0,0,0,0,0,False
+16–22 oct 2022,0,0,0,0,0,False
+23–29 oct 2022,0,0,0,0,0,False
+30 oct – 5 nov 2022,0,0,0,0,0,False
+6–12 nov 2022,0,0,0,0,0,False
+13–19 nov 2022,0,46,0,0,0,False
+20–26 nov 2022,0,0,0,0,0,False
+27 nov – 3 dic 2022,0,0,0,0,0,False
+4–10 dic 2022,0,0,0,0,0,False
+11–17 dic 2022,0,0,0,0,0,False
+18–24 dic 2022,0,0,0,0,0,False
+25–31 dic 2022,0,0,0,0,0,False
+1–7 ene 2023,0,0,0,0,0,False
+8–14 ene 2023,0,0,0,0,0,False
+15–21 ene 2023,0,0,0,0,0,False
+22–28 ene 2023,0,0,0,0,0,False
+29 ene – 4 feb 2023,0,0,0,0,0,False
+5–11 feb 2023,0,0,0,0,0,False
+12–18 feb 2023,0,0,0,0,0,False
+19–25 feb 2023,0,0,0,0,0,False
+26 feb – 4 mar 2023,0,0,0,0,0,False
+5–11 mar 2023,0,0,0,0,0,False
+12–18 mar 2023,0,0,0,0,0,False
+19–25 mar 2023,0,0,0,0,0,False
+26 mar – 1 abr 2023,0,0,0,0,0,False
+2–8 abr 2023,0,0,0,0,0,False
+9–15 abr 2023,0,0,0,0,0,False
+16–22 abr 2023,0,0,0,0,0,False
+23–29 abr 2023,0,0,0,0,0,False
+30 abr – 6 may 2023,0,0,0,0,0,False
+7–13 may 2023,0,0,0,0,0,False
+14–20 may 2023,0,0,0,0,0,False
+21–27 may 2023,0,0,0,0,0,False
+28 may – 3 jun 2023,0,0,0,0,0,False
+4–10 jun 2023,0,0,0,0,0,False
+11–17 jun 2023,0,0,0,0,0,False
+18–24 jun 2023,0,0,0,0,0,False
+25 jun – 1 jul 2023,0,0,0,0,0,False
+2–8 jul 2023,0,0,0,0,0,False
+9–15 jul 2023,0,0,0,0,0,False
+16–22 jul 2023,0,0,0,0,0,False
+23–29 jul 2023,0,0,0,0,0,False
+30 jul – 5 ago 2023,0,0,0,0,0,False
+6–12 ago 2023,0,0,0,0,0,False
+13–19 ago 2023,0,0,0,0,0,False
+20–26 ago 2023,0,0,0,0,0,False
+27 ago – 2 sept 2023,0,0,0,0,0,False
+3–9 sept 2023,0,0,0,0,0,False
+10–16 sept 2023,0,0,0,0,0,False
+17–23 sept 2023,0,0,0,0,0,False
+24–30 sept 2023,0,0,0,0,0,False
+1–7 oct 2023,0,0,0,0,0,False
+8–14 oct 2023,0,0,0,0,0,False
+15–21 oct 2023,0,0,0,0,0,False
+22–28 oct 2023,0,0,0,0,0,False
+29 oct – 4 nov 2023,0,0,0,0,0,False
+5–11 nov 2023,0,0,0,0,0,False
+12–18 nov 2023,0,0,0,0,0,False
+19–25 nov 2023,0,0,0,0,0,False
+26 nov – 2 dic 2023,0,0,0,0,0,False
+3–9 dic 2023,0,0,0,0,0,False
+10–16 dic 2023,0,0,0,0,0,False
+17–23 dic 2023,0,0,0,0,0,False
+24–30 dic 2023,0,0,0,0,0,False
+31 dic 2023 – 6 ene 2024,0,0,0,0,0,False
+7–13 ene 2024,0,0,0,0,0,False
+14–20 ene 2024,0,0,0,0,0,False
+21–27 ene 2024,0,0,0,0,0,False
+28 ene – 3 feb 2024,0,0,0,0,0,False
+4–10 feb 2024,0,0,0,0,0,False
+11–17 feb 2024,0,0,0,0,0,False
+18–24 feb 2024,0,0,0,0,0,False
+25 feb – 2 mar 2024,0,0,0,0,0,False
+3–9 mar 2024,52,0,0,0,0,False
+10–16 mar 2024,0,0,0,0,0,False
+17–23 mar 2024,0,0,0,0,0,False
+24–30 mar 2024,0,0,0,0,0,False
+31 mar – 6 abr 2024,0,0,0,0,0,False
+7–13 abr 2024,0,0,0,0,0,False
+14–20 abr 2024,0,0,0,0,0,False
+21–27 abr 2024,0,0,0,0,0,False
+28 abr – 4 may 2024,0,0,0,0,0,False
+5–11 may 2024,0,0,0,0,0,False
+12–18 may 2024,0,0,0,0,0,False
+19–25 may 2024,0,0,0,0,0,False
+26 may – 1 jun 2024,0,0,0,0,0,False
+2–8 jun 2024,0,0,0,0,0,False
+9–15 jun 2024,0,0,0,0,0,False
+16–22 jun 2024,0,0,0,0,0,False
+23–29 jun 2024,0,0,0,0,0,False
+30 jun – 6 jul 2024,0,0,0,0,0,False
+7–13 jul 2024,0,0,0,0,0,False
+14–20 jul 2024,0,0,96,0,0,False
+21–27 jul 2024,0,0,0,0,0,False
+28 jul – 3 ago 2024,0,0,0,0,0,False
+4–10 ago 2024,0,0,0,0,0,False
+11–17 ago 2024,0,0,0,0,0,False
+18–24 ago 2024,0,0,0,0,0,False
+25–31 ago 2024,0,0,65,0,0,False
+1–7 sept 2024,0,0,0,0,0,False
+8–14 sept 2024,0,0,0,0,0,False
+15–21 sept 2024,0,0,0,0,0,False
+22–28 sept 2024,0,0,0,0,0,False
+29 sept – 5 oct 2024,0,0,0,0,0,False
+6–12 oct 2024,58,0,0,0,0,False
+13–19 oct 2024,0,0,0,0,0,False
+20–26 oct 2024,0,0,0,0,0,False
+27 oct – 2 nov 2024,0,0,0,0,0,False
+3–9 nov 2024,0,0,0,0,0,False
+10–16 nov 2024,0,0,0,0,0,False
+17–23 nov 2024,0,0,0,0,0,False
+24–30 nov 2024,0,0,0,0,0,False
+1–7 dic 2024,0,0,0,0,0,False
+8–14 dic 2024,0,0,0,0,0,False
+15–21 dic 2024,0,0,0,0,0,False
+22–28 dic 2024,0,0,0,0,0,False
+29 dic 2024 – 4 ene 2025,0,0,0,0,0,False
+5–11 ene 2025,0,0,0,0,0,False
+12–18 ene 2025,0,0,0,0,0,False
+19–25 ene 2025,0,0,0,0,0,False
+26 ene – 1 feb 2025,0,0,0,0,0,False
+2–8 feb 2025,0,0,0,0,0,False
+9–15 feb 2025,0,0,0,0,0,False
+16–22 feb 2025,0,0,0,0,0,False
+23 feb – 1 mar 2025,0,0,0,0,0,False
+2–8 mar 2025,0,0,0,0,0,False
+9–15 mar 2025,0,0,0,0,0,False
+16–22 mar 2025,0,0,0,0,0,False
+23–29 mar 2025,0,0,0,0,0,False
+30 mar – 5 abr 2025,0,0,0,0,0,False
+6–12 abr 2025,0,0,0,0,0,False
+13–19 abr 2025,0,0,0,0,0,False
+20–26 abr 2025,0,0,0,0,0,False
+27 abr – 3 may 2025,0,0,0,0,0,False
+4–10 may 2025,0,0,0,0,0,False
+11–17 may 2025,0,0,0,0,0,False
+18–24 may 2025,0,0,0,0,0,False
+25–31 may 2025,0,0,0,0,0,False
+1–7 jun 2025,0,0,0,0,0,False
+8–14 jun 2025,0,0,0,0,0,False
+15–21 jun 2025,0,0,0,0,0,False
+22–28 jun 2025,0,0,0,0,0,False
+29 jun – 5 jul 2025,0,0,0,0,0,False
+6–12 jul 2025,0,0,0,0,0,False
+13–19 jul 2025,0,0,0,0,0,False
+20–26 jul 2025,0,0,0,0,0,False
+27 jul – 2 ago 2025,0,0,0,0,0,False
+3–9 ago 2025,0,0,0,0,0,False
+10–16 ago 2025,0,0,0,0,0,False
+17–23 ago 2025,0,0,0,0,0,False
+24–30 ago 2025,0,0,0,0,0,False
+31 ago – 6 sept 2025,0,0,0,0,0,False
+7–13 sept 2025,0,0,0,0,0,False
+14–20 sept 2025,0,0,0,0,0,False
+21–27 sept 2025,0,0,0,0,0,False
+28 sept – 4 oct 2025,0,0,0,0,0,False
+5–11 oct 2025,0,0,0,0,0,False
+12–18 oct 2025,0,0,0,0,0,False
+19–25 oct 2025,0,0,0,0,0,False
+26 oct – 1 nov 2025,0,0,0,0,0,False
+2–8 nov 2025,0,0,0,0,0,False
+9–15 nov 2025,0,0,0,0,0,False
+16–22 nov 2025,0,0,0,0,0,False
+23–29 nov 2025,0,0,0,68,0,False
+30 nov – 6 dic 2025,0,0,0,0,0,False
+7–13 dic 2025,0,0,0,0,0,False
+14–20 dic 2025,0,0,0,0,0,False
+21–27 dic 2025,0,0,0,0,0,False
+28 dic 2025 – 3 ene 2026,0,0,0,0,0,False
+4–10 ene 2026,0,0,0,0,0,False
+11–17 ene 2026,0,0,0,0,0,False
+18–24 ene 2026,0,0,0,0,0,False
+25–31 ene 2026,0,0,0,0,0,False
+1–7 feb 2026,0,0,0,0,0,False
+8–14 feb 2026,0,0,0,0,0,False
+15–21 feb 2026,0,0,0,0,0,False
+22–28 feb 2026,0,0,0,0,0,False
+1–7 mar 2026,0,0,0,0,0,False
+8–14 mar 2026,0,0,0,0,0,False
+15–21 mar 2026,0,0,0,0,0,False
+22–28 mar 2026,0,0,0,0,0,False
+29 mar – 4 abr 2026,0,0,0,0,0,False
+5–11 abr 2026,0,0,0,0,0,False
+12–18 abr 2026,0,0,0,0,0,False
+19–25 abr 2026,0,0,0,0,0,False
+26 abr – 2 may 2026,0,0,0,0,0,False
+3–9 may 2026,0,0,0,0,0,False
+10–16 may 2026,0,0,0,0,0,False
+17–23 may 2026,0,0,0,0,0,False
+24–30 may 2026,0,0,0,0,0,False
+31 may – 6 jun 2026,0,0,0,0,0,False
+7–13 jun 2026,0,0,0,0,0,False
+14–20 jun 2026,0,0,0,0,0,False
+21–27 jun 2026,0,0,0,0,0,False
+28 jun – 4 jul 2026,0,0,0,0,0,False
+5–11 jul 2026,0,0,0,0,0,False
+12–18 jul 2026,0,0,0,0,0,False
+19–25 jul 2026,0,0,0,0,0,False
+26 jul – 1 ago 2026,0,0,0,0,0,False
+2–8 ago 2026,0,0,0,0,0,False
+9–15 ago 2026,0,0,0,0,0,False
+16–22 ago 2026,0,0,0,0,0,False
+23–29 ago 2026,0,0,0,0,0,False
+30 ago – 5 sept 2026,0,0,0,0,0,False
+6–12 sept 2026,0,0,0,0,0,False
+13–19 sept 2026,0,0,0,0,0,False
+20–26 sept 2026,0,0,0,0,0,False
+27 sept – 3 oct 2026,0,0,0,0,0,False
+4–10 oct 2026,0,0,0,0,0,False
+11–17 oct 2026,0,0,0,0,0,False
+18–24 oct 2026,0,0,0,0,0,False
+25–31 oct 2026,0,0,0,0,0,False
+1–7 nov 2026,0,0,0,0,0,False
+8–14 nov 2026,0,0,0,0,0,False
+15–21 nov 2026,0,0,0,0,0,False
+22–28 nov 2026,0,0,0,0,0,False
+29 nov – 5 dic 2026,0,0,0,0,0,False
+6–12 dic 2026,0,0,0,4,0,True
+# batch,ring,geo=ES,time=today 5-y,valores relativos al máximo del lote
+week,anillo con HRV,oura ring,anillo oura,ultrahuman ring,ringconn,isPartial
+12–18 dic 2021,0,5,0,0,0,False
+19–25 dic 2021,0,5,0,0,0,False
+26 dic 2021 – 1 ene 2022,0,30,7,0,0,False
+2–8 ene 2022,0,16,0,0,0,False
+9–15 ene 2022,0,12,0,0,0,False
+16–22 ene 2022,0,7,0,0,0,False
+23–29 ene 2022,0,5,4,0,0,False
+30 ene – 5 feb 2022,0,5,0,0,0,False
+6–12 feb 2022,0,8,0,0,0,False
+13–19 feb 2022,0,7,4,0,0,False
+20–26 feb 2022,0,5,0,0,0,False
+27 feb – 5 mar 2022,0,7,0,0,0,False
+6–12 mar 2022,0,6,0,0,0,False
+13–19 mar 2022,0,5,3,0,0,False
+20–26 mar 2022,0,3,0,0,0,False
+27 mar – 2 abr 2022,0,5,3,0,0,False
+3–9 abr 2022,0,5,0,0,0,False
+10–16 abr 2022,0,15,0,0,0,False
+17–23 abr 2022,0,16,0,0,0,False
+24–30 abr 2022,0,11,0,0,0,False
+1–7 may 2022,0,9,0,0,0,False
+8–14 may 2022,0,9,0,0,0,False
+15–21 may 2022,0,4,0,0,0,False
+22–28 may 2022,0,10,0,0,0,False
+29 may – 4 jun 2022,0,9,0,0,0,False
+5–11 jun 2022,0,7,0,0,0,False
+12–18 jun 2022,0,4,0,0,0,False
+19–25 jun 2022,0,7,0,0,0,False
+26 jun – 2 jul 2022,0,5,0,0,0,False
+3–9 jul 2022,0,5,0,0,0,False
+10–16 jul 2022,0,5,0,0,0,False
+17–23 jul 2022,0,8,0,0,0,False
+24–30 jul 2022,0,9,0,0,0,False
+31 jul – 6 ago 2022,0,8,0,0,0,False
+7–13 ago 2022,0,6,0,0,4,False
+14–20 ago 2022,0,13,0,0,0,False
+21–27 ago 2022,0,10,0,0,0,False
+28 ago – 3 sept 2022,0,7,0,0,0,False
+4–10 sept 2022,0,5,0,0,0,False
+11–17 sept 2022,0,6,0,0,0,False
+18–24 sept 2022,0,4,0,0,0,False
+25 sept – 1 oct 2022,0,6,0,0,0,False
+2–8 oct 2022,0,8,4,0,0,False
+9–15 oct 2022,0,8,0,0,0,False
+16–22 oct 2022,0,7,0,0,0,False
+23–29 oct 2022,0,7,0,0,0,False
+30 oct – 5 nov 2022,0,4,0,0,0,False
+6–12 nov 2022,0,4,4,0,0,False
+13–19 nov 2022,0,6,0,0,0,False
+20–26 nov 2022,0,8,0,0,0,False
+27 nov – 3 dic 2022,0,8,4,0,0,False
+4–10 dic 2022,0,9,5,0,0,False
+11–17 dic 2022,0,9,5,0,0,False
+18–24 dic 2022,0,7,0,0,0,False
+25–31 dic 2022,0,7,0,0,0,False
+1–7 ene 2023,0,7,0,0,0,False
+8–14 ene 2023,0,8,0,0,0,False
+15–21 ene 2023,0,6,0,0,0,False
+22–28 ene 2023,0,7,4,0,0,False
+29 ene – 4 feb 2023,0,7,0,0,0,False
+5–11 feb 2023,0,11,0,0,0,False
+12–18 feb 2023,0,6,0,0,0,False
+19–25 feb 2023,0,5,0,0,0,False
+26 feb – 4 mar 2023,0,6,0,0,0,False
+5–11 mar 2023,0,7,0,0,0,False
+12–18 mar 2023,0,8,0,0,0,False
+19–25 mar 2023,0,4,0,0,0,False
+26 mar – 1 abr 2023,0,5,0,0,0,False
+2–8 abr 2023,0,6,0,0,0,False
+9–15 abr 2023,0,6,0,0,0,False
+16–22 abr 2023,0,10,0,0,0,False
+23–29 abr 2023,0,9,0,0,0,False
+30 abr – 6 may 2023,0,9,0,0,0,False
+7–13 may 2023,0,9,0,0,0,False
+14–20 may 2023,0,7,0,0,0,False
+21–27 may 2023,0,7,0,0,3,False
+28 may – 3 jun 2023,0,5,0,0,0,False
+4–10 jun 2023,0,5,0,0,0,False
+11–17 jun 2023,0,0,0,0,0,False
+18–24 jun 2023,0,4,0,0,0,False
+25 jun – 1 jul 2023,0,4,0,0,0,False
+2–8 jul 2023,0,8,0,0,0,False
+9–15 jul 2023,0,10,5,0,0,False
+16–22 jul 2023,0,7,0,0,0,False
+23–29 jul 2023,0,10,0,0,0,False
+30 jul – 5 ago 2023,0,13,13,0,0,False
+6–12 ago 2023,0,10,0,0,0,False
+13–19 ago 2023,0,8,0,0,0,False
+20–26 ago 2023,0,9,0,0,0,False
+27 ago – 2 sept 2023,0,9,0,0,0,False
+3–9 sept 2023,0,4,0,0,0,False
+10–16 sept 2023,0,13,0,0,0,False
+17–23 sept 2023,0,6,0,0,0,False
+24–30 sept 2023,0,8,0,0,0,False
+1–7 oct 2023,0,9,0,0,0,False
+8–14 oct 2023,0,8,0,0,0,False
+15–21 oct 2023,0,8,0,0,0,False
+22–28 oct 2023,0,7,0,0,0,False
+29 oct – 4 nov 2023,0,9,0,0,0,False
+5–11 nov 2023,0,5,11,0,0,False
+12–18 nov 2023,0,6,0,0,0,False
+19–25 nov 2023,0,7,0,0,0,False
+26 nov – 2 dic 2023,0,7,0,0,0,False
+3–9 dic 2023,0,9,0,0,0,False
+10–16 dic 2023,0,10,0,0,0,False
+17–23 dic 2023,0,8,0,0,0,False
+24–30 dic 2023,0,14,0,0,0,False
+31 dic 2023 – 6 ene 2024,0,7,0,0,0,False
+7–13 ene 2024,0,12,0,5,0,False
+14–20 ene 2024,0,11,4,0,0,False
+21–27 ene 2024,0,10,0,0,0,False
+28 ene – 3 feb 2024,0,13,4,8,0,False
+4–10 feb 2024,0,20,6,0,6,False
+11–17 feb 2024,0,9,0,5,7,False
+18–24 feb 2024,0,13,0,0,6,False
+25 feb – 2 mar 2024,0,21,11,0,6,False
+3–9 mar 2024,0,12,5,4,0,False
+10–16 mar 2024,0,12,0,0,0,False
+17–23 mar 2024,0,9,6,0,0,False
+24–30 mar 2024,0,8,0,0,0,False
+31 mar – 6 abr 2024,0,10,0,0,0,False
+7–13 abr 2024,0,11,0,0,0,False
+14–20 abr 2024,0,13,0,0,0,False
+21–27 abr 2024,0,14,0,0,0,False
+28 abr – 4 may 2024,0,14,0,0,0,False
+5–11 may 2024,0,10,0,0,0,False
+12–18 may 2024,0,12,0,0,0,False
+19–25 may 2024,0,10,0,0,4,False
+26 may – 1 jun 2024,0,13,0,0,0,False
+2–8 jun 2024,0,7,4,0,0,False
+9–15 jun 2024,0,15,0,0,0,False
+16–22 jun 2024,0,10,0,0,0,False
+23–29 jun 2024,0,12,0,0,0,False
+30 jun – 6 jul 2024,0,14,4,0,0,False
+7–13 jul 2024,0,18,7,0,0,False
+14–20 jul 2024,0,9,0,4,0,False
+21–27 jul 2024,0,14,0,0,0,False
+28 jul – 3 ago 2024,0,10,0,0,0,False
+4–10 ago 2024,0,12,0,0,0,False
+11–17 ago 2024,0,13,0,0,0,False
+18–24 ago 2024,0,11,0,0,0,False
+25–31 ago 2024,0,13,0,0,0,False
+1–7 sept 2024,0,19,7,0,0,False
+8–14 sept 2024,0,13,0,0,0,False
+15–21 sept 2024,0,13,0,0,0,False
+22–28 sept 2024,0,21,0,5,0,False
+29 sept – 5 oct 2024,0,27,4,0,0,False
+6–12 oct 2024,0,20,4,0,0,False
+13–19 oct 2024,0,19,0,0,0,False
+20–26 oct 2024,0,20,4,0,0,False
+27 oct – 2 nov 2024,0,14,0,0,0,False
+3–9 nov 2024,0,16,0,5,0,False
+10–16 nov 2024,0,17,7,0,0,False
+17–23 nov 2024,0,23,5,0,0,False
+24–30 nov 2024,0,23,0,0,0,False
+1–7 dic 2024,0,16,4,0,0,False
+8–14 dic 2024,0,24,0,0,0,False
+15–21 dic 2024,0,20,0,0,0,False
+22–28 dic 2024,0,21,7,5,0,False
+29 dic 2024 – 4 ene 2025,0,29,9,0,0,False
+5–11 ene 2025,0,34,5,0,0,False
+12–18 ene 2025,0,26,6,5,0,False
+19–25 ene 2025,0,21,7,0,0,False
+26 ene – 1 feb 2025,0,22,6,4,0,False
+2–8 feb 2025,0,16,5,5,0,False
+9–15 feb 2025,0,18,7,5,0,False
+16–22 feb 2025,0,26,0,0,0,False
+23 feb – 1 mar 2025,0,22,5,6,0,False
+2–8 mar 2025,0,19,0,5,0,False
+9–15 mar 2025,0,21,0,6,0,False
+16–22 mar 2025,0,22,0,0,0,False
+23–29 mar 2025,0,75,8,12,0,False
+30 mar – 5 abr 2025,0,76,5,0,0,False
+6–12 abr 2025,0,31,8,4,0,False
+13–19 abr 2025,0,39,0,5,0,False
+20–26 abr 2025,0,35,8,5,0,False
+27 abr – 3 may 2025,0,39,6,0,0,False
+4–10 may 2025,0,23,5,0,0,False
+11–17 may 2025,0,31,4,0,4,False
+18–24 may 2025,0,18,0,5,0,False
+25–31 may 2025,0,20,0,0,0,False
+1–7 jun 2025,0,25,0,0,0,False
+8–14 jun 2025,0,23,7,0,0,False
+15–21 jun 2025,0,22,0,5,0,False
+22–28 jun 2025,0,19,0,0,0,False
+29 jun – 5 jul 2025,0,17,5,0,0,False
+6–12 jul 2025,0,27,0,0,0,False
+13–19 jul 2025,0,31,0,0,0,False
+20–26 jul 2025,0,24,5,0,0,False
+27 jul – 2 ago 2025,0,25,0,0,0,False
+3–9 ago 2025,0,29,7,0,0,False
+10–16 ago 2025,0,30,0,0,0,False
+17–23 ago 2025,0,33,6,0,0,False
+24–30 ago 2025,0,25,5,0,0,False
+31 ago – 6 sept 2025,0,24,0,0,0,False
+7–13 sept 2025,0,24,0,7,0,False
+14–20 sept 2025,0,24,4,0,0,False
+21–27 sept 2025,0,26,4,0,0,False
+28 sept – 4 oct 2025,0,29,5,0,0,False
+5–11 oct 2025,0,24,0,0,0,False
+12–18 oct 2025,0,32,0,0,0,False
+19–25 oct 2025,0,20,4,0,0,False
+26 oct – 1 nov 2025,0,35,5,0,4,False
+2–8 nov 2025,0,35,5,4,0,False
+9–15 nov 2025,0,37,6,5,4,False
+16–22 nov 2025,0,47,0,6,5,False
+23–29 nov 2025,0,100,16,8,8,False
+30 nov – 6 dic 2025,0,69,5,8,5,False
+7–13 dic 2025,0,54,7,8,7,False
+14–20 dic 2025,0,51,7,7,4,False
+21–27 dic 2025,0,71,9,10,9,False
+28 dic 2025 – 3 ene 2026,0,69,8,11,8,False
+4–10 ene 2026,0,94,8,8,0,False
+11–17 ene 2026,0,57,8,9,9,False
+18–24 ene 2026,0,53,7,9,7,False
+25–31 ene 2026,0,42,7,4,5,False
+1–7 feb 2026,0,68,9,7,7,False
+8–14 feb 2026,0,50,7,0,5,False
+15–21 feb 2026,0,44,10,7,12,False
+22–28 feb 2026,0,43,5,6,6,False
+1–7 mar 2026,0,46,5,7,8,False
+8–14 mar 2026,0,80,10,11,10,False
+15–21 mar 2026,0,52,0,7,5,False
+22–28 mar 2026,0,53,5,6,9,False
+29 mar – 4 abr 2026,0,53,0,8,8,False
+5–11 abr 2026,0,46,6,8,5,False
+12–18 abr 2026,0,74,0,7,0,False
+19–25 abr 2026,0,42,5,0,6,False
+26 abr – 2 may 2026,0,50,5,5,6,False
+3–9 may 2026,0,49,5,11,8,False
+10–16 may 2026,0,35,0,6,9,False
+17–23 may 2026,0,40,6,0,5,False
+24–30 may 2026,0,75,12,7,5,False
+31 may – 6 jun 2026,0,67,4,0,4,False
+7–13 jun 2026,0,51,5,0,5,False
+14–20 jun 2026,0,57,0,0,8,False
+21–27 jun 2026,0,62,5,0,8,False
+28 jun – 4 jul 2026,0,49,5,5,7,False
+5–11 jul 2026,0,64,0,4,7,False
+12–18 jul 2026,0,70,0,7,5,False
+19–25 jul 2026,0,60,0,0,6,False
+26 jul – 1 ago 2026,0,87,14,0,0,False
+2–8 ago 2026,0,74,8,0,7,False
+9–15 ago 2026,0,60,6,0,5,False
+16–22 ago 2026,0,48,5,0,5,False
+23–29 ago 2026,0,56,7,0,6,False
+30 ago – 5 sept 2026,0,47,7,0,0,False
+6–12 sept 2026,0,57,8,0,5,False
+13–19 sept 2026,0,42,8,0,5,False
+20–26 sept 2026,0,54,0,0,0,False
+27 sept – 3 oct 2026,0,45,8,0,5,False
+4–10 oct 2026,0,37,5,0,4,False
+11–17 oct 2026,0,40,6,0,0,False
+18–24 oct 2026,0,54,7,0,6,False
+25–31 oct 2026,0,57,6,0,4,False
+1–7 nov 2026,0,54,6,0,0,False
+8–14 nov 2026,0,46,6,5,5,False
+15–21 nov 2026,0,64,8,6,6,False
+22–28 nov 2026,0,68,6,6,1,False
+29 nov – 5 dic 2026,0,49,6,3,4,False
+6–12 dic 2026,0,52,7,3,5,True
+# batch,band,geo=ES,time=today 5-y,valores relativos al máximo del lote
+week,pulsera inteligente,pulsera de actividad,smartband,pulsera de bienestar,whoop pulsera,isPartial
+12–18 dic 2021,18,26,22,0,0,False
+19–25 dic 2021,21,36,31,10,0,False
+26 dic 2021 – 1 ene 2022,31,43,22,0,0,False
+2–8 ene 2022,29,43,33,0,0,False
+9–15 ene 2022,15,23,21,0,0,False
+16–22 ene 2022,9,12,15,0,0,False
+23–29 ene 2022,11,25,21,0,0,False
+30 ene – 5 feb 2022,16,17,18,0,0,False
+6–12 feb 2022,13,16,16,0,0,False
+13–19 feb 2022,19,17,15,0,0,False
+20–26 feb 2022,17,15,16,0,0,False
+27 feb – 5 mar 2022,15,10,20,0,0,False
+6–12 mar 2022,19,16,21,0,0,False
+13–19 mar 2022,13,17,18,0,0,False
+20–26 mar 2022,13,16,19,0,7,False
+27 mar – 2 abr 2022,21,26,20,0,0,False
+3–9 abr 2022,14,15,20,0,0,False
+10–16 abr 2022,13,15,22,0,0,False
+17–23 abr 2022,12,18,15,0,0,False
+24–30 abr 2022,16,19,18,0,0,False
+1–7 may 2022,9,14,26,0,0,False
+8–14 may 2022,9,16,17,0,0,False
+15–21 may 2022,19,22,23,0,0,False
+22–28 may 2022,12,15,19,0,0,False
+29 may – 4 jun 2022,15,18,18,0,0,False
+5–11 jun 2022,11,19,15,0,0,False
+12–18 jun 2022,12,14,18,0,0,False
+19–25 jun 2022,12,14,13,0,0,False
+26 jun – 2 jul 2022,14,14,14,0,0,False
+3–9 jul 2022,10,18,19,0,0,False
+10–16 jul 2022,10,16,25,0,0,False
+17–23 jul 2022,16,15,20,0,0,False
+24–30 jul 2022,19,17,21,0,0,False
+31 jul – 6 ago 2022,16,20,13,0,0,False
+7–13 ago 2022,18,14,20,0,0,False
+14–20 ago 2022,16,16,21,0,0,False
+21–27 ago 2022,11,18,22,0,0,False
+28 ago – 3 sept 2022,13,23,20,0,0,False
+4–10 sept 2022,13,16,19,0,0,False
+11–17 sept 2022,13,20,17,0,0,False
+18–24 sept 2022,16,18,19,0,0,False
+25 sept – 1 oct 2022,12,13,20,0,0,False
+2–8 oct 2022,14,15,25,0,0,False
+9–15 oct 2022,14,17,15,0,0,False
+16–22 oct 2022,20,18,18,0,0,False
+23–29 oct 2022,16,16,15,0,0,False
+30 oct – 5 nov 2022,29,21,25,0,0,False
+6–12 nov 2022,14,19,19,0,0,False
+13–19 nov 2022,13,19,16,0,0,False
+20–26 nov 2022,17,24,21,0,9,False
+27 nov – 3 dic 2022,14,17,20,0,0,False
+4–10 dic 2022,15,15,21,0,0,False
+11–17 dic 2022,16,32,24,0,0,False
+18–24 dic 2022,19,30,31,0,0,False
+25–31 dic 2022,25,32,39,0,0,False
+1–7 ene 2023,35,31,28,0,0,False
+8–14 ene 2023,17,19,22,0,0,False
+15–21 ene 2023,17,13,20,0,0,False
+22–28 ene 2023,8,14,15,0,0,False
+29 ene – 4 feb 2023,11,13,20,0,0,False
+5–11 feb 2023,12,9,17,0,0,False
+12–18 feb 2023,11,10,15,0,0,False
+19–25 feb 2023,16,9,14,0,0,False
+26 feb – 4 mar 2023,9,12,19,0,0,False
+5–11 mar 2023,12,11,16,0,0,False
+12–18 mar 2023,10,20,12,0,0,False
+19–25 mar 2023,10,14,13,0,0,False
+26 mar – 1 abr 2023,20,20,16,0,0,False
+2–8 abr 2023,10,10,15,0,0,False
+9–15 abr 2023,10,14,18,0,0,False
+16–22 abr 2023,15,15,18,0,0,False
+23–29 abr 2023,15,12,19,0,0,False
+30 abr – 6 may 2023,13,18,25,0,0,False
+7–13 may 2023,12,12,12,0,0,False
+14–20 may 2023,11,10,15,0,0,False
+21–27 may 2023,15,13,17,0,0,False
+28 may – 3 jun 2023,18,15,13,0,0,False
+4–10 jun 2023,12,9,14,0,0,False
+11–17 jun 2023,15,19,17,0,0,False
+18–24 jun 2023,12,17,20,0,0,False
+25 jun – 1 jul 2023,15,11,11,0,0,False
+2–8 jul 2023,12,15,18,0,0,False
+9–15 jul 2023,11,9,15,0,0,False
+16–22 jul 2023,16,15,18,0,0,False
+23–29 jul 2023,8,11,11,0,0,False
+30 jul – 5 ago 2023,22,19,11,0,0,False
+6–12 ago 2023,18,21,20,0,0,False
+13–19 ago 2023,10,9,19,0,0,False
+20–26 ago 2023,15,15,16,0,0,False
+27 ago – 2 sept 2023,15,8,17,0,0,False
+3–9 sept 2023,10,10,17,0,0,False
+10–16 sept 2023,11,8,16,0,0,False
+17–23 sept 2023,13,10,13,0,0,False
+24–30 sept 2023,12,11,19,0,7,False
+1–7 oct 2023,11,15,19,0,0,False
+8–14 oct 2023,16,12,23,0,0,False
+15–21 oct 2023,12,9,13,0,0,False
+22–28 oct 2023,7,10,12,0,0,False
+29 oct – 4 nov 2023,14,11,20,0,0,False
+5–11 nov 2023,10,14,15,0,0,False
+12–18 nov 2023,10,20,12,0,0,False
+19–25 nov 2023,12,15,24,0,0,False
+26 nov – 2 dic 2023,10,19,13,0,0,False
+3–9 dic 2023,16,15,12,0,0,False
+10–16 dic 2023,17,17,18,0,0,False
+17–23 dic 2023,17,12,30,0,0,False
+24–30 dic 2023,18,28,31,0,0,False
+31 dic 2023 – 6 ene 2024,14,26,30,0,0,False
+7–13 ene 2024,12,14,21,0,0,False
+14–20 ene 2024,0,6,15,0,0,False
+21–27 ene 2024,8,7,12,0,0,False
+28 ene – 3 feb 2024,0,14,10,0,0,False
+4–10 feb 2024,8,8,15,0,0,False
+11–17 feb 2024,0,9,15,0,0,False
+18–24 feb 2024,12,10,13,0,0,False
+25 feb – 2 mar 2024,8,0,24,0,0,False
+3–9 mar 2024,9,0,15,0,0,False
+10–16 mar 2024,9,7,17,0,0,False
+17–23 mar 2024,11,7,14,0,0,False
+24–30 mar 2024,9,9,10,0,0,False
+31 mar – 6 abr 2024,12,10,23,0,0,False
+7–13 abr 2024,0,9,17,0,0,False
+14–20 abr 2024,10,11,14,0,0,False
+21–27 abr 2024,7,12,13,0,0,False
+28 abr – 4 may 2024,0,9,12,0,0,False
+5–11 may 2024,8,7,12,0,0,False
+12–18 may 2024,0,10,13,0,0,False
+19–25 may 2024,7,0,12,0,0,False
+26 may – 1 jun 2024,0,7,11,0,0,False
+2–8 jun 2024,12,14,17,0,0,False
+9–15 jun 2024,12,0,16,0,0,False
+16–22 jun 2024,9,9,0,0,0,False
+23–29 jun 2024,0,12,12,0,0,False
+30 jun – 6 jul 2024,8,12,13,0,0,False
+7–13 jul 2024,9,9,15,0,0,False
+14–20 jul 2024,11,0,15,0,0,False
+21–27 jul 2024,11,12,16,0,0,False
+28 jul – 3 ago 2024,10,10,16,0,0,False
+4–10 ago 2024,0,9,16,0,0,False
+11–17 ago 2024,10,12,16,0,10,False
+18–24 ago 2024,9,10,16,0,0,False
+25–31 ago 2024,0,12,18,0,8,False
+1–7 sept 2024,8,17,15,0,0,False
+8–14 sept 2024,8,14,18,0,0,False
+15–21 sept 2024,11,11,9,0,0,False
+22–28 sept 2024,9,10,10,0,0,False
+29 sept – 5 oct 2024,0,7,16,0,0,False
+6–12 oct 2024,9,11,14,0,9,False
+13–19 oct 2024,8,0,17,0,9,False
+20–26 oct 2024,0,11,12,0,8,False
+27 oct – 2 nov 2024,0,11,8,0,0,False
+3–9 nov 2024,11,0,12,0,0,False
+10–16 nov 2024,0,9,9,0,0,False
+17–23 nov 2024,9,12,13,0,0,False
+24–30 nov 2024,12,23,23,0,0,False
+1–7 dic 2024,9,9,16,0,0,False
+8–14 dic 2024,10,13,16,0,10,False
+15–21 dic 2024,15,15,28,0,0,False
+22–28 dic 2024,11,20,29,0,0,False
+29 dic 2024 – 4 ene 2025,11,21,22,0,11,False
+5–11 ene 2025,0,15,30,0,0,False
+12–18 ene 2025,10,0,16,0,0,False
+19–25 ene 2025,8,9,0,0,0,False
+26 ene – 1 feb 2025,0,8,16,0,9,False
+2–8 feb 2025,0,0,16,0,9,False
+9–15 feb 2025,8,9,9,0,0,False
+16–22 feb 2025,9,0,0,0,0,False
+23 feb – 1 mar 2025,8,10,11,0,0,False
+2–8 mar 2025,14,12,12,0,12,False
+9–15 mar 2025,0,8,11,0,12,False
+16–22 mar 2025,8,9,14,0,0,False
+23–29 mar 2025,8,0,10,0,0,False
+30 mar – 5 abr 2025,15,0,16,0,9,False
+6–12 abr 2025,9,8,0,0,0,False
+13–19 abr 2025,0,13,10,0,0,False
+20–26 abr 2025,11,17,13,0,12,False
+27 abr – 3 may 2025,10,0,10,0,0,False
+4–10 may 2025,13,10,0,0,10,False
+11–17 may 2025,10,11,8,13,12,False
+18–24 may 2025,0,10,9,0,21,False
+25–31 may 2025,0,11,11,0,8,False
+1–7 jun 2025,0,0,11,0,0,False
+8–14 jun 2025,12,13,0,0,0,False
+15–21 jun 2025,0,0,9,0,10,False
+22–28 jun 2025,0,0,0,0,8,False
+29 jun – 5 jul 2025,0,8,22,0,13,False
+6–12 jul 2025,0,0,15,0,16,False
+13–19 jul 2025,0,0,17,0,13,False
+20–26 jul 2025,10,11,15,0,10,False
+27 jul – 2 ago 2025,14,8,14,0,15,False
+3–9 ago 2025,17,13,14,0,16,False
+10–16 ago 2025,9,10,17,0,0,False
+17–23 ago 2025,0,13,12,0,17,False
+24–30 ago 2025,11,9,17,0,14,False
+31 ago – 6 sept 2025,10,11,16,0,19,False
+7–13 sept 2025,11,11,12,0,11,False
+14–20 sept 2025,10,10,8,0,13,False
+21–27 sept 2025,14,14,18,0,14,False
+28 sept – 4 oct 2025,9,9,15,0,12,False
+5–11 oct 2025,0,13,18,0,11,False
+12–18 oct 2025,11,15,11,0,17,False
+19–25 oct 2025,0,0,11,0,13,False
+26 oct – 1 nov 2025,0,8,0,0,11,False
+2–8 nov 2025,11,16,13,0,9,False
+9–15 nov 2025,0,9,13,0,10,False
+16–22 nov 2025,10,12,16,0,10,False
+23–29 nov 2025,19,12,21,0,11,False
+30 nov – 6 dic 2025,14,9,11,0,0,False
+7–13 dic 2025,9,18,11,0,32,False
+14–20 dic 2025,16,13,17,0,20,False
+21–27 dic 2025,14,21,16,0,20,False
+28 dic 2025 – 3 ene 2026,15,19,19,0,20,False
+4–10 ene 2026,9,20,19,0,18,False
+11–17 ene 2026,10,13,16,0,12,False
+18–24 ene 2026,13,8,11,0,11,False
+25–31 ene 2026,9,11,13,0,100,False
+1–7 feb 2026,0,14,7,0,29,False
+8–14 feb 2026,9,13,11,0,14,False
+15–21 feb 2026,0,8,13,0,13,False
+22–28 feb 2026,0,15,8,0,11,False
+1–7 mar 2026,0,13,14,0,18,False
+8–14 mar 2026,8,0,15,0,25,False
+15–21 mar 2026,13,17,13,0,10,False
+22–28 mar 2026,12,15,15,0,13,False
+29 mar – 4 abr 2026,11,0,13,0,16,False
+5–11 abr 2026,8,12,10,0,18,False
+12–18 abr 2026,8,11,11,0,12,False
+19–25 abr 2026,10,14,10,0,13,False
+26 abr – 2 may 2026,11,14,15,0,18,False
+3–9 may 2026,0,9,12,0,16,False
+10–16 may 2026,0,20,13,0,11,False
+17–23 may 2026,9,14,17,0,15,False
+24–30 may 2026,0,16,11,0,15,False
+31 may – 6 jun 2026,0,12,18,0,14,False
+7–13 jun 2026,0,0,13,0,8,False
+14–20 jun 2026,10,11,15,0,13,False
+21–27 jun 2026,10,13,0,0,14,False
+28 jun – 4 jul 2026,10,14,10,0,20,False
+5–11 jul 2026,10,13,12,0,15,False
+12–18 jul 2026,8,10,13,0,17,False
+19–25 jul 2026,13,17,16,0,67,False
+26 jul – 1 ago 2026,0,24,13,0,63,False
+2–8 ago 2026,13,12,14,0,21,False
+9–15 ago 2026,13,15,19,0,26,False
+16–22 ago 2026,14,17,21,0,23,False
+23–29 ago 2026,10,14,20,0,28,False
+30 ago – 5 sept 2026,9,22,11,0,23,False
+6–12 sept 2026,0,14,12,0,15,False
+13–19 sept 2026,11,12,18,0,16,False
+20–26 sept 2026,0,14,14,0,19,False
+27 sept – 3 oct 2026,15,10,13,0,18,False
+4–10 oct 2026,13,15,10,0,17,False
+11–17 oct 2026,10,8,8,0,14,False
+18–24 oct 2026,9,8,14,0,13,False
+25–31 oct 2026,0,9,11,0,12,False
+1–7 nov 2026,9,10,8,0,23,False
+8–14 nov 2026,0,10,12,0,15,False
+15–21 nov 2026,14,18,10,0,19,False
+22–28 nov 2026,13,19,23,0,19,False
+29 nov – 5 dic 2026,10,17,13,0,23,False
+6–12 dic 2026,13,18,12,0,18,True

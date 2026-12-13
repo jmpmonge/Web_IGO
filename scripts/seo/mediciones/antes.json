@@ -1,0 +1,1194 @@
+{
+  "fase": "antes",
+  "mediciones": [
+    {
+      "fecha": "2026-12-12T23:32:03.439Z",
+      "url": "http://127.0.0.1:54286/es/",
+      "lighthouse": "12.8.2",
+      "dispositivo": "mobile",
+      "pagina": "home",
+      "idioma": "es",
+      "condiciones": {
+        "entorno": "laboratorio",
+        "servidor": "hosting local equivalente a firebase.json, en 127.0.0.1",
+        "red": "sin latencia de producción; el TTFB no representa el hosting",
+        "cpu": "simulada por Lighthouse según el dispositivo",
+        "throttling": "simulate",
+        "chrome": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+        "lighthouse": "12.8.2",
+        "fase": "antes",
+        "noindex": "intencionado mientras seo.publish es false; los avisos SEO de rastreo no son errores de desarrollo",
+        "inp": "no medido; no existe muestra de usuarios reales"
+      },
+      "laboratorio": {
+        "performance": 92,
+        "accessibility": 97,
+        "bestPractices": 100,
+        "seo": 69,
+        "lcp_ms": 3323.7659999999996,
+        "cls": 0,
+        "tbt_ms": 22,
+        "fcp_ms": 1359.5064,
+        "ttfb_ms": 5.287999999999999,
+        "speedIndex_ms": 1525.9931440876387,
+        "transferencia_bytes": 1402397,
+        "peticiones": 29,
+        "bloqueantes": [
+          {
+            "url": "http://127.0.0.1:54286/assets/consent-default.js",
+            "bytes": 1486,
+            "ms": 305
+          },
+          {
+            "url": "http://127.0.0.1:54286/assets/motion-boot.js",
+            "bytes": 1517,
+            "ms": 305
+          },
+          {
+            "url": "http://127.0.0.1:54286/assets/bundle-home-a6116d74.css",
+            "bytes": 68887,
+            "ms": 605
+          }
+        ]
+      },
+      "campo": {
+        "inp_ms": null,
+        "lcp_ms": null,
+        "cls": null,
+        "nota": "No hay CrUX ni GA4 de usuarios reales. INP no está disponible. TBT es de laboratorio y no es INP."
+      },
+      "seo": [
+        {
+          "id": "is-crawlable",
+          "titulo": "Page is blocked from indexing",
+          "puntuacion": 0,
+          "intencionado": true
+        }
+      ],
+      "origen": "laboratorio-local"
+    },
+    {
+      "fecha": "2026-12-12T23:32:10.560Z",
+      "url": "http://127.0.0.1:54286/en/",
+      "lighthouse": "12.8.2",
+      "dispositivo": "mobile",
+      "pagina": "home",
+      "idioma": "en",
+      "condiciones": {
+        "entorno": "laboratorio",
+        "servidor": "hosting local equivalente a firebase.json, en 127.0.0.1",
+        "red": "sin latencia de producción; el TTFB no representa el hosting",
+        "cpu": "simulada por Lighthouse según el dispositivo",
+        "throttling": "simulate",
+        "chrome": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+        "lighthouse": "12.8.2",
+        "fase": "antes",
+        "noindex": "intencionado mientras seo.publish es false; los avisos SEO de rastreo no son errores de desarrollo",
+        "inp": "no medido; no existe muestra de usuarios reales"
+      },
+      "laboratorio": {
+        "performance": 92,
+        "accessibility": 97,
+        "bestPractices": 100,
+        "seo": 69,
+        "lcp_ms": 3301.9034,
+        "cls": 0,
+        "tbt_ms": 0,
+        "fcp_ms": 1351.9034,
+        "ttfb_ms": 1.061,
+        "speedIndex_ms": 1351.9034,
+        "transferencia_bytes": 1401868,
+        "peticiones": 29,
+        "bloqueantes": [
+          {
+            "url": "http://127.0.0.1:54286/assets/consent-default.js",
+            "bytes": 1486,
+            "ms": 301
+          },
+          {
+            "url": "http://127.0.0.1:54286/assets/motion-boot.js",
+            "bytes": 1517,
+            "ms": 301
+          },
+          {
+            "url": "http://127.0.0.1:54286/assets/bundle-home-a6116d74.css",
+            "bytes": 68887,
+            "ms": 601
+          }
+        ]
+      },
+      "campo": {
+        "inp_ms": null,
+        "lcp_ms": null,
+        "cls": null,
+        "nota": "No hay CrUX ni GA4 de usuarios reales. INP no está disponible. TBT es de laboratorio y no es INP."
+      },
+      "seo": [
+        {
+          "id": "is-crawlable",
+          "titulo": "Page is blocked from indexing",
+          "puntuacion": 0,
+          "intencionado": true
+        }
+      ],
+      "origen": "laboratorio-local"
+    },
+    {
+      "fecha": "2026-12-12T23:32:17.220Z",
+      "url": "http://127.0.0.1:54286/fr/",
+      "lighthouse": "12.8.2",
+      "dispositivo": "mobile",
+      "pagina": "home",
+      "idioma": "fr",
+      "condiciones": {
+        "entorno": "laboratorio",
+        "servidor": "hosting local equivalente a firebase.json, en 127.0.0.1",
+        "red": "sin latencia de producción; el TTFB no representa el hosting",
+        "cpu": "simulada por Lighthouse según el dispositivo",
+        "throttling": "simulate",
+        "chrome": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+        "lighthouse": "12.8.2",
+        "fase": "antes",
+        "noindex": "intencionado mientras seo.publish es false; los avisos SEO de rastreo no son errores de desarrollo",
+        "inp": "no medido; no existe muestra de usuarios reales"
+      },
+      "laboratorio": {
+        "performance": 92,
+        "accessibility": 97,
+        "bestPractices": 100,
+        "seo": 69,
+        "lcp_ms": 3302.8653999999997,
+        "cls": 0,
+        "tbt_ms": 0,
+        "fcp_ms": 1502.8654,
+        "ttfb_ms": 1.285,
+        "speedIndex_ms": 1502.8654,
+        "transferencia_bytes": 1403022,
+        "peticiones": 29,
+        "bloqueantes": [
+          {
+            "url": "http://127.0.0.1:54286/assets/consent-default.js",
+            "bytes": 1486,
+            "ms": 301
+          },
+          {
+            "url": "http://127.0.0.1:54286/assets/motion-boot.js",
+            "bytes": 1517,
+            "ms": 301
+          },
+          {
+            "url": "http://127.0.0.1:54286/assets/bundle-home-a6116d74.css",
+            "bytes": 68887,
+            "ms": 751
+          }
+        ]
+      },
+      "campo": {
+        "inp_ms": null,
+        "lcp_ms": null,
+        "cls": null,
+        "nota": "No hay CrUX ni GA4 de usuarios reales. INP no está disponible. TBT es de laboratorio y no es INP."
+      },
+      "seo": [
+        {
+          "id": "is-crawlable",
+          "titulo": "Page is blocked from indexing",
+          "puntuacion": 0,
+          "intencionado": true
+        }
+      ],
+      "origen": "laboratorio-local"
+    },
+    {
+      "fecha": "2026-12-12T23:32:23.939Z",
+      "url": "http://127.0.0.1:54286/es/vision/",
+      "lighthouse": "12.8.2",
+      "dispositivo": "mobile",
+      "pagina": "vision",
+      "idioma": "es",
+      "condiciones": {
+        "entorno": "laboratorio",
+        "servidor": "hosting local equivalente a firebase.json, en 127.0.0.1",
+        "red": "sin latencia de producción; el TTFB no representa el hosting",
+        "cpu": "simulada por Lighthouse según el dispositivo",
+        "throttling": "simulate",
+        "chrome": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+        "lighthouse": "12.8.2",
+        "fase": "antes",
+        "noindex": "intencionado mientras seo.publish es false; los avisos SEO de rastreo no son errores de desarrollo",
+        "inp": "no medido; no existe muestra de usuarios reales"
+      },
+      "laboratorio": {
+        "performance": 83,
+        "accessibility": 96,
+        "bestPractices": 100,
+        "seo": 69,
+        "lcp_ms": 4729.1900000000005,
+        "cls": 0,
+        "tbt_ms": 0,
+        "fcp_ms": 1502.095,
+        "ttfb_ms": 0.9470000000000001,
+        "speedIndex_ms": 1502.095,
+        "transferencia_bytes": 4815359,
+        "peticiones": 20,
+        "bloqueantes": [
+          {
+            "url": "http://127.0.0.1:54286/assets/consent-default.js",
+            "bytes": 1486,
+            "ms": 301
+          },
+          {
+            "url": "http://127.0.0.1:54286/assets/js-flag.js",
+            "bytes": 1089,
+            "ms": 301
+          },
+          {
+            "url": "http://127.0.0.1:54286/assets/bundle-vision-77c2ccd4.css",
+            "bytes": 61127,
+            "ms": 751
+          }
+        ]
+      },
+      "campo": {
+        "inp_ms": null,
+        "lcp_ms": null,
+        "cls": null,
+        "nota": "No hay CrUX ni GA4 de usuarios reales. INP no está disponible. TBT es de laboratorio y no es INP."
+      },
+      "seo": [
+        {
+          "id": "is-crawlable",
+          "titulo": "Page is blocked from indexing",
+          "puntuacion": 0,
+          "intencionado": true
+        }
+      ],
+      "origen": "laboratorio-local"
+    },
+    {
+      "fecha": "2026-12-12T23:32:30.772Z",
+      "url": "http://127.0.0.1:54286/en/vision/",
+      "lighthouse": "12.8.2",
+      "dispositivo": "mobile",
+      "pagina": "vision",
+      "idioma": "en",
+      "condiciones": {
+        "entorno": "laboratorio",
+        "servidor": "hosting local equivalente a firebase.json, en 127.0.0.1",
+        "red": "sin latencia de producción; el TTFB no representa el hosting",
+        "cpu": "simulada por Lighthouse según el dispositivo",
+        "throttling": "simulate",
+        "chrome": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+        "lighthouse": "12.8.2",
+        "fase": "antes",
+        "noindex": "intencionado mientras seo.publish es false; los avisos SEO de rastreo no son errores de desarrollo",
+        "inp": "no medido; no existe muestra de usuarios reales"
+      },
+      "laboratorio": {
+        "performance": 83,
+        "accessibility": 96,
+        "bestPractices": 100,
+        "seo": 69,
+        "lcp_ms": 4728.685799999999,
+        "cls": 0,
+        "tbt_ms": 0,
+        "fcp_ms": 1501.8429,
+        "ttfb_ms": 0.913,
+        "speedIndex_ms": 1501.8429,
+        "transferencia_bytes": 4814560,
+        "peticiones": 20,
+        "bloqueantes": [
+          {
+            "url": "http://127.0.0.1:54286/assets/consent-default.js",
+            "bytes": 1486,
+            "ms": 301
+          },
+          {
+            "url": "http://127.0.0.1:54286/assets/js-flag.js",
+            "bytes": 1089,
+            "ms": 301
+          },
+          {
+            "url": "http://127.0.0.1:54286/assets/bundle-vision-77c2ccd4.css",
+            "bytes": 61127,
+            "ms": 751
+          }
+        ]
+      },
+      "campo": {
+        "inp_ms": null,
+        "lcp_ms": null,
+        "cls": null,
+        "nota": "No hay CrUX ni GA4 de usuarios reales. INP no está disponible. TBT es de laboratorio y no es INP."
+      },
+      "seo": [
+        {
+          "id": "is-crawlable",
+          "titulo": "Page is blocked from indexing",
+          "puntuacion": 0,
+          "intencionado": true
+        }
+      ],
+      "origen": "laboratorio-local"
+    },
+    {
+      "fecha": "2026-12-12T23:32:37.609Z",
+      "url": "http://127.0.0.1:54286/fr/vision/",
+      "lighthouse": "12.8.2",
+      "dispositivo": "mobile",
+      "pagina": "vision",
+      "idioma": "fr",
+      "condiciones": {
+        "entorno": "laboratorio",
+        "servidor": "hosting local equivalente a firebase.json, en 127.0.0.1",
+        "red": "sin latencia de producción; el TTFB no representa el hosting",
+        "cpu": "simulada por Lighthouse según el dispositivo",
+        "throttling": "simulate",
+        "chrome": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+        "lighthouse": "12.8.2",
+        "fase": "antes",
+        "noindex": "intencionado mientras seo.publish es false; los avisos SEO de rastreo no son errores de desarrollo",
+        "inp": "no medido; no existe muestra de usuarios reales"
+      },
+      "laboratorio": {
+        "performance": 83,
+        "accessibility": 96,
+        "bestPractices": 100,
+        "seo": 69,
+        "lcp_ms": 4729.4328000000005,
+        "cls": 0,
+        "tbt_ms": 0,
+        "fcp_ms": 1502.2164,
+        "ttfb_ms": 1.0839999999999999,
+        "speedIndex_ms": 1502.2164,
+        "transferencia_bytes": 4815861,
+        "peticiones": 20,
+        "bloqueantes": [
+          {
+            "url": "http://127.0.0.1:54286/assets/consent-default.js",
+            "bytes": 1486,
+            "ms": 301
+          },
+          {
+            "url": "http://127.0.0.1:54286/assets/js-flag.js",
+            "bytes": 1089,
+            "ms": 301
+          },
+          {
+            "url": "http://127.0.0.1:54286/assets/bundle-vision-77c2ccd4.css",
+            "bytes": 61127,
+            "ms": 751
+          }
+        ]
+      },
+      "campo": {
+        "inp_ms": null,
+        "lcp_ms": null,
+        "cls": null,
+        "nota": "No hay CrUX ni GA4 de usuarios reales. INP no está disponible. TBT es de laboratorio y no es INP."
+      },
+      "seo": [
+        {
+          "id": "is-crawlable",
+          "titulo": "Page is blocked from indexing",
+          "puntuacion": 0,
+          "intencionado": true
+        }
+      ],
+      "origen": "laboratorio-local"
+    },
+    {
+      "fecha": "2026-12-12T23:32:44.428Z",
+      "url": "http://127.0.0.1:54286/es/wellness/",
+      "lighthouse": "12.8.2",
+      "dispositivo": "mobile",
+      "pagina": "wellness",
+      "idioma": "es",
+      "condiciones": {
+        "entorno": "laboratorio",
+        "servidor": "hosting local equivalente a firebase.json, en 127.0.0.1",
+        "red": "sin latencia de producción; el TTFB no representa el hosting",
+        "cpu": "simulada por Lighthouse según el dispositivo",
+        "throttling": "simulate",
+        "chrome": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+        "lighthouse": "12.8.2",
+        "fase": "antes",
+        "noindex": "intencionado mientras seo.publish es false; los avisos SEO de rastreo no son errores de desarrollo",
+        "inp": "no medido; no existe muestra de usuarios reales"
+      },
+      "laboratorio": {
+        "performance": 86,
+        "accessibility": 96,
+        "bestPractices": 100,
+        "seo": 69,
+        "lcp_ms": 4204.834,
+        "cls": 0,
+        "tbt_ms": 33,
+        "fcp_ms": 1352.417,
+        "ttfb_ms": 1.0859999999999999,
+        "speedIndex_ms": 1352.417,
+        "transferencia_bytes": 3417223,
+        "peticiones": 23,
+        "bloqueantes": [
+          {
+            "url": "http://127.0.0.1:54286/assets/consent-default.js",
+            "bytes": 1486,
+            "ms": 301
+          },
+          {
+            "url": "http://127.0.0.1:54286/assets/js-flag.js",
+            "bytes": 1089,
+            "ms": 301
+          },
+          {
+            "url": "http://127.0.0.1:54286/assets/bundle-wellness-eda7315d.css",
+            "bytes": 54741,
+            "ms": 601
+          }
+        ]
+      },
+      "campo": {
+        "inp_ms": null,
+        "lcp_ms": null,
+        "cls": null,
+        "nota": "No hay CrUX ni GA4 de usuarios reales. INP no está disponible. TBT es de laboratorio y no es INP."
+      },
+      "seo": [
+        {
+          "id": "is-crawlable",
+          "titulo": "Page is blocked from indexing",
+          "puntuacion": 0,
+          "intencionado": true
+        }
+      ],
+      "origen": "laboratorio-local"
+    },
+    {
+      "fecha": "2026-12-12T23:32:50.904Z",
+      "url": "http://127.0.0.1:54286/en/wellness/",
+      "lighthouse": "12.8.2",
+      "dispositivo": "mobile",
+      "pagina": "wellness",
+      "idioma": "en",
+      "condiciones": {
+        "entorno": "laboratorio",
+        "servidor": "hosting local equivalente a firebase.json, en 127.0.0.1",
+        "red": "sin latencia de producción; el TTFB no representa el hosting",
+        "cpu": "simulada por Lighthouse según el dispositivo",
+        "throttling": "simulate",
+        "chrome": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+        "lighthouse": "12.8.2",
+        "fase": "antes",
+        "noindex": "intencionado mientras seo.publish es false; los avisos SEO de rastreo no son errores de desarrollo",
+        "inp": "no medido; no existe muestra de usuarios reales"
+      },
+      "laboratorio": {
+        "performance": 86,
+        "accessibility": 96,
+        "bestPractices": 100,
+        "seo": 69,
+        "lcp_ms": 4203.9902,
+        "cls": 0,
+        "tbt_ms": 0,
+        "fcp_ms": 1501.9951,
+        "ttfb_ms": 1.1729999999999998,
+        "speedIndex_ms": 1501.9951,
+        "transferencia_bytes": 3416502,
+        "peticiones": 23,
+        "bloqueantes": [
+          {
+            "url": "http://127.0.0.1:54286/assets/consent-default.js",
+            "bytes": 1486,
+            "ms": 301
+          },
+          {
+            "url": "http://127.0.0.1:54286/assets/js-flag.js",
+            "bytes": 1089,
+            "ms": 301
+          },
+          {
+            "url": "http://127.0.0.1:54286/assets/bundle-wellness-eda7315d.css",
+            "bytes": 54741,
+            "ms": 751
+          }
+        ]
+      },
+      "campo": {
+        "inp_ms": null,
+        "lcp_ms": null,
+        "cls": null,
+        "nota": "No hay CrUX ni GA4 de usuarios reales. INP no está disponible. TBT es de laboratorio y no es INP."
+      },
+      "seo": [
+        {
+          "id": "is-crawlable",
+          "titulo": "Page is blocked from indexing",
+          "puntuacion": 0,
+          "intencionado": true
+        }
+      ],
+      "origen": "laboratorio-local"
+    },
+    {
+      "fecha": "2026-12-12T23:32:58.324Z",
+      "url": "http://127.0.0.1:54286/fr/wellness/",
+      "lighthouse": "12.8.2",
+      "dispositivo": "mobile",
+      "pagina": "wellness",
+      "idioma": "fr",
+      "condiciones": {
+        "entorno": "laboratorio",
+        "servidor": "hosting local equivalente a firebase.json, en 127.0.0.1",
+        "red": "sin latencia de producción; el TTFB no representa el hosting",
+        "cpu": "simulada por Lighthouse según el dispositivo",
+        "throttling": "simulate",
+        "chrome": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+        "lighthouse": "12.8.2",
+        "fase": "antes",
+        "noindex": "intencionado mientras seo.publish es false; los avisos SEO de rastreo no son errores de desarrollo",
+        "inp": "no medido; no existe muestra de usuarios reales"
+      },
+      "laboratorio": {
+        "performance": 86,
+        "accessibility": 96,
+        "bestPractices": 100,
+        "seo": 69,
+        "lcp_ms": 4128.9142,
+        "cls": 0,
+        "tbt_ms": 5.5,
+        "fcp_ms": 1625.9142,
+        "ttfb_ms": 5.66,
+        "speedIndex_ms": 1625.9142,
+        "transferencia_bytes": 3417804,
+        "peticiones": 23,
+        "bloqueantes": [
+          {
+            "url": "http://127.0.0.1:54286/assets/consent-default.js",
+            "bytes": 1486,
+            "ms": 302
+          },
+          {
+            "url": "http://127.0.0.1:54286/assets/js-flag.js",
+            "bytes": 1089,
+            "ms": 302
+          },
+          {
+            "url": "http://127.0.0.1:54286/assets/bundle-wellness-eda7315d.css",
+            "bytes": 54741,
+            "ms": 602
+          }
+        ]
+      },
+      "campo": {
+        "inp_ms": null,
+        "lcp_ms": null,
+        "cls": null,
+        "nota": "No hay CrUX ni GA4 de usuarios reales. INP no está disponible. TBT es de laboratorio y no es INP."
+      },
+      "seo": [
+        {
+          "id": "is-crawlable",
+          "titulo": "Page is blocked from indexing",
+          "puntuacion": 0,
+          "intencionado": true
+        }
+      ],
+      "origen": "laboratorio-local"
+    },
+    {
+      "fecha": "2026-12-12T23:33:06.147Z",
+      "url": "http://127.0.0.1:54286/es/",
+      "lighthouse": "12.8.2",
+      "dispositivo": "desktop",
+      "pagina": "home",
+      "idioma": "es",
+      "condiciones": {
+        "entorno": "laboratorio",
+        "servidor": "hosting local equivalente a firebase.json, en 127.0.0.1",
+        "red": "sin latencia de producción; el TTFB no representa el hosting",
+        "cpu": "simulada por Lighthouse según el dispositivo",
+        "throttling": "simulate",
+        "chrome": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+        "lighthouse": "12.8.2",
+        "fase": "antes",
+        "noindex": "intencionado mientras seo.publish es false; los avisos SEO de rastreo no son errores de desarrollo",
+        "inp": "no medido; no existe muestra de usuarios reales"
+      },
+      "laboratorio": {
+        "performance": 83,
+        "accessibility": 97,
+        "bestPractices": 100,
+        "seo": 69,
+        "lcp_ms": 644.253125,
+        "cls": 0.00005247417038788197,
+        "tbt_ms": 367.2987500000001,
+        "fcp_ms": 395.40250000000003,
+        "ttfb_ms": 25.331,
+        "speedIndex_ms": 1363.5034721295758,
+        "transferencia_bytes": 1426071,
+        "peticiones": 29,
+        "bloqueantes": [
+          {
+            "url": "http://127.0.0.1:54286/assets/consent-default.js",
+            "bytes": 1486,
+            "ms": 98
+          },
+          {
+            "url": "http://127.0.0.1:54286/assets/motion-boot.js",
+            "bytes": 1517,
+            "ms": 98
+          },
+          {
+            "url": "http://127.0.0.1:54286/assets/bundle-home-a6116d74.css",
+            "bytes": 68887,
+            "ms": 178
+          }
+        ]
+      },
+      "campo": {
+        "inp_ms": null,
+        "lcp_ms": null,
+        "cls": null,
+        "nota": "No hay CrUX ni GA4 de usuarios reales. INP no está disponible. TBT es de laboratorio y no es INP."
+      },
+      "seo": [
+        {
+          "id": "is-crawlable",
+          "titulo": "Page is blocked from indexing",
+          "puntuacion": 0,
+          "intencionado": true
+        }
+      ],
+      "origen": "laboratorio-local"
+    },
+    {
+      "fecha": "2026-12-12T23:33:18.000Z",
+      "url": "http://127.0.0.1:54286/en/",
+      "lighthouse": "12.8.2",
+      "dispositivo": "desktop",
+      "pagina": "home",
+      "idioma": "en",
+      "condiciones": {
+        "entorno": "laboratorio",
+        "servidor": "hosting local equivalente a firebase.json, en 127.0.0.1",
+        "red": "sin latencia de producción; el TTFB no representa el hosting",
+        "cpu": "simulada por Lighthouse según el dispositivo",
+        "throttling": "simulate",
+        "chrome": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+        "lighthouse": "12.8.2",
+        "fase": "antes",
+        "noindex": "intencionado mientras seo.publish es false; los avisos SEO de rastreo no son errores de desarrollo",
+        "inp": "no medido; no existe muestra de usuarios reales"
+      },
+      "laboratorio": {
+        "performance": 100,
+        "accessibility": 97,
+        "bestPractices": 100,
+        "seo": 69,
+        "lcp_ms": 625.2473749999999,
+        "cls": 0,
+        "tbt_ms": 0,
+        "fcp_ms": 362.9985,
+        "ttfb_ms": 2.198,
+        "speedIndex_ms": 385.93119771440024,
+        "transferencia_bytes": 1425542,
+        "peticiones": 29,
+        "bloqueantes": [
+          {
+            "url": "http://127.0.0.1:54286/assets/consent-default.js",
+            "bytes": 1486,
+            "ms": 81
+          },
+          {
+            "url": "http://127.0.0.1:54286/assets/motion-boot.js",
+            "bytes": 1517,
+            "ms": 81
+          },
+          {
+            "url": "http://127.0.0.1:54286/assets/bundle-home-a6116d74.css",
+            "bytes": 68887,
+            "ms": 161
+          }
+        ]
+      },
+      "campo": {
+        "inp_ms": null,
+        "lcp_ms": null,
+        "cls": null,
+        "nota": "No hay CrUX ni GA4 de usuarios reales. INP no está disponible. TBT es de laboratorio y no es INP."
+      },
+      "seo": [
+        {
+          "id": "is-crawlable",
+          "titulo": "Page is blocked from indexing",
+          "puntuacion": 0,
+          "intencionado": true
+        }
+      ],
+      "origen": "laboratorio-local"
+    },
+    {
+      "fecha": "2026-12-12T23:33:25.589Z",
+      "url": "http://127.0.0.1:54286/fr/",
+      "lighthouse": "12.8.2",
+      "dispositivo": "desktop",
+      "pagina": "home",
+      "idioma": "fr",
+      "condiciones": {
+        "entorno": "laboratorio",
+        "servidor": "hosting local equivalente a firebase.json, en 127.0.0.1",
+        "red": "sin latencia de producción; el TTFB no representa el hosting",
+        "cpu": "simulada por Lighthouse según el dispositivo",
+        "throttling": "simulate",
+        "chrome": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+        "lighthouse": "12.8.2",
+        "fase": "antes",
+        "noindex": "intencionado mientras seo.publish es false; los avisos SEO de rastreo no son errores de desarrollo",
+        "inp": "no medido; no existe muestra de usuarios reales"
+      },
+      "laboratorio": {
+        "performance": 100,
+        "accessibility": 97,
+        "bestPractices": 100,
+        "seo": 69,
+        "lcp_ms": 653.7146,
+        "cls": 0,
+        "tbt_ms": 0,
+        "fcp_ms": 366.8573,
+        "ttfb_ms": 2.593,
+        "speedIndex_ms": 476.9723077565335,
+        "transferencia_bytes": 1426696,
+        "peticiones": 29,
+        "bloqueantes": [
+          {
+            "url": "http://127.0.0.1:54286/assets/consent-default.js",
+            "bytes": 1486,
+            "ms": 83
+          },
+          {
+            "url": "http://127.0.0.1:54286/assets/motion-boot.js",
+            "bytes": 1517,
+            "ms": 83
+          },
+          {
+            "url": "http://127.0.0.1:54286/assets/bundle-home-a6116d74.css",
+            "bytes": 68887,
+            "ms": 163
+          }
+        ]
+      },
+      "campo": {
+        "inp_ms": null,
+        "lcp_ms": null,
+        "cls": null,
+        "nota": "No hay CrUX ni GA4 de usuarios reales. INP no está disponible. TBT es de laboratorio y no es INP."
+      },
+      "seo": [
+        {
+          "id": "is-crawlable",
+          "titulo": "Page is blocked from indexing",
+          "puntuacion": 0,
+          "intencionado": true
+        }
+      ],
+      "origen": "laboratorio-local"
+    },
+    {
+      "fecha": "2026-12-12T23:33:34.700Z",
+      "url": "http://127.0.0.1:54286/es/vision/",
+      "lighthouse": "12.8.2",
+      "dispositivo": "desktop",
+      "pagina": "vision",
+      "idioma": "es",
+      "condiciones": {
+        "entorno": "laboratorio",
+        "servidor": "hosting local equivalente a firebase.json, en 127.0.0.1",
+        "red": "sin latencia de producción; el TTFB no representa el hosting",
+        "cpu": "simulada por Lighthouse según el dispositivo",
+        "throttling": "simulate",
+        "chrome": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+        "lighthouse": "12.8.2",
+        "fase": "antes",
+        "noindex": "intencionado mientras seo.publish es false; los avisos SEO de rastreo no son errores de desarrollo",
+        "inp": "no medido; no existe muestra de usuarios reales"
+      },
+      "laboratorio": {
+        "performance": 99,
+        "accessibility": 96,
+        "bestPractices": 100,
+        "seo": 69,
+        "lcp_ms": 864.4773499999999,
+        "cls": 0,
+        "tbt_ms": 0,
+        "fcp_ms": 322.9849,
+        "ttfb_ms": 1.202,
+        "speedIndex_ms": 410.4316623421685,
+        "transferencia_bytes": 4844979,
+        "peticiones": 20,
+        "bloqueantes": [
+          {
+            "url": "http://127.0.0.1:54286/assets/consent-default.js",
+            "bytes": 1486,
+            "ms": 81
+          },
+          {
+            "url": "http://127.0.0.1:54286/assets/js-flag.js",
+            "bytes": 1089,
+            "ms": 81
+          },
+          {
+            "url": "http://127.0.0.1:54286/assets/bundle-vision-77c2ccd4.css",
+            "bytes": 61127,
+            "ms": 121
+          }
+        ]
+      },
+      "campo": {
+        "inp_ms": null,
+        "lcp_ms": null,
+        "cls": null,
+        "nota": "No hay CrUX ni GA4 de usuarios reales. INP no está disponible. TBT es de laboratorio y no es INP."
+      },
+      "seo": [
+        {
+          "id": "is-crawlable",
+          "titulo": "Page is blocked from indexing",
+          "puntuacion": 0,
+          "intencionado": true
+        }
+      ],
+      "origen": "laboratorio-local"
+    },
+    {
+      "fecha": "2026-12-12T23:33:42.205Z",
+      "url": "http://127.0.0.1:54286/en/vision/",
+      "lighthouse": "12.8.2",
+      "dispositivo": "desktop",
+      "pagina": "vision",
+      "idioma": "en",
+      "condiciones": {
+        "entorno": "laboratorio",
+        "servidor": "hosting local equivalente a firebase.json, en 127.0.0.1",
+        "red": "sin latencia de producción; el TTFB no representa el hosting",
+        "cpu": "simulada por Lighthouse según el dispositivo",
+        "throttling": "simulate",
+        "chrome": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+        "lighthouse": "12.8.2",
+        "fase": "antes",
+        "noindex": "intencionado mientras seo.publish es false; los avisos SEO de rastreo no son errores de desarrollo",
+        "inp": "no medido; no existe muestra de usuarios reales"
+      },
+      "laboratorio": {
+        "performance": 99,
+        "accessibility": 96,
+        "bestPractices": 100,
+        "seo": 69,
+        "lcp_ms": 863.6700500000001,
+        "cls": 0,
+        "tbt_ms": 0,
+        "fcp_ms": 362.4467,
+        "ttfb_ms": 1.4129999999999998,
+        "speedIndex_ms": 389.98166503807147,
+        "transferencia_bytes": 4844180,
+        "peticiones": 20,
+        "bloqueantes": [
+          {
+            "url": "http://127.0.0.1:54286/assets/consent-default.js",
+            "bytes": 1486,
+            "ms": 81
+          },
+          {
+            "url": "http://127.0.0.1:54286/assets/js-flag.js",
+            "bytes": 1089,
+            "ms": 81
+          },
+          {
+            "url": "http://127.0.0.1:54286/assets/bundle-vision-77c2ccd4.css",
+            "bytes": 61127,
+            "ms": 161
+          }
+        ]
+      },
+      "campo": {
+        "inp_ms": null,
+        "lcp_ms": null,
+        "cls": null,
+        "nota": "No hay CrUX ni GA4 de usuarios reales. INP no está disponible. TBT es de laboratorio y no es INP."
+      },
+      "seo": [
+        {
+          "id": "is-crawlable",
+          "titulo": "Page is blocked from indexing",
+          "puntuacion": 0,
+          "intencionado": true
+        }
+      ],
+      "origen": "laboratorio-local"
+    },
+    {
+      "fecha": "2026-12-12T23:33:49.419Z",
+      "url": "http://127.0.0.1:54286/fr/vision/",
+      "lighthouse": "12.8.2",
+      "dispositivo": "desktop",
+      "pagina": "vision",
+      "idioma": "fr",
+      "condiciones": {
+        "entorno": "laboratorio",
+        "servidor": "hosting local equivalente a firebase.json, en 127.0.0.1",
+        "red": "sin latencia de producción; el TTFB no representa el hosting",
+        "cpu": "simulada por Lighthouse según el dispositivo",
+        "throttling": "simulate",
+        "chrome": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+        "lighthouse": "12.8.2",
+        "fase": "antes",
+        "noindex": "intencionado mientras seo.publish es false; los avisos SEO de rastreo no son errores de desarrollo",
+        "inp": "no medido; no existe muestra de usuarios reales"
+      },
+      "laboratorio": {
+        "performance": 99,
+        "accessibility": 96,
+        "bestPractices": 100,
+        "seo": 69,
+        "lcp_ms": 843.2148,
+        "cls": 0,
+        "tbt_ms": 0,
+        "fcp_ms": 362.1432,
+        "ttfb_ms": 1.198,
+        "speedIndex_ms": 370.41055993907685,
+        "transferencia_bytes": 4845481,
+        "peticiones": 20,
+        "bloqueantes": [
+          {
+            "url": "http://127.0.0.1:54286/assets/consent-default.js",
+            "bytes": 1486,
+            "ms": 81
+          },
+          {
+            "url": "http://127.0.0.1:54286/assets/js-flag.js",
+            "bytes": 1089,
+            "ms": 81
+          },
+          {
+            "url": "http://127.0.0.1:54286/assets/bundle-vision-77c2ccd4.css",
+            "bytes": 61127,
+            "ms": 161
+          }
+        ]
+      },
+      "campo": {
+        "inp_ms": null,
+        "lcp_ms": null,
+        "cls": null,
+        "nota": "No hay CrUX ni GA4 de usuarios reales. INP no está disponible. TBT es de laboratorio y no es INP."
+      },
+      "seo": [
+        {
+          "id": "is-crawlable",
+          "titulo": "Page is blocked from indexing",
+          "puntuacion": 0,
+          "intencionado": true
+        }
+      ],
+      "origen": "laboratorio-local"
+    },
+    {
+      "fecha": "2026-12-12T23:33:56.515Z",
+      "url": "http://127.0.0.1:54286/es/wellness/",
+      "lighthouse": "12.8.2",
+      "dispositivo": "desktop",
+      "pagina": "wellness",
+      "idioma": "es",
+      "condiciones": {
+        "entorno": "laboratorio",
+        "servidor": "hosting local equivalente a firebase.json, en 127.0.0.1",
+        "red": "sin latencia de producción; el TTFB no representa el hosting",
+        "cpu": "simulada por Lighthouse según el dispositivo",
+        "throttling": "simulate",
+        "chrome": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+        "lighthouse": "12.8.2",
+        "fase": "antes",
+        "noindex": "intencionado mientras seo.publish es false; los avisos SEO de rastreo no son errores de desarrollo",
+        "inp": "no medido; no existe muestra de usuarios reales"
+      },
+      "laboratorio": {
+        "performance": 99,
+        "accessibility": 96,
+        "bestPractices": 100,
+        "seo": 69,
+        "lcp_ms": 828.2022,
+        "cls": 0,
+        "tbt_ms": 0,
+        "fcp_ms": 364.1011,
+        "ttfb_ms": 1.379,
+        "speedIndex_ms": 364.1011,
+        "transferencia_bytes": 3432505,
+        "peticiones": 23,
+        "bloqueantes": [
+          {
+            "url": "http://127.0.0.1:54286/assets/consent-default.js",
+            "bytes": 1486,
+            "ms": 82
+          },
+          {
+            "url": "http://127.0.0.1:54286/assets/js-flag.js",
+            "bytes": 1089,
+            "ms": 82
+          },
+          {
+            "url": "http://127.0.0.1:54286/assets/bundle-wellness-eda7315d.css",
+            "bytes": 54741,
+            "ms": 162
+          }
+        ]
+      },
+      "campo": {
+        "inp_ms": null,
+        "lcp_ms": null,
+        "cls": null,
+        "nota": "No hay CrUX ni GA4 de usuarios reales. INP no está disponible. TBT es de laboratorio y no es INP."
+      },
+      "seo": [
+        {
+          "id": "is-crawlable",
+          "titulo": "Page is blocked from indexing",
+          "puntuacion": 0,
+          "intencionado": true
+        }
+      ],
+      "origen": "laboratorio-local"
+    },
+    {
+      "fecha": "2026-12-12T23:34:03.392Z",
+      "url": "http://127.0.0.1:54286/en/wellness/",
+      "lighthouse": "12.8.2",
+      "dispositivo": "desktop",
+      "pagina": "wellness",
+      "idioma": "en",
+      "condiciones": {
+        "entorno": "laboratorio",
+        "servidor": "hosting local equivalente a firebase.json, en 127.0.0.1",
+        "red": "sin latencia de producción; el TTFB no representa el hosting",
+        "cpu": "simulada por Lighthouse según el dispositivo",
+        "throttling": "simulate",
+        "chrome": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+        "lighthouse": "12.8.2",
+        "fase": "antes",
+        "noindex": "intencionado mientras seo.publish es false; los avisos SEO de rastreo no son errores de desarrollo",
+        "inp": "no medido; no existe muestra de usuarios reales"
+      },
+      "laboratorio": {
+        "performance": 99,
+        "accessibility": 96,
+        "bestPractices": 100,
+        "seo": 69,
+        "lcp_ms": 826.1107999999999,
+        "cls": 0,
+        "tbt_ms": 0,
+        "fcp_ms": 363.0554,
+        "ttfb_ms": 1.4040000000000001,
+        "speedIndex_ms": 363.0554,
+        "transferencia_bytes": 3431784,
+        "peticiones": 23,
+        "bloqueantes": [
+          {
+            "url": "http://127.0.0.1:54286/assets/consent-default.js",
+            "bytes": 1486,
+            "ms": 82
+          },
+          {
+            "url": "http://127.0.0.1:54286/assets/bundle-wellness-eda7315d.css",
+            "bytes": 54741,
+            "ms": 162
+          },
+          {
+            "url": "http://127.0.0.1:54286/assets/js-flag.js",
+            "bytes": 1089,
+            "ms": 82
+          }
+        ]
+      },
+      "campo": {
+        "inp_ms": null,
+        "lcp_ms": null,
+        "cls": null,
+        "nota": "No hay CrUX ni GA4 de usuarios reales. INP no está disponible. TBT es de laboratorio y no es INP."
+      },
+      "seo": [
+        {
+          "id": "is-crawlable",
+          "titulo": "Page is blocked from indexing",
+          "puntuacion": 0,
+          "intencionado": true
+        }
+      ],
+      "origen": "laboratorio-local"
+    },
+    {
+      "fecha": "2026-12-12T23:34:10.226Z",
+      "url": "http://127.0.0.1:54286/fr/wellness/",
+      "lighthouse": "12.8.2",
+      "dispositivo": "desktop",
+      "pagina": "wellness",
+      "idioma": "fr",
+      "condiciones": {
+        "entorno": "laboratorio",
+        "servidor": "hosting local equivalente a firebase.json, en 127.0.0.1",
+        "red": "sin latencia de producción; el TTFB no representa el hosting",
+        "cpu": "simulada por Lighthouse según el dispositivo",
+        "throttling": "simulate",
+        "chrome": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+        "lighthouse": "12.8.2",
+        "fase": "antes",
+        "noindex": "intencionado mientras seo.publish es false; los avisos SEO de rastreo no son errores de desarrollo",
+        "inp": "no medido; no existe muestra de usuarios reales"
+      },
+      "laboratorio": {
+        "performance": 99,
+        "accessibility": 96,
+        "bestPractices": 100,
+        "seo": 69,
+        "lcp_ms": 823.7291999999999,
+        "cls": 0,
+        "tbt_ms": 0,
+        "fcp_ms": 361.8646,
+        "ttfb_ms": 1.47,
+        "speedIndex_ms": 361.8646,
+        "transferencia_bytes": 3433086,
+        "peticiones": 23,
+        "bloqueantes": [
+          {
+            "url": "http://127.0.0.1:54286/assets/consent-default.js",
+            "bytes": 1486,
+            "ms": 81
+          },
+          {
+            "url": "http://127.0.0.1:54286/assets/js-flag.js",
+            "bytes": 1089,
+            "ms": 81
+          },
+          {
+            "url": "http://127.0.0.1:54286/assets/bundle-wellness-eda7315d.css",
+            "bytes": 54741,
+            "ms": 161
+          }
+        ]
+      },
+      "campo": {
+        "inp_ms": null,
+        "lcp_ms": null,
+        "cls": null,
+        "nota": "No hay CrUX ni GA4 de usuarios reales. INP no está disponible. TBT es de laboratorio y no es INP."
+      },
+      "seo": [
+        {
+          "id": "is-crawlable",
+          "titulo": "Page is blocked from indexing",
+          "puntuacion": 0,
+          "intencionado": true
+        }
+      ],
+      "origen": "laboratorio-local"
+    }
+  ],
+  "actualizado": "2026-12-12T23:34:15.861Z"
+}

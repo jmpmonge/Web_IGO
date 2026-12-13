@@ -43,7 +43,9 @@ const analytics = require('./analytics');
 const seoPolicy = require('./seo/policy');
 const seoEmit = require('./seo/emit');
 const seoValidate = require('./seo/validate');
+const seoJson = require('./seo/jsonld');
 let seoState = seoPolicy.normalize(null);
+let registry = { pages: {}, structuredData: { types: [] } };
 /* Public origin used for canonical, hreflang, og:url and og:image. SITE_URL (environment) wins over "siteUrl" in scripts/site.json.
    Example:  SITE_URL=https://www.example.com node scripts/build.js      With NODE_ENV=production the build fails if it is empty. */
 const siteUrl = String(process.env.SITE_URL || JSON.parse(fs.readFileSync(path.join(__dirname, 'site.json'), 'utf8')).siteUrl || '').trim().replace(/\/+$/, '');
@@ -108,37 +110,56 @@ function link(from, to) {                                                       
 function langHref(page, code) { return seoEmit.langHref(page.file, code); }
 function absUrl(code, page) { return seoEmit.pageUrl(siteUrl, code, page.file); }
 
+function registryLocale(page, lang) {
+  const entry = registry.pages && registry.pages[page.id];
+  const locale = entry && entry.locales && entry.locales[lang];
+  if (locale && locale.title && locale.description) return locale;
+  return null;
+}
 function metaFor(page, lang) {
   const fromArticle = research.pageMeta(page, lang);
   if (fromArticle) return fromArticle;
   if (page.id === 'scienceLibrary') {
     return { title: t(lang, 'science.libraryMeta.title'), description: t(lang, 'science.libraryMeta.description') };
   }
+  const locale = registryLocale(page, lang);
+  if (locale) return { title: locale.title, description: locale.description };
   return { title: t(lang, page.id + '.meta.title'), description: t(lang, page.id + '.meta.description') };
 }
-function imageFor(page) {
-  if (page.id === 'sale') return 'assets/images/images_igo/card_vision-1000.webp';
-  if (['home', 'products', 'legal', 'privacy', 'terms', 'cookies', 'vision', 'wellness', 'support'].includes(page.id)) return 'assets/images/images_igo/home_hero.webp';
-  return 'assets/research/research-hero-concept-1200.webp';
+function socialFor(page) {
+  const entry = registry.pages && registry.pages[page.id];
+  if (entry && entry.socialImage && entry.socialImage.src) return entry.socialImage;
+  if (page.id === 'sale') return { src: 'assets/images/images_igo/card_vision-1000.webp', width: 1000, height: 1000 };
+  if (['home', 'products', 'legal', 'privacy', 'terms', 'cookies', 'vision', 'wellness', 'support'].includes(page.id)) return { src: 'assets/images/images_igo/home_hero.webp' };
+  return { src: 'assets/research/research-hero-concept-1200.webp' };
 }
 function seo(page, lang) {
   const meta = metaFor(page, lang);
-  const imagePath = imageFor(page);
-  const image = siteUrl ? siteUrl + '/' + imagePath : rootOf(page) + imagePath;
+  const social = socialFor(page);
+  const image = siteUrl ? siteUrl + '/' + social.src : rootOf(page) + social.src;
+  const locales = { es: 'es_ES', en: 'en_US', fr: 'fr_FR' };
   const out = ['<!-- SEO: ' + (siteUrl ? 'absolute URLs from SITE_URL / scripts/site.json' : 'relative URLs; set "siteUrl" in scripts/site.json once the domain is final') + ' -->'];
   out.push('<link rel="canonical" href="' + (siteUrl ? absUrl(lang, page) : 'index.html') + '">');
   LANGS.forEach((l) => out.push('<link rel="alternate" hreflang="' + l.code + '" href="' + (siteUrl ? absUrl(l.code, page) : langHref(page, l.code)) + '">'));
-  out.push('<link rel="alternate" hreflang="x-default" href="' + seoEmit.hubHref(page.file, siteUrl) + '">');
+  out.push('<link rel="alternate" hreflang="x-default" href="' + seoEmit.xDefaultHref(page.file, siteUrl) + '">');
+  out.push('<meta property="og:site_name" content="MONAD">');
+  out.push('<meta property="og:locale" content="' + locales[lang] + '">');
+  LANGS.forEach((l) => { if (l.code !== lang) out.push('<meta property="og:locale:alternate" content="' + locales[l.code] + '">'); });
   out.push('<meta property="og:title" content="' + esc(meta.title) + '">');
   out.push('<meta property="og:description" content="' + esc(meta.description) + '">');
   out.push('<meta property="og:type" content="' + (page.articleId ? 'article' : 'website') + '">');
   out.push('<meta property="og:image" content="' + image + '">');
+  if (social.width && social.height) {
+    out.push('<meta property="og:image:width" content="' + social.width + '">');
+    out.push('<meta property="og:image:height" content="' + social.height + '">');
+  }
   if (siteUrl) out.push('<meta property="og:url" content="' + absUrl(lang, page) + '">');
   out.push('<meta name="twitter:card" content="summary_large_image">');
   out.push('<meta name="twitter:title" content="' + esc(meta.title) + '">');
   out.push('<meta name="twitter:description" content="' + esc(meta.description) + '">');
   out.push('<meta name="twitter:image" content="' + image + '">');
-  /* No Organization, WebSite or Product JSON-LD until there is a final siteUrl and a real offer. */
+  const jsonld = seoJson.forPage(page, siteUrl, registry, { lang: lang, title: meta.title, description: meta.description });
+  if (jsonld) out.push(jsonld);
   return out.join('\n');
 }
 function applySections(tpl) {
@@ -150,10 +171,10 @@ function applySections(tpl) {
 function langMenu(page, lang) {
   const items = LANGS.map((l) => '<li><a href="' + langHref(page, l.code) + '" lang="' + l.code + '" hreflang="' + l.code + '" data-lang-switch="' + l.code + '"' + (l.code === lang ? ' aria-current="true"' : '') + '>' + l.label + '</a></li>').join('');
   const cur = LANGS.find((l) => l.code === lang);
-  return '<details class="lang" data-lang-menu><summary aria-label="' + esc(t(lang, 'common.langLabel')) + ': ' + cur.label + '"><span class="lang__current" aria-hidden="true">' + cur.short + '</span><svg class="lang__caret" viewBox="0 0 10 6" width="10" height="6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.25"/></svg></summary><ul class="lang__list" role="list">' + items + '</ul></details>';
+  return '<details class="lang" data-lang-menu><summary aria-label="' + esc(t(lang, 'common.langLabel')) + ': ' + cur.label + ' ' + cur.short + '"><span class="lang__current" aria-hidden="true">' + cur.short + '</span><svg class="lang__caret" viewBox="0 0 10 6" width="10" height="6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.25"/></svg></summary><ul class="lang__list" role="list">' + items + '</ul></details>';
 }
 function langInline(page, lang) {
-  const items = LANGS.map((l) => '<a href="' + langHref(page, l.code) + '" lang="' + l.code + '" hreflang="' + l.code + '" data-lang-switch="' + l.code + '" aria-label="' + l.label + '"' + (l.code === lang ? ' aria-current="true"' : '') + '>' + l.short + '</a>').join('');
+  const items = LANGS.map((l) => '<a href="' + langHref(page, l.code) + '" lang="' + l.code + '" hreflang="' + l.code + '" data-lang-switch="' + l.code + '" aria-label="' + l.label + ' ' + l.short + '"' + (l.code === lang ? ' aria-current="true"' : '') + '>' + l.short + '</a>').join('');
   return '<span class="lang-inline" role="group" aria-label="' + esc(t(lang, 'common.langLabel')) + '">' + items + '</span>';
 }
 
@@ -281,6 +302,7 @@ function build() {
     pageIndex.push(page);
   });
   seoState = seoPolicy.normalize(JSON.parse(fs.readFileSync(path.join(__dirname, 'site.json'), 'utf8')).seo);
+  registry = seoValidate.loadRegistry(path.join(__dirname, 'seo', 'registry.json'));
   if (seoState.publish && !siteUrl) throw new Error('seo.publish requires SITE_URL or "siteUrl" in scripts/site.json');
   seoPolicy.assertConfig(seoState, pageIndex).forEach((id) => warnings.push('seo.pages.' + id + ' is missing; the page stays provisional and noindex'));
   const excluded = pageIndex.filter((page) => {
@@ -320,9 +342,11 @@ function build() {
     + '<link rel="alternate" hreflang="x-default" href="' + (siteUrl ? siteUrl + '/' : 'index.html') + '">\n'
     + '<noscript><meta http-equiv="refresh" content="0;url=' + SOURCE + '/index.html"></noscript>\n'
     + '<script src="lang-redirect.js"></script>\n</head>\n<body>\n'
-    + '<p><a href="en/index.html">English</a> · <a href="es/index.html">Español</a> · <a href="fr/index.html">Français</a></p>\n</body>\n</html>\n';
+    + '<p><a href="en/index.html" lang="en" hreflang="en">English</a> · <a href="es/index.html" lang="es" hreflang="es">Español</a> · <a href="fr/index.html" lang="fr" hreflang="fr">Français</a></p>\n</body>\n</html>\n';
   write(path.join(DIST, 'lang-redirect.js'), langRedirect.fuente(codes, SOURCE));
   write(path.join(DIST, 'index.html'), entry);
+  write(path.join(DIST, '404.html'), notFoundPage());
+  fs.copyFileSync(path.join(ROOT, 'BingSiteAuth.xml'), path.join(DIST, 'BingSiteAuth.xml'));
   generated.push(path.join(DIST, 'index.html'));
 
   /* pages not migrated yet: copied unchanged (same relative layout, so ../assets keeps working) */
@@ -392,18 +416,44 @@ function build() {
   removeStaleRoots();
   const knownIds = new Set(pageIndex.filter((page) => !page.articleId).map((page) => page.id));
   knownIds.add('scienceArticle');
-  const registry = seoValidate.loadRegistry(path.join(__dirname, 'seo', 'registry.json'));
   seoValidate.assertRegistry(registry, knownIds, (rel) => fs.existsSync(path.join(ROOT, rel)));
+  seoValidate.assertAgreement(registry, seoState);
   const linkErrors = seoValidate.checkLinks(generated, DIST);
   if (linkErrors.length) throw new Error('internal links:\n' + linkErrors.slice(0, 20).join('\n'));
   seoValidate.metaFindings(generated, DIST, seoState).forEach((finding) => warnings.push(finding));
-  const seoFiles = seoEmit.writeArtifacts({ dist: DIST, siteUrl, seo: seoState, pages: pageIndex, langs: LANGS.map((l) => l.code), preview });
+  const duplicates = seoValidate.duplicateFindings(generated);
+  if (duplicates.length) throw new Error('duplicate metadata:\n' + duplicates.slice(0, 20).join('\n'));
+  seoValidate.contentFindings(generated, DIST, registry).forEach((finding) => warnings.push(finding));
+  seoValidate.mediaFindings(generated, DIST).forEach((finding) => warnings.push(finding));
+  const orphans = seoValidate.orphanPages(generated, DIST);
+  if (orphans.length) warnings.push('orphan pages, not linked from the home of their language: ' + orphans.join(', '));
+  const seoFiles = seoEmit.writeArtifacts({
+    dist: DIST,
+    siteUrl,
+    seo: seoState,
+    pages: pageIndex,
+    langs: LANGS.map((l) => l.code),
+    preview,
+    previewDir: path.join(__dirname, 'seo', 'preview')
+  });
+  seoValidate.assertPublicSitemap(fs.readFileSync(path.join(DIST, 'sitemap.xml'), 'utf8'), seoState.publish);
   const indexable = pageIndex.filter((page) => seoPolicy.isIndexable(seoState, page, { preview })).length;
-  console.log('SEO publish=' + seoState.publish + ', indexable pages=' + indexable + ', sitemap URLs=' + seoFiles.count + (seoState.publish ? '' : ', robots=Allow / + noindex'));
+  console.log('SEO publish=' + seoState.publish + ', indexable pages=' + indexable + ', public sitemap URLs=' + seoFiles.count + ', launch preview URLs=' + (seoFiles.launchCount || 0));
   cssBundles.forEach((b) => console.log('CSS ' + b.rel + ': ' + b.files + ' sheets, ' + b.pages + ' pages, ' + (b.before / 1024).toFixed(1) + ' KB -> ' + (b.after / 1024).toFixed(1) + ' KB (' + b.dropped + ' unused rules dropped)'));
   console.log('Built ' + generated.length + ' pages (' + LANGS.map((l) => l.code).join(', ') + ')' + (preview ? ' [preview]' : '') + ', copied ' + copied + ' assets → dist/');
   warnings.forEach((w) => console.warn('warning: ' + w));
 
+}
+
+function notFoundPage() {
+  return '<!DOCTYPE html>\n<html lang="es">\n<head>\n<meta charset="UTF-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n'
+    + '<meta name="robots" content="noindex, follow">\n<title>MONAD</title>\n'
+    + '<link rel="icon" href="assets/monad/simbolo-v4/favicon.ico" type="image/x-icon">\n'
+    + '<style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#141B24;color:#f4f1ea;font-family:system-ui,sans-serif}main{text-align:center;padding:2rem}img{height:28px;width:auto}a{color:inherit}h1{font-size:1.4rem;font-weight:500;letter-spacing:.02em}</style>\n'
+    + '</head>\n<body>\n<main>\n<img src="assets/monad/monad-logotipo-hueso.svg" alt="MONAD" width="160" height="28">\n'
+    + '<h1>Esta página no está</h1>\n<p>This page is not here. Cette page n’est pas ici.</p>\n'
+    + '<p><a href="en/" lang="en" hreflang="en">English</a> · <a href="es/" lang="es" hreflang="es">Español</a> · <a href="fr/" lang="fr" hreflang="fr">Français</a></p>\n'
+    + '</main>\n</body>\n</html>\n';
 }
 
 function removeStaleRoots() {
@@ -422,8 +472,7 @@ function assertDraftHeads(files) {
     const html = fs.readFileSync(file, 'utf8');
     const rel = posix(path.relative(DIST, file));
     const fail = (msg) => { throw new Error(rel + ': ' + msg); };
-    if (/"@type"\s*:\s*"Product"/.test(html)) fail('Product schema is not allowed');
-    if (/"@type"\s*:\s*"(Organization|WebSite)"/.test(html)) fail('Organization schema waits for a final siteUrl');
+    if (/"@type"\s*:\s*"(Product|Offer|AggregateRating|Review|VideoObject)"/.test(html)) fail('that schema needs data this site does not have');
     if (rel === 'index.html' || copied.has(rel)) {
       if (!html.includes('name="robots" content="noindex, follow"')) fail('hub must stay noindex, follow');
       if (rel === 'index.html' && !html.includes('hreflang="x-default" href="' + (siteUrl ? siteUrl + '/' : 'index.html') + '"')) fail('hub x-default should be the language selector');
@@ -450,8 +499,9 @@ function assertDraftHeads(files) {
       const href = siteUrl ? seoEmit.pageUrl(siteUrl, code, page.file) : seoEmit.langHref(page.file, code);
       if (!html.includes('hreflang="' + code + '" href="' + href + '"')) fail('hreflang ' + code + ' should be ' + href);
     });
-    const xDefault = seoEmit.hubHref(page.file, siteUrl);
+    const xDefault = seoEmit.xDefaultHref(page.file, siteUrl);
     if (!html.includes('hreflang="x-default" href="' + xDefault + '"')) fail('x-default should be ' + xDefault);
+    seoValidate.assertJsonLd(html, rel, !!siteUrl);
     if (siteUrl && !html.includes('property="og:url" content="' + canonical + '"')) fail('og:url should match canonical');
     if (!siteUrl && /property="og:url"/.test(html)) fail('og:url waits for SITE_URL');
     if (!siteUrl && /rel="canonical" href="https?:/.test(html)) fail('canonical must stay relative while siteUrl is empty');
@@ -471,7 +521,7 @@ if (process.argv.includes('--watch')) {
   };
   targets.forEach((tg) => {
     if (!fs.existsSync(tg)) return;
-    try { fs.watch(tg, { recursive: fs.statSync(tg).isDirectory() }, (ev, name) => { if (name && /\.DS_Store$/.test(name)) return; trigger(name); }); }
+    try { fs.watch(tg, { recursive: fs.statSync(tg).isDirectory() }, (ev, name) => { if (name && (/preview[/\\]/.test(String(name)) || /\.DS_Store$/.test(name))) return; trigger(name); }); }
     catch (e) { console.error('cannot watch ' + tg + ': ' + e.message); }
   });
   console.log('Watching src/, locales/, assets/, scripts/site.json and scripts/experiences.json… (Ctrl+C to stop)');

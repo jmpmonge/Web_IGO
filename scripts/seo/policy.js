@@ -40,11 +40,18 @@ function resolvePage(seo, page) {
   };
 }
 
+/* Pages of the real architecture. publish does not decide this list.
+   The public sitemap uses isIndexable, so it stays empty while publish is false.
+   The local launch preview uses this list and is not placed in dist. */
+function isArchitecture(seo, page, opts) {
+  const policy = resolvePage(seo, page);
+  if (page && page.articleId && opts && opts.preview) return false;
+  return policy.index === true && policy.provisional === false;
+}
+
 function robotsDirective(seo, page, opts) {
   const policy = resolvePage(seo, page);
-  const preview = !!(opts && opts.preview);
-  let index = seo.publish === true && policy.index === true && policy.provisional === false;
-  if (page && page.articleId && preview) index = false;
+  const index = seo.publish === true && isArchitecture(seo, page, opts);
   return (index ? 'index' : 'noindex') + ', ' + (policy.follow ? 'follow' : 'nofollow');
 }
 
@@ -96,4 +103,4 @@ function walkIndex(dir, base, out) {
   });
 }
 
-module.exports = { normalize, resolvePage, robotsDirective, isIndexable, assertConfig, discoverPages };
+module.exports = { normalize, resolvePage, isArchitecture, robotsDirective, isIndexable, assertConfig, discoverPages };

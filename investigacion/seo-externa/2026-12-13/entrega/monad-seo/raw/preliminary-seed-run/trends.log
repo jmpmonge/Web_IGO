@@ -1,0 +1,13 @@
+ES cross_category gafas inteligentes 200 ts
+err <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>
+ES brand monad 200 ts
+ES vision_casual gafas inteligentes 200 ts
+ES vision_casual gafas tecnológicas 200 ts
+429 backoff 30
+ES vision_sport gafas inteligentes deportivas 200 ts
+ES camera_audio gafas con cámara 200 ts
+ES camera_audio gafas inteligentes con audio 200 ts
+ES ring anillo inteligente 200 ts
+ES ring anillo inteligente para bienestar 200 no-ts
+ES band pulsera inteligente 200 ts
+ES band pulsera para medir el estrés 200 no-ts

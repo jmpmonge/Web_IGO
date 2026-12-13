@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "updated": "2026-12-13",
+  "candidato": "MONAD SEO 1.0 RC",
+  "nota": "Procedimiento reproducible. Ninguna autorizacion enciende otra. Todas permanecen en false hasta una decision expresa del propietario. El candidato es local y no autoriza el lanzamiento.",
+  "autorizaciones": {
+    "publicarWeb": false,
+    "activarIndexacion": false,
+    "enviarSitemap": false,
+    "publicarTagManager": false,
+    "activarAnalitica": false,
+    "activarPublicidad": false
+  },
+  "cierre": {
+    "fecha": "2026-12-13",
+    "alcance": "local",
+    "puedeLanzar": false,
+    "semantica": "Títulos y metadescripciones aprobados aplicados en Home, Vision y Wellness, en es, en y fr. El resto de páginas no cambia. No hay URLs nuevas.",
+    "palabras": "Objetivos estratégicos iniciales en pages.seleccion. Distinguen palabra observada, objetivo, entidad de marca, intención estimada, métrica real y métrica pendiente. No están validados por volumen. keywords sigue vacío.",
+    "grok": "La primera entrega del 2026-12-13 sigue incorporada y no se repite. El cierre posterior añade Bing y deja las APIs de Google sin conexión local. estrategia.aplicada permanece false.",
+    "lcp": "Las mediciones de Lighthouse del 2026-12-12 se conservan. El LCP móvil se revisará tras el despliegue en Firebase.",
+    "accesibilidad": "La revisión del 2026-12-13 con axe-core 4.14.1 no reproduce target-size. No hay cambio de diseño. Se conservan las puntuaciones del 12 de diciembre.",
+    "integracionesPendientes": [
+      "API de Search Console sin token OAuth en este equipo",
+      "API de GA4 Data sin token OAuth en este equipo",
+      "Cuenta de servicio de solo lectura aplazada",
+      "Contenedor GTM-W5DJVRVL sin publicar",
+      "Renovación OAuth cuando el propietario deje un access_token fuera del repositorio",
+      "Merchant sin feed",
+      "Hosting sin desplegar",
+      "Volumen mensual, dificultad orgánica y competencia publicitaria sin fuente",
+      "Keyword Planner bloqueado por facturación",
+      "Propiedad GA4 duplicada 569465310 sin decisión del propietario"
+    ]
+  }
+}

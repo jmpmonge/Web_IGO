@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "updated": "2026-12-13",
+  "cuenta": "social@wearmonad.com",
+  "contenedor": "GTM-W5DJVRVL",
+  "medicion": "G-RR0S2QTXYE",
+  "propiedad": "566159681",
+  "flujo": "16435696764",
+  "dominio": "wearmonad.com",
+  "publicar": false,
+  "nota": "Contrato local para el contenedor que configura Grok. Este repositorio no publica el contenedor ni enciende analytics.enabled.",
+  "carga": {
+    "url": "https://www.googletagmanager.com/gtm.js?id=GTM-W5DJVRVL",
+    "condiciones": [
+      "analytics.enabled es true en scripts/site.json",
+      "el identificador es exactamente GTM-W5DJVRVL",
+      "el host es wearmonad.com o www.wearmonad.com",
+      "el consentimiento analitico esta concedido"
+    ],
+    "bloqueos": [
+      "analytics.enabled false no inserta el cargador",
+      "localhost y 127.0.0.1 no son dominio autorizado",
+      "adsEnabled false mantiene ad_storage, ad_user_data y ad_personalization en denied",
+      "revocar el consentimiento retira la concesión y borra cookies _ga y _gid",
+      "no hay una segunda etiqueta gtag.js ni otro contenedor"
+    ]
+  },
+  "consentimiento": {
+    "modo": "Consent Mode v2",
+    "defecto": {
+      "analytics_storage": "denied",
+      "ad_storage": "denied",
+      "ad_user_data": "denied",
+      "ad_personalization": "denied",
+      "functionality_storage": "denied",
+      "personalization_storage": "denied",
+      "security_storage": "granted"
+    },
+    "actualizacion": "gtag consent update con el mismo mapa. La publicidad solo pasa a granted si adsEnabled es true y la persona acepta publicidad."
+  },
+  "eventos": [
+    { "nombre": "page_view", "origen": "manual, una vez por carga", "parametros": ["page_path", "page_title", "page_language"], "consentimiento": "analytics_storage granted", "disparador": "evento personalizado page_view", "nota": "La etiqueta de configuración de GA4 debe llevar send_page_view en false para no duplicar el page_view automatico." },
+    { "nombre": "select_content", "origen": "clic en una llamada a la accion real", "parametros": ["content_type", "content_id", "page_language"], "consentimiento": "analytics_storage granted" },
+    { "nombre": "view_item", "origen": "la pagina de Vision o Wellness ya visible", "parametros": ["items", "product_concept", "page_language"], "consentimiento": "analytics_storage granted" },
+    { "nombre": "generate_lead", "origen": "solo tras firstConfirmation y leadEventId UUID del servidor", "parametros": ["method", "page_language"], "consentimiento": "analytics_storage granted", "nota": "Inactivo en la web: no hay pagina de confirmacion que dispare el evento. El formulario no lo envia." },
+    { "nombre": "contact_click", "origen": "clic en mailto o tel", "parametros": ["method", "contact_id", "page_language"], "consentimiento": "analytics_storage granted", "nota": "contact_id es info, support, privacy, social, sales u other. No se envia la direccion." },
+    { "nombre": "language_change", "origen": "clic en un idioma", "parametros": ["language_to", "page_language"], "consentimiento": "analytics_storage granted" },
+    { "nombre": "product_video_start", "origen": "play real de un video de tarjeta", "parametros": ["video_id", "product_concept", "page_language"], "consentimiento": "analytics_storage granted" },
+    { "nombre": "product_video_complete", "origen": "ended real de ese video", "parametros": ["video_id", "product_concept", "page_language"], "consentimiento": "analytics_storage granted" },
+    { "nombre": "product_interest", "origen": "cambio del interes en el formulario", "parametros": ["item_id", "product_concept", "page_language"], "consentimiento": "analytics_storage granted" }
+  ],
+  "parametrosProhibidos": ["email", "mail", "nombre", "name", "phone", "telefono", "address", "direccion", "health", "biometric", "sleep", "sueno", "sueño", "hrv", "heart", "heartrate", "token", "password"],
+  "variables": [
+    { "nombre": "Pagina", "tipo": "URL path", "nota": "Sin consulta. La consulta puede contener datos personales." },
+    { "nombre": "Idioma", "tipo": "dataLayer page_language" },
+    { "nombre": "Consentimiento analitico", "tipo": "consent analytics_storage" }
+  ],
+  "etiquetasProhibidas": ["Google Ads", "Floodlight", "remarketing", "otro contenedor GTM", "gtag.js suelto ademas del contenedor"],
+  "identificadoresRetirados": ["GTM-N656B4XV", "GTM-WG6XVGSR"]
+}

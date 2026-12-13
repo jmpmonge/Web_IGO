@@ -6,6 +6,12 @@
       "**/.*",
       "**/node_modules/**"
     ],
+    "redirects": [
+      { "source": "/index.html", "destination": "/", "type": 301 },
+      { "source": "/:lang/index.html", "destination": "/:lang/", "type": 301 },
+      { "source": "/:lang/:page/index.html", "destination": "/:lang/:page/", "type": 301 },
+      { "source": "/:lang/:section/:page/index.html", "destination": "/:lang/:section/:page/", "type": 301 }
+    ],
     "headers": [
       {
         "source": "**",

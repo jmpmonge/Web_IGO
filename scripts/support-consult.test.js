@@ -305,6 +305,7 @@ test('la página de soporte está enlazada, sin clave y sin dirección de envío
   assert.ok(robots.includes('Allow: /'));
   assert.ok(!/^Disallow: \/$/m.test(robots));
   assert.ok(!robots.includes('Sitemap:'));
+  assert.ok(!robots.includes('Disallow:'));
   const sitemap = fs.readFileSync(path.join(DIST, 'sitemap.xml'), 'utf8');
   assert.ok(!sitemap.includes('support'));
   const site = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts', 'site.json'), 'utf8'));

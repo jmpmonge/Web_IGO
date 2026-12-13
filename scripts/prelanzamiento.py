@@ -95,7 +95,10 @@ def comprobar(raiz: Path = RAIZ) -> dict:
         "El workflow de previsualización no está activo." if not preview.exists() else "Un pull request publicaría una vista previa.",
         preview.exists(),
     )
-    fragmento = _leer(raiz / "scripts" / "analytics.js")
+    fuente = _leer(raiz / "scripts" / "analytics.js")
+    inicio = fuente.find("function fragmento")
+    fin = fuente.find("module.exports")
+    fragmento = fuente[inicio:fin] if inicio >= 0 and fin > inicio else fuente
     fila(
         "GTM en el HTML generado",
         "desactivado" if "googletagmanager.com" not in fragmento else "requiere autorización",

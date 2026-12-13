@@ -1,0 +1,94 @@
+{
+  "fecha": "2026-12-13",
+  "herramientaImagen": "cwebp -q 86 -m 6",
+  "ssim": "ffmpeg ssim, misma resolucion",
+  "maestros": "No se modifican los PNG ni los JPG de origen, ni los recortes de producto.",
+  "imagenes": [
+    {
+      "uso": "Vision, escena casual",
+      "master": "assets/images/vision/vision-casual-lifestyle.png",
+      "bytesMaster": 2463526,
+      "pixeles": "1448x1086",
+      "derivado": "assets/images/vision/vision-casual-lifestyle.webp",
+      "bytesDerivado": 200054,
+      "variante": "assets/images/vision/vision-casual-lifestyle-960.webp",
+      "bytesVariante": 98164,
+      "ssim": 0.981509,
+      "aplicado": true
+    },
+    {
+      "uso": "Vision, detalle tecnico",
+      "master": "assets/images/vision/vision-technology-detail.png",
+      "bytesMaster": 1711682,
+      "pixeles": "1448x1086",
+      "derivado": "assets/images/vision/vision-technology-detail.webp",
+      "bytesDerivado": 42224,
+      "variante": "assets/images/vision/vision-technology-detail-960.webp",
+      "bytesVariante": 21682,
+      "ssim": 0.99109,
+      "aplicado": true,
+      "nota": "El ancho y el alto pasan de 1456x1024, que no coincidian con el archivo, a 1448x1086."
+    },
+    {
+      "uso": "Wellness, yoga",
+      "master": "assets/images/wellness/wellness-yoga-user.png",
+      "bytesMaster": 2410428,
+      "pixeles": "1122x1402",
+      "derivado": "assets/images/wellness/wellness-yoga-user.webp",
+      "bytesDerivado": 214278,
+      "variante": "assets/images/wellness/wellness-yoga-user-720.webp",
+      "bytesVariante": 109436,
+      "ssim": 0.985179,
+      "aplicado": true
+    },
+    {
+      "uso": "Vision, tarjeta casual",
+      "master": "assets/images/monad-home/casual.jpg",
+      "bytesMaster": 127068,
+      "pixeles": "1536x1024",
+      "derivado": "assets/images/monad-home/casual.webp",
+      "bytesDerivado": 31626,
+      "ssim": 0.995143,
+      "aplicado": true,
+      "prioridad": "fetchpriority high. La medicion posterior muestra que el LCP de Vision sigue siendo el heroe, de unos 60 KB, no esta tarjeta."
+    },
+    {
+      "uso": "Vision, tarjeta sport",
+      "master": "assets/images/monad-home/sport.jpg",
+      "bytesMaster": 102912,
+      "pixeles": "1280x720",
+      "derivado": "assets/images/monad-home/sport.webp",
+      "bytesDerivado": 21078,
+      "ssim": 0.995601,
+      "aplicado": true
+    }
+  ],
+  "videos": [
+    {
+      "archivo": "assets/videos/card_captura.mp4",
+      "codec": "h264",
+      "pixeles": "480x640",
+      "bytes": 1001375,
+      "recompresionCrf23": 1428715,
+      "aplicado": false,
+      "nota": "CRF 23 aumento el peso. Se conserva el archivo."
+    },
+    {
+      "archivo": "assets/videos/card_pulsera_monad.mp4",
+      "codec": "h264",
+      "pixeles": "480x840",
+      "bytes": 1161835,
+      "recompresionCrf23": 1184714,
+      "aplicado": false,
+      "nota": "CRF 23 no mejoro el peso. Se conserva el archivo."
+    }
+  ],
+  "videoComportamiento": {
+    "preload": "none",
+    "poster": "presente en las tarjetas",
+    "autoplay": "no hay atributo autoplay; el script reproduce solo la tarjeta visible",
+    "fueraDePantalla": "IntersectionObserver pausa",
+    "movimientoReducido": "prefers-reduced-motion deja el poster y no reproduce",
+    "ahorroDeDatos": "el video de portada no arranca con saveData o 2g"
+  }
+}

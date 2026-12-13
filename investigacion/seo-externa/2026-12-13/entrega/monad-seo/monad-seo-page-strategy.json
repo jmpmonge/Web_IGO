@@ -1,0 +1,598 @@
+{
+ "generated": "2026-12-13",
+ "basis": "Términos candidatos de Cursor + observaciones reales (Google Trends por mercado; SERP WebSearch cloud; autocompletado; webs de competidores). Los títulos y metas son propuestas editoriales; no son datos observados. Los ';' sustituyen comas por compatibilidad CSV pero aquí pueden sustituirse por comas.",
+ "rules": [
+  "No keyword stuffing; tono premium; mínimo; editorial.",
+  "No atribuir prestaciones no confirmadas (featuresRequiringConfirmation).",
+  "No crear páginas automáticamente.",
+  "Los urlPattern son orientativos: respetar la arquitectura/slug real del repo."
+ ],
+ "pages": {
+  "home": {
+   "es": {
+    "urlPattern": "/es/",
+    "primaryKeyword": "monad",
+    "secondaryKeywords": "[wear monad; monad gafas; monad wearables]",
+    "cluster": "marca",
+    "searchIntent": "navigational",
+    "seoTitle": "MONAD — Gafas inteligentes y wearables de bienestar",
+    "metaDescription": "MONAD diseña gafas inteligentes y wearables de bienestar con una estética mínima y editorial. Descubre Vision y Wellness.",
+    "h1": "MONAD",
+    "h2": "[MONAD Vision; MONAD Wellness; Diseño y propósito; Soporte]",
+    "informationalContent": "Párrafo de identidad de marca (qué es MONAD; fundada en España; consumer tech) sin prestaciones no confirmadas.",
+    "internalLinks": "[/es/vision/; /es/wellness/; /es/soporte/]",
+    "mainEntity": "Organization MONAD (wearmonad.com)",
+    "differentiation": "Desambiguar desde el primer párrafo: 'MONAD, marca de tecnología wearable' frente a Monad blockchain, la mónada en programación/filosofía y la marca de moda Monad London.",
+    "featuresRequiringConfirmation": [
+     "todas las prestaciones de producto: requiere confirmación"
+    ]
+   },
+   "en": {
+    "urlPattern": "/en/",
+    "primaryKeyword": "monad",
+    "secondaryKeywords": "[wear monad; monad glasses; monad wearable; monad smart glasses]",
+    "cluster": "brand",
+    "searchIntent": "navigational",
+    "seoTitle": "MONAD — Smart eyewear and wellness wearables",
+    "metaDescription": "MONAD designs smart eyewear and wellness wearables with a minimal; editorial approach. Explore MONAD Vision and MONAD Wellness.",
+    "h1": "MONAD",
+    "h2": "[MONAD Vision; MONAD Wellness; Design with purpose; Support]",
+    "informationalContent": "Brand identity paragraph; entity-clarifying sentence (consumer technology brand; Spain).",
+    "internalLinks": "[/en/vision/; /en/wellness/; /en/support/]",
+    "mainEntity": "Organization MONAD",
+    "differentiation": "In EN SERPs 'monad' = Haskell monad/Monad blockchain; 'wear monad' surfaces Monad London (slow fashion). Always pair the brand with category words (eyewear; wearables).",
+    "featuresRequiringConfirmation": [
+     "all product features: requiere confirmación"
+    ]
+   },
+   "fr": {
+    "urlPattern": "/fr/",
+    "primaryKeyword": "monad",
+    "secondaryKeywords": "[wear monad; lunettes monad; monad lunettes connectées]",
+    "cluster": "marque",
+    "searchIntent": "navigational",
+    "seoTitle": "MONAD — Lunettes connectées et wearables bien-être",
+    "metaDescription": "MONAD conçoit des lunettes connectées et des wearables bien-être au design minimal et éditorial. Découvrez Vision et Wellness.",
+    "h1": "MONAD",
+    "h2": "[MONAD Vision; MONAD Wellness; Design et intention; Assistance]",
+    "informationalContent": "Paragraphe d'identité de marque; phrase de désambiguïsation.",
+    "internalLinks": "[/fr/vision/; /fr/wellness/; /fr/assistance/]",
+    "mainEntity": "Organization MONAD",
+    "differentiation": "Associer systématiquement MONAD à 'lunettes connectées' et 'bien-être'.",
+    "featuresRequiringConfirmation": [
+     "toutes les caractéristiques produit : à confirmer"
+    ]
+   }
+  },
+  "vision": {
+   "es": {
+    "urlPattern": "/es/vision/",
+    "primaryKeyword": "gafas inteligentes",
+    "secondaryKeywords": "[gafas inteligentes de uso diario; gafas inteligentes graduadas; gafas de sol inteligentes; gafas tecnológicas]",
+    "cluster": "vision-categoria",
+    "searchIntent": "commercial",
+    "seoTitle": "MONAD Vision — Gafas inteligentes de diseño",
+    "metaDescription": "Gafas inteligentes MONAD Vision: diseño editorial para el día a día y el deporte. Conoce Vision Casual y Vision Sport.",
+    "h1": "MONAD Vision",
+    "h2": "[Vision Casual; Vision Sport; Lentes y graduación; Preguntas frecuentes]",
+    "informationalContent": "Guía breve 'cómo elegir gafas inteligentes' (montura; lentes; uso) neutral; FAQ sobre graduación solo con datos confirmados.",
+    "internalLinks": "[home; vision/casual; vision/sport; soporte]",
+    "mainEntity": "ProductGroup/Brand MONAD Vision",
+    "differentiation": "Las SERP observadas para la cabeza de categoría están dominadas por Ray-Ban Meta/Meta y comparativas de medios: competir por diseño y uso diario, no por especificaciones.",
+    "featuresRequiringConfirmation": [
+     "cámara",
+     "audio/altavoces",
+     "IA/asistente de voz",
+     "lentes graduadas compatibles",
+     "lentes fotocromáticas/solares",
+     "pantalla",
+     "resistencia al agua/sudor",
+     "conectividad Bluetooth"
+    ]
+   },
+   "en": {
+    "urlPattern": "/en/vision/",
+    "primaryKeyword": "smart glasses",
+    "secondaryKeywords": "[everyday smart glasses; prescription smart glasses; smart sunglasses]",
+    "cluster": "vision-categoria",
+    "searchIntent": "commercial",
+    "seoTitle": "MONAD Vision — Smart glasses by design",
+    "metaDescription": "MONAD Vision smart glasses: editorial design for everyday wear and sport. Discover Vision Casual and Vision Sport.",
+    "h1": "MONAD Vision",
+    "h2": "[Vision Casual; Vision Sport; Lenses and prescriptions; FAQ]",
+    "informationalContent": "Neutral guide 'how to choose smart glasses'; lens/prescription FAQ only with confirmed data.",
+    "internalLinks": "[home; vision/casual; vision/sport; soporte]",
+    "mainEntity": "ProductGroup/Brand MONAD Vision",
+    "differentiation": "Las SERP observadas para la cabeza de categoría están dominadas por Ray-Ban Meta/Meta y comparativas de medios: competir por diseño y uso diario, no por especificaciones.",
+    "featuresRequiringConfirmation": [
+     "cámara",
+     "audio/altavoces",
+     "IA/asistente de voz",
+     "lentes graduadas compatibles",
+     "lentes fotocromáticas/solares",
+     "pantalla",
+     "resistencia al agua/sudor",
+     "conectividad Bluetooth"
+    ]
+   },
+   "fr": {
+    "urlPattern": "/fr/vision/",
+    "primaryKeyword": "lunettes connectées",
+    "secondaryKeywords": "[lunettes intelligentes; lunettes connectées correctrices; lunettes de soleil connectées]",
+    "cluster": "vision-categoria",
+    "searchIntent": "commercial",
+    "seoTitle": "MONAD Vision — Lunettes connectées au design épuré",
+    "metaDescription": "Lunettes connectées MONAD Vision : un design éditorial pour le quotidien et le sport. Découvrez Vision Casual et Vision Sport.",
+    "h1": "MONAD Vision",
+    "h2": "[Vision Casual; Vision Sport; Verres et correction; Questions fréquentes]",
+    "informationalContent": "Guide neutre 'choisir ses lunettes connectées'; FAQ verres correcteurs uniquement si confirmé.",
+    "internalLinks": "[home; vision/casual; vision/sport; soporte]",
+    "mainEntity": "ProductGroup/Brand MONAD Vision",
+    "differentiation": "Las SERP observadas para la cabeza de categoría están dominadas por Ray-Ban Meta/Meta y comparativas de medios: competir por diseño y uso diario, no por especificaciones.",
+    "featuresRequiringConfirmation": [
+     "cámara",
+     "audio/altavoces",
+     "IA/asistente de voz",
+     "lentes graduadas compatibles",
+     "lentes fotocromáticas/solares",
+     "pantalla",
+     "resistencia al agua/sudor",
+     "conectividad Bluetooth"
+    ]
+   }
+  },
+  "vision_casual": {
+   "es": {
+    "urlPattern": "/es/vision/casual/",
+    "primaryKeyword": "gafas inteligentes de uso diario",
+    "secondaryKeywords": "[gafas inteligentes de diseño clásico; gafas inteligentes graduadas; gafas para el día a día; gafas inteligentes de diseño discreto]",
+    "cluster": "vision-casual",
+    "searchIntent": "commercial",
+    "seoTitle": "Vision Casual — Gafas inteligentes para el día a día | MONAD",
+    "metaDescription": "Vision Casual: gafas inteligentes de diseño clásico pensadas para llevar a diario. Diseño mínimo; detalles por confirmar.",
+    "h1": "Vision Casual",
+    "h2": "[Diseño; Lentes; Uso diario; Especificaciones (pendiente)]",
+    "informationalContent": "Texto editorial sobre diseño y materiales confirmados; sin afirmar cámara/audio/IA.",
+    "internalLinks": "[vision; vision/sport; wellness; soporte]",
+    "mainEntity": "Product Vision Casual (sin Offer hasta tener precio)",
+    "differentiation": "Arquetipo Even Realities ('glasses you'd wear even without tech') pero con estética editorial europea.",
+    "featuresRequiringConfirmation": [
+     "cámara",
+     "audio/altavoces",
+     "IA/asistente de voz",
+     "lentes graduadas compatibles",
+     "lentes fotocromáticas/solares",
+     "pantalla",
+     "resistencia al agua/sudor",
+     "conectividad Bluetooth"
+    ]
+   },
+   "en": {
+    "urlPattern": "/en/vision/casual/",
+    "primaryKeyword": "everyday smart glasses",
+    "secondaryKeywords": "[classic smart glasses; prescription smart glasses; discreet smart glasses]",
+    "cluster": "vision-casual",
+    "searchIntent": "commercial",
+    "seoTitle": "Vision Casual — Everyday smart glasses | MONAD",
+    "metaDescription": "Vision Casual: classic-looking smart glasses designed to be worn every day. Minimal design; full specifications coming soon.",
+    "h1": "Vision Casual",
+    "h2": "[Design; Lenses; Everyday wear; Specifications (pending)]",
+    "informationalContent": "Texto editorial sobre diseño y materiales confirmados; sin afirmar cámara/audio/IA.",
+    "internalLinks": "[vision; vision/sport; wellness; soporte]",
+    "mainEntity": "Product Vision Casual (sin Offer hasta tener precio)",
+    "differentiation": "Arquetipo Even Realities ('glasses you'd wear even without tech') pero con estética editorial europea.",
+    "featuresRequiringConfirmation": [
+     "cámara",
+     "audio/altavoces",
+     "IA/asistente de voz",
+     "lentes graduadas compatibles",
+     "lentes fotocromáticas/solares",
+     "pantalla",
+     "resistencia al agua/sudor",
+     "conectividad Bluetooth"
+    ]
+   },
+   "fr": {
+    "urlPattern": "/fr/vision/casual/",
+    "primaryKeyword": "lunettes connectées au quotidien",
+    "secondaryKeywords": "[lunettes intelligentes; lunettes connectées correctrices; lunettes connectées discrètes]",
+    "cluster": "vision-casual",
+    "searchIntent": "commercial",
+    "seoTitle": "Vision Casual — Lunettes connectées du quotidien | MONAD",
+    "metaDescription": "Vision Casual : des lunettes connectées au style classique à porter tous les jours. Caractéristiques complètes bientôt disponibles.",
+    "h1": "Vision Casual",
+    "h2": "[Design; Verres; Au quotidien; Caractéristiques (à venir)]",
+    "informationalContent": "Texto editorial sobre diseño y materiales confirmados; sin afirmar cámara/audio/IA.",
+    "internalLinks": "[vision; vision/sport; wellness; soporte]",
+    "mainEntity": "Product Vision Casual (sin Offer hasta tener precio)",
+    "differentiation": "Arquetipo Even Realities ('glasses you'd wear even without tech') pero con estética editorial europea.",
+    "featuresRequiringConfirmation": [
+     "cámara",
+     "audio/altavoces",
+     "IA/asistente de voz",
+     "lentes graduadas compatibles",
+     "lentes fotocromáticas/solares",
+     "pantalla",
+     "resistencia al agua/sudor",
+     "conectividad Bluetooth"
+    ]
+   }
+  },
+  "vision_sport": {
+   "es": {
+    "urlPattern": "/es/vision/sport/",
+    "primaryKeyword": "gafas inteligentes deportivas",
+    "secondaryKeywords": "[gafas deportivas inteligentes; gafas inteligentes para ciclismo; gafas de ciclismo con audio; gafas deportivas con cámara]",
+    "cluster": "vision-sport",
+    "searchIntent": "commercial",
+    "seoTitle": "Vision Sport — Gafas inteligentes deportivas | MONAD",
+    "metaDescription": "Vision Sport: gafas inteligentes deportivas de MONAD para entrenar con un diseño ligero. Especificaciones por confirmar.",
+    "h1": "Vision Sport",
+    "h2": "[Diseño deportivo; Ciclismo y running; Lentes; Especificaciones (pendiente)]",
+    "informationalContent": "Guía de uso deportivo (ciclismo/running) sin atribuir cámara ni audio salvo confirmación.",
+    "internalLinks": "[vision; vision/casual; wellness/band]",
+    "mainEntity": "Product Vision Sport",
+    "differentiation": "Oakley Meta domina; nicho europeo ciclismo con 'gafas con cámara para ciclismo' (SERP con tiendas especializadas) solo si se confirma cámara.",
+    "featuresRequiringConfirmation": [
+     "cámara",
+     "audio/altavoces",
+     "IA/asistente de voz",
+     "lentes graduadas compatibles",
+     "lentes fotocromáticas/solares",
+     "pantalla",
+     "resistencia al agua/sudor",
+     "conectividad Bluetooth"
+    ]
+   },
+   "en": {
+    "urlPattern": "/en/vision/sport/",
+    "primaryKeyword": "smart sports glasses",
+    "secondaryKeywords": "[sports smart glasses; smart cycling glasses; smart sports sunglasses; cycling glasses with audio]",
+    "cluster": "vision-sport",
+    "searchIntent": "commercial",
+    "seoTitle": "Vision Sport — Smart sports glasses | MONAD",
+    "metaDescription": "Vision Sport: MONAD smart sports glasses for training; lightweight and minimal. Full specifications coming soon.",
+    "h1": "Vision Sport",
+    "h2": "[Sport design; Cycling and running; Lenses; Specifications (pending)]",
+    "informationalContent": "Guía de uso deportivo (ciclismo/running) sin atribuir cámara ni audio salvo confirmación.",
+    "internalLinks": "[vision; vision/casual; wellness/band]",
+    "mainEntity": "Product Vision Sport",
+    "differentiation": "Oakley Meta domina; nicho europeo ciclismo con 'gafas con cámara para ciclismo' (SERP con tiendas especializadas) solo si se confirma cámara.",
+    "featuresRequiringConfirmation": [
+     "cámara",
+     "audio/altavoces",
+     "IA/asistente de voz",
+     "lentes graduadas compatibles",
+     "lentes fotocromáticas/solares",
+     "pantalla",
+     "resistencia al agua/sudor",
+     "conectividad Bluetooth"
+    ]
+   },
+   "fr": {
+    "urlPattern": "/fr/vision/sport/",
+    "primaryKeyword": "lunettes de sport connectées",
+    "secondaryKeywords": "[lunettes connectées de sport; lunettes connectées pour le vélo; lunettes caméra vélo]",
+    "cluster": "vision-sport",
+    "searchIntent": "commercial",
+    "seoTitle": "Vision Sport — Lunettes de sport connectées | MONAD",
+    "metaDescription": "Vision Sport : les lunettes de sport connectées MONAD pour s'entraîner avec légèreté. Caractéristiques complètes à venir.",
+    "h1": "Vision Sport",
+    "h2": "[Design sport; Vélo et course; Verres; Caractéristiques (à venir)]",
+    "informationalContent": "Guía de uso deportivo (ciclismo/running) sin atribuir cámara ni audio salvo confirmación.",
+    "internalLinks": "[vision; vision/casual; wellness/band]",
+    "mainEntity": "Product Vision Sport",
+    "differentiation": "Oakley Meta domina; nicho europeo ciclismo con 'gafas con cámara para ciclismo' (SERP con tiendas especializadas) solo si se confirma cámara.",
+    "featuresRequiringConfirmation": [
+     "cámara",
+     "audio/altavoces",
+     "IA/asistente de voz",
+     "lentes graduadas compatibles",
+     "lentes fotocromáticas/solares",
+     "pantalla",
+     "resistencia al agua/sudor",
+     "conectividad Bluetooth"
+    ]
+   }
+  },
+  "wellness": {
+   "es": {
+    "urlPattern": "/es/wellness/",
+    "primaryKeyword": "wearables de bienestar",
+    "secondaryKeywords": "[anillo inteligente; pulsera inteligente sin pantalla; anillo inteligente sin suscripción]",
+    "cluster": "wellness-categoria",
+    "searchIntent": "commercial",
+    "seoTitle": "MONAD Wellness — Anillo y pulsera inteligentes",
+    "metaDescription": "MONAD Wellness: anillo y pulsera inteligentes de diseño mínimo para acompañar tu bienestar. Conoce Ring y Band.",
+    "h1": "MONAD Wellness",
+    "h2": "[Ring; Band; Privacidad de tus datos; Preguntas frecuentes]",
+    "informationalContent": "Contenido sobre privacidad de datos (coherente con la orientación privacy-first) y sobre el enfoque bienestar (no médico).",
+    "internalLinks": "[home; wellness/ring; wellness/band; soporte]",
+    "mainEntity": "ProductGroup MONAD Wellness",
+    "differentiation": "Evitar lenguaje sanitario/médico (YMYL); posicionar como bienestar.",
+    "featuresRequiringConfirmation": [
+     "sensores (FC, HRV, temperatura, SpO2)",
+     "seguimiento del sueño",
+     "medición de estrés",
+     "ausencia de suscripción",
+     "material titanio",
+     "batería/autonomía",
+     "app compatible iOS/Android",
+     "resistencia al agua"
+    ]
+   },
+   "en": {
+    "urlPattern": "/en/wellness/",
+    "primaryKeyword": "wellness wearables",
+    "secondaryKeywords": "[smart ring; screenless fitness tracker; smart ring without subscription; wellness tracker]",
+    "cluster": "wellness-categoria",
+    "searchIntent": "commercial",
+    "seoTitle": "MONAD Wellness — Smart ring and wellness band",
+    "metaDescription": "MONAD Wellness: a minimal smart ring and band designed around everyday wellbeing. Discover Ring and Band.",
+    "h1": "MONAD Wellness",
+    "h2": "[Ring; Band; Your data and privacy; FAQ]",
+    "informationalContent": "Contenido sobre privacidad de datos (coherente con la orientación privacy-first) y sobre el enfoque bienestar (no médico).",
+    "internalLinks": "[home; wellness/ring; wellness/band; soporte]",
+    "mainEntity": "ProductGroup MONAD Wellness",
+    "differentiation": "Evitar lenguaje sanitario/médico (YMYL); posicionar como bienestar.",
+    "featuresRequiringConfirmation": [
+     "sensores (FC, HRV, temperatura, SpO2)",
+     "seguimiento del sueño",
+     "medición de estrés",
+     "ausencia de suscripción",
+     "material titanio",
+     "batería/autonomía",
+     "app compatible iOS/Android",
+     "resistencia al agua"
+    ]
+   },
+   "fr": {
+    "urlPattern": "/fr/wellness/",
+    "primaryKeyword": "objets connectés bien-être",
+    "secondaryKeywords": "[bague connectée; bracelet connecté sans écran; bague connectée sans abonnement]",
+    "cluster": "wellness-categoria",
+    "searchIntent": "commercial",
+    "seoTitle": "MONAD Wellness — Bague et bracelet connectés",
+    "metaDescription": "MONAD Wellness : une bague et un bracelet connectés au design minimal pour votre bien-être au quotidien.",
+    "h1": "MONAD Wellness",
+    "h2": "[Ring; Band; Vos données et la confidentialité; Questions fréquentes]",
+    "informationalContent": "Contenido sobre privacidad de datos (coherente con la orientación privacy-first) y sobre el enfoque bienestar (no médico).",
+    "internalLinks": "[home; wellness/ring; wellness/band; soporte]",
+    "mainEntity": "ProductGroup MONAD Wellness",
+    "differentiation": "Evitar lenguaje sanitario/médico (YMYL); posicionar como bienestar.",
+    "featuresRequiringConfirmation": [
+     "sensores (FC, HRV, temperatura, SpO2)",
+     "seguimiento del sueño",
+     "medición de estrés",
+     "ausencia de suscripción",
+     "material titanio",
+     "batería/autonomía",
+     "app compatible iOS/Android",
+     "resistencia al agua"
+    ]
+   }
+  },
+  "ring": {
+   "es": {
+    "urlPattern": "/es/wellness/ring/",
+    "primaryKeyword": "anillo inteligente",
+    "secondaryKeywords": "[anillo inteligente sin suscripción; anillo inteligente de titanio; anillo para monitorizar el sueño; guía de tallas de anillo inteligente]",
+    "cluster": "ring",
+    "searchIntent": "commercial",
+    "seoTitle": "MONAD Ring — Anillo inteligente de diseño | MONAD",
+    "metaDescription": "MONAD Ring: anillo inteligente de diseño mínimo para tu bienestar diario. Tallas; materiales y funciones por confirmar.",
+    "h1": "MONAD Ring",
+    "h2": "[Diseño y materiales; Tallas; Bienestar diario; Especificaciones (pendiente)]",
+    "informationalContent": "Guía de tallas y cuidado (consultas informacionales observadas en SERP); comparativa honesta solo tras confirmar especificaciones.",
+    "internalLinks": "[wellness; wellness/band; soporte]",
+    "mainEntity": "Product MONAD Ring",
+    "differentiation": "Si se confirma 'sin suscripción' y titanio: atacar esos modificadores (RingConn/Ultrahuman/Circular ya los usan; Oura no).",
+    "featuresRequiringConfirmation": [
+     "sensores (FC, HRV, temperatura, SpO2)",
+     "seguimiento del sueño",
+     "medición de estrés",
+     "ausencia de suscripción",
+     "material titanio",
+     "batería/autonomía",
+     "app compatible iOS/Android",
+     "resistencia al agua"
+    ]
+   },
+   "en": {
+    "urlPattern": "/en/wellness/ring/",
+    "primaryKeyword": "smart ring",
+    "secondaryKeywords": "[smart ring without subscription; titanium smart ring; sleep tracking ring; smart ring sizing kit]",
+    "cluster": "ring",
+    "searchIntent": "commercial",
+    "seoTitle": "MONAD Ring — Minimal smart ring | MONAD",
+    "metaDescription": "MONAD Ring: a minimal smart ring for everyday wellbeing. Sizing; materials and features to be confirmed.",
+    "h1": "MONAD Ring",
+    "h2": "[Design and materials; Sizing; Everyday wellbeing; Specifications (pending)]",
+    "informationalContent": "Guía de tallas y cuidado (consultas informacionales observadas en SERP); comparativa honesta solo tras confirmar especificaciones.",
+    "internalLinks": "[wellness; wellness/band; soporte]",
+    "mainEntity": "Product MONAD Ring",
+    "differentiation": "Si se confirma 'sin suscripción' y titanio: atacar esos modificadores (RingConn/Ultrahuman/Circular ya los usan; Oura no).",
+    "featuresRequiringConfirmation": [
+     "sensores (FC, HRV, temperatura, SpO2)",
+     "seguimiento del sueño",
+     "medición de estrés",
+     "ausencia de suscripción",
+     "material titanio",
+     "batería/autonomía",
+     "app compatible iOS/Android",
+     "resistencia al agua"
+    ]
+   },
+   "fr": {
+    "urlPattern": "/fr/wellness/ring/",
+    "primaryKeyword": "bague connectée",
+    "secondaryKeywords": "[bague connectée sans abonnement; bague connectée en titane; bague connectée pour le sommeil; guide des tailles bague connectée]",
+    "cluster": "ring",
+    "searchIntent": "commercial",
+    "seoTitle": "MONAD Ring — Bague connectée au design minimal | MONAD",
+    "metaDescription": "MONAD Ring : une bague connectée au design minimal pour votre bien-être. Tailles; matériaux et fonctions à confirmer.",
+    "h1": "MONAD Ring",
+    "h2": "[Design et matériaux; Tailles; Bien-être au quotidien; Caractéristiques (à venir)]",
+    "informationalContent": "Guía de tallas y cuidado (consultas informacionales observadas en SERP); comparativa honesta solo tras confirmar especificaciones.",
+    "internalLinks": "[wellness; wellness/band; soporte]",
+    "mainEntity": "Product MONAD Ring",
+    "differentiation": "Si se confirma 'sin suscripción' y titanio: atacar esos modificadores (RingConn/Ultrahuman/Circular ya los usan; Oura no).",
+    "featuresRequiringConfirmation": [
+     "sensores (FC, HRV, temperatura, SpO2)",
+     "seguimiento del sueño",
+     "medición de estrés",
+     "ausencia de suscripción",
+     "material titanio",
+     "batería/autonomía",
+     "app compatible iOS/Android",
+     "resistencia al agua"
+    ]
+   }
+  },
+  "band": {
+   "es": {
+    "urlPattern": "/es/wellness/band/",
+    "primaryKeyword": "pulsera inteligente sin pantalla",
+    "secondaryKeywords": "[pulsera de actividad; pulsera inteligente; pulsera inteligente sin suscripción; pulsera para monitorizar el sueño]",
+    "cluster": "band",
+    "searchIntent": "commercial",
+    "seoTitle": "MONAD Band — Pulsera inteligente sin distracciones | MONAD",
+    "metaDescription": "MONAD Band: pulsera de bienestar de diseño mínimo. Funciones y especificaciones por confirmar.",
+    "h1": "MONAD Band",
+    "h2": "[Diseño; Bienestar diario; Privacidad; Especificaciones (pendiente)]",
+    "informationalContent": "Contenido sobre enfoque sin pantalla solo si el producto realmente carece de pantalla.",
+    "internalLinks": "[wellness; wellness/ring; vision/sport]",
+    "mainEntity": "Product MONAD Band",
+    "differentiation": "Polar Loop y WHOOP ocupan 'sin pantalla'; la palabra principal depende de confirmar que Band no tiene pantalla (si la tiene; usar 'pulsera inteligente').",
+    "featuresRequiringConfirmation": [
+     "sensores (FC, HRV, temperatura, SpO2)",
+     "seguimiento del sueño",
+     "medición de estrés",
+     "ausencia de suscripción",
+     "material titanio",
+     "batería/autonomía",
+     "app compatible iOS/Android",
+     "resistencia al agua"
+    ]
+   },
+   "en": {
+    "urlPattern": "/en/wellness/band/",
+    "primaryKeyword": "screenless fitness tracker",
+    "secondaryKeywords": "[smart band; fitness tracker without subscription; wellness band; sleep tracking wristband]",
+    "cluster": "band",
+    "searchIntent": "commercial",
+    "seoTitle": "MONAD Band — Minimal wellness band | MONAD",
+    "metaDescription": "MONAD Band: a minimal wellness band. Features and specifications to be confirmed.",
+    "h1": "MONAD Band",
+    "h2": "[Design; Everyday wellbeing; Privacy; Specifications (pending)]",
+    "informationalContent": "Contenido sobre enfoque sin pantalla solo si el producto realmente carece de pantalla.",
+    "internalLinks": "[wellness; wellness/ring; vision/sport]",
+    "mainEntity": "Product MONAD Band",
+    "differentiation": "Polar Loop y WHOOP ocupan 'sin pantalla'; la palabra principal depende de confirmar que Band no tiene pantalla (si la tiene; usar 'pulsera inteligente').",
+    "featuresRequiringConfirmation": [
+     "sensores (FC, HRV, temperatura, SpO2)",
+     "seguimiento del sueño",
+     "medición de estrés",
+     "ausencia de suscripción",
+     "material titanio",
+     "batería/autonomía",
+     "app compatible iOS/Android",
+     "resistencia al agua"
+    ]
+   },
+   "fr": {
+    "urlPattern": "/fr/wellness/band/",
+    "primaryKeyword": "bracelet connecté sans écran",
+    "secondaryKeywords": "[bracelet connecté; bracelet d'activité; bracelet connecté sans abonnement; bracelet de suivi du sommeil]",
+    "cluster": "band",
+    "searchIntent": "commercial",
+    "seoTitle": "MONAD Band — Bracelet bien-être minimaliste | MONAD",
+    "metaDescription": "MONAD Band : un bracelet bien-être au design minimal. Fonctions et caractéristiques à confirmer.",
+    "h1": "MONAD Band",
+    "h2": "[Design; Bien-être au quotidien; Confidentialité; Caractéristiques (à venir)]",
+    "informationalContent": "Contenido sobre enfoque sin pantalla solo si el producto realmente carece de pantalla.",
+    "internalLinks": "[wellness; wellness/ring; vision/sport]",
+    "mainEntity": "Product MONAD Band",
+    "differentiation": "Polar Loop y WHOOP ocupan 'sin pantalla'; la palabra principal depende de confirmar que Band no tiene pantalla (si la tiene; usar 'pulsera inteligente').",
+    "featuresRequiringConfirmation": [
+     "sensores (FC, HRV, temperatura, SpO2)",
+     "seguimiento del sueño",
+     "medición de estrés",
+     "ausencia de suscripción",
+     "material titanio",
+     "batería/autonomía",
+     "app compatible iOS/Android",
+     "resistencia al agua"
+    ]
+   }
+  },
+  "soporte": {
+   "es": {
+    "urlPattern": "/es/soporte/",
+    "primaryKeyword": "soporte monad",
+    "secondaryKeywords": "[garantía; envíos; devoluciones; guía de tallas]",
+    "cluster": "soporte",
+    "searchIntent": "navigational",
+    "seoTitle": "Soporte MONAD — Ayuda; garantía y contacto",
+    "metaDescription": "Centro de ayuda de MONAD: garantía; envíos; devoluciones y contacto. Información provisional hasta el lanzamiento.",
+    "h1": "Soporte",
+    "h2": "[Contacto; Garantía; Envíos y devoluciones; Preguntas frecuentes]",
+    "informationalContent": "Páginas factuales (útiles para Merchant Center y para IA generativa).",
+    "internalLinks": "[home; vision; wellness; legales]",
+    "mainEntity": "WebPage/ContactPage + Organization.contactPoint",
+    "differentiation": "Base factual para Merchant Center (devoluciones/envíos) y para respuestas de buscadores con IA.",
+    "featuresRequiringConfirmation": [
+     "políticas comerciales reales: requiere confirmación"
+    ]
+   },
+   "en": {
+    "urlPattern": "/en/support/",
+    "primaryKeyword": "monad support",
+    "secondaryKeywords": "[warranty; shipping; returns; sizing guide]",
+    "cluster": "soporte",
+    "searchIntent": "navigational",
+    "seoTitle": "MONAD Support — Help; warranty and contact",
+    "metaDescription": "MONAD help centre: warranty; shipping; returns and contact. Provisional information until launch.",
+    "h1": "Soporte",
+    "h2": "[Contacto; Garantía; Envíos y devoluciones; Preguntas frecuentes]",
+    "informationalContent": "Páginas factuales (útiles para Merchant Center y para IA generativa).",
+    "internalLinks": "[home; vision; wellness; legales]",
+    "mainEntity": "WebPage/ContactPage + Organization.contactPoint",
+    "differentiation": "Base factual para Merchant Center (devoluciones/envíos) y para respuestas de buscadores con IA.",
+    "featuresRequiringConfirmation": [
+     "políticas comerciales reales: requiere confirmación"
+    ]
+   },
+   "fr": {
+    "urlPattern": "/fr/assistance/",
+    "primaryKeyword": "assistance monad",
+    "secondaryKeywords": "[garantie; livraison; retours; guide des tailles]",
+    "cluster": "soporte",
+    "searchIntent": "navigational",
+    "seoTitle": "Assistance MONAD — Aide; garantie et contact",
+    "metaDescription": "Centre d'aide MONAD : garantie; livraison; retours et contact. Informations provisoires jusqu'au lancement.",
+    "h1": "Soporte",
+    "h2": "[Contacto; Garantía; Envíos y devoluciones; Preguntas frecuentes]",
+    "informationalContent": "Páginas factuales (útiles para Merchant Center y para IA generativa).",
+    "internalLinks": "[home; vision; wellness; legales]",
+    "mainEntity": "WebPage/ContactPage + Organization.contactPoint",
+    "differentiation": "Base factual para Merchant Center (devoluciones/envíos) y para respuestas de buscadores con IA.",
+    "featuresRequiringConfirmation": [
+     "políticas comerciales reales: requiere confirmación"
+    ]
+   }
+  }
+ },
+ "strategyByType": {
+  "brand": "Marca: 'monad' a secas es inalcanzable a corto plazo (Wikipedia programación/filosofía; Monad blockchain con monad.xyz; agregadores cripto). Objetivo: dominar 'monad + categoría' (monad gafas/glasses/lunettes; monad ring; monad wearable) y 'wear monad'/'wearmonad'. Usar siempre 'MONAD — smart eyewear & wellness wearables' en Organization.description, perfiles sociales y sameAs. Ojo: 'monad smart glasses' ya devuelve contenido de Rayvo (gafas Web3) en el ecosistema Monad blockchain, y 'wear monad'/'monad glasses' muestra Monad London (moda).",
+  "category": "Categoría: las cabezas (gafas inteligentes; smart glasses; lunettes connectées; anillo inteligente; smart ring; bague connectée) tienen SERP de medios/comparativas + Meta/Ray-Ban: alta competencia observada (cualitativa; sin métrica de dificultad). Asignar cabezas a /vision/ y /wellness/ pero apostar por modificadores: uso diario; graduadas; sin suscripción; sin pantalla; titanio; tallas.",
+  "commercial": "Comercial: no hay precio ni disponibilidad; evitar Offer y lenguaje de compra hasta el lanzamiento. Preparar fichas Product con 'Próximamente' y FAQ factual.",
+  "futureStandalonePages": [
+   "Guía de tallas de anillo inteligente (ES/EN/FR): intención informacional observada en SERP y candidata de Cursor",
+   "Gafas inteligentes graduadas / prescription smart glasses (si MONAD admite graduación)",
+   "Comparativa honesta 'anillo inteligente sin suscripción' (solo con datos reales de MONAD)",
+   "Página de prensa/press kit (autoridad + entidad)",
+   "Página 'Sobre MONAD' (entidad Organization; fundador; España)"
+  ]
+ }
+}

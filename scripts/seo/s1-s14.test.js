@@ -6,6 +6,7 @@ const path = require('path');
 const policy = require('./policy');
 const emit = require('./emit');
 const validate = require('./validate');
+const importer = require('./import-keywords');
 
 const WEB = path.resolve(__dirname, '..', '..');
 const site = JSON.parse(fs.readFileSync(path.join(WEB, 'scripts', 'site.json'), 'utf8'));
@@ -17,15 +18,22 @@ test('S1 robots deja leer el noindex', () => {
   assert.equal(site.seo.publish, false);
   const robots = emit.robotsTxt(seo, site.siteUrl);
   assert.match(robots, /Allow: \/\n/);
-  assert.equal(/^Disallow: \/$/m.test(robots), false);
+  assert.equal(robots.includes('Disallow:'), false);
   assert.equal(robots.includes('Sitemap:'), false);
   assert.equal(policy.robotsDirective(seo, { id: 'home' }), 'noindex, follow');
 });
 
-test('S2 el sitemap no publica direcciones', () => {
+test('S2 el sitemap público solo lista lo indexable', () => {
   const doc = emit.sitemapDocument({ siteUrl: site.siteUrl, seo, pages, langs: ['en', 'es', 'fr'], preview: false });
   assert.equal(doc.count, 0);
   assert.equal(doc.xml.includes('<loc>'), false);
+  const launch = emit.launchDocument({ siteUrl: site.siteUrl, seo, pages, langs: ['en', 'es', 'fr'], preview: false });
+  assert.equal(launch.count, 3);
+  assert.match(launch.xml, /<loc>https:\/\/wearmonad.com\/es\/<\/loc>/);
+  assert.equal(launch.xml.includes('/sale/'), false);
+  assert.equal(launch.xml.includes('/blog/'), false);
+  assert.match(launch.xml, /hreflang="x-default" href="https:\/\/wearmonad.com\/en\/"/);
+  assert.equal(policy.robotsDirective(seo, { id: 'home' }), 'noindex, follow');
 });
 
 test('S3 la canónica usa el dominio y sigue siendo relativa si falta', () => {
@@ -34,10 +42,12 @@ test('S3 la canónica usa el dominio y sigue siendo relativa si falta', () => {
   assert.equal(emit.hubHref('index.html', ''), '../index.html');
 });
 
-test('S4 hreflang cubre en, es, fr y el selector', () => {
+test('S4 hreflang cubre en, es, fr y x-default es la versión inglesa', () => {
   assert.equal(emit.langHref('index.html', 'es'), '../es/index.html');
   assert.equal(emit.langHref('index.html', 'fr'), '../fr/index.html');
   assert.equal(emit.hubHref('sale/index.html', ''), '../../index.html');
+  assert.equal(emit.xDefaultHref('vision/index.html', site.siteUrl), 'https://wearmonad.com/en/vision/');
+  assert.equal(emit.xDefaultHref('index.html', ''), '../en/index.html');
 });
 
 test('S5 Open Graph no finge una URL absoluta', () => {
@@ -74,7 +84,11 @@ test('S7 la portada tiene un solo h1', () => {
 test('S8 no hay JSON-LD de producto', () => {
   const home = fs.readFileSync(path.join(WEB, 'src', 'index.html'), 'utf8');
   assert.equal(home.includes('"@type"'), false);
-  assert.equal(validate.loadRegistry(path.join(__dirname, 'registry.json')).schemaTypes.length, 0);
+  const registry = validate.loadRegistry(path.join(__dirname, 'registry.json'));
+  assert.equal(registry.schemaTypes.length, 0);
+  assert.equal(registry.structuredData.types.find((item) => item.type === 'Product').active, false);
+  assert.equal(registry.structuredData.types.find((item) => item.type === 'Offer').active, false);
+  assert.equal(registry.structuredData.types.find((item) => item.type === 'VideoObject').active, false);
 });
 
 test('S9 una afirmación confirmada sin fuente no entra', () => {
@@ -87,9 +101,22 @@ test('S9 una afirmación confirmada sin fuente no entra', () => {
 
 test('S10 el registro de palabras sigue vacío', () => {
   const registry = validate.loadRegistry(path.join(__dirname, 'registry.json'));
+  const inc = JSON.parse(fs.readFileSync(path.join(WEB, 'investigacion', 'seo-externa', '2026-12-13', 'incorporacion.json'), 'utf8'));
   assert.equal(registry.keywords.length, 0);
   assert.equal(registry.clusters.length, 0);
   assert.equal(registry.claims.length, 0);
+  const cierre = JSON.parse(fs.readFileSync(path.join(WEB, 'investigacion', 'seo-externa', '2026-12-13', 'cierre.json'), 'utf8'));
+  const previas = registry.research.filter((row) => !String(row.source || '').startsWith('Bing '));
+  assert.equal(previas.length, inc.observacionesImportadas);
+  assert.equal(registry.research.length - previas.length, cierre.filasBing);
+  assert.equal(registry.research.every((row) => row.validation === 'importada'), true);
+  assert.throws(() => importer.rowFrom({ term: 'anillo', lang: 'es', volume: 100 }, 1), /source/);
+  const row = importer.rowFrom({ term: 'anillo inteligente', lang: 'es', source: 'https://example.com/research', consulted: '2026-12-12' }, 1);
+  assert.equal(row.validation, 'importada');
+  assert.equal(row.volume, undefined);
+  assert.throws(() => validate.assertRegistry(Object.assign({}, registry, {
+    research: [{ term: 'anillo', lang: 'es', source: 'https://example.com/research', consulted: '2026-12-12', validation: 'validado' }]
+  }), new Set(Object.keys(registry.pages))), /not a validated keyword/);
 });
 
 test('S11 no se admite una ruta que el build no emite', () => {
@@ -122,12 +149,16 @@ test('S13 una página provisional no se indexa aunque publish sea true', () => {
   assert.equal(policy.robotsDirective(draft, { id: 'home' }), 'noindex, follow');
 });
 
-test('S14 el probador queda fuera del rastreo el día que se publique', () => {
+test('S14 el probador se puede rastrear para leer su noindex', () => {
   const live = policy.normalize({ publish: true, pages: {} });
-  assert.match(emit.robotsTxt(live, 'https://example.com'), /Allow: \/\nDisallow: \/probador\//);
-  assert.match(emit.robotsTxt(live, 'https://wearmonad.com'), /Sitemap: https:\/\/wearmonad.com\/sitemap.xml/);
-  const apagado = emit.robotsTxt(seo, 'https://wearmonad.com');
+  const publicado = emit.robotsTxt(live, 'https://wearmonad.com', 0);
+  assert.match(publicado, /Allow: \/\n/);
+  assert.equal(publicado.includes('Disallow:'), false);
+  assert.equal(publicado.includes('Sitemap:'), false);
+  assert.match(emit.robotsTxt(live, 'https://wearmonad.com', 3), /Sitemap: https:\/\/wearmonad.com\/sitemap.xml/);
+  const apagado = emit.robotsTxt(seo, 'https://wearmonad.com', 0);
   assert.match(apagado, /Allow: \/\n/);
-  assert.equal(/^Disallow: \/$/m.test(apagado), false);
+  assert.equal(apagado.includes('Disallow:'), false);
   assert.equal(apagado.includes('Sitemap:'), false);
+  assert.equal(policy.robotsDirective(seo, { id: 'home' }), 'noindex, follow');
 });

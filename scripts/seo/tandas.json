@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "updated": "2026-12-13",
+  "authority": "Este archivo es el único seguimiento de las doce tandas. scripts/site.json manda identificadores e interruptores. scripts/seo/tareas.json solo detalla S1–S14, que son la tanda 02. Ninguno puede encender seo.publish ni analytics.enabled.",
+  "estados": [
+    "pendiente",
+    "parcialmente_implementado",
+    "implementado",
+    "validado_local",
+    "validado_produccion",
+    "bloqueado"
+  ],
+  "tandas": [
+    {
+      "id": "01",
+      "nombre": "Identificadores oficiales",
+      "estado": "validado_local",
+      "nota": "GTM-W5DJVRVL, GA4 G-RR0S2QTXYE, propiedad 566159681 y flujo 16435696764. Search Console sc-domain:wearmonad.com verificada por DNS del propietario y sin API. No está validado en producción: no hay despliegue."
+    },
+    {
+      "id": "02",
+      "nombre": "SEO técnico",
+      "estado": "validado_local",
+      "nota": "S1–S14 en tareas.json. Emulador local: 301 de index.html, 200 con barra final y 404 MONAD. Canónica absoluta, hreflang en/es/fr y x-default en inglés. Sitemap público vacío y sin línea Sitemap en robots.txt. Previsualización local con 21 URLs, fuera de dist. products y sale huérfanas a propósito y fuera del índice. support provisional fuera de la previsualización. science y about excluidas. /probador/ rastreable con noindex, nofollow. Sin referencias activas a GTM-N656B4XV ni GTM-WG6XVGSR. HTTPS y www los resuelve el dominio de Firebase, no una regla de ruta."
+    },
+    {
+      "id": "03",
+      "nombre": "Consentimiento y privacidad",
+      "estado": "validado_local",
+      "nota": "Consent Mode v2 básico deniega analítica, publicidad, funcionalidad y personalización, y concede solo security_storage. GTM se cargaría solo con analytics.enabled, consentimiento analítico y GTM-W5DJVRVL en el dominio oficial. La prueba de red no emite ninguna petición antes de eso. El registro de producción no puede activar la analítica; un fixture con environment development sí. adsEnabled sigue en false."
+    },
+    {
+      "id": "04",
+      "nombre": "Google Tag Manager",
+      "estado": "validado_local",
+      "nota": "Contrato local en scripts/seo/gtm-contrato.json y validador gtm-validar.js: eventos, parámetros, consentimiento y send_page_view en false. El sitio prepara dataLayer y GTM-W5DJVRVL, y no carga el contenedor con analytics.enabled en false, sin consentimiento o fuera de wearmonad.com. La exportación oficial del espacio «MONAD prelaunch consent» está en la copia local del cierre y no entra en el repositorio: el validador la rechaza y no se publica. La versión Live sigue siendo la v1. Coste 0."
+    },
+    {
+      "id": "05",
+      "nombre": "Google Analytics 4",
+      "estado": "validado_local",
+      "nota": "Catálogo revisado sin duplicar. page_view, select_content, view_item, contact_click, language_change, product_video_start, product_video_complete y product_interest salen de interacciones reales, con parámetros permitidos y descarte de datos personales. generate_lead sigue inactivo hasta confirmación real del servidor. Las pruebas usan un receptor local y no son recepción de GA4. analytics.enabled sigue en false. La Data API no se ha podido consultar desde este equipo: no hay token OAuth de social@ fuera del repositorio. La cuenta de servicio queda aplazada. El vínculo con Search Console ya existía desde el 2026-11-28. Coste 0."
+    },
+    {
+      "id": "06",
+      "nombre": "Search Console y Bing",
+      "estado": "parcialmente_implementado",
+      "nota": "Adaptadores de solo lectura en scripts/seo/adaptadores.js. Search Console y GA4 Data API consultan solo con un access_token de usuario fuera del repositorio y rechazan una cuenta de servicio. En este equipo no hay ese token: connected, lastQuery y caducidad quedan vacíos. La importación manual sigue disponible. Bing está verificado por DNS y sus impresiones de 24 meses están importadas; la clave no está aquí y no se repite la descarga. No se ha activado facturación. Coste 0."
+    },
+    {
+      "id": "07",
+      "nombre": "Investigación SEO internacional",
+      "estado": "parcialmente_implementado",
+      "nota": "Se conservan las 144 candidatas y las 351 observaciones anteriores. El cierre añade 4989 filas de Bing Webmaster, sin repetir Trends ni WebSearch. bingImpressions guarda impresiones acumuladas de 24 meses, incluido el cero exacto de la API; volume, difficulty y adsCompetition siguen vacíos. Keyword Planner sigue bloqueado porque el alta pide un pago. El estado sigue parcial."
+    },
+    {
+      "id": "08",
+      "nombre": "SEO semántico y on-page",
+      "estado": "validado_local",
+      "nota": "Títulos y metadescripciones aprobados el 2026-12-13 aplicados en es, en y fr para Home, Vision y Wellness. El resto de páginas no cambia y no hay URLs nuevas. Los H1 editoriales se conservan. pages.seleccion distingue palabra observada, objetivo, entidad de marca, intención estimada, métrica real y métrica pendiente. No está validada por volumen. keywords sigue vacío y la validación de cada idioma sigue en borrador. La longitud solo avisa."
+    },
+    {
+      "id": "09",
+      "nombre": "Entidades, schema.org y búsqueda con IA",
+      "estado": "validado_local",
+      "nota": "Organization, WebSite y WebPage activos, con @id compartidos y la URL oficial. Product, Offer, VideoObject, BreadcrumbList y Article permanecen inactivos: no hay precio, disponibilidad, valoraciones, vídeo con datos propios ni artículo público. No se ha creado llms.txt, ni feed, ni sameAs. No hay promesa de posición. Falta la prueba de resultados enriquecidos en producción. Coste 0."
+    },
+    {
+      "id": "10",
+      "nombre": "Multimedia, rendimiento y accesibilidad",
+      "estado": "validado_local",
+      "nota": "Lighthouse 12.8.2, 18 URLs, antes y después, en laboratorio local. INP no disponible. TBT no es INP. SEO 69 por noindex intencionado. Vision pasa de unos 4,81 MB a 0,72 MB y Wellness de unos 3,42 MB a 1,12 MB. El LCP móvil de Vision baja entre 73 y 301 ms y sigue cerca de 4,4 s: el elemento es el héroe, ya pequeño. Home no mejora de forma demostrable. Accesibilidad 96–97 el 2026-12-12: desaparece el desajuste del idioma. La revisión del 2026-12-13 con axe-core 4.14.1 no reproduce target-size en Home, Vision y Wellness, con el menú cerrado y abierto, en 412×823 y en 1350×940. El botón del menú mide 44×44. No se modifica el diseño y se conservan esas puntuaciones. El LCP móvil se revisará tras el despliegue en Firebase. Los vídeos no se recomprimen porque CRF 23 pesaba más. No hay CrUX. Coste 0."
+    },
+    {
+      "id": "11",
+      "nombre": "Consola SEO centralizada",
+      "estado": "validado_local",
+      "nota": "La consola existente muestra resumen, páginas editables sin poder encender la indexación, las 144 candidatas, los competidores ya separados, el rendimiento real, las integraciones y la auditoría. En Integraciones, cada API muestra conexión, última consulta y caducidad con los campos del adaptador. El panel sale de scripts/seo/panel.js. Siguen pendientes el volumen mensual, la dificultad y la competencia publicitaria. La selección registrada es un objetivo inicial, no una validación. No es un panel de producción. Coste 0."
+    },
+    {
+      "id": "12",
+      "nombre": "Validación y lanzamiento",
+      "estado": "validado_local",
+      "nota": "Procedimiento en scripts/seo/lanzamiento.json. Candidato local MONAD SEO 1.0 RC, preparado el 2026-12-13. Seis autorizaciones independientes y apagadas: publicar la web, indexar, enviar el sitemap, publicar GTM, activar la analítica y la publicidad futura. puedeLanzar permanece false. El lanzamiento no está autorizado ni desplegado. Coste 0."
+    }
+  ]
+}

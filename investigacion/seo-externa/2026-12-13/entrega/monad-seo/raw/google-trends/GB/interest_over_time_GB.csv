@@ -1,0 +1,2893 @@
+# batch,marca,geo=GB,time=today 5-y,valores relativos al máximo del lote
+week,monad,monad glasses,monad smart glasses,monad ring,monad band,isPartial
+12 – 18 Dec 2021,6,0,0,0,0,False
+19 – 25 Dec 2021,4,0,0,0,0,False
+26 Dec 2021 – 1 Jan 2022,0,0,0,0,0,False
+2 – 8 Jan 2022,0,0,0,0,0,False
+9 – 15 Jan 2022,0,0,0,0,0,False
+16 – 22 Jan 2022,7,0,0,0,0,False
+23 – 29 Jan 2022,4,0,0,0,0,False
+30 Jan – 5 Feb 2022,6,0,0,0,0,False
+6 – 12 Feb 2022,8,0,0,0,0,False
+13 – 19 Feb 2022,5,0,0,0,0,False
+20 – 26 Feb 2022,5,0,0,0,0,False
+27 Feb – 5 Mar 2022,5,0,0,0,0,False
+6 – 12 Mar 2022,4,0,0,0,0,False
+13 – 19 Mar 2022,10,0,0,0,0,False
+20 – 26 Mar 2022,4,0,0,0,0,False
+27 Mar – 2 Apr 2022,6,0,0,0,0,False
+3 – 9 Apr 2022,4,0,0,0,0,False
+10 – 16 Apr 2022,4,0,0,0,0,False
+17 – 23 Apr 2022,4,0,0,0,0,False
+24 – 30 Apr 2022,6,0,0,0,0,False
+1 – 7 May 2022,6,0,0,0,0,False
+8 – 14 May 2022,5,0,0,0,0,False
+15 – 21 May 2022,4,0,0,0,0,False
+22 – 28 May 2022,4,0,0,0,0,False
+29 May – 4 Jun 2022,9,0,0,0,0,False
+5 – 11 Jun 2022,0,0,0,0,0,False
+12 – 18 Jun 2022,4,0,0,0,0,False
+19 – 25 Jun 2022,0,0,0,0,0,False
+26 Jun – 2 Jul 2022,4,0,0,0,0,False
+3 – 9 Jul 2022,4,0,0,0,0,False
+10 – 16 Jul 2022,5,0,0,0,0,False
+17 – 23 Jul 2022,6,0,0,0,0,False
+24 – 30 Jul 2022,5,0,0,0,0,False
+31 Jul – 6 Aug 2022,5,0,0,0,0,False
+7 – 13 Aug 2022,6,0,0,0,0,False
+14 – 20 Aug 2022,4,0,0,0,0,False
+21 – 27 Aug 2022,5,0,0,0,0,False
+28 Aug – 3 Sept 2022,4,0,0,0,0,False
+4 – 10 Sept 2022,0,0,0,0,0,False
+11 – 17 Sept 2022,5,0,0,0,0,False
+18 – 24 Sept 2022,0,0,0,0,0,False
+25 Sept – 1 Oct 2022,5,0,0,0,0,False
+2 – 8 Oct 2022,6,0,0,0,0,False
+9 – 15 Oct 2022,8,0,0,0,0,False
+16 – 22 Oct 2022,7,0,0,0,0,False
+23 – 29 Oct 2022,4,0,0,0,0,False
+30 Oct – 5 Nov 2022,7,0,0,0,0,False
+6 – 12 Nov 2022,6,0,0,0,0,False
+13 – 19 Nov 2022,5,0,0,0,0,False
+20 – 26 Nov 2022,7,0,0,0,0,False
+27 Nov – 3 Dec 2022,6,0,0,0,0,False
+4 – 10 Dec 2022,9,0,0,0,0,False
+11 – 17 Dec 2022,19,0,0,0,0,False
+18 – 24 Dec 2022,5,0,0,0,0,False
+25 – 31 Dec 2022,6,0,0,0,0,False
+1 – 7 Jan 2023,5,0,0,0,0,False
+8 – 14 Jan 2023,7,0,0,0,0,False
+15 – 21 Jan 2023,5,0,0,0,0,False
+22 – 28 Jan 2023,8,0,0,0,0,False
+29 Jan – 4 Feb 2023,9,0,0,0,0,False
+5 – 11 Feb 2023,6,0,0,0,0,False
+12 – 18 Feb 2023,8,0,0,0,0,False
+19 – 25 Feb 2023,12,0,0,0,0,False
+26 Feb – 4 Mar 2023,8,0,0,0,0,False
+5 – 11 Mar 2023,8,0,0,0,0,False
+12 – 18 Mar 2023,8,0,0,0,0,False
+19 – 25 Mar 2023,7,0,0,0,0,False
+26 Mar – 1 Apr 2023,6,0,0,0,0,False
+2 – 8 Apr 2023,7,0,0,0,0,False
+9 – 15 Apr 2023,4,0,0,0,0,False
+16 – 22 Apr 2023,7,0,0,0,0,False
+23 – 29 Apr 2023,5,0,0,0,0,False
+30 Apr – 6 May 2023,4,0,0,0,0,False
+7 – 13 May 2023,7,0,0,0,0,False
+14 – 20 May 2023,7,0,0,0,0,False
+21 – 27 May 2023,5,0,0,0,0,False
+28 May – 3 Jun 2023,4,0,0,0,0,False
+4 – 10 Jun 2023,5,0,0,0,0,False
+11 – 17 Jun 2023,6,0,0,0,0,False
+18 – 24 Jun 2023,8,0,0,0,0,False
+25 Jun – 1 Jul 2023,0,0,0,0,0,False
+2 – 8 Jul 2023,6,0,0,0,0,False
+9 – 15 Jul 2023,5,0,0,0,0,False
+16 – 22 Jul 2023,7,0,0,0,0,False
+23 – 29 Jul 2023,5,0,0,0,0,False
+30 Jul – 5 Aug 2023,5,0,0,0,0,False
+6 – 12 Aug 2023,9,0,0,0,0,False
+13 – 19 Aug 2023,6,0,0,0,0,False
+20 – 26 Aug 2023,5,0,0,0,0,False
+27 Aug – 2 Sept 2023,4,0,0,0,0,False
+3 – 9 Sept 2023,5,0,0,0,0,False
+10 – 16 Sept 2023,10,0,0,0,0,False
+17 – 23 Sept 2023,8,0,0,0,0,False
+24 – 30 Sept 2023,8,3,0,0,0,False
+1 – 7 Oct 2023,7,0,0,0,0,False
+8 – 14 Oct 2023,7,0,0,0,0,False
+15 – 21 Oct 2023,8,0,0,0,0,False
+22 – 28 Oct 2023,7,0,0,0,0,False
+29 Oct – 4 Nov 2023,5,0,0,0,0,False
+5 – 11 Nov 2023,8,0,0,0,0,False
+12 – 18 Nov 2023,7,0,0,0,0,False
+19 – 25 Nov 2023,5,0,0,0,0,False
+26 Nov – 2 Dec 2023,6,0,0,0,0,False
+3 – 9 Dec 2023,8,0,0,0,0,False
+10 – 16 Dec 2023,10,0,0,0,0,False
+17 – 23 Dec 2023,10,0,0,0,0,False
+24 – 30 Dec 2023,7,0,0,0,0,False
+31 Dec 2023 – 6 Jan 2024,11,0,0,0,0,False
+7 – 13 Jan 2024,8,0,0,0,0,False
+14 – 20 Jan 2024,10,0,0,0,0,False
+21 – 27 Jan 2024,6,0,0,0,0,False
+28 Jan – 3 Feb 2024,5,0,0,0,0,False
+4 – 10 Feb 2024,13,0,0,0,0,False
+11 – 17 Feb 2024,22,0,0,0,0,False
+18 – 24 Feb 2024,16,0,0,0,0,False
+25 Feb – 2 Mar 2024,18,0,0,0,0,False
+3 – 9 Mar 2024,17,0,0,0,0,False
+10 – 16 Mar 2024,14,0,0,0,0,False
+17 – 23 Mar 2024,10,0,0,0,0,False
+24 – 30 Mar 2024,9,0,0,0,0,False
+31 Mar – 6 Apr 2024,12,0,0,0,0,False
+7 – 13 Apr 2024,11,0,0,0,0,False
+14 – 20 Apr 2024,10,0,0,0,0,False
+21 – 27 Apr 2024,12,0,0,0,0,False
+28 Apr – 4 May 2024,8,0,0,0,0,False
+5 – 11 May 2024,9,0,0,0,0,False
+12 – 18 May 2024,5,0,0,0,0,False
+19 – 25 May 2024,10,0,0,0,0,False
+26 May – 1 Jun 2024,7,0,0,0,0,False
+2 – 8 Jun 2024,5,0,0,0,0,False
+9 – 15 Jun 2024,10,0,0,0,0,False
+16 – 22 Jun 2024,6,0,0,0,0,False
+23 – 29 Jun 2024,6,0,0,0,0,False
+30 Jun – 6 Jul 2024,7,0,0,0,0,False
+7 – 13 Jul 2024,4,0,0,0,0,False
+14 – 20 Jul 2024,6,0,0,0,0,False
+21 – 27 Jul 2024,8,0,0,0,0,False
+28 Jul – 3 Aug 2024,6,0,0,0,0,False
+4 – 10 Aug 2024,8,0,0,0,0,False
+11 – 17 Aug 2024,0,4,0,0,0,False
+18 – 24 Aug 2024,5,0,0,0,0,False
+25 – 31 Aug 2024,8,0,0,0,0,False
+1 – 7 Sept 2024,7,0,0,0,0,False
+8 – 14 Sept 2024,10,0,0,0,0,False
+15 – 21 Sept 2024,6,0,0,0,0,False
+22 – 28 Sept 2024,6,0,0,0,0,False
+29 Sept – 5 Oct 2024,6,0,0,0,0,False
+6 – 12 Oct 2024,12,0,0,0,0,False
+13 – 19 Oct 2024,10,0,0,0,0,False
+20 – 26 Oct 2024,7,0,0,0,0,False
+27 Oct – 2 Nov 2024,6,0,0,0,0,False
+3 – 9 Nov 2024,7,0,0,0,0,False
+10 – 16 Nov 2024,8,0,0,0,0,False
+17 – 23 Nov 2024,8,0,0,0,0,False
+24 – 30 Nov 2024,10,0,0,0,0,False
+1 – 7 Dec 2024,11,0,4,0,0,False
+8 – 14 Dec 2024,10,0,0,0,0,False
+15 – 21 Dec 2024,11,0,0,0,0,False
+22 – 28 Dec 2024,9,0,0,0,0,False
+29 Dec 2024 – 4 Jan 2025,9,0,0,0,4,False
+5 – 11 Jan 2025,8,0,0,0,0,False
+12 – 18 Jan 2025,8,0,0,0,0,False
+19 – 25 Jan 2025,8,0,0,0,0,False
+26 Jan – 1 Feb 2025,8,0,0,0,0,False
+2 – 8 Feb 2025,9,0,0,0,0,False
+9 – 15 Feb 2025,7,0,0,0,0,False
+16 – 22 Feb 2025,15,0,0,0,0,False
+23 Feb – 1 Mar 2025,12,0,0,0,0,False
+2 – 8 Mar 2025,11,0,0,0,0,False
+9 – 15 Mar 2025,13,0,0,0,0,False
+16 – 22 Mar 2025,8,0,0,0,0,False
+23 – 29 Mar 2025,14,0,0,0,0,False
+30 Mar – 5 Apr 2025,8,0,0,0,0,False
+6 – 12 Apr 2025,8,0,0,0,0,False
+13 – 19 Apr 2025,12,0,0,0,0,False
+20 – 26 Apr 2025,8,0,0,0,0,False
+27 Apr – 3 May 2025,10,0,0,0,0,False
+4 – 10 May 2025,7,0,0,0,0,False
+11 – 17 May 2025,9,0,0,0,0,False
+18 – 24 May 2025,8,0,0,0,0,False
+25 – 31 May 2025,5,0,0,0,0,False
+1 – 7 Jun 2025,10,0,0,0,0,False
+8 – 14 Jun 2025,10,0,0,0,0,False
+15 – 21 Jun 2025,7,0,0,0,0,False
+22 – 28 Jun 2025,9,0,0,0,0,False
+29 Jun – 5 Jul 2025,8,0,0,0,0,False
+6 – 12 Jul 2025,7,0,0,0,0,False
+13 – 19 Jul 2025,9,0,0,0,0,False
+20 – 26 Jul 2025,9,0,0,0,0,False
+27 Jul – 2 Aug 2025,6,0,0,0,0,False
+3 – 9 Aug 2025,4,0,0,0,0,False
+10 – 16 Aug 2025,13,0,0,0,0,False
+17 – 23 Aug 2025,8,0,0,0,0,False
+24 – 30 Aug 2025,10,0,0,0,0,False
+31 Aug – 6 Sept 2025,8,0,0,0,0,False
+7 – 13 Sept 2025,9,0,0,0,0,False
+14 – 20 Sept 2025,11,0,0,0,0,False
+21 – 27 Sept 2025,8,0,0,0,0,False
+28 Sept – 4 Oct 2025,9,0,0,0,0,False
+5 – 11 Oct 2025,14,0,0,0,0,False
+12 – 18 Oct 2025,15,0,0,0,0,False
+19 – 25 Oct 2025,10,0,0,0,0,False
+26 Oct – 1 Nov 2025,17,0,0,0,0,False
+2 – 8 Nov 2025,13,0,0,0,0,False
+9 – 15 Nov 2025,23,0,0,0,0,False
+16 – 22 Nov 2025,46,0,0,0,0,False
+23 – 29 Nov 2025,100,0,0,0,0,False
+30 Nov – 6 Dec 2025,36,0,0,0,0,False
+7 – 13 Dec 2025,20,0,0,0,0,False
+14 – 20 Dec 2025,18,0,0,0,0,False
+21 – 27 Dec 2025,19,0,0,0,0,False
+28 Dec 2025 – 3 Jan 2026,19,0,0,0,0,False
+4 – 10 Jan 2026,18,0,0,0,0,False
+11 – 17 Jan 2026,17,0,0,0,0,False
+18 – 24 Jan 2026,14,0,0,0,0,False
+25 – 31 Jan 2026,12,0,0,0,0,False
+1 – 7 Feb 2026,20,0,0,0,0,False
+8 – 14 Feb 2026,17,0,0,0,0,False
+15 – 21 Feb 2026,14,0,0,0,0,False
+22 – 28 Feb 2026,14,0,0,0,0,False
+1 – 7 Mar 2026,13,0,0,0,0,False
+8 – 14 Mar 2026,17,0,0,0,0,False
+15 – 21 Mar 2026,13,0,0,0,0,False
+22 – 28 Mar 2026,15,0,0,0,0,False
+29 Mar – 4 Apr 2026,18,0,0,0,0,False
+5 – 11 Apr 2026,13,0,0,0,0,False
+12 – 18 Apr 2026,12,0,0,0,0,False
+19 – 25 Apr 2026,8,0,0,0,0,False
+26 Apr – 2 May 2026,16,0,0,0,0,False
+3 – 9 May 2026,8,0,0,0,0,False
+10 – 16 May 2026,10,0,0,0,0,False
+17 – 23 May 2026,15,0,0,0,0,False
+24 – 30 May 2026,10,0,0,0,0,False
+31 May – 6 Jun 2026,13,0,0,0,0,False
+7 – 13 Jun 2026,6,0,0,0,0,False
+14 – 20 Jun 2026,8,0,0,0,0,False
+21 – 27 Jun 2026,10,0,0,0,0,False
+28 Jun – 4 Jul 2026,21,0,0,0,0,False
+5 – 11 Jul 2026,19,0,0,0,0,False
+12 – 18 Jul 2026,13,0,0,0,0,False
+19 – 25 Jul 2026,16,0,0,0,0,False
+26 Jul – 1 Aug 2026,16,0,0,0,0,False
+2 – 8 Aug 2026,17,0,0,0,0,False
+9 – 15 Aug 2026,21,0,0,0,0,False
+16 – 22 Aug 2026,26,0,0,0,0,False
+23 – 29 Aug 2026,13,0,0,0,0,False
+30 Aug – 5 Sept 2026,23,0,0,0,0,False
+6 – 12 Sept 2026,13,0,0,0,0,False
+13 – 19 Sept 2026,10,0,0,0,0,False
+20 – 26 Sept 2026,16,0,0,0,0,False
+27 Sept – 3 Oct 2026,13,0,0,0,0,False
+4 – 10 Oct 2026,11,0,0,0,0,False
+11 – 17 Oct 2026,9,0,0,0,0,False
+18 – 24 Oct 2026,6,0,0,0,0,False
+25 – 31 Oct 2026,10,5,0,0,0,False
+1 – 7 Nov 2026,10,0,0,0,0,False
+8 – 14 Nov 2026,9,0,0,0,0,False
+15 – 21 Nov 2026,11,0,0,0,0,False
+22 – 28 Nov 2026,6,0,7,0,0,False
+29 Nov – 5 Dec 2026,7,0,0,0,0,False
+6 – 12 Dec 2026,7,0,0,0,0,True
+# batch,marca,geo=GB,time=today 5-y,valores relativos al máximo del lote
+week,monad crypto,monad blockchain,isPartial
+12 – 18 Dec 2021,0,0,False
+19 – 25 Dec 2021,0,0,False
+26 Dec 2021 – 1 Jan 2022,0,0,False
+2 – 8 Jan 2022,0,0,False
+9 – 15 Jan 2022,0,0,False
+16 – 22 Jan 2022,0,0,False
+23 – 29 Jan 2022,0,0,False
+30 Jan – 5 Feb 2022,0,0,False
+6 – 12 Feb 2022,0,0,False
+13 – 19 Feb 2022,0,0,False
+20 – 26 Feb 2022,0,0,False
+27 Feb – 5 Mar 2022,0,0,False
+6 – 12 Mar 2022,0,0,False
+13 – 19 Mar 2022,0,0,False
+20 – 26 Mar 2022,0,0,False
+27 Mar – 2 Apr 2022,0,0,False
+3 – 9 Apr 2022,0,0,False
+10 – 16 Apr 2022,0,0,False
+17 – 23 Apr 2022,0,0,False
+24 – 30 Apr 2022,0,0,False
+1 – 7 May 2022,0,0,False
+8 – 14 May 2022,0,0,False
+15 – 21 May 2022,0,0,False
+22 – 28 May 2022,0,0,False
+29 May – 4 Jun 2022,21,0,False
+5 – 11 Jun 2022,0,0,False
+12 – 18 Jun 2022,0,0,False
+19 – 25 Jun 2022,0,0,False
+26 Jun – 2 Jul 2022,0,0,False
+3 – 9 Jul 2022,0,0,False
+10 – 16 Jul 2022,0,0,False
+17 – 23 Jul 2022,0,0,False
+24 – 30 Jul 2022,0,0,False
+31 Jul – 6 Aug 2022,0,0,False
+7 – 13 Aug 2022,0,0,False
+14 – 20 Aug 2022,0,0,False
+21 – 27 Aug 2022,0,0,False
+28 Aug – 3 Sept 2022,0,0,False
+4 – 10 Sept 2022,0,0,False
+11 – 17 Sept 2022,0,0,False
+18 – 24 Sept 2022,0,0,False
+25 Sept – 1 Oct 2022,0,0,False
+2 – 8 Oct 2022,0,0,False
+9 – 15 Oct 2022,0,0,False
+16 – 22 Oct 2022,0,0,False
+23 – 29 Oct 2022,0,0,False
+30 Oct – 5 Nov 2022,0,0,False
+6 – 12 Nov 2022,0,0,False
+13 – 19 Nov 2022,0,0,False
+20 – 26 Nov 2022,0,0,False
+27 Nov – 3 Dec 2022,0,0,False
+4 – 10 Dec 2022,0,0,False
+11 – 17 Dec 2022,0,0,False
+18 – 24 Dec 2022,0,0,False
+25 – 31 Dec 2022,0,0,False
+1 – 7 Jan 2023,0,0,False
+8 – 14 Jan 2023,0,0,False
+15 – 21 Jan 2023,0,0,False
+22 – 28 Jan 2023,0,0,False
+29 Jan – 4 Feb 2023,0,0,False
+5 – 11 Feb 2023,0,0,False
+12 – 18 Feb 2023,0,0,False
+19 – 25 Feb 2023,0,0,False
+26 Feb – 4 Mar 2023,0,0,False
+5 – 11 Mar 2023,0,0,False
+12 – 18 Mar 2023,0,0,False
+19 – 25 Mar 2023,0,0,False
+26 Mar – 1 Apr 2023,0,0,False
+2 – 8 Apr 2023,0,0,False
+9 – 15 Apr 2023,0,0,False
+16 – 22 Apr 2023,0,0,False
+23 – 29 Apr 2023,0,0,False
+30 Apr – 6 May 2023,0,0,False
+7 – 13 May 2023,0,0,False
+14 – 20 May 2023,0,0,False
+21 – 27 May 2023,0,0,False
+28 May – 3 Jun 2023,0,0,False
+4 – 10 Jun 2023,0,0,False
+11 – 17 Jun 2023,0,0,False
+18 – 24 Jun 2023,0,0,False
+25 Jun – 1 Jul 2023,0,0,False
+2 – 8 Jul 2023,0,0,False
+9 – 15 Jul 2023,0,0,False
+16 – 22 Jul 2023,0,0,False
+23 – 29 Jul 2023,0,0,False
+30 Jul – 5 Aug 2023,0,0,False
+6 – 12 Aug 2023,0,0,False
+13 – 19 Aug 2023,0,0,False
+20 – 26 Aug 2023,0,0,False
+27 Aug – 2 Sept 2023,0,0,False
+3 – 9 Sept 2023,0,0,False
+10 – 16 Sept 2023,0,0,False
+17 – 23 Sept 2023,0,0,False
+24 – 30 Sept 2023,0,0,False
+1 – 7 Oct 2023,0,0,False
+8 – 14 Oct 2023,0,0,False
+15 – 21 Oct 2023,0,0,False
+22 – 28 Oct 2023,0,0,False
+29 Oct – 4 Nov 2023,0,0,False
+5 – 11 Nov 2023,0,0,False
+12 – 18 Nov 2023,0,0,False
+19 – 25 Nov 2023,0,0,False
+26 Nov – 2 Dec 2023,0,0,False
+3 – 9 Dec 2023,0,0,False
+10 – 16 Dec 2023,0,0,False
+17 – 23 Dec 2023,0,0,False
+24 – 30 Dec 2023,0,0,False
+31 Dec 2023 – 6 Jan 2024,0,0,False
+7 – 13 Jan 2024,0,0,False
+14 – 20 Jan 2024,0,0,False
+21 – 27 Jan 2024,0,0,False
+28 Jan – 3 Feb 2024,0,0,False
+4 – 10 Feb 2024,0,0,False
+11 – 17 Feb 2024,0,0,False
+18 – 24 Feb 2024,0,0,False
+25 Feb – 2 Mar 2024,0,0,False
+3 – 9 Mar 2024,0,0,False
+10 – 16 Mar 2024,26,0,False
+17 – 23 Mar 2024,0,0,False
+24 – 30 Mar 2024,0,0,False
+31 Mar – 6 Apr 2024,0,0,False
+7 – 13 Apr 2024,0,0,False
+14 – 20 Apr 2024,0,0,False
+21 – 27 Apr 2024,0,0,False
+28 Apr – 4 May 2024,0,0,False
+5 – 11 May 2024,0,0,False
+12 – 18 May 2024,0,0,False
+19 – 25 May 2024,0,0,False
+26 May – 1 Jun 2024,0,0,False
+2 – 8 Jun 2024,0,0,False
+9 – 15 Jun 2024,0,0,False
+16 – 22 Jun 2024,0,0,False
+23 – 29 Jun 2024,0,0,False
+30 Jun – 6 Jul 2024,0,0,False
+7 – 13 Jul 2024,0,0,False
+14 – 20 Jul 2024,0,0,False
+21 – 27 Jul 2024,0,0,False
+28 Jul – 3 Aug 2024,0,0,False
+4 – 10 Aug 2024,0,0,False
+11 – 17 Aug 2024,0,0,False
+18 – 24 Aug 2024,0,0,False
+25 – 31 Aug 2024,0,0,False
+1 – 7 Sept 2024,0,0,False
+8 – 14 Sept 2024,0,0,False
+15 – 21 Sept 2024,0,0,False
+22 – 28 Sept 2024,0,0,False
+29 Sept – 5 Oct 2024,0,0,False
+6 – 12 Oct 2024,0,0,False
+13 – 19 Oct 2024,0,0,False
+20 – 26 Oct 2024,0,0,False
+27 Oct – 2 Nov 2024,0,0,False
+3 – 9 Nov 2024,0,0,False
+10 – 16 Nov 2024,0,0,False
+17 – 23 Nov 2024,0,0,False
+24 – 30 Nov 2024,0,0,False
+1 – 7 Dec 2024,0,0,False
+8 – 14 Dec 2024,0,0,False
+15 – 21 Dec 2024,0,0,False
+22 – 28 Dec 2024,0,0,False
+29 Dec 2024 – 4 Jan 2025,0,0,False
+5 – 11 Jan 2025,0,0,False
+12 – 18 Jan 2025,0,0,False
+19 – 25 Jan 2025,0,0,False
+26 Jan – 1 Feb 2025,0,0,False
+2 – 8 Feb 2025,0,0,False
+9 – 15 Feb 2025,0,0,False
+16 – 22 Feb 2025,0,0,False
+23 Feb – 1 Mar 2025,0,0,False
+2 – 8 Mar 2025,0,0,False
+9 – 15 Mar 2025,0,0,False
+16 – 22 Mar 2025,0,0,False
+23 – 29 Mar 2025,0,0,False
+30 Mar – 5 Apr 2025,0,0,False
+6 – 12 Apr 2025,0,0,False
+13 – 19 Apr 2025,0,0,False
+20 – 26 Apr 2025,0,0,False
+27 Apr – 3 May 2025,0,0,False
+4 – 10 May 2025,0,0,False
+11 – 17 May 2025,0,0,False
+18 – 24 May 2025,0,0,False
+25 – 31 May 2025,0,0,False
+1 – 7 Jun 2025,0,0,False
+8 – 14 Jun 2025,0,0,False
+15 – 21 Jun 2025,0,0,False
+22 – 28 Jun 2025,0,0,False
+29 Jun – 5 Jul 2025,0,0,False
+6 – 12 Jul 2025,0,0,False
+13 – 19 Jul 2025,0,0,False
+20 – 26 Jul 2025,0,0,False
+27 Jul – 2 Aug 2025,0,0,False
+3 – 9 Aug 2025,0,0,False
+10 – 16 Aug 2025,0,0,False
+17 – 23 Aug 2025,0,0,False
+24 – 30 Aug 2025,0,0,False
+31 Aug – 6 Sept 2025,0,0,False
+7 – 13 Sept 2025,0,0,False
+14 – 20 Sept 2025,0,0,False
+21 – 27 Sept 2025,0,0,False
+28 Sept – 4 Oct 2025,0,0,False
+5 – 11 Oct 2025,0,0,False
+12 – 18 Oct 2025,0,0,False
+19 – 25 Oct 2025,0,0,False
+26 Oct – 1 Nov 2025,0,21,False
+2 – 8 Nov 2025,0,0,False
+9 – 15 Nov 2025,0,0,False
+16 – 22 Nov 2025,59,0,False
+23 – 29 Nov 2025,100,0,False
+30 Nov – 6 Dec 2025,38,0,False
+7 – 13 Dec 2025,0,0,False
+14 – 20 Dec 2025,0,0,False
+21 – 27 Dec 2025,0,0,False
+28 Dec 2025 – 3 Jan 2026,0,0,False
+4 – 10 Jan 2026,0,0,False
+11 – 17 Jan 2026,0,0,False
+18 – 24 Jan 2026,0,0,False
+25 – 31 Jan 2026,0,0,False
+1 – 7 Feb 2026,0,0,False
+8 – 14 Feb 2026,0,0,False
+15 – 21 Feb 2026,0,0,False
+22 – 28 Feb 2026,0,0,False
+1 – 7 Mar 2026,0,0,False
+8 – 14 Mar 2026,0,0,False
+15 – 21 Mar 2026,0,0,False
+22 – 28 Mar 2026,0,0,False
+29 Mar – 4 Apr 2026,0,0,False
+5 – 11 Apr 2026,0,0,False
+12 – 18 Apr 2026,0,0,False
+19 – 25 Apr 2026,0,0,False
+26 Apr – 2 May 2026,0,0,False
+3 – 9 May 2026,0,0,False
+10 – 16 May 2026,0,0,False
+17 – 23 May 2026,0,0,False
+24 – 30 May 2026,0,0,False
+31 May – 6 Jun 2026,0,0,False
+7 – 13 Jun 2026,0,0,False
+14 – 20 Jun 2026,0,0,False
+21 – 27 Jun 2026,0,0,False
+28 Jun – 4 Jul 2026,0,0,False
+5 – 11 Jul 2026,0,0,False
+12 – 18 Jul 2026,0,0,False
+19 – 25 Jul 2026,0,0,False
+26 Jul – 1 Aug 2026,0,0,False
+2 – 8 Aug 2026,0,0,False
+9 – 15 Aug 2026,0,0,False
+16 – 22 Aug 2026,0,0,False
+23 – 29 Aug 2026,0,0,False
+30 Aug – 5 Sept 2026,0,0,False
+6 – 12 Sept 2026,0,0,False
+13 – 19 Sept 2026,0,0,False
+20 – 26 Sept 2026,0,0,False
+27 Sept – 3 Oct 2026,0,0,False
+4 – 10 Oct 2026,0,0,False
+11 – 17 Oct 2026,0,0,False
+18 – 24 Oct 2026,0,0,False
+25 – 31 Oct 2026,0,0,False
+1 – 7 Nov 2026,0,0,False
+8 – 14 Nov 2026,0,0,False
+15 – 21 Nov 2026,0,0,False
+22 – 28 Nov 2026,0,0,False
+29 Nov – 5 Dec 2026,3,0,False
+6 – 12 Dec 2026,2,0,True
+# batch,casual,geo=GB,time=today 5-y,valores relativos al máximo del lote
+week,smart glasses,everyday smart glasses,prescription smart glasses,classic smart glasses,discreet smart glasses,isPartial
+12 – 18 Dec 2021,11,0,0,0,0,False
+19 – 25 Dec 2021,9,0,0,0,0,False
+26 Dec 2021 – 1 Jan 2022,7,0,0,0,0,False
+2 – 8 Jan 2022,7,0,0,0,0,False
+9 – 15 Jan 2022,9,0,0,0,0,False
+16 – 22 Jan 2022,7,0,0,0,0,False
+23 – 29 Jan 2022,8,0,0,0,0,False
+30 Jan – 5 Feb 2022,8,0,0,0,0,False
+6 – 12 Feb 2022,10,0,0,0,0,False
+13 – 19 Feb 2022,7,0,0,0,0,False
+20 – 26 Feb 2022,6,0,0,0,0,False
+27 Feb – 5 Mar 2022,7,0,0,0,0,False
+6 – 12 Mar 2022,8,0,0,0,0,False
+13 – 19 Mar 2022,6,0,0,0,0,False
+20 – 26 Mar 2022,9,0,0,0,0,False
+27 Mar – 2 Apr 2022,7,0,0,0,0,False
+3 – 9 Apr 2022,8,0,0,0,0,False
+10 – 16 Apr 2022,7,0,0,0,0,False
+17 – 23 Apr 2022,8,0,0,0,0,False
+24 – 30 Apr 2022,9,0,0,0,0,False
+1 – 7 May 2022,9,0,0,0,0,False
+8 – 14 May 2022,11,0,0,0,0,False
+15 – 21 May 2022,8,0,0,0,0,False
+22 – 28 May 2022,9,0,0,0,0,False
+29 May – 4 Jun 2022,7,0,0,0,0,False
+5 – 11 Jun 2022,10,0,0,0,0,False
+12 – 18 Jun 2022,11,0,0,0,0,False
+19 – 25 Jun 2022,10,0,0,0,0,False
+26 Jun – 2 Jul 2022,8,0,0,0,0,False
+3 – 9 Jul 2022,5,0,0,0,0,False
+10 – 16 Jul 2022,7,0,0,0,0,False
+17 – 23 Jul 2022,9,0,0,0,0,False
+24 – 30 Jul 2022,5,0,0,0,0,False
+31 Jul – 6 Aug 2022,6,0,0,0,0,False
+7 – 13 Aug 2022,6,0,0,0,0,False
+14 – 20 Aug 2022,9,0,0,0,0,False
+21 – 27 Aug 2022,8,0,0,0,0,False
+28 Aug – 3 Sept 2022,7,0,0,0,0,False
+4 – 10 Sept 2022,7,0,0,0,0,False
+11 – 17 Sept 2022,8,0,0,0,0,False
+18 – 24 Sept 2022,7,0,0,0,0,False
+25 Sept – 1 Oct 2022,6,0,0,0,0,False
+2 – 8 Oct 2022,6,0,0,0,0,False
+9 – 15 Oct 2022,8,0,0,0,0,False
+16 – 22 Oct 2022,6,0,0,0,0,False
+23 – 29 Oct 2022,6,0,0,0,0,False
+30 Oct – 5 Nov 2022,7,0,0,0,0,False
+6 – 12 Nov 2022,6,0,0,0,0,False
+13 – 19 Nov 2022,9,0,0,0,0,False
+20 – 26 Nov 2022,9,0,0,0,0,False
+27 Nov – 3 Dec 2022,10,0,0,0,0,False
+4 – 10 Dec 2022,10,0,0,0,0,False
+11 – 17 Dec 2022,11,0,0,0,0,False
+18 – 24 Dec 2022,7,0,0,0,0,False
+25 – 31 Dec 2022,5,0,0,0,0,False
+1 – 7 Jan 2023,9,0,0,0,0,False
+8 – 14 Jan 2023,10,0,0,0,0,False
+15 – 21 Jan 2023,7,0,0,0,0,False
+22 – 28 Jan 2023,7,0,0,0,0,False
+29 Jan – 4 Feb 2023,7,0,0,0,0,False
+5 – 11 Feb 2023,7,0,0,0,0,False
+12 – 18 Feb 2023,6,0,0,0,0,False
+19 – 25 Feb 2023,8,0,0,0,0,False
+26 Feb – 4 Mar 2023,6,0,0,0,0,False
+5 – 11 Mar 2023,7,0,0,0,0,False
+12 – 18 Mar 2023,6,0,0,0,0,False
+19 – 25 Mar 2023,6,0,0,0,0,False
+26 Mar – 1 Apr 2023,5,0,0,0,0,False
+2 – 8 Apr 2023,8,0,0,0,0,False
+9 – 15 Apr 2023,6,0,0,0,0,False
+16 – 22 Apr 2023,6,0,0,0,0,False
+23 – 29 Apr 2023,6,0,0,0,0,False
+30 Apr – 6 May 2023,7,0,0,0,0,False
+7 – 13 May 2023,9,0,0,0,0,False
+14 – 20 May 2023,6,0,0,0,0,False
+21 – 27 May 2023,8,0,0,0,0,False
+28 May – 3 Jun 2023,4,0,0,0,0,False
+4 – 10 Jun 2023,9,0,0,0,0,False
+11 – 17 Jun 2023,8,0,0,0,0,False
+18 – 24 Jun 2023,6,0,0,0,0,False
+25 Jun – 1 Jul 2023,6,0,0,0,0,False
+2 – 8 Jul 2023,7,0,0,0,0,False
+9 – 15 Jul 2023,7,0,0,0,0,False
+16 – 22 Jul 2023,7,0,0,0,0,False
+23 – 29 Jul 2023,6,0,0,0,0,False
+30 Jul – 5 Aug 2023,6,0,0,0,0,False
+6 – 12 Aug 2023,7,0,0,0,0,False
+13 – 19 Aug 2023,6,0,0,0,0,False
+20 – 26 Aug 2023,5,0,0,0,0,False
+27 Aug – 2 Sept 2023,4,0,0,0,0,False
+3 – 9 Sept 2023,5,0,0,0,0,False
+10 – 16 Sept 2023,4,0,0,0,0,False
+17 – 23 Sept 2023,6,0,0,0,0,False
+24 – 30 Sept 2023,28,0,0,0,0,False
+1 – 7 Oct 2023,24,0,0,0,0,False
+8 – 14 Oct 2023,11,0,0,0,0,False
+15 – 21 Oct 2023,15,0,0,0,0,False
+22 – 28 Oct 2023,15,0,0,0,0,False
+29 Oct – 4 Nov 2023,14,0,0,0,0,False
+5 – 11 Nov 2023,15,0,0,0,0,False
+12 – 18 Nov 2023,19,0,0,0,0,False
+19 – 25 Nov 2023,22,0,0,0,0,False
+26 Nov – 2 Dec 2023,20,0,0,0,0,False
+3 – 9 Dec 2023,23,0,0,0,0,False
+10 – 16 Dec 2023,22,0,0,0,0,False
+17 – 23 Dec 2023,21,0,0,0,0,False
+24 – 30 Dec 2023,20,0,0,0,0,False
+31 Dec 2023 – 6 Jan 2024,13,0,0,0,0,False
+7 – 13 Jan 2024,13,0,0,0,0,False
+14 – 20 Jan 2024,14,0,0,0,0,False
+21 – 27 Jan 2024,11,0,0,0,0,False
+28 Jan – 3 Feb 2024,10,0,0,0,0,False
+4 – 10 Feb 2024,12,0,0,0,0,False
+11 – 17 Feb 2024,13,0,0,0,0,False
+18 – 24 Feb 2024,11,0,0,0,0,False
+25 Feb – 2 Mar 2024,10,0,0,0,0,False
+3 – 9 Mar 2024,10,0,0,0,0,False
+10 – 16 Mar 2024,10,0,0,0,0,False
+17 – 23 Mar 2024,9,0,0,0,0,False
+24 – 30 Mar 2024,11,0,0,0,0,False
+31 Mar – 6 Apr 2024,12,0,0,0,0,False
+7 – 13 Apr 2024,14,0,0,0,0,False
+14 – 20 Apr 2024,11,0,0,0,0,False
+21 – 27 Apr 2024,12,0,0,0,0,False
+28 Apr – 4 May 2024,10,0,0,0,0,False
+5 – 11 May 2024,10,0,0,0,0,False
+12 – 18 May 2024,10,0,0,0,0,False
+19 – 25 May 2024,12,0,0,0,0,False
+26 May – 1 Jun 2024,16,0,0,0,0,False
+2 – 8 Jun 2024,15,0,0,0,0,False
+9 – 15 Jun 2024,17,0,0,0,0,False
+16 – 22 Jun 2024,14,0,0,0,0,False
+23 – 29 Jun 2024,15,0,0,0,0,False
+30 Jun – 6 Jul 2024,15,0,0,0,0,False
+7 – 13 Jul 2024,18,0,0,0,0,False
+14 – 20 Jul 2024,17,0,0,0,0,False
+21 – 27 Jul 2024,16,0,0,0,0,False
+28 Jul – 3 Aug 2024,13,0,0,0,0,False
+4 – 10 Aug 2024,11,0,0,0,0,False
+11 – 17 Aug 2024,13,0,0,0,0,False
+18 – 24 Aug 2024,12,0,0,0,0,False
+25 – 31 Aug 2024,12,0,0,0,0,False
+1 – 7 Sept 2024,14,0,0,0,0,False
+8 – 14 Sept 2024,12,0,0,2,0,False
+15 – 21 Sept 2024,13,0,0,0,0,False
+22 – 28 Sept 2024,14,0,0,0,0,False
+29 Sept – 5 Oct 2024,17,0,0,0,0,False
+6 – 12 Oct 2024,17,0,0,0,0,False
+13 – 19 Oct 2024,18,0,0,0,0,False
+20 – 26 Oct 2024,15,0,0,0,0,False
+27 Oct – 2 Nov 2024,16,0,0,0,0,False
+3 – 9 Nov 2024,20,0,0,0,0,False
+10 – 16 Nov 2024,17,0,0,0,0,False
+17 – 23 Nov 2024,18,0,0,0,0,False
+24 – 30 Nov 2024,22,0,0,0,0,False
+1 – 7 Dec 2024,22,0,0,0,0,False
+8 – 14 Dec 2024,18,0,0,0,0,False
+15 – 21 Dec 2024,16,0,0,0,0,False
+22 – 28 Dec 2024,17,0,0,0,0,False
+29 Dec 2024 – 4 Jan 2025,15,0,0,0,0,False
+5 – 11 Jan 2025,37,0,0,0,0,False
+12 – 18 Jan 2025,19,0,0,0,0,False
+19 – 25 Jan 2025,16,0,0,0,0,False
+26 Jan – 1 Feb 2025,18,0,0,0,0,False
+2 – 8 Feb 2025,12,0,0,0,0,False
+9 – 15 Feb 2025,14,0,0,0,0,False
+16 – 22 Feb 2025,12,0,0,0,0,False
+23 Feb – 1 Mar 2025,13,0,0,0,0,False
+2 – 8 Mar 2025,14,0,0,0,0,False
+9 – 15 Mar 2025,14,0,0,0,0,False
+16 – 22 Mar 2025,12,0,0,0,2,False
+23 – 29 Mar 2025,13,0,0,0,0,False
+30 Mar – 5 Apr 2025,15,0,0,0,0,False
+6 – 12 Apr 2025,14,0,0,0,0,False
+13 – 19 Apr 2025,14,0,0,0,0,False
+20 – 26 Apr 2025,14,0,0,0,0,False
+27 Apr – 3 May 2025,14,0,0,0,0,False
+4 – 10 May 2025,20,0,0,0,0,False
+11 – 17 May 2025,16,0,0,0,0,False
+18 – 24 May 2025,18,0,0,0,0,False
+25 – 31 May 2025,16,0,0,0,0,False
+1 – 7 Jun 2025,21,0,0,0,0,False
+8 – 14 Jun 2025,25,0,0,0,0,False
+15 – 21 Jun 2025,21,0,0,0,0,False
+22 – 28 Jun 2025,20,0,0,0,0,False
+29 Jun – 5 Jul 2025,20,0,0,0,0,False
+6 – 12 Jul 2025,25,0,0,0,0,False
+13 – 19 Jul 2025,23,0,0,0,0,False
+20 – 26 Jul 2025,17,0,0,0,0,False
+27 Jul – 2 Aug 2025,19,0,0,0,0,False
+3 – 9 Aug 2025,22,0,0,0,0,False
+10 – 16 Aug 2025,19,0,0,0,0,False
+17 – 23 Aug 2025,19,0,0,0,0,False
+24 – 30 Aug 2025,20,0,0,0,0,False
+31 Aug – 6 Sept 2025,17,0,0,0,0,False
+7 – 13 Sept 2025,19,0,0,0,0,False
+14 – 20 Sept 2025,56,0,0,0,0,False
+21 – 27 Sept 2025,21,0,0,0,0,False
+28 Sept – 4 Oct 2025,16,0,0,0,0,False
+5 – 11 Oct 2025,18,0,0,0,0,False
+12 – 18 Oct 2025,17,0,0,0,0,False
+19 – 25 Oct 2025,18,0,0,0,0,False
+26 Oct – 1 Nov 2025,23,0,0,0,0,False
+2 – 8 Nov 2025,25,0,0,0,0,False
+9 – 15 Nov 2025,27,0,0,0,0,False
+16 – 22 Nov 2025,29,0,2,0,0,False
+23 – 29 Nov 2025,38,0,0,0,0,False
+30 Nov – 6 Dec 2025,38,0,0,0,0,False
+7 – 13 Dec 2025,41,0,0,0,0,False
+14 – 20 Dec 2025,38,0,0,0,0,False
+21 – 27 Dec 2025,36,0,0,0,0,False
+28 Dec 2025 – 3 Jan 2026,34,0,0,0,0,False
+4 – 10 Jan 2026,34,0,0,0,0,False
+11 – 17 Jan 2026,38,0,0,0,0,False
+18 – 24 Jan 2026,41,0,0,0,0,False
+25 – 31 Jan 2026,35,0,0,0,0,False
+1 – 7 Feb 2026,29,0,0,0,0,False
+8 – 14 Feb 2026,39,0,0,0,0,False
+15 – 21 Feb 2026,37,0,0,0,0,False
+22 – 28 Feb 2026,36,0,0,0,0,False
+1 – 7 Mar 2026,35,0,0,0,0,False
+8 – 14 Mar 2026,37,0,0,0,0,False
+15 – 21 Mar 2026,36,0,0,0,0,False
+22 – 28 Mar 2026,35,0,0,0,0,False
+29 Mar – 4 Apr 2026,39,0,0,0,0,False
+5 – 11 Apr 2026,36,0,0,0,0,False
+12 – 18 Apr 2026,32,0,0,0,0,False
+19 – 25 Apr 2026,35,0,0,0,0,False
+26 Apr – 2 May 2026,36,0,0,0,0,False
+3 – 9 May 2026,100,0,0,0,0,False
+10 – 16 May 2026,53,0,0,0,0,False
+17 – 23 May 2026,43,0,0,0,0,False
+24 – 30 May 2026,33,0,0,0,0,False
+31 May – 6 Jun 2026,38,0,0,0,0,False
+7 – 13 Jun 2026,30,0,0,0,0,False
+14 – 20 Jun 2026,32,0,0,0,0,False
+21 – 27 Jun 2026,62,0,3,0,0,False
+28 Jun – 4 Jul 2026,51,0,0,0,0,False
+5 – 11 Jul 2026,39,0,0,0,0,False
+12 – 18 Jul 2026,44,0,2,0,0,False
+19 – 25 Jul 2026,45,0,2,0,0,False
+26 Jul – 1 Aug 2026,49,0,2,0,0,False
+2 – 8 Aug 2026,67,0,2,0,0,False
+9 – 15 Aug 2026,87,0,2,0,0,False
+16 – 22 Aug 2026,69,0,0,0,0,False
+23 – 29 Aug 2026,48,0,2,0,0,False
+30 Aug – 5 Sept 2026,62,0,0,0,0,False
+6 – 12 Sept 2026,62,0,2,0,0,False
+13 – 19 Sept 2026,43,0,0,0,0,False
+20 – 26 Sept 2026,59,0,0,0,0,False
+27 Sept – 3 Oct 2026,28,0,0,0,0,False
+4 – 10 Oct 2026,33,0,0,0,0,False
+11 – 17 Oct 2026,50,0,0,0,0,False
+18 – 24 Oct 2026,28,0,0,0,0,False
+25 – 31 Oct 2026,25,0,0,0,0,False
+1 – 7 Nov 2026,28,0,0,0,0,False
+8 – 14 Nov 2026,28,0,0,0,0,False
+15 – 21 Nov 2026,31,0,0,0,0,False
+22 – 28 Nov 2026,27,0,0,0,0,False
+29 Nov – 5 Dec 2026,45,0,1,0,0,False
+6 – 12 Dec 2026,28,0,1,0,0,True
+# batch,casual,geo=GB,time=today 5-y,valores relativos al máximo del lote
+week,smart glasses lenses,ray-ban meta,ray-ban meta glasses,even realities,isPartial
+12 – 18 Dec 2021,0,0,0,0,False
+19 – 25 Dec 2021,0,0,0,0,False
+26 Dec 2021 – 1 Jan 2022,0,0,0,0,False
+2 – 8 Jan 2022,0,0,0,0,False
+9 – 15 Jan 2022,0,0,0,0,False
+16 – 22 Jan 2022,0,0,0,0,False
+23 – 29 Jan 2022,0,0,0,0,False
+30 Jan – 5 Feb 2022,0,0,0,0,False
+6 – 12 Feb 2022,0,0,0,0,False
+13 – 19 Feb 2022,0,0,0,0,False
+20 – 26 Feb 2022,0,0,0,0,False
+27 Feb – 5 Mar 2022,0,0,0,0,False
+6 – 12 Mar 2022,0,0,0,0,False
+13 – 19 Mar 2022,0,0,0,0,False
+20 – 26 Mar 2022,0,0,0,0,False
+27 Mar – 2 Apr 2022,0,0,0,0,False
+3 – 9 Apr 2022,0,0,0,0,False
+10 – 16 Apr 2022,0,0,0,0,False
+17 – 23 Apr 2022,0,0,0,0,False
+24 – 30 Apr 2022,0,0,0,0,False
+1 – 7 May 2022,0,0,0,0,False
+8 – 14 May 2022,0,2,0,0,False
+15 – 21 May 2022,0,0,0,0,False
+22 – 28 May 2022,0,0,0,0,False
+29 May – 4 Jun 2022,0,0,0,0,False
+5 – 11 Jun 2022,0,0,0,0,False
+12 – 18 Jun 2022,0,0,0,0,False
+19 – 25 Jun 2022,0,0,0,0,False
+26 Jun – 2 Jul 2022,0,0,0,0,False
+3 – 9 Jul 2022,0,0,0,0,False
+10 – 16 Jul 2022,0,0,0,0,False
+17 – 23 Jul 2022,0,0,0,0,False
+24 – 30 Jul 2022,0,0,0,0,False
+31 Jul – 6 Aug 2022,0,0,0,0,False
+7 – 13 Aug 2022,0,0,0,0,False
+14 – 20 Aug 2022,0,0,0,0,False
+21 – 27 Aug 2022,0,0,0,0,False
+28 Aug – 3 Sept 2022,0,0,0,0,False
+4 – 10 Sept 2022,0,0,0,0,False
+11 – 17 Sept 2022,0,0,0,0,False
+18 – 24 Sept 2022,0,0,0,0,False
+25 Sept – 1 Oct 2022,0,0,0,0,False
+2 – 8 Oct 2022,0,0,0,0,False
+9 – 15 Oct 2022,0,0,0,0,False
+16 – 22 Oct 2022,0,0,0,0,False
+23 – 29 Oct 2022,0,0,0,0,False
+30 Oct – 5 Nov 2022,0,0,0,0,False
+6 – 12 Nov 2022,0,0,0,0,False
+13 – 19 Nov 2022,0,0,0,0,False
+20 – 26 Nov 2022,0,0,0,0,False
+27 Nov – 3 Dec 2022,0,0,0,0,False
+4 – 10 Dec 2022,0,0,0,0,False
+11 – 17 Dec 2022,0,0,0,0,False
+18 – 24 Dec 2022,0,0,0,0,False
+25 – 31 Dec 2022,0,0,0,0,False
+1 – 7 Jan 2023,0,0,0,0,False
+8 – 14 Jan 2023,0,0,0,0,False
+15 – 21 Jan 2023,0,0,0,0,False
+22 – 28 Jan 2023,0,0,0,0,False
+29 Jan – 4 Feb 2023,0,0,0,0,False
+5 – 11 Feb 2023,0,0,0,0,False
+12 – 18 Feb 2023,0,0,0,0,False
+19 – 25 Feb 2023,0,0,0,0,False
+26 Feb – 4 Mar 2023,0,0,0,0,False
+5 – 11 Mar 2023,0,0,0,0,False
+12 – 18 Mar 2023,0,0,0,0,False
+19 – 25 Mar 2023,0,0,0,0,False
+26 Mar – 1 Apr 2023,0,0,0,0,False
+2 – 8 Apr 2023,0,0,0,0,False
+9 – 15 Apr 2023,0,0,0,0,False
+16 – 22 Apr 2023,0,0,0,0,False
+23 – 29 Apr 2023,0,0,0,0,False
+30 Apr – 6 May 2023,0,0,0,0,False
+7 – 13 May 2023,0,0,0,0,False
+14 – 20 May 2023,0,0,0,0,False
+21 – 27 May 2023,0,0,0,0,False
+28 May – 3 Jun 2023,0,0,0,0,False
+4 – 10 Jun 2023,0,0,0,0,False
+11 – 17 Jun 2023,0,0,0,0,False
+18 – 24 Jun 2023,0,0,0,0,False
+25 Jun – 1 Jul 2023,0,0,0,0,False
+2 – 8 Jul 2023,0,0,0,0,False
+9 – 15 Jul 2023,0,0,0,0,False
+16 – 22 Jul 2023,0,0,0,0,False
+23 – 29 Jul 2023,0,0,0,0,False
+30 Jul – 5 Aug 2023,0,0,0,0,False
+6 – 12 Aug 2023,0,0,0,0,False
+13 – 19 Aug 2023,0,0,0,0,False
+20 – 26 Aug 2023,0,0,0,0,False
+27 Aug – 2 Sept 2023,0,0,0,0,False
+3 – 9 Sept 2023,0,0,0,0,False
+10 – 16 Sept 2023,0,0,0,0,False
+17 – 23 Sept 2023,0,0,0,0,False
+24 – 30 Sept 2023,0,4,3,0,False
+1 – 7 Oct 2023,0,0,0,0,False
+8 – 14 Oct 2023,0,0,0,0,False
+15 – 21 Oct 2023,0,0,0,0,False
+22 – 28 Oct 2023,0,3,0,0,False
+29 Oct – 4 Nov 2023,0,0,0,0,False
+5 – 11 Nov 2023,0,0,0,0,False
+12 – 18 Nov 2023,0,0,0,0,False
+19 – 25 Nov 2023,0,3,0,0,False
+26 Nov – 2 Dec 2023,0,0,0,0,False
+3 – 9 Dec 2023,0,0,0,0,False
+10 – 16 Dec 2023,0,0,0,0,False
+17 – 23 Dec 2023,0,0,0,0,False
+24 – 30 Dec 2023,0,0,0,0,False
+31 Dec 2023 – 6 Jan 2024,0,0,0,0,False
+7 – 13 Jan 2024,0,0,0,0,False
+14 – 20 Jan 2024,0,0,0,0,False
+21 – 27 Jan 2024,0,0,0,0,False
+28 Jan – 3 Feb 2024,0,0,0,0,False
+4 – 10 Feb 2024,0,0,0,0,False
+11 – 17 Feb 2024,0,0,0,0,False
+18 – 24 Feb 2024,0,0,0,0,False
+25 Feb – 2 Mar 2024,0,0,0,0,False
+3 – 9 Mar 2024,0,0,0,0,False
+10 – 16 Mar 2024,0,0,0,0,False
+17 – 23 Mar 2024,0,0,0,0,False
+24 – 30 Mar 2024,0,0,0,0,False
+31 Mar – 6 Apr 2024,0,0,0,0,False
+7 – 13 Apr 2024,0,3,0,0,False
+14 – 20 Apr 2024,0,0,0,0,False
+21 – 27 Apr 2024,0,0,0,0,False
+28 Apr – 4 May 2024,0,0,0,0,False
+5 – 11 May 2024,0,3,0,0,False
+12 – 18 May 2024,0,0,0,0,False
+19 – 25 May 2024,0,0,0,0,False
+26 May – 1 Jun 2024,0,0,0,0,False
+2 – 8 Jun 2024,0,0,0,0,False
+9 – 15 Jun 2024,0,0,0,0,False
+16 – 22 Jun 2024,0,0,0,0,False
+23 – 29 Jun 2024,0,4,0,0,False
+30 Jun – 6 Jul 2024,0,3,0,0,False
+7 – 13 Jul 2024,0,4,0,0,False
+14 – 20 Jul 2024,0,0,0,0,False
+21 – 27 Jul 2024,0,3,0,0,False
+28 Jul – 3 Aug 2024,0,0,0,0,False
+4 – 10 Aug 2024,0,0,0,0,False
+11 – 17 Aug 2024,0,0,0,0,False
+18 – 24 Aug 2024,0,0,0,0,False
+25 – 31 Aug 2024,0,0,0,4,False
+1 – 7 Sept 2024,0,0,0,3,False
+8 – 14 Sept 2024,0,0,0,0,False
+15 – 21 Sept 2024,0,0,0,0,False
+22 – 28 Sept 2024,0,3,0,0,False
+29 Sept – 5 Oct 2024,0,5,0,0,False
+6 – 12 Oct 2024,0,5,0,0,False
+13 – 19 Oct 2024,0,3,0,0,False
+20 – 26 Oct 2024,0,3,0,0,False
+27 Oct – 2 Nov 2024,0,2,0,0,False
+3 – 9 Nov 2024,0,3,0,0,False
+10 – 16 Nov 2024,0,2,0,0,False
+17 – 23 Nov 2024,0,5,0,0,False
+24 – 30 Nov 2024,0,7,2,6,False
+1 – 7 Dec 2024,0,6,4,0,False
+8 – 14 Dec 2024,0,2,0,0,False
+15 – 21 Dec 2024,0,3,0,0,False
+22 – 28 Dec 2024,0,3,0,0,False
+29 Dec 2024 – 4 Jan 2025,0,3,0,0,False
+5 – 11 Jan 2025,0,0,0,3,False
+12 – 18 Jan 2025,0,3,2,0,False
+19 – 25 Jan 2025,0,3,0,3,False
+26 Jan – 1 Feb 2025,0,4,0,0,False
+2 – 8 Feb 2025,0,2,0,3,False
+9 – 15 Feb 2025,0,0,0,0,False
+16 – 22 Feb 2025,0,4,0,0,False
+23 Feb – 1 Mar 2025,0,0,0,4,False
+2 – 8 Mar 2025,0,4,0,2,False
+9 – 15 Mar 2025,0,5,0,0,False
+16 – 22 Mar 2025,0,3,0,0,False
+23 – 29 Mar 2025,0,6,0,0,False
+30 Mar – 5 Apr 2025,0,0,0,0,False
+6 – 12 Apr 2025,0,0,3,0,False
+13 – 19 Apr 2025,0,4,0,3,False
+20 – 26 Apr 2025,0,4,0,3,False
+27 Apr – 3 May 2025,0,5,2,0,False
+4 – 10 May 2025,0,6,4,0,False
+11 – 17 May 2025,0,5,3,0,False
+18 – 24 May 2025,0,0,0,0,False
+25 – 31 May 2025,0,4,0,0,False
+1 – 7 Jun 2025,0,5,3,5,False
+8 – 14 Jun 2025,0,9,5,2,False
+15 – 21 Jun 2025,0,7,3,0,False
+22 – 28 Jun 2025,0,9,4,3,False
+29 Jun – 5 Jul 2025,0,5,4,0,False
+6 – 12 Jul 2025,0,5,0,0,False
+13 – 19 Jul 2025,0,7,3,0,False
+20 – 26 Jul 2025,0,7,3,0,False
+27 Jul – 2 Aug 2025,0,6,4,0,False
+3 – 9 Aug 2025,0,7,4,0,False
+10 – 16 Aug 2025,0,4,3,0,False
+17 – 23 Aug 2025,0,5,0,0,False
+24 – 30 Aug 2025,0,3,0,0,False
+31 Aug – 6 Sept 2025,0,6,3,0,False
+7 – 13 Sept 2025,0,4,0,3,False
+14 – 20 Sept 2025,0,15,7,0,False
+21 – 27 Sept 2025,0,8,4,0,False
+28 Sept – 4 Oct 2025,0,7,0,0,False
+5 – 11 Oct 2025,0,9,3,0,False
+12 – 18 Oct 2025,0,5,0,0,False
+19 – 25 Oct 2025,0,5,0,0,False
+26 Oct – 1 Nov 2025,0,10,5,0,False
+2 – 8 Nov 2025,0,16,8,2,False
+9 – 15 Nov 2025,0,17,7,5,False
+16 – 22 Nov 2025,0,18,8,4,False
+23 – 29 Nov 2025,0,29,17,3,False
+30 Nov – 6 Dec 2025,0,25,14,0,False
+7 – 13 Dec 2025,0,29,18,4,False
+14 – 20 Dec 2025,0,32,17,5,False
+21 – 27 Dec 2025,0,27,17,5,False
+28 Dec 2025 – 3 Jan 2026,0,22,13,4,False
+4 – 10 Jan 2026,0,21,13,4,False
+11 – 17 Jan 2026,0,17,12,3,False
+18 – 24 Jan 2026,0,20,12,5,False
+25 – 31 Jan 2026,0,20,12,4,False
+1 – 7 Feb 2026,4,20,12,5,False
+8 – 14 Feb 2026,3,25,15,4,False
+15 – 21 Feb 2026,0,20,12,3,False
+22 – 28 Feb 2026,3,15,10,3,False
+1 – 7 Mar 2026,0,19,9,4,False
+8 – 14 Mar 2026,0,24,15,5,False
+15 – 21 Mar 2026,0,17,11,5,False
+22 – 28 Mar 2026,0,13,6,4,False
+29 Mar – 4 Apr 2026,0,20,11,5,False
+5 – 11 Apr 2026,0,16,8,4,False
+12 – 18 Apr 2026,0,25,10,4,False
+19 – 25 Apr 2026,0,17,9,5,False
+26 Apr – 2 May 2026,0,20,12,4,False
+3 – 9 May 2026,0,18,9,3,False
+10 – 16 May 2026,0,24,12,5,False
+17 – 23 May 2026,0,32,14,3,False
+24 – 30 May 2026,0,25,13,5,False
+31 May – 6 Jun 2026,0,20,9,5,False
+7 – 13 Jun 2026,0,16,8,3,False
+14 – 20 Jun 2026,0,17,10,3,False
+21 – 27 Jun 2026,0,54,29,5,False
+28 Jun – 4 Jul 2026,0,45,24,7,False
+5 – 11 Jul 2026,0,32,16,5,False
+12 – 18 Jul 2026,3,37,15,8,False
+19 – 25 Jul 2026,0,27,10,6,False
+26 Jul – 1 Aug 2026,0,37,15,6,False
+2 – 8 Aug 2026,0,52,18,9,False
+9 – 15 Aug 2026,0,100,30,12,False
+16 – 22 Aug 2026,0,76,23,12,False
+23 – 29 Aug 2026,0,40,9,6,False
+30 Aug – 5 Sept 2026,0,69,23,8,False
+6 – 12 Sept 2026,0,53,16,11,False
+13 – 19 Sept 2026,0,26,7,8,False
+20 – 26 Sept 2026,0,29,6,7,False
+27 Sept – 3 Oct 2026,0,14,4,6,False
+4 – 10 Oct 2026,0,8,4,3,False
+11 – 17 Oct 2026,0,5,0,7,False
+18 – 24 Oct 2026,0,3,0,4,False
+25 – 31 Oct 2026,0,4,3,5,False
+1 – 7 Nov 2026,0,4,0,7,False
+8 – 14 Nov 2026,0,7,4,6,False
+15 – 21 Nov 2026,0,6,3,4,False
+22 – 28 Nov 2026,0,7,3,6,False
+29 Nov – 5 Dec 2026,1,6,3,5,False
+6 – 12 Dec 2026,1,7,3,5,True
+# batch,sport,geo=GB,time=today 5-y,valores relativos al máximo del lote
+week,sports smart glasses,smart sports sunglasses,photochromic smart glasses,smart glasses lens guide,oakley meta,isPartial
+12 – 18 Dec 2021,0,0,0,0,0,False
+19 – 25 Dec 2021,0,0,0,0,0,False
+26 Dec 2021 – 1 Jan 2022,0,0,0,0,0,False
+2 – 8 Jan 2022,0,0,0,0,0,False
+9 – 15 Jan 2022,0,0,0,0,0,False
+16 – 22 Jan 2022,0,0,0,0,0,False
+23 – 29 Jan 2022,0,0,0,0,0,False
+30 Jan – 5 Feb 2022,0,0,0,0,0,False
+6 – 12 Feb 2022,0,0,0,0,0,False
+13 – 19 Feb 2022,0,0,0,0,0,False
+20 – 26 Feb 2022,0,0,0,0,0,False
+27 Feb – 5 Mar 2022,0,0,0,0,0,False
+6 – 12 Mar 2022,0,0,0,0,0,False
+13 – 19 Mar 2022,0,0,0,0,0,False
+20 – 26 Mar 2022,0,0,0,0,0,False
+27 Mar – 2 Apr 2022,0,0,0,0,0,False
+3 – 9 Apr 2022,0,0,0,0,0,False
+10 – 16 Apr 2022,0,0,0,0,0,False
+17 – 23 Apr 2022,0,0,0,0,0,False
+24 – 30 Apr 2022,0,0,0,0,0,False
+1 – 7 May 2022,0,0,0,0,0,False
+8 – 14 May 2022,0,0,0,0,0,False
+15 – 21 May 2022,0,0,0,0,0,False
+22 – 28 May 2022,0,0,0,0,0,False
+29 May – 4 Jun 2022,0,0,0,0,0,False
+5 – 11 Jun 2022,0,0,0,0,0,False
+12 – 18 Jun 2022,0,0,0,0,0,False
+19 – 25 Jun 2022,0,0,0,0,0,False
+26 Jun – 2 Jul 2022,0,0,0,0,0,False
+3 – 9 Jul 2022,0,0,0,0,0,False
+10 – 16 Jul 2022,0,0,0,0,0,False
+17 – 23 Jul 2022,0,0,0,0,0,False
+24 – 30 Jul 2022,0,0,0,0,0,False
+31 Jul – 6 Aug 2022,0,0,0,0,0,False
+7 – 13 Aug 2022,0,0,0,0,0,False
+14 – 20 Aug 2022,0,0,0,0,0,False
+21 – 27 Aug 2022,0,0,0,0,0,False
+28 Aug – 3 Sept 2022,0,0,0,0,0,False
+4 – 10 Sept 2022,0,0,0,0,0,False
+11 – 17 Sept 2022,0,0,0,0,0,False
+18 – 24 Sept 2022,0,0,0,0,0,False
+25 Sept – 1 Oct 2022,0,0,0,0,0,False
+2 – 8 Oct 2022,0,0,0,0,0,False
+9 – 15 Oct 2022,0,0,0,0,0,False
+16 – 22 Oct 2022,0,0,0,0,0,False
+23 – 29 Oct 2022,0,0,0,0,0,False
+30 Oct – 5 Nov 2022,0,0,0,0,0,False
+6 – 12 Nov 2022,0,0,0,0,0,False
+13 – 19 Nov 2022,0,0,0,0,0,False
+20 – 26 Nov 2022,0,0,0,0,0,False
+27 Nov – 3 Dec 2022,0,0,0,0,0,False
+4 – 10 Dec 2022,0,0,0,0,0,False
+11 – 17 Dec 2022,0,0,0,0,0,False
+18 – 24 Dec 2022,0,0,0,0,0,False
+25 – 31 Dec 2022,0,0,0,0,0,False
+1 – 7 Jan 2023,0,0,0,0,0,False
+8 – 14 Jan 2023,0,0,0,0,0,False
+15 – 21 Jan 2023,0,0,0,0,0,False
+22 – 28 Jan 2023,0,0,0,0,0,False
+29 Jan – 4 Feb 2023,0,0,0,0,0,False
+5 – 11 Feb 2023,0,0,0,0,0,False
+12 – 18 Feb 2023,0,0,0,0,0,False
+19 – 25 Feb 2023,0,0,0,0,0,False
+26 Feb – 4 Mar 2023,0,0,0,0,0,False
+5 – 11 Mar 2023,0,0,0,0,0,False
+12 – 18 Mar 2023,0,0,0,0,0,False
+19 – 25 Mar 2023,0,0,0,0,0,False
+26 Mar – 1 Apr 2023,0,0,0,0,0,False
+2 – 8 Apr 2023,0,0,0,0,0,False
+9 – 15 Apr 2023,0,0,0,0,0,False
+16 – 22 Apr 2023,0,0,0,0,0,False
+23 – 29 Apr 2023,0,0,0,0,0,False
+30 Apr – 6 May 2023,0,0,0,0,0,False
+7 – 13 May 2023,0,0,0,0,0,False
+14 – 20 May 2023,0,0,0,0,0,False
+21 – 27 May 2023,0,0,0,0,0,False
+28 May – 3 Jun 2023,0,0,0,0,0,False
+4 – 10 Jun 2023,0,0,0,0,0,False
+11 – 17 Jun 2023,0,0,0,0,0,False
+18 – 24 Jun 2023,0,0,0,0,0,False
+25 Jun – 1 Jul 2023,0,0,0,0,0,False
+2 – 8 Jul 2023,0,0,0,0,0,False
+9 – 15 Jul 2023,0,0,0,0,0,False
+16 – 22 Jul 2023,0,0,0,0,0,False
+23 – 29 Jul 2023,0,0,0,0,0,False
+30 Jul – 5 Aug 2023,0,0,0,0,0,False
+6 – 12 Aug 2023,0,0,0,0,0,False
+13 – 19 Aug 2023,0,0,0,0,0,False
+20 – 26 Aug 2023,0,0,0,0,0,False
+27 Aug – 2 Sept 2023,0,0,0,0,0,False
+3 – 9 Sept 2023,0,0,0,0,0,False
+10 – 16 Sept 2023,0,0,0,0,0,False
+17 – 23 Sept 2023,0,0,0,0,0,False
+24 – 30 Sept 2023,0,0,0,0,0,False
+1 – 7 Oct 2023,0,0,0,0,0,False
+8 – 14 Oct 2023,0,0,0,0,0,False
+15 – 21 Oct 2023,0,0,0,0,0,False
+22 – 28 Oct 2023,0,0,0,0,0,False
+29 Oct – 4 Nov 2023,0,0,0,0,0,False
+5 – 11 Nov 2023,0,0,0,0,0,False
+12 – 18 Nov 2023,0,0,0,0,0,False
+19 – 25 Nov 2023,0,0,0,0,0,False
+26 Nov – 2 Dec 2023,0,0,0,0,0,False
+3 – 9 Dec 2023,0,0,0,0,0,False
+10 – 16 Dec 2023,0,0,0,0,0,False
+17 – 23 Dec 2023,0,0,0,0,0,False
+24 – 30 Dec 2023,0,0,0,0,0,False
+31 Dec 2023 – 6 Jan 2024,0,0,0,0,0,False
+7 – 13 Jan 2024,0,0,0,0,0,False
+14 – 20 Jan 2024,0,0,0,0,0,False
+21 – 27 Jan 2024,0,0,0,0,0,False
+28 Jan – 3 Feb 2024,0,0,0,0,0,False
+4 – 10 Feb 2024,0,0,0,0,0,False
+11 – 17 Feb 2024,0,0,0,0,0,False
+18 – 24 Feb 2024,0,0,0,0,0,False
+25 Feb – 2 Mar 2024,0,0,0,0,0,False
+3 – 9 Mar 2024,0,0,0,0,0,False
+10 – 16 Mar 2024,0,0,0,0,0,False
+17 – 23 Mar 2024,0,0,0,0,0,False
+24 – 30 Mar 2024,0,0,0,0,0,False
+31 Mar – 6 Apr 2024,0,0,0,0,0,False
+7 – 13 Apr 2024,0,0,0,0,0,False
+14 – 20 Apr 2024,0,0,0,0,0,False
+21 – 27 Apr 2024,0,0,0,0,0,False
+28 Apr – 4 May 2024,0,0,0,0,0,False
+5 – 11 May 2024,0,0,0,0,0,False
+12 – 18 May 2024,0,0,0,0,0,False
+19 – 25 May 2024,0,0,0,0,0,False
+26 May – 1 Jun 2024,0,0,0,0,0,False
+2 – 8 Jun 2024,0,0,0,0,0,False
+9 – 15 Jun 2024,0,0,0,0,0,False
+16 – 22 Jun 2024,0,0,0,0,0,False
+23 – 29 Jun 2024,0,0,0,0,0,False
+30 Jun – 6 Jul 2024,0,0,0,0,0,False
+7 – 13 Jul 2024,0,0,0,0,0,False
+14 – 20 Jul 2024,0,0,0,0,0,False
+21 – 27 Jul 2024,0,0,0,0,0,False
+28 Jul – 3 Aug 2024,0,0,0,0,0,False
+4 – 10 Aug 2024,0,0,0,0,0,False
+11 – 17 Aug 2024,0,0,0,0,0,False
+18 – 24 Aug 2024,0,0,0,0,0,False
+25 – 31 Aug 2024,0,0,0,0,0,False
+1 – 7 Sept 2024,0,0,0,0,0,False
+8 – 14 Sept 2024,0,0,0,0,0,False
+15 – 21 Sept 2024,0,0,0,0,0,False
+22 – 28 Sept 2024,0,0,0,0,0,False
+29 Sept – 5 Oct 2024,0,0,0,0,0,False
+6 – 12 Oct 2024,0,0,0,0,0,False
+13 – 19 Oct 2024,0,0,0,0,0,False
+20 – 26 Oct 2024,0,0,0,0,0,False
+27 Oct – 2 Nov 2024,0,0,0,0,0,False
+3 – 9 Nov 2024,0,0,0,0,0,False
+10 – 16 Nov 2024,0,0,0,0,0,False
+17 – 23 Nov 2024,0,0,0,0,0,False
+24 – 30 Nov 2024,0,0,0,0,0,False
+1 – 7 Dec 2024,0,0,0,0,0,False
+8 – 14 Dec 2024,0,0,0,0,0,False
+15 – 21 Dec 2024,0,0,0,0,0,False
+22 – 28 Dec 2024,0,0,0,0,0,False
+29 Dec 2024 – 4 Jan 2025,0,0,0,0,0,False
+5 – 11 Jan 2025,0,0,0,0,0,False
+12 – 18 Jan 2025,0,0,0,0,0,False
+19 – 25 Jan 2025,0,0,0,0,0,False
+26 Jan – 1 Feb 2025,0,0,0,0,0,False
+2 – 8 Feb 2025,0,0,0,0,0,False
+9 – 15 Feb 2025,0,0,0,0,0,False
+16 – 22 Feb 2025,0,0,0,0,0,False
+23 Feb – 1 Mar 2025,0,0,0,0,0,False
+2 – 8 Mar 2025,0,0,0,0,0,False
+9 – 15 Mar 2025,0,0,0,0,0,False
+16 – 22 Mar 2025,0,0,0,0,0,False
+23 – 29 Mar 2025,0,0,0,0,0,False
+30 Mar – 5 Apr 2025,0,0,0,0,0,False
+6 – 12 Apr 2025,0,0,0,0,0,False
+13 – 19 Apr 2025,0,0,0,0,0,False
+20 – 26 Apr 2025,0,0,0,0,0,False
+27 Apr – 3 May 2025,0,0,0,0,0,False
+4 – 10 May 2025,0,0,0,0,0,False
+11 – 17 May 2025,0,0,0,0,0,False
+18 – 24 May 2025,0,0,0,0,0,False
+25 – 31 May 2025,0,0,0,0,0,False
+1 – 7 Jun 2025,0,0,0,0,0,False
+8 – 14 Jun 2025,0,0,0,0,0,False
+15 – 21 Jun 2025,0,0,0,0,75,False
+22 – 28 Jun 2025,0,0,0,0,66,False
+29 Jun – 5 Jul 2025,0,0,0,0,27,False
+6 – 12 Jul 2025,0,0,0,0,42,False
+13 – 19 Jul 2025,0,0,0,0,27,False
+20 – 26 Jul 2025,0,0,0,0,40,False
+27 Jul – 2 Aug 2025,0,0,0,0,28,False
+3 – 9 Aug 2025,0,0,0,0,28,False
+10 – 16 Aug 2025,0,0,0,0,33,False
+17 – 23 Aug 2025,0,0,0,0,31,False
+24 – 30 Aug 2025,0,0,0,0,38,False
+31 Aug – 6 Sept 2025,0,0,0,0,27,False
+7 – 13 Sept 2025,0,0,0,0,33,False
+14 – 20 Sept 2025,0,0,0,0,98,False
+21 – 27 Sept 2025,0,0,0,0,72,False
+28 Sept – 4 Oct 2025,0,0,0,0,52,False
+5 – 11 Oct 2025,0,0,0,0,48,False
+12 – 18 Oct 2025,0,0,0,0,56,False
+19 – 25 Oct 2025,0,0,0,0,77,False
+26 Oct – 1 Nov 2025,0,0,0,0,62,False
+2 – 8 Nov 2025,0,0,0,0,85,False
+9 – 15 Nov 2025,0,0,0,0,73,False
+16 – 22 Nov 2025,0,0,0,0,73,False
+23 – 29 Nov 2025,0,0,0,0,100,False
+30 Nov – 6 Dec 2025,0,0,0,0,68,False
+7 – 13 Dec 2025,0,0,0,0,58,False
+14 – 20 Dec 2025,0,0,0,0,60,False
+21 – 27 Dec 2025,0,0,0,0,84,False
+28 Dec 2025 – 3 Jan 2026,0,0,0,0,69,False
+4 – 10 Jan 2026,0,0,0,0,50,False
+11 – 17 Jan 2026,0,0,0,0,51,False
+18 – 24 Jan 2026,0,0,0,0,53,False
+25 – 31 Jan 2026,0,0,0,0,56,False
+1 – 7 Feb 2026,0,0,0,0,56,False
+8 – 14 Feb 2026,0,0,0,0,65,False
+15 – 21 Feb 2026,0,0,0,0,53,False
+22 – 28 Feb 2026,0,0,0,0,56,False
+1 – 7 Mar 2026,0,0,0,0,55,False
+8 – 14 Mar 2026,0,0,0,0,55,False
+15 – 21 Mar 2026,0,0,0,0,62,False
+22 – 28 Mar 2026,0,0,0,0,57,False
+29 Mar – 4 Apr 2026,0,0,0,0,61,False
+5 – 11 Apr 2026,0,0,0,0,60,False
+12 – 18 Apr 2026,9,0,0,0,62,False
+19 – 25 Apr 2026,0,0,0,0,61,False
+26 Apr – 2 May 2026,0,0,7,0,71,False
+3 – 9 May 2026,0,0,0,0,74,False
+10 – 16 May 2026,0,0,0,0,63,False
+17 – 23 May 2026,0,0,0,0,79,False
+24 – 30 May 2026,0,0,0,0,80,False
+31 May – 6 Jun 2026,0,0,0,0,68,False
+7 – 13 Jun 2026,0,0,0,0,51,False
+14 – 20 Jun 2026,0,0,0,0,59,False
+21 – 27 Jun 2026,0,0,0,0,92,False
+28 Jun – 4 Jul 2026,0,0,0,0,82,False
+5 – 11 Jul 2026,0,0,0,0,70,False
+12 – 18 Jul 2026,0,0,0,0,72,False
+19 – 25 Jul 2026,0,0,0,0,87,False
+26 Jul – 1 Aug 2026,0,0,0,0,77,False
+2 – 8 Aug 2026,0,0,0,0,65,False
+9 – 15 Aug 2026,9,0,0,0,77,False
+16 – 22 Aug 2026,0,0,0,0,76,False
+23 – 29 Aug 2026,0,0,0,0,48,False
+30 Aug – 5 Sept 2026,0,0,0,0,56,False
+6 – 12 Sept 2026,0,0,0,0,58,False
+13 – 19 Sept 2026,0,0,0,0,35,False
+20 – 26 Sept 2026,0,0,0,0,43,False
+27 Sept – 3 Oct 2026,0,0,0,0,35,False
+4 – 10 Oct 2026,0,0,0,0,36,False
+11 – 17 Oct 2026,0,0,0,0,25,False
+18 – 24 Oct 2026,0,0,0,0,27,False
+25 – 31 Oct 2026,0,0,0,0,32,False
+1 – 7 Nov 2026,0,0,0,0,32,False
+8 – 14 Nov 2026,0,0,0,0,20,False
+15 – 21 Nov 2026,0,0,0,0,34,False
+22 – 28 Nov 2026,0,0,0,0,48,False
+29 Nov – 5 Dec 2026,1,0,0,0,39,False
+6 – 12 Dec 2026,0,0,0,0,40,True
+# batch,sport,geo=GB,time=today 5-y,valores relativos al máximo del lote
+week,oakley meta glasses,solos smart glasses,isPartial
+12 – 18 Dec 2021,0,13,False
+19 – 25 Dec 2021,0,0,False
+26 Dec 2021 – 1 Jan 2022,0,0,False
+2 – 8 Jan 2022,0,0,False
+9 – 15 Jan 2022,0,0,False
+16 – 22 Jan 2022,0,0,False
+23 – 29 Jan 2022,0,0,False
+30 Jan – 5 Feb 2022,0,0,False
+6 – 12 Feb 2022,0,0,False
+13 – 19 Feb 2022,0,0,False
+20 – 26 Feb 2022,0,0,False
+27 Feb – 5 Mar 2022,0,0,False
+6 – 12 Mar 2022,0,0,False
+13 – 19 Mar 2022,0,0,False
+20 – 26 Mar 2022,0,0,False
+27 Mar – 2 Apr 2022,0,0,False
+3 – 9 Apr 2022,0,0,False
+10 – 16 Apr 2022,0,0,False
+17 – 23 Apr 2022,0,0,False
+24 – 30 Apr 2022,0,0,False
+1 – 7 May 2022,0,0,False
+8 – 14 May 2022,0,0,False
+15 – 21 May 2022,0,0,False
+22 – 28 May 2022,0,0,False
+29 May – 4 Jun 2022,0,0,False
+5 – 11 Jun 2022,0,0,False
+12 – 18 Jun 2022,0,0,False
+19 – 25 Jun 2022,0,0,False
+26 Jun – 2 Jul 2022,0,0,False
+3 – 9 Jul 2022,0,0,False
+10 – 16 Jul 2022,0,0,False
+17 – 23 Jul 2022,0,0,False
+24 – 30 Jul 2022,0,0,False
+31 Jul – 6 Aug 2022,0,0,False
+7 – 13 Aug 2022,0,0,False
+14 – 20 Aug 2022,0,0,False
+21 – 27 Aug 2022,0,0,False
+28 Aug – 3 Sept 2022,0,0,False
+4 – 10 Sept 2022,0,0,False
+11 – 17 Sept 2022,0,0,False
+18 – 24 Sept 2022,0,0,False
+25 Sept – 1 Oct 2022,0,0,False
+2 – 8 Oct 2022,0,0,False
+9 – 15 Oct 2022,0,0,False
+16 – 22 Oct 2022,0,0,False
+23 – 29 Oct 2022,0,0,False
+30 Oct – 5 Nov 2022,0,0,False
+6 – 12 Nov 2022,0,0,False
+13 – 19 Nov 2022,0,0,False
+20 – 26 Nov 2022,0,0,False
+27 Nov – 3 Dec 2022,0,0,False
+4 – 10 Dec 2022,0,0,False
+11 – 17 Dec 2022,0,0,False
+18 – 24 Dec 2022,0,0,False
+25 – 31 Dec 2022,0,0,False
+1 – 7 Jan 2023,0,0,False
+8 – 14 Jan 2023,0,0,False
+15 – 21 Jan 2023,0,0,False
+22 – 28 Jan 2023,0,0,False
+29 Jan – 4 Feb 2023,0,0,False
+5 – 11 Feb 2023,0,0,False
+12 – 18 Feb 2023,0,0,False
+19 – 25 Feb 2023,0,0,False
+26 Feb – 4 Mar 2023,0,0,False
+5 – 11 Mar 2023,0,0,False
+12 – 18 Mar 2023,0,0,False
+19 – 25 Mar 2023,0,0,False
+26 Mar – 1 Apr 2023,0,0,False
+2 – 8 Apr 2023,0,0,False
+9 – 15 Apr 2023,0,0,False
+16 – 22 Apr 2023,0,0,False
+23 – 29 Apr 2023,0,0,False
+30 Apr – 6 May 2023,0,0,False
+7 – 13 May 2023,0,0,False
+14 – 20 May 2023,0,0,False
+21 – 27 May 2023,0,0,False
+28 May – 3 Jun 2023,0,0,False
+4 – 10 Jun 2023,0,0,False
+11 – 17 Jun 2023,0,0,False
+18 – 24 Jun 2023,0,0,False
+25 Jun – 1 Jul 2023,0,0,False
+2 – 8 Jul 2023,0,0,False
+9 – 15 Jul 2023,0,0,False
+16 – 22 Jul 2023,0,0,False
+23 – 29 Jul 2023,0,0,False
+30 Jul – 5 Aug 2023,0,0,False
+6 – 12 Aug 2023,0,0,False
+13 – 19 Aug 2023,0,0,False
+20 – 26 Aug 2023,0,0,False
+27 Aug – 2 Sept 2023,0,0,False
+3 – 9 Sept 2023,0,0,False
+10 – 16 Sept 2023,0,0,False
+17 – 23 Sept 2023,0,0,False
+24 – 30 Sept 2023,0,0,False
+1 – 7 Oct 2023,0,0,False
+8 – 14 Oct 2023,0,0,False
+15 – 21 Oct 2023,0,0,False
+22 – 28 Oct 2023,0,0,False
+29 Oct – 4 Nov 2023,0,0,False
+5 – 11 Nov 2023,0,0,False
+12 – 18 Nov 2023,0,0,False
+19 – 25 Nov 2023,0,0,False
+26 Nov – 2 Dec 2023,0,0,False
+3 – 9 Dec 2023,15,0,False
+10 – 16 Dec 2023,0,0,False
+17 – 23 Dec 2023,0,0,False
+24 – 30 Dec 2023,0,0,False
+31 Dec 2023 – 6 Jan 2024,0,0,False
+7 – 13 Jan 2024,0,0,False
+14 – 20 Jan 2024,0,0,False
+21 – 27 Jan 2024,0,0,False
+28 Jan – 3 Feb 2024,0,0,False
+4 – 10 Feb 2024,0,0,False
+11 – 17 Feb 2024,0,0,False
+18 – 24 Feb 2024,0,0,False
+25 Feb – 2 Mar 2024,0,0,False
+3 – 9 Mar 2024,0,0,False
+10 – 16 Mar 2024,0,0,False
+17 – 23 Mar 2024,0,0,False
+24 – 30 Mar 2024,0,0,False
+31 Mar – 6 Apr 2024,0,0,False
+7 – 13 Apr 2024,0,0,False
+14 – 20 Apr 2024,0,0,False
+21 – 27 Apr 2024,0,0,False
+28 Apr – 4 May 2024,0,0,False
+5 – 11 May 2024,0,0,False
+12 – 18 May 2024,0,0,False
+19 – 25 May 2024,0,0,False
+26 May – 1 Jun 2024,0,0,False
+2 – 8 Jun 2024,0,0,False
+9 – 15 Jun 2024,0,0,False
+16 – 22 Jun 2024,0,0,False
+23 – 29 Jun 2024,0,0,False
+30 Jun – 6 Jul 2024,0,0,False
+7 – 13 Jul 2024,0,0,False
+14 – 20 Jul 2024,0,0,False
+21 – 27 Jul 2024,0,0,False
+28 Jul – 3 Aug 2024,0,0,False
+4 – 10 Aug 2024,0,0,False
+11 – 17 Aug 2024,0,0,False
+18 – 24 Aug 2024,0,0,False
+25 – 31 Aug 2024,0,0,False
+1 – 7 Sept 2024,0,0,False
+8 – 14 Sept 2024,0,0,False
+15 – 21 Sept 2024,0,0,False
+22 – 28 Sept 2024,0,0,False
+29 Sept – 5 Oct 2024,0,0,False
+6 – 12 Oct 2024,0,0,False
+13 – 19 Oct 2024,0,0,False
+20 – 26 Oct 2024,0,0,False
+27 Oct – 2 Nov 2024,0,0,False
+3 – 9 Nov 2024,0,0,False
+10 – 16 Nov 2024,0,0,False
+17 – 23 Nov 2024,0,0,False
+24 – 30 Nov 2024,0,0,False
+1 – 7 Dec 2024,0,0,False
+8 – 14 Dec 2024,0,0,False
+15 – 21 Dec 2024,0,0,False
+22 – 28 Dec 2024,0,0,False
+29 Dec 2024 – 4 Jan 2025,0,0,False
+5 – 11 Jan 2025,0,0,False
+12 – 18 Jan 2025,0,0,False
+19 – 25 Jan 2025,0,0,False
+26 Jan – 1 Feb 2025,0,0,False
+2 – 8 Feb 2025,0,0,False
+9 – 15 Feb 2025,0,0,False
+16 – 22 Feb 2025,0,0,False
+23 Feb – 1 Mar 2025,0,0,False
+2 – 8 Mar 2025,0,0,False
+9 – 15 Mar 2025,0,0,False
+16 – 22 Mar 2025,0,0,False
+23 – 29 Mar 2025,0,0,False
+30 Mar – 5 Apr 2025,0,0,False
+6 – 12 Apr 2025,0,0,False
+13 – 19 Apr 2025,0,0,False
+20 – 26 Apr 2025,0,0,False
+27 Apr – 3 May 2025,0,0,False
+4 – 10 May 2025,0,0,False
+11 – 17 May 2025,0,0,False
+18 – 24 May 2025,0,0,False
+25 – 31 May 2025,0,0,False
+1 – 7 Jun 2025,0,0,False
+8 – 14 Jun 2025,0,0,False
+15 – 21 Jun 2025,55,0,False
+22 – 28 Jun 2025,39,0,False
+29 Jun – 5 Jul 2025,24,0,False
+6 – 12 Jul 2025,33,0,False
+13 – 19 Jul 2025,24,0,False
+20 – 26 Jul 2025,35,0,False
+27 Jul – 2 Aug 2025,27,0,False
+3 – 9 Aug 2025,26,0,False
+10 – 16 Aug 2025,22,0,False
+17 – 23 Aug 2025,23,0,False
+24 – 30 Aug 2025,34,0,False
+31 Aug – 6 Sept 2025,14,0,False
+7 – 13 Sept 2025,27,0,False
+14 – 20 Sept 2025,79,0,False
+21 – 27 Sept 2025,62,0,False
+28 Sept – 4 Oct 2025,51,0,False
+5 – 11 Oct 2025,50,0,False
+12 – 18 Oct 2025,48,0,False
+19 – 25 Oct 2025,74,0,False
+26 Oct – 1 Nov 2025,59,0,False
+2 – 8 Nov 2025,72,0,False
+9 – 15 Nov 2025,73,0,False
+16 – 22 Nov 2025,74,0,False
+23 – 29 Nov 2025,100,0,False
+30 Nov – 6 Dec 2025,83,0,False
+7 – 13 Dec 2025,54,0,False
+14 – 20 Dec 2025,63,0,False
+21 – 27 Dec 2025,84,0,False
+28 Dec 2025 – 3 Jan 2026,72,0,False
+4 – 10 Jan 2026,50,0,False
+11 – 17 Jan 2026,47,0,False
+18 – 24 Jan 2026,60,0,False
+25 – 31 Jan 2026,49,0,False
+1 – 7 Feb 2026,55,0,False
+8 – 14 Feb 2026,58,0,False
+15 – 21 Feb 2026,52,0,False
+22 – 28 Feb 2026,53,0,False
+1 – 7 Mar 2026,51,0,False
+8 – 14 Mar 2026,54,0,False
+15 – 21 Mar 2026,52,0,False
+22 – 28 Mar 2026,56,0,False
+29 Mar – 4 Apr 2026,49,0,False
+5 – 11 Apr 2026,54,0,False
+12 – 18 Apr 2026,67,0,False
+19 – 25 Apr 2026,55,0,False
+26 Apr – 2 May 2026,69,0,False
+3 – 9 May 2026,58,0,False
+10 – 16 May 2026,56,0,False
+17 – 23 May 2026,78,0,False
+24 – 30 May 2026,84,0,False
+31 May – 6 Jun 2026,58,0,False
+7 – 13 Jun 2026,58,0,False
+14 – 20 Jun 2026,65,0,False
+21 – 27 Jun 2026,93,0,False
+28 Jun – 4 Jul 2026,81,0,False
+5 – 11 Jul 2026,59,0,False
+12 – 18 Jul 2026,76,0,False
+19 – 25 Jul 2026,80,0,False
+26 Jul – 1 Aug 2026,69,0,False
+2 – 8 Aug 2026,61,0,False
+9 – 15 Aug 2026,65,0,False
+16 – 22 Aug 2026,56,0,False
+23 – 29 Aug 2026,43,0,False
+30 Aug – 5 Sept 2026,55,0,False
+6 – 12 Sept 2026,43,0,False
+13 – 19 Sept 2026,30,0,False
+20 – 26 Sept 2026,42,0,False
+27 Sept – 3 Oct 2026,40,0,False
+4 – 10 Oct 2026,41,0,False
+11 – 17 Oct 2026,26,0,False
+18 – 24 Oct 2026,25,0,False
+25 – 31 Oct 2026,25,0,False
+1 – 7 Nov 2026,37,0,False
+8 – 14 Nov 2026,21,0,False
+15 – 21 Nov 2026,38,0,False
+22 – 28 Nov 2026,38,0,False
+29 Nov – 5 Dec 2026,41,0,False
+6 – 12 Dec 2026,45,0,True
+# batch,camara,geo=GB,time=today 5-y,valores relativos al máximo del lote
+week,smart glasses with camera,audio smart glasses,bluetooth glasses,smart glasses voice assistant,AI smart glasses,isPartial
+12 – 18 Dec 2021,0,0,11,0,0,False
+19 – 25 Dec 2021,0,0,0,0,0,False
+26 Dec 2021 – 1 Jan 2022,0,0,0,0,0,False
+2 – 8 Jan 2022,0,0,12,0,0,False
+9 – 15 Jan 2022,0,0,0,0,0,False
+16 – 22 Jan 2022,0,0,0,0,0,False
+23 – 29 Jan 2022,0,0,0,0,0,False
+30 Jan – 5 Feb 2022,0,0,0,0,0,False
+6 – 12 Feb 2022,0,0,0,0,0,False
+13 – 19 Feb 2022,0,0,0,0,0,False
+20 – 26 Feb 2022,0,0,0,0,0,False
+27 Feb – 5 Mar 2022,0,0,0,0,0,False
+6 – 12 Mar 2022,0,0,0,0,0,False
+13 – 19 Mar 2022,0,0,0,0,0,False
+20 – 26 Mar 2022,0,0,0,0,0,False
+27 Mar – 2 Apr 2022,0,0,0,0,0,False
+3 – 9 Apr 2022,0,0,0,0,0,False
+10 – 16 Apr 2022,0,0,0,0,0,False
+17 – 23 Apr 2022,0,0,0,0,0,False
+24 – 30 Apr 2022,0,0,0,0,0,False
+1 – 7 May 2022,0,0,0,0,0,False
+8 – 14 May 2022,0,0,0,0,0,False
+15 – 21 May 2022,0,0,0,0,0,False
+22 – 28 May 2022,0,0,0,0,0,False
+29 May – 4 Jun 2022,0,0,0,0,0,False
+5 – 11 Jun 2022,0,0,0,0,0,False
+12 – 18 Jun 2022,0,0,0,0,0,False
+19 – 25 Jun 2022,0,0,0,0,0,False
+26 Jun – 2 Jul 2022,0,0,0,0,0,False
+3 – 9 Jul 2022,0,0,13,0,0,False
+10 – 16 Jul 2022,0,0,0,0,0,False
+17 – 23 Jul 2022,0,0,0,0,0,False
+24 – 30 Jul 2022,0,0,0,0,0,False
+31 Jul – 6 Aug 2022,0,0,0,0,0,False
+7 – 13 Aug 2022,0,0,0,0,0,False
+14 – 20 Aug 2022,0,0,0,0,0,False
+21 – 27 Aug 2022,0,0,0,0,0,False
+28 Aug – 3 Sept 2022,0,0,0,0,0,False
+4 – 10 Sept 2022,0,0,0,0,0,False
+11 – 17 Sept 2022,0,0,0,0,0,False
+18 – 24 Sept 2022,0,0,0,0,0,False
+25 Sept – 1 Oct 2022,0,0,0,0,0,False
+2 – 8 Oct 2022,0,0,0,0,0,False
+9 – 15 Oct 2022,0,0,0,0,0,False
+16 – 22 Oct 2022,0,0,0,0,0,False
+23 – 29 Oct 2022,0,0,0,0,0,False
+30 Oct – 5 Nov 2022,0,0,0,0,0,False
+6 – 12 Nov 2022,0,0,0,0,0,False
+13 – 19 Nov 2022,0,0,0,0,0,False
+20 – 26 Nov 2022,0,0,0,0,0,False
+27 Nov – 3 Dec 2022,0,0,0,0,0,False
+4 – 10 Dec 2022,0,0,0,0,0,False
+11 – 17 Dec 2022,0,0,0,0,0,False
+18 – 24 Dec 2022,0,0,12,0,0,False
+25 – 31 Dec 2022,0,0,0,0,0,False
+1 – 7 Jan 2023,0,0,0,0,0,False
+8 – 14 Jan 2023,0,0,0,0,0,False
+15 – 21 Jan 2023,0,0,0,0,0,False
+22 – 28 Jan 2023,0,0,0,0,0,False
+29 Jan – 4 Feb 2023,0,0,0,0,0,False
+5 – 11 Feb 2023,0,0,0,0,0,False
+12 – 18 Feb 2023,0,0,0,0,0,False
+19 – 25 Feb 2023,0,0,0,0,0,False
+26 Feb – 4 Mar 2023,0,0,0,0,0,False
+5 – 11 Mar 2023,0,0,0,0,0,False
+12 – 18 Mar 2023,0,0,0,0,0,False
+19 – 25 Mar 2023,0,0,0,0,0,False
+26 Mar – 1 Apr 2023,0,0,0,0,0,False
+2 – 8 Apr 2023,0,0,0,0,0,False
+9 – 15 Apr 2023,0,0,0,0,0,False
+16 – 22 Apr 2023,0,0,0,0,0,False
+23 – 29 Apr 2023,0,0,0,0,0,False
+30 Apr – 6 May 2023,0,0,0,0,0,False
+7 – 13 May 2023,0,0,0,0,0,False
+14 – 20 May 2023,0,0,0,0,0,False
+21 – 27 May 2023,0,0,0,0,0,False
+28 May – 3 Jun 2023,0,0,13,0,0,False
+4 – 10 Jun 2023,0,0,0,0,0,False
+11 – 17 Jun 2023,0,0,0,0,0,False
+18 – 24 Jun 2023,0,0,0,0,0,False
+25 Jun – 1 Jul 2023,0,0,0,0,0,False
+2 – 8 Jul 2023,0,0,0,0,0,False
+9 – 15 Jul 2023,0,0,0,0,0,False
+16 – 22 Jul 2023,0,0,0,0,0,False
+23 – 29 Jul 2023,0,0,0,0,0,False
+30 Jul – 5 Aug 2023,0,0,0,0,0,False
+6 – 12 Aug 2023,0,0,0,0,0,False
+13 – 19 Aug 2023,0,0,0,0,0,False
+20 – 26 Aug 2023,0,0,0,0,0,False
+27 Aug – 2 Sept 2023,0,0,0,0,0,False
+3 – 9 Sept 2023,0,0,0,0,0,False
+10 – 16 Sept 2023,0,0,0,0,0,False
+17 – 23 Sept 2023,0,0,0,0,0,False
+24 – 30 Sept 2023,0,0,0,0,0,False
+1 – 7 Oct 2023,0,0,10,0,10,False
+8 – 14 Oct 2023,0,0,0,0,0,False
+15 – 21 Oct 2023,0,0,0,0,0,False
+22 – 28 Oct 2023,0,0,0,0,0,False
+29 Oct – 4 Nov 2023,0,0,0,0,0,False
+5 – 11 Nov 2023,0,0,0,0,0,False
+12 – 18 Nov 2023,0,0,0,0,0,False
+19 – 25 Nov 2023,0,0,0,0,0,False
+26 Nov – 2 Dec 2023,0,0,0,0,0,False
+3 – 9 Dec 2023,0,0,0,0,0,False
+10 – 16 Dec 2023,0,0,12,0,0,False
+17 – 23 Dec 2023,0,0,0,0,0,False
+24 – 30 Dec 2023,0,0,0,0,0,False
+31 Dec 2023 – 6 Jan 2024,0,0,0,0,0,False
+7 – 13 Jan 2024,0,0,0,0,0,False
+14 – 20 Jan 2024,0,0,0,0,0,False
+21 – 27 Jan 2024,0,0,62,0,0,False
+28 Jan – 3 Feb 2024,0,0,0,0,0,False
+4 – 10 Feb 2024,0,0,0,0,0,False
+11 – 17 Feb 2024,0,0,0,0,0,False
+18 – 24 Feb 2024,0,0,0,0,0,False
+25 Feb – 2 Mar 2024,0,0,0,0,0,False
+3 – 9 Mar 2024,0,0,0,0,0,False
+10 – 16 Mar 2024,0,0,0,0,0,False
+17 – 23 Mar 2024,0,0,0,0,0,False
+24 – 30 Mar 2024,0,0,0,0,0,False
+31 Mar – 6 Apr 2024,0,0,0,0,0,False
+7 – 13 Apr 2024,0,0,0,0,0,False
+14 – 20 Apr 2024,0,0,0,0,0,False
+21 – 27 Apr 2024,0,0,0,0,0,False
+28 Apr – 4 May 2024,0,0,0,0,0,False
+5 – 11 May 2024,0,0,0,0,0,False
+12 – 18 May 2024,0,0,0,0,0,False
+19 – 25 May 2024,0,0,0,0,0,False
+26 May – 1 Jun 2024,0,0,12,0,0,False
+2 – 8 Jun 2024,0,0,0,0,0,False
+9 – 15 Jun 2024,0,0,21,0,0,False
+16 – 22 Jun 2024,0,0,0,0,0,False
+23 – 29 Jun 2024,0,0,0,0,0,False
+30 Jun – 6 Jul 2024,0,0,0,0,0,False
+7 – 13 Jul 2024,0,0,12,0,0,False
+14 – 20 Jul 2024,0,0,0,0,0,False
+21 – 27 Jul 2024,0,0,0,0,0,False
+28 Jul – 3 Aug 2024,0,0,0,0,0,False
+4 – 10 Aug 2024,0,0,12,0,0,False
+11 – 17 Aug 2024,0,0,0,0,0,False
+18 – 24 Aug 2024,0,0,0,0,0,False
+25 – 31 Aug 2024,0,0,0,0,0,False
+1 – 7 Sept 2024,0,0,0,0,0,False
+8 – 14 Sept 2024,0,0,0,0,0,False
+15 – 21 Sept 2024,0,0,0,0,0,False
+22 – 28 Sept 2024,0,0,0,0,0,False
+29 Sept – 5 Oct 2024,0,0,14,0,0,False
+6 – 12 Oct 2024,0,0,0,0,0,False
+13 – 19 Oct 2024,0,0,0,0,0,False
+20 – 26 Oct 2024,0,0,0,0,0,False
+27 Oct – 2 Nov 2024,0,0,0,0,0,False
+3 – 9 Nov 2024,0,0,0,0,0,False
+10 – 16 Nov 2024,0,0,0,0,0,False
+17 – 23 Nov 2024,11,0,0,0,0,False
+24 – 30 Nov 2024,0,0,0,0,0,False
+1 – 7 Dec 2024,0,0,18,0,0,False
+8 – 14 Dec 2024,0,0,0,0,0,False
+15 – 21 Dec 2024,0,0,13,0,0,False
+22 – 28 Dec 2024,0,0,0,0,0,False
+29 Dec 2024 – 4 Jan 2025,0,0,0,0,22,False
+5 – 11 Jan 2025,0,0,0,0,0,False
+12 – 18 Jan 2025,0,0,0,0,0,False
+19 – 25 Jan 2025,0,0,0,0,0,False
+26 Jan – 1 Feb 2025,0,0,0,0,0,False
+2 – 8 Feb 2025,0,0,0,0,0,False
+9 – 15 Feb 2025,0,0,0,0,0,False
+16 – 22 Feb 2025,0,0,0,0,0,False
+23 Feb – 1 Mar 2025,0,0,0,0,0,False
+2 – 8 Mar 2025,0,0,12,0,0,False
+9 – 15 Mar 2025,0,0,0,0,0,False
+16 – 22 Mar 2025,0,0,12,0,0,False
+23 – 29 Mar 2025,0,0,0,0,0,False
+30 Mar – 5 Apr 2025,0,0,0,0,0,False
+6 – 12 Apr 2025,0,0,0,0,0,False
+13 – 19 Apr 2025,0,0,0,0,0,False
+20 – 26 Apr 2025,0,0,0,0,0,False
+27 Apr – 3 May 2025,0,0,0,0,15,False
+4 – 10 May 2025,0,0,12,0,0,False
+11 – 17 May 2025,0,0,0,0,15,False
+18 – 24 May 2025,0,0,0,0,14,False
+25 – 31 May 2025,11,0,0,0,0,False
+1 – 7 Jun 2025,0,0,0,0,0,False
+8 – 14 Jun 2025,0,0,12,0,13,False
+15 – 21 Jun 2025,0,0,0,0,0,False
+22 – 28 Jun 2025,0,0,0,0,16,False
+29 Jun – 5 Jul 2025,0,0,0,0,0,False
+6 – 12 Jul 2025,0,0,0,0,0,False
+13 – 19 Jul 2025,0,0,0,0,17,False
+20 – 26 Jul 2025,0,0,0,0,0,False
+27 Jul – 2 Aug 2025,0,0,0,0,13,False
+3 – 9 Aug 2025,0,0,0,0,14,False
+10 – 16 Aug 2025,0,0,0,0,20,False
+17 – 23 Aug 2025,0,0,0,0,0,False
+24 – 30 Aug 2025,0,0,0,0,0,False
+31 Aug – 6 Sept 2025,0,0,0,0,0,False
+7 – 13 Sept 2025,0,0,0,0,12,False
+14 – 20 Sept 2025,0,0,0,0,14,False
+21 – 27 Sept 2025,0,0,0,0,0,False
+28 Sept – 4 Oct 2025,0,0,0,0,19,False
+5 – 11 Oct 2025,0,0,0,0,20,False
+12 – 18 Oct 2025,0,0,0,0,0,False
+19 – 25 Oct 2025,0,0,0,0,0,False
+26 Oct – 1 Nov 2025,0,0,16,0,14,False
+2 – 8 Nov 2025,0,0,16,0,28,False
+9 – 15 Nov 2025,0,0,0,0,28,False
+16 – 22 Nov 2025,0,0,21,0,28,False
+23 – 29 Nov 2025,0,0,13,0,41,False
+30 Nov – 6 Dec 2025,0,0,20,0,31,False
+7 – 13 Dec 2025,0,0,16,0,56,False
+14 – 20 Dec 2025,0,0,16,0,50,False
+21 – 27 Dec 2025,0,0,20,0,36,False
+28 Dec 2025 – 3 Jan 2026,14,0,16,0,48,False
+4 – 10 Jan 2026,17,0,14,0,31,False
+11 – 17 Jan 2026,18,0,0,0,30,False
+18 – 24 Jan 2026,16,0,16,0,29,False
+25 – 31 Jan 2026,18,0,18,0,30,False
+1 – 7 Feb 2026,0,0,0,0,21,False
+8 – 14 Feb 2026,0,0,19,0,39,False
+15 – 21 Feb 2026,17,0,42,0,36,False
+22 – 28 Feb 2026,12,10,30,0,40,False
+1 – 7 Mar 2026,0,0,0,0,39,False
+8 – 14 Mar 2026,0,0,17,0,36,False
+15 – 21 Mar 2026,0,0,13,0,31,False
+22 – 28 Mar 2026,0,0,13,0,32,False
+29 Mar – 4 Apr 2026,0,0,24,0,42,False
+5 – 11 Apr 2026,13,0,16,0,34,False
+12 – 18 Apr 2026,0,0,22,0,38,False
+19 – 25 Apr 2026,0,0,15,0,26,False
+26 Apr – 2 May 2026,0,0,16,0,32,False
+3 – 9 May 2026,15,0,23,0,46,False
+10 – 16 May 2026,0,0,14,0,33,False
+17 – 23 May 2026,14,0,20,0,40,False
+24 – 30 May 2026,0,0,12,0,41,False
+31 May – 6 Jun 2026,0,0,13,0,29,False
+7 – 13 Jun 2026,12,0,12,0,35,False
+14 – 20 Jun 2026,0,0,24,0,29,False
+21 – 27 Jun 2026,18,0,21,0,65,False
+28 Jun – 4 Jul 2026,13,0,23,0,60,False
+5 – 11 Jul 2026,0,0,11,0,40,False
+12 – 18 Jul 2026,0,0,15,0,39,False
+19 – 25 Jul 2026,0,0,18,0,58,False
+26 Jul – 1 Aug 2026,12,0,15,0,47,False
+2 – 8 Aug 2026,21,0,16,0,63,False
+9 – 15 Aug 2026,12,0,39,0,100,False
+16 – 22 Aug 2026,14,0,21,0,84,False
+23 – 29 Aug 2026,21,0,24,0,78,False
+30 Aug – 5 Sept 2026,30,14,42,0,95,False
+6 – 12 Sept 2026,17,12,39,0,75,False
+13 – 19 Sept 2026,18,0,14,0,36,False
+20 – 26 Sept 2026,19,17,18,0,35,False
+27 Sept – 3 Oct 2026,0,0,20,0,24,False
+4 – 10 Oct 2026,14,0,0,0,20,False
+11 – 17 Oct 2026,0,0,0,0,18,False
+18 – 24 Oct 2026,0,0,0,0,20,False
+25 – 31 Oct 2026,0,0,0,0,17,False
+1 – 7 Nov 2026,0,0,0,0,19,False
+8 – 14 Nov 2026,0,0,0,0,0,False
+15 – 21 Nov 2026,25,0,0,0,22,False
+22 – 28 Nov 2026,1,0,2,0,20,False
+29 Nov – 5 Dec 2026,15,3,11,0,24,False
+6 – 12 Dec 2026,7,2,9,0,19,True
+# batch,camara,geo=GB,time=today 5-y,valores relativos al máximo del lote
+week,AI sports glasses,cycling glasses with audio,isPartial
+12 – 18 Dec 2021,0,0,False
+19 – 25 Dec 2021,0,0,False
+26 Dec 2021 – 1 Jan 2022,0,0,False
+2 – 8 Jan 2022,0,0,False
+9 – 15 Jan 2022,0,0,False
+16 – 22 Jan 2022,0,0,False
+23 – 29 Jan 2022,0,0,False
+30 Jan – 5 Feb 2022,0,0,False
+6 – 12 Feb 2022,0,0,False
+13 – 19 Feb 2022,0,0,False
+20 – 26 Feb 2022,0,0,False
+27 Feb – 5 Mar 2022,0,0,False
+6 – 12 Mar 2022,0,0,False
+13 – 19 Mar 2022,0,0,False
+20 – 26 Mar 2022,0,0,False
+27 Mar – 2 Apr 2022,0,0,False
+3 – 9 Apr 2022,0,0,False
+10 – 16 Apr 2022,0,0,False
+17 – 23 Apr 2022,0,0,False
+24 – 30 Apr 2022,0,0,False
+1 – 7 May 2022,0,0,False
+8 – 14 May 2022,0,0,False
+15 – 21 May 2022,0,0,False
+22 – 28 May 2022,0,0,False
+29 May – 4 Jun 2022,0,0,False
+5 – 11 Jun 2022,0,0,False
+12 – 18 Jun 2022,0,0,False
+19 – 25 Jun 2022,0,0,False
+26 Jun – 2 Jul 2022,0,0,False
+3 – 9 Jul 2022,0,0,False
+10 – 16 Jul 2022,0,0,False
+17 – 23 Jul 2022,0,0,False
+24 – 30 Jul 2022,0,0,False
+31 Jul – 6 Aug 2022,0,0,False
+7 – 13 Aug 2022,0,0,False
+14 – 20 Aug 2022,0,0,False
+21 – 27 Aug 2022,0,0,False
+28 Aug – 3 Sept 2022,0,0,False
+4 – 10 Sept 2022,0,0,False
+11 – 17 Sept 2022,0,0,False
+18 – 24 Sept 2022,0,0,False
+25 Sept – 1 Oct 2022,0,0,False
+2 – 8 Oct 2022,0,0,False
+9 – 15 Oct 2022,0,0,False
+16 – 22 Oct 2022,89,0,False
+23 – 29 Oct 2022,0,0,False
+30 Oct – 5 Nov 2022,0,0,False
+6 – 12 Nov 2022,0,0,False
+13 – 19 Nov 2022,0,0,False
+20 – 26 Nov 2022,0,0,False
+27 Nov – 3 Dec 2022,0,0,False
+4 – 10 Dec 2022,0,0,False
+11 – 17 Dec 2022,0,0,False
+18 – 24 Dec 2022,0,0,False
+25 – 31 Dec 2022,0,0,False
+1 – 7 Jan 2023,0,0,False
+8 – 14 Jan 2023,0,0,False
+15 – 21 Jan 2023,0,0,False
+22 – 28 Jan 2023,0,0,False
+29 Jan – 4 Feb 2023,0,0,False
+5 – 11 Feb 2023,0,0,False
+12 – 18 Feb 2023,0,0,False
+19 – 25 Feb 2023,0,0,False
+26 Feb – 4 Mar 2023,0,0,False
+5 – 11 Mar 2023,0,0,False
+12 – 18 Mar 2023,0,0,False
+19 – 25 Mar 2023,0,0,False
+26 Mar – 1 Apr 2023,0,0,False
+2 – 8 Apr 2023,0,0,False
+9 – 15 Apr 2023,0,0,False
+16 – 22 Apr 2023,0,0,False
+23 – 29 Apr 2023,0,0,False
+30 Apr – 6 May 2023,0,0,False
+7 – 13 May 2023,0,0,False
+14 – 20 May 2023,0,0,False
+21 – 27 May 2023,0,0,False
+28 May – 3 Jun 2023,0,0,False
+4 – 10 Jun 2023,0,0,False
+11 – 17 Jun 2023,0,0,False
+18 – 24 Jun 2023,0,0,False
+25 Jun – 1 Jul 2023,0,0,False
+2 – 8 Jul 2023,0,0,False
+9 – 15 Jul 2023,0,0,False
+16 – 22 Jul 2023,0,0,False
+23 – 29 Jul 2023,0,0,False
+30 Jul – 5 Aug 2023,0,0,False
+6 – 12 Aug 2023,0,0,False
+13 – 19 Aug 2023,0,0,False
+20 – 26 Aug 2023,0,0,False
+27 Aug – 2 Sept 2023,0,0,False
+3 – 9 Sept 2023,0,0,False
+10 – 16 Sept 2023,0,0,False
+17 – 23 Sept 2023,0,0,False
+24 – 30 Sept 2023,0,0,False
+1 – 7 Oct 2023,0,0,False
+8 – 14 Oct 2023,0,0,False
+15 – 21 Oct 2023,0,0,False
+22 – 28 Oct 2023,0,0,False
+29 Oct – 4 Nov 2023,0,0,False
+5 – 11 Nov 2023,0,0,False
+12 – 18 Nov 2023,0,0,False
+19 – 25 Nov 2023,0,0,False
+26 Nov – 2 Dec 2023,0,0,False
+3 – 9 Dec 2023,0,0,False
+10 – 16 Dec 2023,0,0,False
+17 – 23 Dec 2023,0,0,False
+24 – 30 Dec 2023,0,0,False
+31 Dec 2023 – 6 Jan 2024,0,0,False
+7 – 13 Jan 2024,0,0,False
+14 – 20 Jan 2024,0,0,False
+21 – 27 Jan 2024,0,0,False
+28 Jan – 3 Feb 2024,0,0,False
+4 – 10 Feb 2024,0,0,False
+11 – 17 Feb 2024,0,0,False
+18 – 24 Feb 2024,0,0,False
+25 Feb – 2 Mar 2024,0,0,False
+3 – 9 Mar 2024,0,0,False
+10 – 16 Mar 2024,0,0,False
+17 – 23 Mar 2024,0,0,False
+24 – 30 Mar 2024,0,0,False
+31 Mar – 6 Apr 2024,0,0,False
+7 – 13 Apr 2024,0,0,False
+14 – 20 Apr 2024,0,0,False
+21 – 27 Apr 2024,0,0,False
+28 Apr – 4 May 2024,0,0,False
+5 – 11 May 2024,0,0,False
+12 – 18 May 2024,0,0,False
+19 – 25 May 2024,0,0,False
+26 May – 1 Jun 2024,0,0,False
+2 – 8 Jun 2024,0,0,False
+9 – 15 Jun 2024,0,0,False
+16 – 22 Jun 2024,0,0,False
+23 – 29 Jun 2024,0,0,False
+30 Jun – 6 Jul 2024,0,0,False
+7 – 13 Jul 2024,0,0,False
+14 – 20 Jul 2024,0,0,False
+21 – 27 Jul 2024,0,0,False
+28 Jul – 3 Aug 2024,0,0,False
+4 – 10 Aug 2024,0,0,False
+11 – 17 Aug 2024,0,0,False
+18 – 24 Aug 2024,0,0,False
+25 – 31 Aug 2024,0,0,False
+1 – 7 Sept 2024,0,0,False
+8 – 14 Sept 2024,0,0,False
+15 – 21 Sept 2024,0,0,False
+22 – 28 Sept 2024,0,0,False
+29 Sept – 5 Oct 2024,0,0,False
+6 – 12 Oct 2024,0,0,False
+13 – 19 Oct 2024,0,0,False
+20 – 26 Oct 2024,0,0,False
+27 Oct – 2 Nov 2024,0,0,False
+3 – 9 Nov 2024,0,0,False
+10 – 16 Nov 2024,0,0,False
+17 – 23 Nov 2024,0,0,False
+24 – 30 Nov 2024,0,0,False
+1 – 7 Dec 2024,0,0,False
+8 – 14 Dec 2024,0,0,False
+15 – 21 Dec 2024,0,0,False
+22 – 28 Dec 2024,0,0,False
+29 Dec 2024 – 4 Jan 2025,0,0,False
+5 – 11 Jan 2025,0,0,False
+12 – 18 Jan 2025,0,0,False
+19 – 25 Jan 2025,0,0,False
+26 Jan – 1 Feb 2025,0,0,False
+2 – 8 Feb 2025,0,0,False
+9 – 15 Feb 2025,0,0,False
+16 – 22 Feb 2025,0,0,False
+23 Feb – 1 Mar 2025,0,0,False
+2 – 8 Mar 2025,0,0,False
+9 – 15 Mar 2025,0,0,False
+16 – 22 Mar 2025,0,0,False
+23 – 29 Mar 2025,0,0,False
+30 Mar – 5 Apr 2025,0,0,False
+6 – 12 Apr 2025,0,0,False
+13 – 19 Apr 2025,0,0,False
+20 – 26 Apr 2025,0,0,False
+27 Apr – 3 May 2025,0,0,False
+4 – 10 May 2025,0,0,False
+11 – 17 May 2025,0,0,False
+18 – 24 May 2025,0,0,False
+25 – 31 May 2025,0,0,False
+1 – 7 Jun 2025,0,0,False
+8 – 14 Jun 2025,0,0,False
+15 – 21 Jun 2025,0,0,False
+22 – 28 Jun 2025,0,0,False
+29 Jun – 5 Jul 2025,0,0,False
+6 – 12 Jul 2025,0,0,False
+13 – 19 Jul 2025,0,0,False
+20 – 26 Jul 2025,0,0,False
+27 Jul – 2 Aug 2025,0,0,False
+3 – 9 Aug 2025,0,0,False
+10 – 16 Aug 2025,0,0,False
+17 – 23 Aug 2025,0,0,False
+24 – 30 Aug 2025,0,0,False
+31 Aug – 6 Sept 2025,0,0,False
+7 – 13 Sept 2025,0,0,False
+14 – 20 Sept 2025,0,0,False
+21 – 27 Sept 2025,0,0,False
+28 Sept – 4 Oct 2025,0,0,False
+5 – 11 Oct 2025,0,0,False
+12 – 18 Oct 2025,0,0,False
+19 – 25 Oct 2025,0,0,False
+26 Oct – 1 Nov 2025,0,0,False
+2 – 8 Nov 2025,0,0,False
+9 – 15 Nov 2025,0,0,False
+16 – 22 Nov 2025,0,0,False
+23 – 29 Nov 2025,95,0,False
+30 Nov – 6 Dec 2025,0,0,False
+7 – 13 Dec 2025,0,0,False
+14 – 20 Dec 2025,0,0,False
+21 – 27 Dec 2025,0,0,False
+28 Dec 2025 – 3 Jan 2026,0,0,False
+4 – 10 Jan 2026,0,0,False
+11 – 17 Jan 2026,0,0,False
+18 – 24 Jan 2026,0,0,False
+25 – 31 Jan 2026,0,0,False
+1 – 7 Feb 2026,0,0,False
+8 – 14 Feb 2026,0,0,False
+15 – 21 Feb 2026,0,0,False
+22 – 28 Feb 2026,0,0,False
+1 – 7 Mar 2026,0,0,False
+8 – 14 Mar 2026,0,0,False
+15 – 21 Mar 2026,0,0,False
+22 – 28 Mar 2026,0,0,False
+29 Mar – 4 Apr 2026,0,0,False
+5 – 11 Apr 2026,0,0,False
+12 – 18 Apr 2026,0,0,False
+19 – 25 Apr 2026,0,0,False
+26 Apr – 2 May 2026,0,0,False
+3 – 9 May 2026,0,0,False
+10 – 16 May 2026,0,0,False
+17 – 23 May 2026,0,0,False
+24 – 30 May 2026,0,0,False
+31 May – 6 Jun 2026,0,0,False
+7 – 13 Jun 2026,0,0,False
+14 – 20 Jun 2026,0,0,False
+21 – 27 Jun 2026,0,0,False
+28 Jun – 4 Jul 2026,0,0,False
+5 – 11 Jul 2026,0,0,False
+12 – 18 Jul 2026,0,0,False
+19 – 25 Jul 2026,0,0,False
+26 Jul – 1 Aug 2026,0,0,False
+2 – 8 Aug 2026,0,0,False
+9 – 15 Aug 2026,100,0,False
+16 – 22 Aug 2026,0,0,False
+23 – 29 Aug 2026,0,0,False
+30 Aug – 5 Sept 2026,0,0,False
+6 – 12 Sept 2026,0,0,False
+13 – 19 Sept 2026,0,0,False
+20 – 26 Sept 2026,0,0,False
+27 Sept – 3 Oct 2026,0,0,False
+4 – 10 Oct 2026,0,0,False
+11 – 17 Oct 2026,0,0,False
+18 – 24 Oct 2026,0,0,False
+25 – 31 Oct 2026,0,0,False
+1 – 7 Nov 2026,0,0,False
+8 – 14 Nov 2026,0,0,False
+15 – 21 Nov 2026,0,0,False
+22 – 28 Nov 2026,0,0,False
+29 Nov – 5 Dec 2026,13,0,False
+6 – 12 Dec 2026,0,0,True
+# batch,ring,geo=GB,time=today 5-y,valores relativos al máximo del lote
+week,smart ring,titanium smart ring,wellness ring,smart ring sizing kit,how smart rings work,isPartial
+12 – 18 Dec 2021,19,0,0,0,0,False
+19 – 25 Dec 2021,17,0,0,0,0,False
+26 Dec 2021 – 1 Jan 2022,23,0,0,0,0,False
+2 – 8 Jan 2022,22,0,0,0,0,False
+9 – 15 Jan 2022,20,0,0,0,0,False
+16 – 22 Jan 2022,19,0,0,0,0,False
+23 – 29 Jan 2022,16,0,0,0,0,False
+30 Jan – 5 Feb 2022,16,0,0,0,0,False
+6 – 12 Feb 2022,21,0,0,0,0,False
+13 – 19 Feb 2022,18,0,0,0,0,False
+20 – 26 Feb 2022,18,0,0,0,0,False
+27 Feb – 5 Mar 2022,19,0,0,0,0,False
+6 – 12 Mar 2022,24,0,0,0,0,False
+13 – 19 Mar 2022,16,0,0,0,0,False
+20 – 26 Mar 2022,19,0,0,0,0,False
+27 Mar – 2 Apr 2022,17,0,0,0,0,False
+3 – 9 Apr 2022,18,0,0,0,0,False
+10 – 16 Apr 2022,17,0,0,0,0,False
+17 – 23 Apr 2022,19,0,0,0,0,False
+24 – 30 Apr 2022,14,0,0,0,0,False
+1 – 7 May 2022,18,0,0,0,0,False
+8 – 14 May 2022,16,0,0,0,0,False
+15 – 21 May 2022,14,0,0,0,0,False
+22 – 28 May 2022,14,0,0,0,0,False
+29 May – 4 Jun 2022,15,0,0,0,0,False
+5 – 11 Jun 2022,13,0,0,0,0,False
+12 – 18 Jun 2022,17,0,0,0,0,False
+19 – 25 Jun 2022,15,0,0,0,0,False
+26 Jun – 2 Jul 2022,18,0,0,0,0,False
+3 – 9 Jul 2022,16,0,0,0,0,False
+10 – 16 Jul 2022,21,0,0,0,0,False
+17 – 23 Jul 2022,16,0,0,0,0,False
+24 – 30 Jul 2022,15,0,0,0,0,False
+31 Jul – 6 Aug 2022,15,0,0,0,0,False
+7 – 13 Aug 2022,18,0,0,0,0,False
+14 – 20 Aug 2022,15,0,0,0,0,False
+21 – 27 Aug 2022,21,0,0,0,0,False
+28 Aug – 3 Sept 2022,16,0,0,0,0,False
+4 – 10 Sept 2022,13,0,0,0,0,False
+11 – 17 Sept 2022,13,0,0,0,0,False
+18 – 24 Sept 2022,18,0,0,0,0,False
+25 Sept – 1 Oct 2022,22,0,0,0,0,False
+2 – 8 Oct 2022,20,0,0,0,0,False
+9 – 15 Oct 2022,18,0,0,0,0,False
+16 – 22 Oct 2022,16,0,0,0,0,False
+23 – 29 Oct 2022,19,0,0,0,0,False
+30 Oct – 5 Nov 2022,19,0,0,0,0,False
+6 – 12 Nov 2022,20,0,0,0,0,False
+13 – 19 Nov 2022,26,0,0,0,0,False
+20 – 26 Nov 2022,32,0,0,0,0,False
+27 Nov – 3 Dec 2022,25,0,0,0,0,False
+4 – 10 Dec 2022,20,0,0,0,0,False
+11 – 17 Dec 2022,22,0,0,0,0,False
+18 – 24 Dec 2022,18,0,0,0,0,False
+25 – 31 Dec 2022,24,0,0,0,0,False
+1 – 7 Jan 2023,26,0,0,0,0,False
+8 – 14 Jan 2023,18,0,0,0,0,False
+15 – 21 Jan 2023,19,0,0,0,0,False
+22 – 28 Jan 2023,20,0,0,0,0,False
+29 Jan – 4 Feb 2023,24,0,0,0,0,False
+5 – 11 Feb 2023,20,0,0,0,0,False
+12 – 18 Feb 2023,17,0,0,0,0,False
+19 – 25 Feb 2023,16,0,0,0,0,False
+26 Feb – 4 Mar 2023,16,0,0,0,0,False
+5 – 11 Mar 2023,16,0,0,0,0,False
+12 – 18 Mar 2023,18,0,0,0,0,False
+19 – 25 Mar 2023,18,0,0,0,0,False
+26 Mar – 1 Apr 2023,15,0,0,0,0,False
+2 – 8 Apr 2023,17,0,0,0,0,False
+9 – 15 Apr 2023,16,0,0,0,0,False
+16 – 22 Apr 2023,19,0,0,0,0,False
+23 – 29 Apr 2023,22,0,0,0,0,False
+30 Apr – 6 May 2023,16,0,0,0,0,False
+7 – 13 May 2023,17,0,0,0,0,False
+14 – 20 May 2023,17,0,0,0,0,False
+21 – 27 May 2023,16,0,0,0,0,False
+28 May – 3 Jun 2023,12,0,0,0,0,False
+4 – 10 Jun 2023,14,0,0,0,0,False
+11 – 17 Jun 2023,14,0,0,0,0,False
+18 – 24 Jun 2023,11,0,0,0,0,False
+25 Jun – 1 Jul 2023,15,0,0,0,0,False
+2 – 8 Jul 2023,13,0,0,0,0,False
+9 – 15 Jul 2023,18,0,0,0,0,False
+16 – 22 Jul 2023,19,0,0,0,0,False
+23 – 29 Jul 2023,17,0,0,0,0,False
+30 Jul – 5 Aug 2023,19,0,0,0,0,False
+6 – 12 Aug 2023,16,0,0,0,0,False
+13 – 19 Aug 2023,19,0,0,0,0,False
+20 – 26 Aug 2023,22,0,0,0,0,False
+27 Aug – 2 Sept 2023,22,0,0,0,0,False
+3 – 9 Sept 2023,21,0,0,0,0,False
+10 – 16 Sept 2023,20,0,0,0,0,False
+17 – 23 Sept 2023,18,0,0,0,0,False
+24 – 30 Sept 2023,17,0,0,0,0,False
+1 – 7 Oct 2023,17,0,0,0,0,False
+8 – 14 Oct 2023,20,0,0,0,0,False
+15 – 21 Oct 2023,17,0,0,0,0,False
+22 – 28 Oct 2023,20,0,0,0,0,False
+29 Oct – 4 Nov 2023,20,0,0,0,0,False
+5 – 11 Nov 2023,20,0,0,0,0,False
+12 – 18 Nov 2023,26,0,0,0,0,False
+19 – 25 Nov 2023,32,0,0,0,0,False
+26 Nov – 2 Dec 2023,29,0,0,0,0,False
+3 – 9 Dec 2023,24,0,0,0,0,False
+10 – 16 Dec 2023,20,0,0,0,0,False
+17 – 23 Dec 2023,22,0,0,0,0,False
+24 – 30 Dec 2023,21,0,0,0,0,False
+31 Dec 2023 – 6 Jan 2024,21,0,0,0,0,False
+7 – 13 Jan 2024,25,0,0,0,0,False
+14 – 20 Jan 2024,31,0,0,0,0,False
+21 – 27 Jan 2024,31,0,0,0,0,False
+28 Jan – 3 Feb 2024,20,0,0,0,0,False
+4 – 10 Feb 2024,28,0,0,0,0,False
+11 – 17 Feb 2024,29,0,0,0,0,False
+18 – 24 Feb 2024,24,0,0,0,0,False
+25 Feb – 2 Mar 2024,33,0,0,0,0,False
+3 – 9 Mar 2024,25,0,0,0,0,False
+10 – 16 Mar 2024,24,0,0,0,0,False
+17 – 23 Mar 2024,22,0,0,0,0,False
+24 – 30 Mar 2024,22,0,0,0,0,False
+31 Mar – 6 Apr 2024,27,0,0,3,0,False
+7 – 13 Apr 2024,21,0,0,0,0,False
+14 – 20 Apr 2024,23,0,0,0,0,False
+21 – 27 Apr 2024,22,0,0,0,0,False
+28 Apr – 4 May 2024,22,0,0,0,0,False
+5 – 11 May 2024,19,0,0,0,0,False
+12 – 18 May 2024,20,0,0,0,0,False
+19 – 25 May 2024,21,0,0,0,0,False
+26 May – 1 Jun 2024,24,0,0,0,0,False
+2 – 8 Jun 2024,20,0,0,0,0,False
+9 – 15 Jun 2024,29,0,0,0,0,False
+16 – 22 Jun 2024,32,0,0,0,0,False
+23 – 29 Jun 2024,29,0,0,0,0,False
+30 Jun – 6 Jul 2024,29,0,0,0,0,False
+7 – 13 Jul 2024,59,0,0,0,0,False
+14 – 20 Jul 2024,42,0,0,0,0,False
+21 – 27 Jul 2024,31,0,0,0,0,False
+28 Jul – 3 Aug 2024,34,0,0,0,0,False
+4 – 10 Aug 2024,35,0,0,0,0,False
+11 – 17 Aug 2024,31,0,0,0,0,False
+18 – 24 Aug 2024,30,0,0,0,0,False
+25 – 31 Aug 2024,33,0,0,0,0,False
+1 – 7 Sept 2024,31,0,0,0,0,False
+8 – 14 Sept 2024,25,0,0,0,0,False
+15 – 21 Sept 2024,24,0,0,0,0,False
+22 – 28 Sept 2024,29,0,0,0,0,False
+29 Sept – 5 Oct 2024,31,0,0,0,0,False
+6 – 12 Oct 2024,39,0,0,0,0,False
+13 – 19 Oct 2024,37,0,0,0,0,False
+20 – 26 Oct 2024,39,0,0,0,0,False
+27 Oct – 2 Nov 2024,40,0,0,0,0,False
+3 – 9 Nov 2024,40,0,0,0,0,False
+10 – 16 Nov 2024,53,0,0,0,0,False
+17 – 23 Nov 2024,68,0,3,0,0,False
+24 – 30 Nov 2024,60,0,0,0,0,False
+1 – 7 Dec 2024,73,0,0,0,0,False
+8 – 14 Dec 2024,53,0,0,0,0,False
+15 – 21 Dec 2024,57,0,0,0,0,False
+22 – 28 Dec 2024,52,0,0,0,0,False
+29 Dec 2024 – 4 Jan 2025,43,0,0,0,0,False
+5 – 11 Jan 2025,39,0,0,0,0,False
+12 – 18 Jan 2025,44,0,0,0,0,False
+19 – 25 Jan 2025,41,0,0,0,0,False
+26 Jan – 1 Feb 2025,41,0,0,0,0,False
+2 – 8 Feb 2025,38,0,0,0,0,False
+9 – 15 Feb 2025,43,0,0,0,0,False
+16 – 22 Feb 2025,43,0,0,0,0,False
+23 Feb – 1 Mar 2025,38,0,0,0,0,False
+2 – 8 Mar 2025,38,0,0,0,0,False
+9 – 15 Mar 2025,38,0,0,0,0,False
+16 – 22 Mar 2025,37,0,0,0,0,False
+23 – 29 Mar 2025,36,0,0,0,0,False
+30 Mar – 5 Apr 2025,35,0,0,0,0,False
+6 – 12 Apr 2025,34,0,0,0,0,False
+13 – 19 Apr 2025,32,0,0,0,0,False
+20 – 26 Apr 2025,36,0,0,0,0,False
+27 Apr – 3 May 2025,30,0,0,0,0,False
+4 – 10 May 2025,37,0,0,0,0,False
+11 – 17 May 2025,35,0,0,0,0,False
+18 – 24 May 2025,37,0,0,0,0,False
+25 – 31 May 2025,33,0,0,0,0,False
+1 – 7 Jun 2025,43,0,0,0,0,False
+8 – 14 Jun 2025,47,0,0,0,0,False
+15 – 21 Jun 2025,31,0,0,0,0,False
+22 – 28 Jun 2025,37,0,0,0,0,False
+29 Jun – 5 Jul 2025,33,0,0,0,0,False
+6 – 12 Jul 2025,41,0,0,0,0,False
+13 – 19 Jul 2025,41,0,0,0,0,False
+20 – 26 Jul 2025,40,0,0,0,0,False
+27 Jul – 2 Aug 2025,43,0,0,0,0,False
+3 – 9 Aug 2025,45,0,0,0,0,False
+10 – 16 Aug 2025,46,0,0,0,0,False
+17 – 23 Aug 2025,41,0,0,0,0,False
+24 – 30 Aug 2025,39,0,0,0,0,False
+31 Aug – 6 Sept 2025,37,0,0,0,0,False
+7 – 13 Sept 2025,47,0,0,0,0,False
+14 – 20 Sept 2025,44,0,0,0,0,False
+21 – 27 Sept 2025,40,0,0,0,0,False
+28 Sept – 4 Oct 2025,50,0,0,0,0,False
+5 – 11 Oct 2025,42,0,0,0,0,False
+12 – 18 Oct 2025,42,0,0,0,0,False
+19 – 25 Oct 2025,36,0,0,0,0,False
+26 Oct – 1 Nov 2025,51,0,0,0,0,False
+2 – 8 Nov 2025,52,0,0,0,0,False
+9 – 15 Nov 2025,53,0,0,0,0,False
+16 – 22 Nov 2025,73,0,0,0,0,False
+23 – 29 Nov 2025,88,0,0,0,0,False
+30 Nov – 6 Dec 2025,78,0,0,0,0,False
+7 – 13 Dec 2025,72,0,0,0,0,False
+14 – 20 Dec 2025,86,0,0,0,0,False
+21 – 27 Dec 2025,99,0,0,0,0,False
+28 Dec 2025 – 3 Jan 2026,90,0,0,0,0,False
+4 – 10 Jan 2026,64,0,0,0,0,False
+11 – 17 Jan 2026,60,0,0,0,0,False
+18 – 24 Jan 2026,62,0,3,0,0,False
+25 – 31 Jan 2026,65,0,0,0,0,False
+1 – 7 Feb 2026,62,0,3,0,0,False
+8 – 14 Feb 2026,77,0,6,0,0,False
+15 – 21 Feb 2026,80,0,3,0,0,False
+22 – 28 Feb 2026,63,0,3,0,0,False
+1 – 7 Mar 2026,57,0,0,0,0,False
+8 – 14 Mar 2026,63,0,5,0,0,False
+15 – 21 Mar 2026,61,0,0,0,0,False
+22 – 28 Mar 2026,60,0,0,0,0,False
+29 Mar – 4 Apr 2026,62,0,0,0,0,False
+5 – 11 Apr 2026,53,0,0,0,0,False
+12 – 18 Apr 2026,54,0,0,0,0,False
+19 – 25 Apr 2026,49,0,0,0,0,False
+26 Apr – 2 May 2026,53,0,0,0,0,False
+3 – 9 May 2026,49,0,0,0,0,False
+10 – 16 May 2026,45,0,0,0,0,False
+17 – 23 May 2026,54,0,0,0,0,False
+24 – 30 May 2026,48,0,0,0,0,False
+31 May – 6 Jun 2026,57,0,0,0,0,False
+7 – 13 Jun 2026,54,0,0,0,0,False
+14 – 20 Jun 2026,56,0,0,0,0,False
+21 – 27 Jun 2026,76,0,3,0,0,False
+28 Jun – 4 Jul 2026,67,0,0,0,0,False
+5 – 11 Jul 2026,60,0,3,0,0,False
+12 – 18 Jul 2026,60,0,3,0,0,False
+19 – 25 Jul 2026,70,0,0,0,0,False
+26 Jul – 1 Aug 2026,72,0,0,0,0,False
+2 – 8 Aug 2026,65,0,0,0,0,False
+9 – 15 Aug 2026,84,0,6,0,0,False
+16 – 22 Aug 2026,83,0,4,0,0,False
+23 – 29 Aug 2026,71,0,0,0,0,False
+30 Aug – 5 Sept 2026,100,0,3,0,0,False
+6 – 12 Sept 2026,84,0,0,0,0,False
+13 – 19 Sept 2026,68,0,3,0,0,False
+20 – 26 Sept 2026,78,0,6,0,0,False
+27 Sept – 3 Oct 2026,57,0,0,0,0,False
+4 – 10 Oct 2026,58,0,0,0,0,False
+11 – 17 Oct 2026,52,0,0,0,0,False
+18 – 24 Oct 2026,51,0,0,0,0,False
+25 – 31 Oct 2026,45,0,0,0,0,False
+1 – 7 Nov 2026,46,0,0,0,0,False
+8 – 14 Nov 2026,49,0,0,0,0,False
+15 – 21 Nov 2026,74,0,0,0,0,False
+22 – 28 Nov 2026,74,0,0,0,0,False
+29 Nov – 5 Dec 2026,62,0,1,0,0,False
+6 – 12 Dec 2026,65,0,1,0,0,True
+# batch,ring,geo=GB,time=today 5-y,valores relativos al máximo del lote
+week,sleep tracking ring,HRV ring,oura ring,ultrahuman ring,ringconn,isPartial
+12 – 18 Dec 2021,0,0,4,0,0,False
+19 – 25 Dec 2021,0,0,3,0,0,False
+26 Dec 2021 – 1 Jan 2022,0,0,4,0,0,False
+2 – 8 Jan 2022,0,0,5,0,0,False
+9 – 15 Jan 2022,0,0,2,0,0,False
+16 – 22 Jan 2022,0,0,4,0,0,False
+23 – 29 Jan 2022,0,0,4,0,0,False
+30 Jan – 5 Feb 2022,0,0,5,0,0,False
+6 – 12 Feb 2022,0,0,5,0,0,False
+13 – 19 Feb 2022,0,0,5,0,0,False
+20 – 26 Feb 2022,0,0,4,0,0,False
+27 Feb – 5 Mar 2022,0,0,4,0,0,False
+6 – 12 Mar 2022,0,0,4,0,0,False
+13 – 19 Mar 2022,0,0,3,0,0,False
+20 – 26 Mar 2022,0,0,4,0,0,False
+27 Mar – 2 Apr 2022,0,0,3,0,0,False
+3 – 9 Apr 2022,0,0,4,0,0,False
+10 – 16 Apr 2022,0,0,3,0,0,False
+17 – 23 Apr 2022,0,0,4,0,0,False
+24 – 30 Apr 2022,0,0,3,0,0,False
+1 – 7 May 2022,0,0,3,0,0,False
+8 – 14 May 2022,0,0,4,0,0,False
+15 – 21 May 2022,0,0,4,0,0,False
+22 – 28 May 2022,0,0,4,0,0,False
+29 May – 4 Jun 2022,0,0,3,0,0,False
+5 – 11 Jun 2022,0,0,3,0,0,False
+12 – 18 Jun 2022,0,0,3,0,0,False
+19 – 25 Jun 2022,0,0,3,0,0,False
+26 Jun – 2 Jul 2022,0,0,2,0,0,False
+3 – 9 Jul 2022,0,0,3,0,0,False
+10 – 16 Jul 2022,0,0,4,0,0,False
+17 – 23 Jul 2022,0,0,4,0,0,False
+24 – 30 Jul 2022,0,0,3,0,0,False
+31 Jul – 6 Aug 2022,0,0,7,0,0,False
+7 – 13 Aug 2022,0,0,5,0,0,False
+14 – 20 Aug 2022,0,0,5,0,0,False
+21 – 27 Aug 2022,0,0,5,0,0,False
+28 Aug – 3 Sept 2022,0,0,5,0,0,False
+4 – 10 Sept 2022,0,0,4,0,0,False
+11 – 17 Sept 2022,0,0,4,0,0,False
+18 – 24 Sept 2022,0,0,5,0,0,False
+25 Sept – 1 Oct 2022,0,0,5,0,0,False
+2 – 8 Oct 2022,0,0,4,0,0,False
+9 – 15 Oct 2022,0,0,4,0,0,False
+16 – 22 Oct 2022,0,0,5,0,0,False
+23 – 29 Oct 2022,0,0,6,0,0,False
+30 Oct – 5 Nov 2022,0,0,5,0,0,False
+6 – 12 Nov 2022,0,0,4,0,0,False
+13 – 19 Nov 2022,0,0,5,0,0,False
+20 – 26 Nov 2022,0,0,5,0,0,False
+27 Nov – 3 Dec 2022,0,0,4,0,0,False
+4 – 10 Dec 2022,0,0,4,0,0,False
+11 – 17 Dec 2022,0,0,4,0,0,False
+18 – 24 Dec 2022,0,0,4,0,0,False
+25 – 31 Dec 2022,0,0,5,0,0,False
+1 – 7 Jan 2023,0,0,6,0,0,False
+8 – 14 Jan 2023,0,0,6,0,0,False
+15 – 21 Jan 2023,0,0,5,0,0,False
+22 – 28 Jan 2023,0,0,4,0,0,False
+29 Jan – 4 Feb 2023,0,0,6,0,0,False
+5 – 11 Feb 2023,0,0,4,0,0,False
+12 – 18 Feb 2023,0,0,5,0,0,False
+19 – 25 Feb 2023,0,0,4,0,0,False
+26 Feb – 4 Mar 2023,0,0,4,0,0,False
+5 – 11 Mar 2023,0,0,5,0,0,False
+12 – 18 Mar 2023,0,0,4,0,0,False
+19 – 25 Mar 2023,0,0,5,0,0,False
+26 Mar – 1 Apr 2023,0,0,6,0,0,False
+2 – 8 Apr 2023,0,0,5,0,0,False
+9 – 15 Apr 2023,0,0,4,0,0,False
+16 – 22 Apr 2023,0,0,5,0,0,False
+23 – 29 Apr 2023,0,0,5,0,0,False
+30 Apr – 6 May 2023,0,0,6,0,0,False
+7 – 13 May 2023,0,0,5,0,0,False
+14 – 20 May 2023,0,0,5,0,0,False
+21 – 27 May 2023,0,0,4,0,0,False
+28 May – 3 Jun 2023,0,0,4,0,0,False
+4 – 10 Jun 2023,0,0,4,0,0,False
+11 – 17 Jun 2023,0,0,4,0,0,False
+18 – 24 Jun 2023,0,0,4,0,0,False
+25 Jun – 1 Jul 2023,0,0,4,0,0,False
+2 – 8 Jul 2023,0,0,5,0,0,False
+9 – 15 Jul 2023,0,0,5,0,0,False
+16 – 22 Jul 2023,0,0,6,0,0,False
+23 – 29 Jul 2023,0,0,6,0,0,False
+30 Jul – 5 Aug 2023,0,0,7,0,0,False
+6 – 12 Aug 2023,0,0,5,0,0,False
+13 – 19 Aug 2023,0,0,6,0,0,False
+20 – 26 Aug 2023,0,0,10,0,0,False
+27 Aug – 2 Sept 2023,0,0,7,0,0,False
+3 – 9 Sept 2023,0,0,6,0,0,False
+10 – 16 Sept 2023,0,0,6,0,0,False
+17 – 23 Sept 2023,0,0,5,0,0,False
+24 – 30 Sept 2023,0,0,5,0,0,False
+1 – 7 Oct 2023,0,0,6,0,0,False
+8 – 14 Oct 2023,0,0,5,0,0,False
+15 – 21 Oct 2023,0,0,5,0,0,False
+22 – 28 Oct 2023,0,0,5,0,0,False
+29 Oct – 4 Nov 2023,0,0,5,0,0,False
+5 – 11 Nov 2023,0,0,6,0,0,False
+12 – 18 Nov 2023,0,0,6,0,0,False
+19 – 25 Nov 2023,0,0,9,0,0,False
+26 Nov – 2 Dec 2023,0,0,7,0,0,False
+3 – 9 Dec 2023,0,0,6,0,0,False
+10 – 16 Dec 2023,0,0,7,0,0,False
+17 – 23 Dec 2023,0,0,6,0,0,False
+24 – 30 Dec 2023,0,0,9,0,0,False
+31 Dec 2023 – 6 Jan 2024,0,0,8,1,0,False
+7 – 13 Jan 2024,0,0,12,0,0,False
+14 – 20 Jan 2024,0,0,11,0,0,False
+21 – 27 Jan 2024,0,0,9,1,0,False
+28 Jan – 3 Feb 2024,1,0,10,1,0,False
+4 – 10 Feb 2024,0,1,8,0,0,False
+11 – 17 Feb 2024,0,0,7,1,0,False
+18 – 24 Feb 2024,0,0,8,1,0,False
+25 Feb – 2 Mar 2024,0,0,8,1,0,False
+3 – 9 Mar 2024,0,0,8,1,0,False
+10 – 16 Mar 2024,0,0,9,1,0,False
+17 – 23 Mar 2024,0,0,9,1,0,False
+24 – 30 Mar 2024,0,0,7,1,0,False
+31 Mar – 6 Apr 2024,0,0,8,1,0,False
+7 – 13 Apr 2024,0,0,9,0,0,False
+14 – 20 Apr 2024,0,0,8,1,1,False
+21 – 27 Apr 2024,0,0,7,0,0,False
+28 Apr – 4 May 2024,0,0,6,0,0,False
+5 – 11 May 2024,0,0,6,0,0,False
+12 – 18 May 2024,0,0,6,0,0,False
+19 – 25 May 2024,0,0,7,1,0,False
+26 May – 1 Jun 2024,0,0,9,1,0,False
+2 – 8 Jun 2024,0,0,11,1,0,False
+9 – 15 Jun 2024,0,0,27,1,0,False
+16 – 22 Jun 2024,0,0,16,1,0,False
+23 – 29 Jun 2024,0,0,14,0,0,False
+30 Jun – 6 Jul 2024,0,0,17,1,1,False
+7 – 13 Jul 2024,0,0,19,1,1,False
+14 – 20 Jul 2024,0,0,17,1,0,False
+21 – 27 Jul 2024,0,0,14,1,1,False
+28 Jul – 3 Aug 2024,0,0,12,1,1,False
+4 – 10 Aug 2024,0,0,11,0,1,False
+11 – 17 Aug 2024,0,0,14,1,1,False
+18 – 24 Aug 2024,0,0,10,1,0,False
+25 – 31 Aug 2024,0,0,12,1,0,False
+1 – 7 Sept 2024,0,0,10,1,0,False
+8 – 14 Sept 2024,0,0,12,0,0,False
+15 – 21 Sept 2024,0,0,9,1,1,False
+22 – 28 Sept 2024,0,0,8,3,1,False
+29 Sept – 5 Oct 2024,0,0,14,2,0,False
+6 – 12 Oct 2024,0,0,20,2,1,False
+13 – 19 Oct 2024,0,0,25,1,1,False
+20 – 26 Oct 2024,0,0,29,1,1,False
+27 Oct – 2 Nov 2024,0,0,28,2,0,False
+3 – 9 Nov 2024,0,0,31,1,0,False
+10 – 16 Nov 2024,0,0,38,1,1,False
+17 – 23 Nov 2024,0,0,45,2,1,False
+24 – 30 Nov 2024,0,0,42,4,1,False
+1 – 7 Dec 2024,0,0,47,4,1,False
+8 – 14 Dec 2024,0,0,35,2,1,False
+15 – 21 Dec 2024,0,0,38,3,1,False
+22 – 28 Dec 2024,0,0,44,4,1,False
+29 Dec 2024 – 4 Jan 2025,0,0,31,4,1,False
+5 – 11 Jan 2025,0,0,30,3,0,False
+12 – 18 Jan 2025,0,0,38,3,1,False
+19 – 25 Jan 2025,0,0,26,3,1,False
+26 Jan – 1 Feb 2025,0,0,25,2,0,False
+2 – 8 Feb 2025,0,0,25,2,0,False
+9 – 15 Feb 2025,0,0,37,3,1,False
+16 – 22 Feb 2025,0,0,24,3,1,False
+23 Feb – 1 Mar 2025,0,0,24,7,1,False
+2 – 8 Mar 2025,0,0,25,4,1,False
+9 – 15 Mar 2025,0,0,20,3,1,False
+16 – 22 Mar 2025,0,0,24,3,1,False
+23 – 29 Mar 2025,0,0,21,3,1,False
+30 Mar – 5 Apr 2025,0,0,17,2,1,False
+6 – 12 Apr 2025,0,0,17,2,0,False
+13 – 19 Apr 2025,0,0,17,2,1,False
+20 – 26 Apr 2025,0,0,17,2,1,False
+27 Apr – 3 May 2025,0,0,19,2,1,False
+4 – 10 May 2025,0,0,22,2,1,False
+11 – 17 May 2025,0,0,24,3,1,False
+18 – 24 May 2025,0,0,22,2,1,False
+25 – 31 May 2025,0,0,19,2,1,False
+1 – 7 Jun 2025,0,0,23,2,1,False
+8 – 14 Jun 2025,0,0,29,2,2,False
+15 – 21 Jun 2025,0,0,20,2,1,False
+22 – 28 Jun 2025,0,0,18,2,1,False
+29 Jun – 5 Jul 2025,0,0,19,2,1,False
+6 – 12 Jul 2025,0,0,34,3,2,False
+13 – 19 Jul 2025,0,0,21,2,1,False
+20 – 26 Jul 2025,0,0,29,4,1,False
+27 Jul – 2 Aug 2025,0,0,25,2,1,False
+3 – 9 Aug 2025,0,0,22,2,1,False
+10 – 16 Aug 2025,0,0,22,2,2,False
+17 – 23 Aug 2025,0,0,20,2,1,False
+24 – 30 Aug 2025,0,0,21,2,1,False
+31 Aug – 6 Sept 2025,0,0,28,3,1,False
+7 – 13 Sept 2025,0,0,28,2,1,False
+14 – 20 Sept 2025,0,0,27,2,1,False
+21 – 27 Sept 2025,0,0,28,2,1,False
+28 Sept – 4 Oct 2025,0,0,33,1,1,False
+5 – 11 Oct 2025,0,0,30,2,1,False
+12 – 18 Oct 2025,0,0,30,2,1,False
+19 – 25 Oct 2025,0,0,30,2,1,False
+26 Oct – 1 Nov 2025,0,0,30,2,2,False
+2 – 8 Nov 2025,0,0,26,2,2,False
+9 – 15 Nov 2025,0,0,36,2,2,False
+16 – 22 Nov 2025,0,0,66,4,4,False
+23 – 29 Nov 2025,1,1,80,6,5,False
+30 Nov – 6 Dec 2025,1,0,60,5,6,False
+7 – 13 Dec 2025,0,0,42,3,3,False
+14 – 20 Dec 2025,0,0,52,4,3,False
+21 – 27 Dec 2025,1,1,85,6,4,False
+28 Dec 2025 – 3 Jan 2026,0,1,78,6,4,False
+4 – 10 Jan 2026,0,0,50,4,3,False
+11 – 17 Jan 2026,1,1,41,4,2,False
+18 – 24 Jan 2026,1,0,50,4,3,False
+25 – 31 Jan 2026,0,1,37,3,2,False
+1 – 7 Feb 2026,1,1,32,3,2,False
+8 – 14 Feb 2026,1,0,28,2,2,False
+15 – 21 Feb 2026,1,0,24,2,1,False
+22 – 28 Feb 2026,1,0,25,2,2,False
+1 – 7 Mar 2026,1,1,26,3,2,False
+8 – 14 Mar 2026,1,1,34,3,2,False
+15 – 21 Mar 2026,0,0,29,3,2,False
+22 – 28 Mar 2026,0,0,30,3,1,False
+29 Mar – 4 Apr 2026,0,0,28,3,2,False
+5 – 11 Apr 2026,0,0,26,3,1,False
+12 – 18 Apr 2026,0,0,28,3,2,False
+19 – 25 Apr 2026,0,0,27,3,2,False
+26 Apr – 2 May 2026,1,0,26,3,2,False
+3 – 9 May 2026,0,0,26,2,2,False
+10 – 16 May 2026,0,0,24,3,2,False
+17 – 23 May 2026,0,0,24,2,2,False
+24 – 30 May 2026,0,0,34,3,3,False
+31 May – 6 Jun 2026,1,0,55,3,4,False
+7 – 13 Jun 2026,0,0,45,2,3,False
+14 – 20 Jun 2026,0,0,47,2,2,False
+21 – 27 Jun 2026,0,0,54,2,4,False
+28 Jun – 4 Jul 2026,1,0,47,2,3,False
+5 – 11 Jul 2026,0,0,45,2,3,False
+12 – 18 Jul 2026,0,0,39,2,3,False
+19 – 25 Jul 2026,0,0,62,2,4,False
+26 Jul – 1 Aug 2026,0,0,54,2,3,False
+2 – 8 Aug 2026,0,0,60,2,3,False
+9 – 15 Aug 2026,1,1,63,3,5,False
+16 – 22 Aug 2026,1,1,53,3,5,False
+23 – 29 Aug 2026,0,1,46,2,4,False
+30 Aug – 5 Sept 2026,1,0,48,3,4,False
+6 – 12 Sept 2026,0,1,46,2,3,False
+13 – 19 Sept 2026,0,0,45,2,3,False
+20 – 26 Sept 2026,0,0,42,1,3,False
+27 Sept – 3 Oct 2026,0,0,43,1,2,False
+4 – 10 Oct 2026,0,0,44,1,2,False
+11 – 17 Oct 2026,0,0,40,2,2,False
+18 – 24 Oct 2026,0,0,40,2,1,False
+25 – 31 Oct 2026,0,0,39,2,2,False
+1 – 7 Nov 2026,0,0,38,2,2,False
+8 – 14 Nov 2026,0,0,41,2,2,False
+15 – 21 Nov 2026,0,0,78,2,3,False
+22 – 28 Nov 2026,1,0,100,3,4,False
+29 Nov – 5 Dec 2026,0,0,85,2,3,False
+6 – 12 Dec 2026,0,0,58,2,3,True
+# batch,band,geo=GB,time=today 5-y,valores relativos al máximo del lote
+week,smart band,fitness tracker band,smart bracelet,wellness band,whoop band,isPartial
+12 – 18 Dec 2021,17,5,7,0,0,False
+19 – 25 Dec 2021,16,0,7,0,4,False
+26 Dec 2021 – 1 Jan 2022,27,4,8,0,4,False
+2 – 8 Jan 2022,21,3,8,0,6,False
+9 – 15 Jan 2022,18,4,6,0,5,False
+16 – 22 Jan 2022,16,4,6,0,5,False
+23 – 29 Jan 2022,18,0,5,0,4,False
+30 Jan – 5 Feb 2022,18,4,6,0,6,False
+6 – 12 Feb 2022,15,0,3,0,5,False
+13 – 19 Feb 2022,13,0,6,0,5,False
+20 – 26 Feb 2022,16,4,6,0,4,False
+27 Feb – 5 Mar 2022,13,0,3,0,4,False
+6 – 12 Mar 2022,14,0,5,0,3,False
+13 – 19 Mar 2022,16,0,6,0,4,False
+20 – 26 Mar 2022,12,0,4,0,5,False
+27 Mar – 2 Apr 2022,22,3,6,0,4,False
+3 – 9 Apr 2022,17,3,6,0,5,False
+10 – 16 Apr 2022,13,0,4,0,5,False
+17 – 23 Apr 2022,12,0,5,0,4,False
+24 – 30 Apr 2022,21,3,4,0,5,False
+1 – 7 May 2022,17,4,7,0,3,False
+8 – 14 May 2022,18,3,4,0,7,False
+15 – 21 May 2022,20,5,4,0,5,False
+22 – 28 May 2022,19,3,6,0,3,False
+29 May – 4 Jun 2022,18,4,7,0,3,False
+5 – 11 Jun 2022,20,0,5,0,6,False
+12 – 18 Jun 2022,14,4,7,0,7,False
+19 – 25 Jun 2022,21,0,6,0,5,False
+26 Jun – 2 Jul 2022,20,3,4,0,7,False
+3 – 9 Jul 2022,13,0,5,0,5,False
+10 – 16 Jul 2022,19,3,8,0,7,False
+17 – 23 Jul 2022,16,0,5,0,5,False
+24 – 30 Jul 2022,17,3,6,0,6,False
+31 Jul – 6 Aug 2022,14,3,5,0,4,False
+7 – 13 Aug 2022,13,0,7,0,4,False
+14 – 20 Aug 2022,16,4,3,0,6,False
+21 – 27 Aug 2022,16,3,4,0,5,False
+28 Aug – 3 Sept 2022,15,3,6,0,7,False
+4 – 10 Sept 2022,13,3,4,0,4,False
+11 – 17 Sept 2022,19,4,6,0,5,False
+18 – 24 Sept 2022,20,0,5,0,5,False
+25 Sept – 1 Oct 2022,12,0,5,0,6,False
+2 – 8 Oct 2022,21,0,5,0,0,False
+9 – 15 Oct 2022,20,0,5,0,4,False
+16 – 22 Oct 2022,19,0,5,0,6,False
+23 – 29 Oct 2022,15,3,4,0,8,False
+30 Oct – 5 Nov 2022,19,0,6,0,10,False
+6 – 12 Nov 2022,15,0,4,0,7,False
+13 – 19 Nov 2022,18,0,6,0,7,False
+20 – 26 Nov 2022,25,3,5,0,14,False
+27 Nov – 3 Dec 2022,17,3,10,0,9,False
+4 – 10 Dec 2022,17,0,5,0,11,False
+11 – 17 Dec 2022,16,0,5,0,11,False
+18 – 24 Dec 2022,17,0,5,0,5,False
+25 – 31 Dec 2022,27,0,11,0,14,False
+1 – 7 Jan 2023,21,3,5,0,10,False
+8 – 14 Jan 2023,22,4,4,0,8,False
+15 – 21 Jan 2023,18,0,4,0,7,False
+22 – 28 Jan 2023,19,3,5,0,9,False
+29 Jan – 4 Feb 2023,16,0,5,0,8,False
+5 – 11 Feb 2023,16,0,5,0,8,False
+12 – 18 Feb 2023,13,0,5,0,8,False
+19 – 25 Feb 2023,12,3,0,0,9,False
+26 Feb – 4 Mar 2023,11,0,3,0,7,False
+5 – 11 Mar 2023,16,0,3,0,7,False
+12 – 18 Mar 2023,14,0,3,0,10,False
+19 – 25 Mar 2023,14,0,3,0,8,False
+26 Mar – 1 Apr 2023,18,0,3,0,7,False
+2 – 8 Apr 2023,13,0,5,0,10,False
+9 – 15 Apr 2023,18,4,4,0,8,False
+16 – 22 Apr 2023,18,3,3,0,9,False
+23 – 29 Apr 2023,12,3,4,0,8,False
+30 Apr – 6 May 2023,15,0,4,0,6,False
+7 – 13 May 2023,15,0,4,0,6,False
+14 – 20 May 2023,13,0,4,0,10,False
+21 – 27 May 2023,16,0,8,0,11,False
+28 May – 3 Jun 2023,14,4,4,0,8,False
+4 – 10 Jun 2023,13,3,5,0,9,False
+11 – 17 Jun 2023,19,4,5,0,8,False
+18 – 24 Jun 2023,14,0,3,0,5,False
+25 Jun – 1 Jul 2023,15,4,5,0,6,False
+2 – 8 Jul 2023,16,0,6,0,12,False
+9 – 15 Jul 2023,20,4,3,0,13,False
+16 – 22 Jul 2023,17,0,3,0,15,False
+23 – 29 Jul 2023,12,0,6,0,15,False
+30 Jul – 5 Aug 2023,15,0,4,0,16,False
+6 – 12 Aug 2023,17,0,4,0,15,False
+13 – 19 Aug 2023,19,3,4,0,14,False
+20 – 26 Aug 2023,17,3,7,0,19,False
+27 Aug – 2 Sept 2023,14,3,4,0,14,False
+3 – 9 Sept 2023,17,3,0,0,15,False
+10 – 16 Sept 2023,13,0,5,0,18,False
+17 – 23 Sept 2023,12,3,4,0,14,False
+24 – 30 Sept 2023,17,3,4,0,15,False
+1 – 7 Oct 2023,17,0,4,0,17,False
+8 – 14 Oct 2023,15,0,4,0,15,False
+15 – 21 Oct 2023,15,0,4,0,11,False
+22 – 28 Oct 2023,12,3,4,0,14,False
+29 Oct – 4 Nov 2023,16,0,3,0,13,False
+5 – 11 Nov 2023,13,0,5,0,13,False
+12 – 18 Nov 2023,16,0,5,0,19,False
+19 – 25 Nov 2023,22,0,8,0,23,False
+26 Nov – 2 Dec 2023,16,4,7,0,15,False
+3 – 9 Dec 2023,16,0,5,0,17,False
+10 – 16 Dec 2023,16,0,3,0,16,False
+17 – 23 Dec 2023,19,0,6,0,17,False
+24 – 30 Dec 2023,26,5,9,0,18,False
+31 Dec 2023 – 6 Jan 2024,16,3,3,0,31,False
+7 – 13 Jan 2024,17,3,4,0,26,False
+14 – 20 Jan 2024,15,0,4,0,24,False
+21 – 27 Jan 2024,14,0,4,0,22,False
+28 Jan – 3 Feb 2024,13,0,4,0,17,False
+4 – 10 Feb 2024,14,0,4,0,21,False
+11 – 17 Feb 2024,17,0,4,0,21,False
+18 – 24 Feb 2024,11,0,5,0,20,False
+25 Feb – 2 Mar 2024,17,0,5,0,16,False
+3 – 9 Mar 2024,15,3,4,0,20,False
+10 – 16 Mar 2024,15,0,3,0,20,False
+17 – 23 Mar 2024,18,0,4,0,18,False
+24 – 30 Mar 2024,13,5,4,0,20,False
+31 Mar – 6 Apr 2024,22,0,4,0,17,False
+7 – 13 Apr 2024,15,0,3,0,19,False
+14 – 20 Apr 2024,15,3,0,0,21,False
+21 – 27 Apr 2024,18,0,0,0,19,False
+28 Apr – 4 May 2024,15,4,4,0,19,False
+5 – 11 May 2024,11,0,0,0,16,False
+12 – 18 May 2024,13,0,0,0,19,False
+19 – 25 May 2024,16,4,3,0,25,False
+26 May – 1 Jun 2024,15,0,3,0,21,False
+2 – 8 Jun 2024,16,0,4,0,25,False
+9 – 15 Jun 2024,14,0,4,0,19,False
+16 – 22 Jun 2024,18,0,3,0,23,False
+23 – 29 Jun 2024,19,0,0,0,20,False
+30 Jun – 6 Jul 2024,16,0,3,0,20,False
+7 – 13 Jul 2024,15,0,4,0,23,False
+14 – 20 Jul 2024,24,0,4,0,26,False
+21 – 27 Jul 2024,20,0,0,0,22,False
+28 Jul – 3 Aug 2024,14,0,3,0,20,False
+4 – 10 Aug 2024,19,4,5,0,22,False
+11 – 17 Aug 2024,20,0,0,0,22,False
+18 – 24 Aug 2024,17,0,5,0,21,False
+25 – 31 Aug 2024,17,4,0,0,19,False
+1 – 7 Sept 2024,16,4,6,0,25,False
+8 – 14 Sept 2024,17,0,4,0,23,False
+15 – 21 Sept 2024,15,3,0,0,23,False
+22 – 28 Sept 2024,16,0,4,0,16,False
+29 Sept – 5 Oct 2024,16,0,7,0,13,False
+6 – 12 Oct 2024,20,0,0,0,19,False
+13 – 19 Oct 2024,12,0,5,0,19,False
+20 – 26 Oct 2024,19,0,5,0,19,False
+27 Oct – 2 Nov 2024,19,4,5,0,20,False
+3 – 9 Nov 2024,18,0,4,0,17,False
+10 – 16 Nov 2024,16,0,0,0,27,False
+17 – 23 Nov 2024,25,0,5,0,26,False
+24 – 30 Nov 2024,21,0,5,0,37,False
+1 – 7 Dec 2024,19,0,6,0,28,False
+8 – 14 Dec 2024,15,0,5,0,20,False
+15 – 21 Dec 2024,17,0,6,0,27,False
+22 – 28 Dec 2024,24,4,7,0,30,False
+29 Dec 2024 – 4 Jan 2025,22,0,0,0,23,False
+5 – 11 Jan 2025,20,0,6,3,24,False
+12 – 18 Jan 2025,15,3,4,0,22,False
+19 – 25 Jan 2025,17,0,4,0,21,False
+26 Jan – 1 Feb 2025,18,0,0,0,19,False
+2 – 8 Feb 2025,14,0,6,0,23,False
+9 – 15 Feb 2025,12,0,0,0,19,False
+16 – 22 Feb 2025,17,0,3,0,16,False
+23 Feb – 1 Mar 2025,17,3,5,0,20,False
+2 – 8 Mar 2025,17,0,0,0,23,False
+9 – 15 Mar 2025,16,4,4,0,19,False
+16 – 22 Mar 2025,18,0,4,0,21,False
+23 – 29 Mar 2025,19,0,4,0,19,False
+30 Mar – 5 Apr 2025,17,0,0,0,19,False
+6 – 12 Apr 2025,15,0,3,0,19,False
+13 – 19 Apr 2025,17,0,0,0,21,False
+20 – 26 Apr 2025,19,0,3,0,19,False
+27 Apr – 3 May 2025,18,0,4,0,22,False
+4 – 10 May 2025,16,0,4,0,24,False
+11 – 17 May 2025,16,0,4,0,32,False
+18 – 24 May 2025,17,0,0,0,30,False
+25 – 31 May 2025,19,0,4,0,28,False
+1 – 7 Jun 2025,17,0,6,0,28,False
+8 – 14 Jun 2025,19,3,0,0,23,False
+15 – 21 Jun 2025,16,0,0,0,27,False
+22 – 28 Jun 2025,21,3,4,0,24,False
+29 Jun – 5 Jul 2025,18,0,4,0,22,False
+6 – 12 Jul 2025,23,4,0,0,27,False
+13 – 19 Jul 2025,18,4,7,0,31,False
+20 – 26 Jul 2025,19,4,0,0,25,False
+27 Jul – 2 Aug 2025,17,4,0,0,29,False
+3 – 9 Aug 2025,24,4,0,0,30,False
+10 – 16 Aug 2025,20,0,6,0,30,False
+17 – 23 Aug 2025,20,3,4,0,28,False
+24 – 30 Aug 2025,20,0,0,0,26,False
+31 Aug – 6 Sept 2025,16,5,3,0,32,False
+7 – 13 Sept 2025,19,0,3,0,24,False
+14 – 20 Sept 2025,16,0,5,0,27,False
+21 – 27 Sept 2025,14,0,0,0,28,False
+28 Sept – 4 Oct 2025,17,0,0,0,30,False
+5 – 11 Oct 2025,17,0,5,0,26,False
+12 – 18 Oct 2025,16,3,4,0,27,False
+19 – 25 Oct 2025,16,0,0,0,28,False
+26 Oct – 1 Nov 2025,27,0,4,0,28,False
+2 – 8 Nov 2025,25,6,8,0,27,False
+9 – 15 Nov 2025,24,4,7,0,27,False
+16 – 22 Nov 2025,34,5,7,0,32,False
+23 – 29 Nov 2025,31,0,13,4,44,False
+30 Nov – 6 Dec 2025,35,3,8,0,36,False
+7 – 13 Dec 2025,35,4,7,0,40,False
+14 – 20 Dec 2025,36,6,8,0,35,False
+21 – 27 Dec 2025,31,0,8,0,49,False
+28 Dec 2025 – 3 Jan 2026,33,3,8,0,43,False
+4 – 10 Jan 2026,35,5,5,0,47,False
+11 – 17 Jan 2026,38,4,7,0,40,False
+18 – 24 Jan 2026,47,7,5,4,49,False
+25 – 31 Jan 2026,36,6,9,0,57,False
+1 – 7 Feb 2026,42,0,11,6,43,False
+8 – 14 Feb 2026,47,5,26,4,39,False
+15 – 21 Feb 2026,51,6,38,3,35,False
+22 – 28 Feb 2026,42,5,21,0,37,False
+1 – 7 Mar 2026,31,4,4,0,43,False
+8 – 14 Mar 2026,32,5,6,0,49,False
+15 – 21 Mar 2026,37,5,7,0,45,False
+22 – 28 Mar 2026,37,6,7,0,44,False
+29 Mar – 4 Apr 2026,45,4,7,0,37,False
+5 – 11 Apr 2026,37,5,10,0,43,False
+12 – 18 Apr 2026,24,5,9,3,54,False
+19 – 25 Apr 2026,30,5,8,0,42,False
+26 Apr – 2 May 2026,21,6,4,0,48,False
+3 – 9 May 2026,34,0,7,0,46,False
+10 – 16 May 2026,32,5,7,0,42,False
+17 – 23 May 2026,30,0,10,0,40,False
+24 – 30 May 2026,32,5,7,3,42,False
+31 May – 6 Jun 2026,29,3,6,0,47,False
+7 – 13 Jun 2026,22,6,7,0,48,False
+14 – 20 Jun 2026,21,0,5,0,45,False
+21 – 27 Jun 2026,48,4,6,3,50,False
+28 Jun – 4 Jul 2026,34,5,7,0,54,False
+5 – 11 Jul 2026,38,5,6,4,48,False
+12 – 18 Jul 2026,38,4,8,0,51,False
+19 – 25 Jul 2026,100,8,6,0,67,False
+26 Jul – 1 Aug 2026,55,7,6,0,48,False
+2 – 8 Aug 2026,53,5,8,0,52,False
+9 – 15 Aug 2026,80,7,14,5,54,False
+16 – 22 Aug 2026,72,8,12,3,63,False
+23 – 29 Aug 2026,62,10,20,0,50,False
+30 Aug – 5 Sept 2026,93,9,32,3,47,False
+6 – 12 Sept 2026,70,4,17,3,44,False
+13 – 19 Sept 2026,44,0,11,0,47,False
+20 – 26 Sept 2026,47,0,10,0,49,False
+27 Sept – 3 Oct 2026,28,3,7,0,44,False
+4 – 10 Oct 2026,30,5,5,0,45,False
+11 – 17 Oct 2026,26,4,4,0,44,False
+18 – 24 Oct 2026,24,3,4,0,37,False
+25 – 31 Oct 2026,24,0,5,0,39,False
+1 – 7 Nov 2026,26,6,4,0,46,False
+8 – 14 Nov 2026,24,0,5,0,42,False
+15 – 21 Nov 2026,32,6,9,0,48,False
+22 – 28 Nov 2026,34,1,6,0,61,False
+29 Nov – 5 Dec 2026,28,4,5,0,51,False
+6 – 12 Dec 2026,27,3,5,1,43,True

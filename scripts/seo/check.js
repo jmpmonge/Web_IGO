@@ -76,17 +76,23 @@ function unit() {
   assert(!published.xml.includes('/products/'), 'noindex excluded');
   assert(!published.xml.includes('tienda'), 'no invented route');
   const held = emit.sitemapDocument({ siteUrl: 'https://example.com', seo: draft, pages, langs: ['en', 'es', 'fr'], preview: false });
-  assert(held.count === 0 && !held.xml.includes('<loc>'), 'draft sitemap is empty');
+  assert(held.count === 0, 'public sitemap is empty while publish is false, got ' + held.count);
+  assert(!held.xml.includes('<loc>'), 'public sitemap names no URL while publish is false');
+  const launch = emit.launchDocument({ siteUrl: 'https://example.com', seo: draft, pages, langs: ['en', 'es', 'fr'], preview: false });
+  assert(launch.count === 3, 'launch preview lists the architecture, got ' + launch.count);
+  assert(launch.xml.includes('https://example.com/es/'), 'launch preview names the home');
+  assert(launch.xml.includes('hreflang="x-default" href="https://example.com/en/"'), 'launch x-default is the English page');
+  assert(!launch.xml.includes('/sale/'), 'unconfigured pages stay out of the launch preview');
   const noOrigin = emit.sitemapDocument({ siteUrl: '', seo: live, pages, langs: ['en', 'es', 'fr'], preview: false });
   assert(noOrigin.count === 0, 'no sitemap URLs without SITE_URL');
 
-  const draftRobots = emit.robotsTxt(draft, 'https://example.com');
-  assert(draftRobots.includes('Allow: /') && !/^Disallow: \/$/m.test(draftRobots), 'draft robots lets crawlers read noindex');
-  assert(!draftRobots.includes('Sitemap:'), 'draft robots does not advertise a host');
-  const liveRobots = emit.robotsTxt(live, 'https://example.com');
-  assert(liveRobots.includes('Disallow: /probador/'), 'try-on stays out of crawl when published');
-  assert(liveRobots.includes('Sitemap: https://example.com/sitemap.xml'), 'sitemap URL');
-  assert(!/^Disallow: \/$/m.test(liveRobots), 'publish mode does not block the whole site');
+  const draftRobots = emit.robotsTxt(draft, 'https://example.com', 0);
+  assert(draftRobots.includes('Allow: /') && !draftRobots.includes('Disallow:'), 'draft robots lets crawlers read noindex, including the try-on');
+  assert(!draftRobots.includes('Sitemap:'), 'an empty sitemap is not advertised');
+  const liveRobots = emit.robotsTxt(live, 'https://example.com', 3);
+  assert(!liveRobots.includes('Disallow:'), 'try-on stays crawlable when published so noindex can be read');
+  assert(liveRobots.includes('Sitemap: https://example.com/sitemap.xml'), 'sitemap URL when there are indexable URLs');
+  assert(!emit.robotsTxt(live, 'https://example.com', 0).includes('Sitemap:'), 'sitemap stays unlisted while it has no URLs');
 
   const known = new Set(['home', 'scienceArticle']);
   validate.assertRegistry({
@@ -182,14 +188,54 @@ function source() {
   const registry = validate.loadRegistry(path.join(__dirname, 'registry.json'));
   validate.assertRegistry(registry, new Set(ids.concat(['scienceLibrary', 'scienceArticle'])));
   assert(registry.claims.length === 0, 'registry must not ship claims in this phase');
-  assert(registry.keywords.length === 0 && registry.clusters.length === 0, 'registry slots stay empty');
+  const inc = JSON.parse(fs.readFileSync(path.join(WEB, 'investigacion', 'seo-externa', '2026-12-13', 'incorporacion.json'), 'utf8'));
+  assert(registry.keywords.length === 0 && registry.clusters.length === 0, 'keywords stay empty; research is not a selection');
+  const cierre = JSON.parse(fs.readFileSync(path.join(WEB, 'investigacion', 'seo-externa', '2026-12-13', 'cierre.json'), 'utf8'));
+  const previas = registry.research.filter((row) => !String(row.source || '').startsWith('Bing '));
+  const bingRows = registry.research.filter((row) => String(row.source || '').startsWith('Bing '));
+  assert(previas.length === inc.observacionesImportadas, 'imported observations are present');
+  assert(bingRows.length === cierre.filasBing, 'bing rows from the closing delivery are present');
+  assert(registry.research.every((row) => row.validation === 'importada'), 'research is not validated');
+  assert(registry.research.every((row) => row.volume == null && row.difficulty == null && row.adsCompetition == null), 'missing metrics stay absent');
+  assert(registry.entities.length === 7, 'seven semantic families');
+  assert(registry.pages.products.indexDecision === 'pendiente' && registry.pages.sale.indexDecision === 'pendiente', 'products and sale wait for a decision');
+  assert(registry.integrations.searchConsole.property === 'sc-domain:wearmonad.com', 'search console property');
+  assert(registry.integrations.searchConsole.verified === true && registry.integrations.searchConsole.verificationSource === 'owner', 'search console verification is the owner DNS confirmation');
+  assert(registry.integrations.searchConsole.apiConnected === false && registry.integrations.searchConsole.connected === false, 'search console API is not connected');
+  assert(registry.integrations.analytics.enabled === false && registry.integrations.analytics.environment !== 'development', 'analytics stays off');
+  const produccion = JSON.parse(JSON.stringify(registry));
+  produccion.integrations.analytics.enabled = true;
+  let bloqueada = false;
+  try { validate.assertRegistry(produccion, new Set(ids.concat(['scienceLibrary', 'scienceArticle']))); }
+  catch (e) { bloqueada = /analytics stays off/.test(e.message); }
+  assert(bloqueada, 'production registry cannot enable analytics');
+  const desarrollo = JSON.parse(JSON.stringify(registry));
+  desarrollo.integrations.analytics.enabled = true;
+  desarrollo.integrations.analytics.environment = 'development';
+  desarrollo.integrations.analytics.connected = false;
+  validate.assertRegistry(desarrollo, new Set(ids.concat(['scienceLibrary', 'scienceArticle'])));
+  assert(site.account === 'social@wearmonad.com' && registry.integrations.tagManager.account === site.account, 'main account');
+  assert(site.analytics.gtmId === 'GTM-W5DJVRVL' && site.analytics.ga4Id === 'G-RR0S2QTXYE', 'official measurement ids');
+  assert(site.analytics.ga4PropertyId === '566159681' && site.analytics.ga4StreamId === '16435696764', 'official GA4 property and stream');
+  assert(site.analytics.enabled === false, 'analytics stays off in site.json');
+  const firebaseRc = JSON.parse(fs.readFileSync(path.join(WEB, '.firebaserc'), 'utf8'));
+  assert(firebaseRc.projects.default === 'monad-8d217' && registry.integrations.hosting.project === firebaseRc.projects.default, 'firebase hosting project');
+  assert(registry.integrations.hosting.deployed === false, 'hosting is not deployed');
+  ['GTM-N656B4XV', 'GTM-WG6XVGSR'].forEach((retired) => {
+    assert(!JSON.stringify(site).includes(retired), 'site.json still names ' + retired);
+    assert(!JSON.stringify(registry).includes(retired), 'registry still names ' + retired);
+  });
+  const probador = fs.readFileSync(path.join(WEB, 'probador', 'index.html'), 'utf8');
+  assert(probador.includes('name="robots" content="noindex, nofollow"'), 'try-on page sends noindex');
+  assert(registry.integrations.tagManager.container === 'GTM-W5DJVRVL' && registry.integrations.tagManager.installed === false && registry.integrations.tagManager.published === false, 'tag manager is identified only');
+  validate.assertAgreement(registry, seo);
   JSON.parse(fs.readFileSync(path.join(__dirname, 'registry.schema.json'), 'utf8'));
 
   const templates = [];
   (function walk(dir) {
     fs.readdirSync(dir, { withFileTypes: true }).forEach((entry) => {
       const full = path.join(dir, entry.name);
-      if (entry.isDirectory()) walk(full);
+      if (entry.isDirectory()) { if (entry.name !== 'partials') walk(full); }
       else if (entry.name.endsWith('.html')) templates.push(full);
     });
   })(path.join(WEB, 'src'));
@@ -213,7 +259,9 @@ function dist() {
   assert(home.includes('property="og:title"') && home.includes('property="og:description"') && home.includes('property="og:image"'), 'Open Graph');
   assert(home.includes('name="twitter:card"') && home.includes('name="twitter:image"'), 'Twitter card');
   assert((home.match(/<h1[\s>]/g) || []).length === 1, 'home keeps a single h1');
-  assert(!home.includes('"@type"'), 'home has no JSON-LD in this phase');
+  assert(home.includes('"@type":"Organization"') && home.includes('"@type":"WebSite"'), 'home JSON-LD is Organization and WebSite');
+  assert(!home.includes('"@type":"Product"'), 'home has no Product schema');
+  assert(home.includes('property="og:site_name" content="MONAD"') && home.includes('property="og:locale"'), 'social site name and locale');
   assert(hub.includes('<title>MONAD</title>'), 'hub title');
   assert(hub.includes('name="robots" content="noindex, follow"'), 'hub robots');
   if (!site.siteUrl && !process.env.SITE_URL) {
@@ -225,11 +273,36 @@ function dist() {
     assert(home.includes('property="og:url" content="' + site.siteUrl + '/'), 'og:url uses the configured domain');
   }
   if (!seo.publish) {
-    assert(robots.includes('Allow: /') && !/^Disallow: \/$/m.test(robots), 'dist robots lets crawlers read noindex');
-    assert(!robots.includes('Sitemap:'), 'dist robots has no sitemap host');
-    assert(!sitemap.includes('<loc>'), 'dist sitemap has no URLs');
-    assert(!/tienda|\/blog\/|opiniones|vision\/sport/.test(sitemap), 'sitemap invented a route');
-    assert(home.includes('name="robots" content="noindex, follow"'), 'provisional pages are noindex, follow');
+    assert(robots.includes('Allow: /') && !robots.includes('Disallow:'), 'dist robots lets crawlers read noindex');
+    assert(!robots.includes('Sitemap:'), 'dist robots does not advertise the empty sitemap');
+    assert(!sitemap.includes('<loc>'), 'public sitemap stays empty until publish');
+    const preview = fs.readFileSync(path.join(__dirname, 'preview', 'sitemap.xml'), 'utf8');
+    assert(preview.includes('<loc>' + site.siteUrl + '/es/</loc>'), 'launch preview lists the home');
+    assert(preview.includes('<loc>' + site.siteUrl + '/es/vision/</loc>'), 'launch preview lists vision');
+    assert(preview.includes('<loc>' + site.siteUrl + '/es/wellness/</loc>'), 'launch preview lists wellness');
+    assert(preview.includes('<loc>' + site.siteUrl + '/es/legal/</loc>'), 'launch preview lists the legal notice');
+    assert(preview.includes('hreflang="x-default" href="' + site.siteUrl + '/en/"'), 'launch x-default is English');
+    assert(!preview.includes('/support/'), 'provisional support stays out of the launch preview');
+    assert(!preview.includes('/products/') && !preview.includes('/sale/'), 'products and sale stay out until a decision');
+    assert(!/tienda|\/blog\/|opiniones|vision\/sport/.test(preview), 'launch preview invented a route');
+    assert(home.includes('hreflang="x-default" href="' + site.siteUrl + '/en/"'), 'page x-default is the English URL');
+    assert(home.includes('name="robots" content="noindex, follow"'), 'pages stay noindex until publish');
+    assert((home.match(/application\/ld\+json/g) || []).length === 1, 'home has one JSON-LD block');
+    assert(site.seo.pages.products.index === false && site.seo.pages.sale.index === false, 'products and sale stay out of the index');
+    assert(site.seo.pages.science.exclude === true && site.seo.pages.about.exclude === true, 'science and about stay excluded');
+    const duplicates = validate.duplicateFindings([
+      path.join(WEB, 'dist', 'en', 'index.html'),
+      path.join(WEB, 'dist', 'es', 'vision', 'index.html'),
+      path.join(WEB, 'dist', 'fr', 'wellness', 'index.html')
+    ]);
+    assert(duplicates.length === 0, 'duplicate metadata: ' + duplicates.join('; '));
+    const retired = ['GTM-N656B4XV', 'GTM-WG6XVGSR'];
+    retired.forEach((id) => assert(!home.includes(id) && !robots.includes(id), 'dist still names ' + id));
+    const missing = fs.readFileSync(path.join(WEB, 'dist', '404.html'), 'utf8');
+    assert(missing.includes('name="robots" content="noindex, follow"') && missing.includes('alt="MONAD"'), '404 is a MONAD page and stays noindex');
+    assert(!missing.includes('Page Not Found'), '404 is no longer the Firebase default');
+    const frSupport = fs.readFileSync(path.join(WEB, 'dist', 'fr', 'support', 'index.html'), 'utf8');
+    assert(frSupport.includes('le commercial ont chacun leur adresse'), 'french support description matches the other languages');
   }
 }
 

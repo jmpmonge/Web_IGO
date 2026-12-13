@@ -3,7 +3,7 @@ const assert = require('assert');
 const politica = require('./analytics');
 const navegador = require('../assets/analytics');
 
-const config = { enabled: false, gtmId: 'GTM-N656B4XV', ga4Id: 'G-RR0S2QTXYE', domain: 'https://wearmonad.com', adsEnabled: false };
+const config = { enabled: false, gtmId: 'GTM-W5DJVRVL', ga4Id: 'G-RR0S2QTXYE', domain: 'https://wearmonad.com', adsEnabled: false };
 const activo = Object.assign({}, config, { enabled: true });
 
 assert.strictEqual(politica.puedeCargar(config, 'wearmonad.com', { analytics: true }), false);
@@ -11,8 +11,14 @@ assert.strictEqual(politica.puedeCargar(activo, 'localhost', { analytics: true }
 assert.strictEqual(politica.puedeCargar(activo, '127.0.0.1', { analytics: true }), false);
 assert.strictEqual(politica.puedeCargar(activo, 'wearmonad.com', { analytics: false }), false);
 assert.strictEqual(politica.puedeCargar(activo, 'www.wearmonad.com', { analytics: true }), true);
+assert.strictEqual(politica.puedeCargar(Object.assign({}, activo, { gtmId: 'GTM-N656B4XV' }), 'wearmonad.com', { analytics: true }), false);
+assert.strictEqual(politica.puedeCargar(Object.assign({}, activo, { gtmId: '' }), 'wearmonad.com', { analytics: true }), false);
+assert.strictEqual(politica.urlDeCarga(config, 'wearmonad.com', { analytics: true }), '');
+assert.strictEqual(politica.urlDeCarga(activo, 'wearmonad.com', { analytics: false }), '');
+assert.strictEqual(politica.urlDeCarga(activo, 'wearmonad.com', { analytics: true }), 'https://www.googletagmanager.com/gtm.js?id=GTM-W5DJVRVL');
 assert.deepStrictEqual(politica.estadoConsentimiento(activo, { analytics: true, advertising: true }), {
-  analytics_storage: 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied'
+  analytics_storage: 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+  functionality_storage: 'denied', personalization_storage: 'denied', security_storage: 'granted'
 });
 assert.strictEqual(politica.estadoConsentimiento(activo, { analytics: false, advertising: false }).analytics_storage, 'denied');
 assert.strictEqual(politica.estadoConsentimiento(Object.assign({}, activo, { adsEnabled: true }), { analytics: true, advertising: true }).ad_storage, 'granted');
@@ -24,8 +30,16 @@ assert.ok(consentimiento.includes("analytics_storage: 'denied'"));
 assert.ok(consentimiento.includes("ad_storage: 'denied'"));
 assert.ok(consentimiento.includes("ad_user_data: 'denied'"));
 assert.ok(consentimiento.includes("ad_personalization: 'denied'"));
+assert.ok(consentimiento.includes("functionality_storage: 'denied'"));
+assert.ok(consentimiento.includes("personalization_storage: 'denied'"));
+assert.ok(consentimiento.includes("security_storage: 'granted'"));
 assert.ok(!html.includes('googletagmanager.com'));
 assert.ok(!html.includes('google-analytics.com'));
+const conPropiedad = politica.fragmento(Object.assign({}, config, { ga4PropertyId: '566159681', ga4StreamId: '16435696764' }), '../', { es: { title: 'Cookies' } });
+assert.ok(conPropiedad.includes('GTM-W5DJVRVL'));
+assert.ok(conPropiedad.includes('"enabled":false'));
+assert.ok(!conPropiedad.includes('566159681'));
+assert.ok(!conPropiedad.includes('16435696764'));
 assert.ok(!html.includes('gtag/js'));
 assert.ok(!html.includes('analytics.css'));
 

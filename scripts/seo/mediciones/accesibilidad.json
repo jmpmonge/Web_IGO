@@ -1,0 +1,42 @@
+{
+  "fecha": "2026-12-12T23:42:00.000Z",
+  "lighthouse": "12.8.2",
+  "dispositivo": "mobile",
+  "condiciones": {
+    "entorno": "laboratorio",
+    "servidor": "hosting local equivalente a firebase.json, en 127.0.0.1",
+    "throttling": "simulate",
+    "categorias": ["accessibility"],
+    "nota": "Sonda posterior a la medición completa. No sustituye a antes.json ni a despues.json."
+  },
+  "paginas": [
+    {
+      "url": "/es/",
+      "puntuacion": 97,
+      "incidencias": ["target-size"]
+    },
+    {
+      "url": "/es/vision/",
+      "puntuacion": 96,
+      "incidencias": ["target-size"]
+    },
+    {
+      "url": "/es/wellness/",
+      "puntuacion": 96,
+      "incidencias": ["target-size"]
+    }
+  ],
+  "resuelto": "label-content-name-mismatch ya no aparece. El nombre accesible del idioma incluye el código visible.",
+  "pendiente": "La revisión del 2026-12-13 con axe-core 4.14.1, el motor de Lighthouse 12.8.2, no reproduce target-size en /es/, /es/vision/ y /es/wellness/, con el menú cerrado y abierto, en 412×823 y en 1350×940. El botón del menú mide 44×44. No se modifica el diseño y se conservan las puntuaciones del 12 de diciembre. El LCP móvil se revisará tras el despliegue en Firebase.",
+  "revision": {
+    "fecha": "2026-12-13",
+    "motor": "axe-core 4.14.1",
+    "resultado": "target-size no se reproduce",
+    "decision": "Sin cambio de diseño. Puntuaciones del 2026-12-12 conservadas.",
+    "lcp": "Se revisará tras el despliegue en Firebase. No hay una medición nueva."
+  },
+  "campo": {
+    "inp_ms": null,
+    "nota": "No hay muestra de usuarios reales."
+  }
+}
