@@ -10,6 +10,7 @@ service-account*.json
 application_default_credentials.json
 *.token.json
 bing-webmaster-api-key
+BingSiteAuth.xml
 google-api.env
 .config/monad/
 .venv-google/

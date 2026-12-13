@@ -1,6 +1,8 @@
-# MONAD SEO — infraestructura local
+# MONAD SEO — cierre definitivo
 
-Fecha: 2026-12-13. El desarrollo sigue en local. No hay lanzamiento.
+Fecha del cierre: 2026-12-13. El desarrollo SEO queda congelado hasta la fase de lanzamiento comercial. No hay nuevas funciones, ni cambios de arquitectura, ni publicación de GTM, ni despliegue.
+
+El código de ese cierre es el commit `0b10ae2647a9fe78a381953588412c53b2719e78` en `seo/v1.0.0-rc.2`. Ese commit se conserva. Este documento registra el estado final encima de él y no lo sustituye.
 
 ## Interruptores
 
@@ -28,13 +30,39 @@ La aplicación OAuth de `monad-seo-api` está en producción y no se ha pedido l
 
 La cuenta de servicio sigue bloqueada. Analítica, indexación, GTM, sitemaps y facturación siguen apagados.
 
-## Lo que queda fuera
+La comprobación de persistencia OAuth del 21 de diciembre de 2026 se mantiene y no se adelanta. Ese día se comprueba que el token de renovación, guardado solo en `~/.config/monad`, sigue sirviendo para una consulta de solo lectura. Las pruebas de `scripts/seo/conexiones.test.js` siguen exigiendo que la fecha `2026-12-21` no aparezca en el estado público del adaptador. Este cierre no reautoriza ni vuelve a consultar.
+
+## Lo que queda fuera, hasta el lanzamiento comercial
 
 - Publicar GTM-W5DJVRVL.
 - Keyword Planner, bloqueado porque el alta pide un pago.
 - Merchant, sin feed.
 - Despliegue, no autorizado.
+- La comprobación de persistencia OAuth, que espera al 21 de diciembre de 2026.
+
+## Reproducibilidad
+
+El commit `0b10ae2` se conserva. El commit de integridad que lo sigue no reabre el SEO: deja el build reproducible y versiona las imágenes que el HTML ya enlaza.
+
+Bing sigue verificado por DNS. `BingSiteAuth.xml` no entra en el repositorio y no es la clave de la API. `scripts/build.js` lo copia a `dist` solo si el archivo está en la raíz. Un clon limpio construye sin él.
+
+Las ocho imágenes WebP que Vision y Wellness enlazan están ahora en el repositorio, en `assets/` y en `dist/`. Salen de maestros ya versionados: los JPG `casual.jpg` y `sport.jpg`, y los PNG `vision-casual-lifestyle.png`, `vision-technology-detail.png` y `wellness-yoga-user.png`. El resto de imágenes que el HTML referencia ya estaba en Git. El favicon sigue siendo `assets/monad/simbolo-v4/`.
+
+## Archivos que siguen fuera
+
+No se añaden ni se borran.
+
+| Qué queda fuera | ¿Hace falta para reproducir la web? |
+|---|---|
+| `assets/monad/simbolo-2026-12/` y su copia en `dist/` | No. El favicon publicado es `simbolo-v4`. |
+| `estudio/`, `borrador-estudio/` y `scripts/estudio-local.js`, `scripts/estudio-local.test.js`, `scripts/diseno-experimental.test.js` | No. Maqueta de conceptos, con publicación, captación, analítica y publicidad apagadas, y sin salida en `dist`. |
+| `BingSiteAuth.xml` | No. La verificación es por DNS. El build no lo exige. |
+| `.agents/`, `.claude/`, `.firebase/hosting.ZGlzdA.cache`, `services/monad-api/`, `skills-lock.json` | No. Guías del editor, caché local, correo en sink y un candado de herramientas. |
+
+## Congelación
+
+Comprobado el build en un clon limpio, el proyecto queda congelado hasta el lanzamiento comercial. No hay funciones nuevas, ni publicación de GTM, ni despliegue, ni analítica, ni indexación, ni cambios en las conexiones de las API. La comprobación de persistencia OAuth del 21 de diciembre de 2026 sigue en su fecha.
 
 ## Remoto
 
-`jmpmonge/Web_IGO` es público. Este cierre no se sube ahí.
+`jmpmonge/Web_IGO` es público y guarda el código de la web en `seo/v1.0.0-rc.2`, a partir de `0b10ae2647a9fe78a381953588412c53b2719e78`. Este documento definitivo queda también en el repositorio privado `jmpmonge/creador-web`.

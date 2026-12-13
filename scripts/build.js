@@ -346,7 +346,9 @@ function build() {
   write(path.join(DIST, 'lang-redirect.js'), langRedirect.fuente(codes, SOURCE));
   write(path.join(DIST, 'index.html'), entry);
   write(path.join(DIST, '404.html'), notFoundPage());
-  fs.copyFileSync(path.join(ROOT, 'BingSiteAuth.xml'), path.join(DIST, 'BingSiteAuth.xml'));
+  /* Bing is already verified by DNS. The XML file is a local copy and is not required to build. */
+  const bingAuth = path.join(ROOT, 'BingSiteAuth.xml');
+  if (fs.existsSync(bingAuth)) fs.copyFileSync(bingAuth, path.join(DIST, 'BingSiteAuth.xml'));
   generated.push(path.join(DIST, 'index.html'));
 
   /* pages not migrated yet: copied unchanged (same relative layout, so ../assets keeps working) */
