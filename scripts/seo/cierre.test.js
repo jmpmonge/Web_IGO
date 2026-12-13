@@ -45,13 +45,24 @@ test('el JSON de Tag Manager tiene que cumplir el contrato y no se publica', () 
   assert.equal(bueno.publicar, false);
   const malo = gtm.validarExportacion({ publicId: 'GTM-N656B4XV', tag: [{ eventName: 'compra_secreta' }] });
   assert.equal(malo.compatible, false);
+  const oficial = gtm.validarArchivo(path.join(__dirname, 'gtm', 'GTM-W5DJVRVL.official-export.json'));
+  assert.equal(oficial.compatible, true);
+  assert.equal(oficial.publicar, false);
+  assert.equal(oficial.formato, 'google-oficial');
+  assert.equal(oficial.pageView, 'automatico');
+  assert.equal(oficial.exportacionSinCambios, true);
+  assert.equal(oficial.errores.length, 0);
 });
 
 test('los adaptadores no consultan ni inventan ceros', async () => {
   const previaGsc = process.env.MONAD_GSC_CREDENTIALS;
   const previaGa4 = process.env.MONAD_GA4_CREDENTIALS;
+  const previaConfig = process.env.MONAD_CONFIG_DIR;
+  const previaBing = process.env.BING_WEBMASTER_API_KEY;
+  process.env.MONAD_CONFIG_DIR = fs.mkdtempSync(path.join(require('os').tmpdir(), 'monad-seo-vacio-'));
   delete process.env.MONAD_GSC_CREDENTIALS;
   delete process.env.MONAD_GA4_CREDENTIALS;
+  delete process.env.BING_WEBMASTER_API_KEY;
   const estado = adaptadores.estadoTodo();
   assert.equal(estado.searchConsole.connected, false);
   assert.equal(estado.searchConsole.lastQuery, null);
@@ -76,6 +87,10 @@ test('los adaptadores no consultan ni inventan ceros', async () => {
   else process.env.MONAD_GSC_CREDENTIALS = previaGsc;
   if (previaGa4 === undefined) delete process.env.MONAD_GA4_CREDENTIALS;
   else process.env.MONAD_GA4_CREDENTIALS = previaGa4;
+  if (previaConfig === undefined) delete process.env.MONAD_CONFIG_DIR;
+  else process.env.MONAD_CONFIG_DIR = previaConfig;
+  if (previaBing === undefined) delete process.env.BING_WEBMASTER_API_KEY;
+  else process.env.BING_WEBMASTER_API_KEY = previaBing;
   const filas = adaptadores.importarManual('searchConsole', [{ source: 'exportacion manual', consulted: '2026-12-01', clicks: 3, query: 'monad' }]);
   assert.equal(filas.connected, false);
   assert.equal(filas.imported[0].clicks, 3);
@@ -146,4 +161,8 @@ test('la seleccion no se presenta como volumen ni como demanda de marca', () => 
   assert.equal(marca.objetivo, false);
   assert.equal(marca.entidadDeMarca, true);
   assert.equal(registry.keywords.length, 0);
+  const bing = registry.research.filter((row) => String(row.source).startsWith('Bing '));
+  const previas = registry.research.filter((row) => !String(row.source).startsWith('Bing '));
+  assert.equal(previas.length, 351);
+  assert.equal(bing.length, 4989);
 });

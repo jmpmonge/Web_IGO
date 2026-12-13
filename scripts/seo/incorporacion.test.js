@@ -2,6 +2,7 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('fs');
+const os = require('os');
 const path = require('path');
 const importer = require('./import-keywords');
 const panel = require('./panel');
@@ -87,11 +88,25 @@ test('competidores, tendencias y estrategia no inventan métricas ni cambian la 
   const soporte = inc.estrategia.find((item) => item.pagina === 'soporte' && item.lang === 'es');
   assert.equal(soporte.urlReal, '/es/support/');
   assert.equal(soporte.aplicada, false);
-  const panelData = panel.construir();
-  const previas = registry.research.filter((row) => !String(row.source).startsWith('Bing '));
-  assert.equal(panelData.investigacion.observacionesImportadas, previas.length);
-  assert.equal(panelData.competidores.trafico, null);
-  assert.equal(panelData.busquedaIa.posicionamiento, null);
-  assert.equal(panelData.integraciones.adaptadores.searchConsole.connected, false);
-  assert.equal(panelData.resumen.analitica, 'desactivada');
+  const nombres = ['MONAD_CONFIG_DIR', 'MONAD_GSC_CREDENTIALS', 'MONAD_GA4_CREDENTIALS', 'BING_WEBMASTER_API_KEY', 'MONAD_BING_API_KEY', 'BING_WEBMASTER_API_KEY_FILE', 'GOOGLE_OAUTH_CLIENT_FILE', 'GOOGLE_OAUTH_TOKEN_FILE'];
+  const previo = {};
+  nombres.forEach((nombre) => { previo[nombre] = process.env[nombre]; });
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'monad-seo-vacio-'));
+  process.env.MONAD_CONFIG_DIR = dir;
+  nombres.forEach((nombre) => { if (nombre !== 'MONAD_CONFIG_DIR') delete process.env[nombre]; });
+  try {
+    const panelData = panel.construir();
+    const previas = registry.research.filter((row) => !String(row.source).startsWith('Bing '));
+    assert.equal(panelData.investigacion.observacionesImportadas, previas.length);
+    assert.equal(panelData.competidores.trafico, null);
+    assert.equal(panelData.busquedaIa.posicionamiento, null);
+    assert.equal(panelData.integraciones.adaptadores.searchConsole.connected, false);
+    assert.equal(panelData.resumen.analitica, 'desactivada');
+  } finally {
+    nombres.forEach((nombre) => {
+      if (previo[nombre] === undefined) delete process.env[nombre];
+      else process.env[nombre] = previo[nombre];
+    });
+    fs.rmSync(dir, { recursive: true, force: true });
+  }
 });

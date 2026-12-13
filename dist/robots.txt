@@ -1,4 +1,6 @@
 # Indexing is off: every page sends noindex. Crawling stays allowed so that directive can be read.
-# Set seo.publish to true to allow indexing and to advertise the sitemap.
+# /probador/ is public and sends noindex, nofollow, so a crawler can read that directive.
+# The public sitemap is empty and is not advertised.
+# The launch preview is local and is not listed here.
 User-agent: *
 Allow: /

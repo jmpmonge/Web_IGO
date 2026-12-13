@@ -3,10 +3,16 @@
 .env.*
 *credentials*.json
 client_secret*.json
+google-oauth-client*.json
+google-oauth-token*.json
+google-sa-*.json
 service-account*.json
 application_default_credentials.json
 *.token.json
 bing-webmaster-api-key
+google-api.env
+.config/monad/
+.venv-google/
 __pycache__/
 *.pyc
 *.docx

@@ -8,7 +8,8 @@
   "flujo": "16435696764",
   "dominio": "wearmonad.com",
   "publicar": false,
-  "nota": "Contrato local para el contenedor que configura Grok. Este repositorio no publica el contenedor ni enciende analytics.enabled.",
+  "nota": "Contrato local del contenedor oficial. Este repositorio no publica el contenedor ni enciende analytics.enabled.",
+  "diagnostico": "La exportación oficial del 2026-12-13 fue rechazada por el contrato interno, no por el formato de Google. El validador recorría todas las claves JSON y trataba name, el título de cada etiqueta, activador y variable, como un parámetro de analítica. También exigía el literal send_page_view false. En el formato oficial el page_view lo envía la etiqueta Google y no existe una segunda etiqueta page_view. La exportación no se ha modificado. publicar sigue en false.",
   "carga": {
     "url": "https://www.googletagmanager.com/gtm.js?id=GTM-W5DJVRVL",
     "condiciones": [

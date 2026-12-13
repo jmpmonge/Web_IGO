@@ -169,12 +169,12 @@ function construir() {
       dependenciasExternas: [
         'Volumen mensual, dificultad orgánica y competencia publicitaria pendientes',
         'Objetivos estratégicos iniciales registrados en home, vision y wellness. No están validados por volumen.',
-        'API local de Search Console y GA4 sin token OAuth en este equipo; la cuenta de servicio queda aplazada',
-        'Contenedor GTM-W5DJVRVL sin publicar. La exportación oficial no pasa el contrato local',
+        'Search Console y GA4 quedan pendientes de autorización en este Mac. La cuenta de servicio sigue bloqueada',
+        'Contenedor GTM-W5DJVRVL sin publicar. La exportación oficial es el formato de Google y el contrato local ya la lee',
         'Bing verificado por DNS. Las impresiones de 24 meses están importadas y no son volumen mensual',
         'Compartición de datos de GA4 pendiente de revisión',
         'Keyword Planner bloqueado: exige facturación',
-        'Propiedad GA4 duplicada 569465310 identificada y sin borrar'
+        'Propiedad GA4 duplicada 569465310 en la papelera; borrado definitivo el 2027-01-17'
       ],
       validaciones: tandas.tandas.filter((item) => item.estado === 'validado_local').map((item) => item.id + ' ' + item.nombre)
     },
